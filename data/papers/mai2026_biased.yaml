@@ -40,7 +40,7 @@ devices:
   environment: {architecture: coaxial, packaging: 5N5 Al coaxial (stub) cavity}
   qubits:
   - id: cavity
-    type: other:cavity Fock-state qubit
+    type: bosonic_fock
     frequency_GHz: 6.592
     excited_population: 0.0072
     source: {kind: table, location: Table S1 (system parameters)}

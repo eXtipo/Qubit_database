@@ -59,7 +59,7 @@ devices:
   environment: {architecture: 3d_cavity, packaging: CNC-machined high-purity Nb SRF cavity}
   qubits:
   - id: Alice
-    type: other:cavity Fock-state qudit
+    type: bosonic_fock
     frequency_GHz: 5.779
     source: {kind: table, location: System parameter table}
     coherence:
@@ -75,7 +75,7 @@ devices:
       source: {kind: table, location: System parameter table}
     notes: thermal population < 0.1%
   - id: Bob
-    type: other:cavity Fock-state qudit
+    type: bosonic_fock
     frequency_GHz: 6.872
     source: {kind: table, location: System parameter table}
     coherence:

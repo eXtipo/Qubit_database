@@ -23,6 +23,7 @@ qubit_type:
   bosonic_cat: ["cat qubit", "kerr cat", "dissipative cat"]
   bosonic_binomial: ["binomial code"]
   bosonic_gkp: [gkp]
+  bosonic_fock: ["cavity fock-state qubit", "cavity fock-state qudit", "fock qubit", "fock-state qudit"]
   dual_rail: ["dual-rail", "dual rail erasure"]
 
 stat:
