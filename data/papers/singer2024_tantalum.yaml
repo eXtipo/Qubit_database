@@ -1,0 +1,120 @@
+paper:
+  key: singer2024_tantalum
+  title: 'Tantalum Thin Films Sputtered on Silicon and on Different Seed Layers: Material Characterization and Coplanar
+    Waveguide Resonator Performance'
+  authors:
+  - Moritz Singer
+  - Benedikt Schoof
+  - Harsh Gupta
+  - Daniela Zahn
+  - Johannes Weber
+  - Marc Tornow
+  year: 2024
+  journal: 2024 IEEE International Conference on Quantum Computing and Engineering (QCE)
+  publication_date: 2024-09-15
+  arxiv: '2409.06041'
+  arxiv_date: 2024-09-09
+  doi: 10.1109/qce60285.2024.00141
+  institutions:
+  - TU Munich
+  purpose:
+  - materials
+  - resonators
+  extraction: {by: claude, date: 2026-11-29, verified: false, notes: From arXiv PDF text (Sec. III.C). Means over
+      8 resonators per chip.}
+  tags:
+  - tantalum
+  - seed layer
+  notes: 'Ta on Si with AlN/TaN/TiN seeds or heated substrate: single-photon Qi from 1.7e4 (AlN seed) to 1.0e6 (600
+    °C on Si).'
+devices:
+- id: AlN_seed
+  description: Ta on AlN seed (RT)
+  materials:
+    substrate: silicon
+    base_metal: Ta
+    deposition: sputtering
+    deposition_temperature_C: 20
+    base_metal_detail: Ta on AlN seed (RT)
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 17000.0
+    n_photon_low: 1
+    Qi_high_power: 17000.0
+    stat: mean
+    n_resonators: 8
+    source: {kind: text, location: Sec. III.C resonator measurements}
+- id: RT
+  description: Ta directly on Si at room temperature
+  materials:
+    substrate: silicon
+    base_metal: Ta
+    deposition: sputtering
+    deposition_temperature_C: 20
+    base_metal_detail: Ta directly on Si at room temperature
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 62000.0
+    n_photon_low: 1
+    Qi_high_power: 67000.0
+    stat: mean
+    n_resonators: 8
+    source: {kind: text, location: Sec. III.C resonator measurements}
+- id: TaN_seed
+  description: Ta on TaN seed (RT)
+  materials:
+    substrate: silicon
+    base_metal: Ta
+    deposition: sputtering
+    deposition_temperature_C: 20
+    base_metal_detail: Ta on TaN seed (RT)
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 140000.0
+    n_photon_low: 1
+    Qi_high_power: 480000.0
+    stat: mean
+    n_resonators: 8
+    source: {kind: text, location: Sec. III.C resonator measurements}
+- id: TiN_seed
+  description: Ta on TiN seed (RT)
+  materials:
+    substrate: silicon
+    base_metal: Ta
+    deposition: sputtering
+    deposition_temperature_C: 20
+    base_metal_detail: Ta on TiN seed (RT)
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 500000.0
+    n_photon_low: 1
+    Qi_high_power: 3100000.0
+    stat: mean
+    n_resonators: 8
+    source: {kind: text, location: Sec. III.C resonator measurements}
+- id: 600C
+  description: Ta on Si heated to 600 °C (mostly α, some β)
+  materials:
+    substrate: silicon
+    base_metal: Ta
+    deposition: sputtering
+    deposition_temperature_C: 600
+    base_metal_detail: Ta on Si heated to 600 °C (mostly α, some β)
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 1000000.0
+    n_photon_low: 1
+    Qi_high_power: 6200000.0
+    stat: mean
+    n_resonators: 8
+    source: {kind: text, location: Sec. III.C resonator measurements}

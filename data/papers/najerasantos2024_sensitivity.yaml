@@ -1,0 +1,64 @@
+paper:
+  key: najerasantos2024_sensitivity
+  title: High-Sensitivity ac-Charge Detection with a MHz-Frequency Fluxonium Qubit
+  authors:
+  - B.-L. Najera-Santos
+  - R. Rousseau
+  - K. Gerashchenko
+  - H. Patange
+  - A. Riva
+  - M. Villiers
+  - T. Briant
+  - P.-F. Cohadon
+  - A. Heidmann
+  - J. Palomo
+  - M. Rosticher
+  - H. le Sueur
+  - A. Sarlette
+  - W. C. Smith
+  - Z. Leghtas
+  - E. Flurin
+  - T. Jacqmin
+  - S. Deléglise
+  year: 2024
+  journal: Physical Review X
+  publication_date: 2024-01-24
+  arxiv: '2307.14329'
+  arxiv_date: 2023-07-26
+  doi: 10.1103/physrevx.14.011007
+  institutions:
+  - LPENS (École Normale Supérieure)
+  - Inria / Mines Paris
+  - Alice & Bob
+  purpose:
+  - novel_qubit
+  - coherence
+  extraction: {by: claude, date: 2026-11-29, verified: false, notes: Values from text/abstract; superinductor 360-junction
+      array.}
+  tags:
+  - heavy fluxonium
+  - MHz qubit
+  - charge sensing
+  - sideband cooling
+  notes: 'Heavy fluxonium with a 1.8 MHz qubit transition: T1 = 34 µs, T2* = 39 µs; sideband preparation > 97%.'
+devices:
+- id: D1
+  description: Heavy fluxonium (360-JJ array) read out via a 3D/planar cavity with sideband reset
+  materials: {superinductor: jj_array}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: fluxonium
+    subtype: heavy
+    tunable: true
+    frequency_GHz: 0.0018
+    operating_point: half flux quantum
+    source: {kind: text, location: Qubit coherence section}
+    coherence:
+    - quantity: T1
+      value_us: 34
+      source: {kind: text, location: Qubit coherence section}
+    - quantity: T2_star
+      value_us: 39
+      source: {kind: text, location: Qubit coherence section}
+    notes: pure dephasing ≈ 97 µs

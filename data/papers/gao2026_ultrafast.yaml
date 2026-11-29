@@ -1,0 +1,80 @@
+paper:
+  key: gao2026_ultrafast
+  title: Ultrafast single-qubit gates through multi-photon transition removal
+  authors:
+  - Y. Gao
+  - A. Galicia
+  - J. D. Da Costa Jesus
+  - Y. Liu
+  - Y. Haddad
+  - D. A. Volkov
+  - J. R. Guimarães
+  - H. Bhardwaj
+  - M. Jerger
+  - M. Neis
+  - B. Li
+  - F. A. Cárdenas-López
+  - F. Motzoi
+  - P. A. Bushev
+  - R. Barends
+  year: 2026
+  journal: Nature Communications
+  publication_date: 2026-10-23
+  arxiv: '2511.22365'
+  arxiv_date: 2025-11-27
+  doi: 10.1038/s41467-026-78373-4
+  institutions:
+  - Forschungszentrum Jülich
+  - RWTH Aachen
+  - University of Cologne
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Average coherence and qubit parameters from text; fidelity is the stated lower bound at 6.8 ns.
+  tags:
+  - fast single-qubit gates
+  - leakage
+  - pulse shaping
+  notes: 'Ultrafast transmon single-qubit gates via multi-photon-transition-resolved shaping: >99.98% down to 6.8
+    ns, leakage < 2e-5.'
+devices:
+- id: D1
+  description: Flux-tunable transmon at its sweet spot
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.323
+    anharmonicity_MHz: -225
+    EC_GHz: 0.2048
+    EJ_GHz: 18.7
+    operating_point: sweet spot
+    source: {kind: text, location: Device / Results}
+    coherence:
+    - quantity: T1
+      value_us: 40
+      stat: mean
+      source: {kind: text, location: Device / Results}
+    - quantity: T2_echo
+      value_us: 56
+      stat: mean
+      source: {kind: text, location: Device / Results}
+    - quantity: T2_star
+      value_us: 45
+      stat: mean
+      source: {kind: text, location: Device / Results}
+  gates:
+  - kind: single
+    name: X180
+    qubits:
+    - Q
+    fidelity: 0.9998
+    duration_ns: 6.8
+    method: rb
+    leakage: 2.0e-05
+    source: {kind: text, location: Device / Results}
+    notes: '''fidelities above 99.98% for pulse durations down to 6.8 ns'' for X and X/2; leakage < 2e-5'

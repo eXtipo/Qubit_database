@@ -189,10 +189,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2307.14329'
   kind: experiment
   priority: 7
+  record: najerasantos2024_sensitivity
 - id: zotero:7H284FDV
   title: DEPARTMENT OF PHYSICS
   year: null
@@ -1484,10 +1485,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2409.06041'
   kind: experiment
   priority: 7
+  record: singer2024_tantalum
 - id: '2607.27123'
   title: Hardware-efficient erasure-error detection with an integer fluxonium
   year: 2026
@@ -2421,9 +2423,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: Ta kinetic-inductance/frequency-targeting study; Qi only plotted
 - id: '2603.16993'
   title: Chiral and bond-ordered phases in a triangular-ladder superconducting-qubit quantum simulator
   year: 2026
@@ -7382,9 +7385,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: gao2026_ultrafast
 - id: '2511.21972'
   title: Experimental signatures of a $σ_zσ_x$ beam-splitter interaction between a Kerr-cat and transmon
     qubit
