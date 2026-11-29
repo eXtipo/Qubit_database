@@ -1,0 +1,207 @@
+paper:
+  key: fu2026_low
+  title: Low-Loss, High-Coherence Airbridge Interconnects Fabricated by Single-Step Lithography
+  authors:
+  - Jibang Fu
+  - Bo Ren
+  - Jiandong Ouyang
+  - Cong Li
+  - Kechengqi Zhu
+  - Yonggang Che
+  - Xiang Fu
+  - Shichuan Xue
+  - Zhaohua Yang
+  - Mingtang Deng
+  - Junjie Wu
+  year: 2026
+  arxiv: '2601.16416'
+  arxiv_date: 2026-01-23
+  institutions:
+  - National University of Defense Technology
+  purpose:
+  - fabrication
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Qubit table (time-averaged T1, T2*) plus max values from text. Substrate not stated.
+  tags:
+  - airbridge
+  - gradiometric SQUID
+  - 8-mon
+  notes: 'Single-lithography Al airbridges in gradiometric-SQUID (''8-mon'') transmons: no T1 penalty, 2.5× T2*
+    vs X-mon; SiO2 crossovers drop T1/T2* to ~2 µs.'
+devices:
+- id: 8mon_airbridge
+  description: 8-mon transmons with single-lithography Al airbridge crossover (150 nm e-beam Al, Ar mill contacts)
+  materials: {base_metal: Al, base_thickness_nm: 100, junction_material: Al/AlOx/Al, airbridges: true}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    subtype: 8-mon (gradiometric SQUID)
+    tunable: true
+    frequency_GHz: 5.028
+    operating_point: idle
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 33.7
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 32.4
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+    - quantity: T1
+      value_us: 38.65
+      stat: best
+      source: {kind: text, location: Results (Fig. 4)}
+    - quantity: T2_star
+      value_us: 35.98
+      stat: best
+      source: {kind: text, location: Results (Fig. 4)}
+  - id: Q2
+    type: transmon
+    subtype: 8-mon (gradiometric SQUID)
+    tunable: true
+    frequency_GHz: 4.473
+    operating_point: idle
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 33.57
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 27.73
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+  - id: Q3
+    type: transmon
+    subtype: 8-mon (gradiometric SQUID)
+    tunable: true
+    frequency_GHz: 4.426
+    operating_point: idle
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 26.57
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 26.51
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+- id: xmon_ref
+  description: Reference X-mon transmons (no crossover)
+  materials: {base_metal: Al, base_thickness_nm: 100, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q4
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 5.397
+    operating_point: idle
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 27.91
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 13.05
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+  - id: Q5
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 4.954
+    operating_point: idle
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 22.82
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 11.48
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+- id: 8mon_SiO2
+  description: 8-mon transmons with SiO2-dielectric crossover
+  materials:
+    base_metal: Al
+    base_thickness_nm: 100
+    junction_material: Al/AlOx/Al
+    airbridges: false
+    fab_notes: crossover insulated by amorphous SiO2
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q6
+    type: transmon
+    subtype: 8-mon (gradiometric SQUID)
+    tunable: true
+    frequency_GHz: 4.448
+    operating_point: idle
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 1.96
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 2.34
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+  - id: Q7
+    type: transmon
+    subtype: 8-mon (gradiometric SQUID)
+    tunable: true
+    frequency_GHz: 4.911
+    operating_point: idle
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 1.88
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 1.3
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+  - id: Q8
+    type: transmon
+    subtype: 8-mon (gradiometric SQUID)
+    tunable: true
+    frequency_GHz: 4.993
+    operating_point: idle
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 1.53
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 1.63
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}

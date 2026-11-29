@@ -1,0 +1,79 @@
+paper:
+  key: schijndel2025_cryogenic
+  title: Cryogenic growth of tantalum thin films for low-loss superconducting circuits
+  authors:
+  - Teun A.J. van Schijndel
+  - Anthony P. McFadden
+  - Aaron N. Engel
+  - Jason T. Dong
+  - Wilson J. Yánez-Parreño
+  - Manisha Parthasarathy
+  - Raymond W. Simmonds
+  - Christopher J. Palmstrøm
+  year: 2025
+  journal: Physical Review Applied
+  publication_date: 2025-03-12
+  doi: 10.1103/physrevapplied.23.034025
+  institutions:
+  - UC Santa Barbara
+  purpose:
+  - materials
+  - resonators
+  extraction: {by: claude, date: 2026-11-29, verified: false, notes: Resonator averages from text (Results).}
+  tags:
+  - tantalum
+  - cryogenic MBE
+  - alpha-Ta
+  notes: α-Ta grown by MBE on substrates held < 20 K; 3 µm-gap CPW resonators Qi,LP = 1.9e6 (Si(111)) and 0.73e6
+    (sapphire).
+devices:
+- id: Si111
+  description: 3 µm-gap CPW resonators, cryogenic-MBE α-Ta on Si(111)
+  materials:
+    base_metal: Ta
+    base_metal_detail: polycrystalline α-Ta grown at 7 K manipulator temperature
+    base_thickness_nm: 50
+    deposition: mbe
+    deposition_temperature_C: -266
+    etch: dry_icp
+    surface_treatment:
+    - boe
+    fab_notes: Cl2/BCl3 ICP etch; 6:1 BOE 2 min before packaging.
+    substrate: silicon
+    substrate_detail: Si(111)
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 35}
+  resonators:
+  - id: avg
+    geometry: trench_cpw
+    Qi_low_power: 1900000.0
+    stat: mean
+    gap_um: 3
+    fit_method: DCM
+    temperature_mK: 35
+    source: {kind: text, location: 'Results, resonator section'}
+    notes: average low-power Qi (δ_LP = 5.3e-7); f ≈ 5.5–6.5 GHz, Qc ≈ 2e5; ~100 nm Si trench from over-etch
+- id: sapphire
+  description: 3 µm-gap CPW resonators, cryogenic-MBE α-Ta on Al2O3(0001)
+  materials:
+    base_metal: Ta
+    base_metal_detail: polycrystalline α-Ta grown at 7 K manipulator temperature
+    base_thickness_nm: 50
+    deposition: mbe
+    deposition_temperature_C: -266
+    etch: dry_icp
+    surface_treatment:
+    - boe
+    fab_notes: Cl2/BCl3 ICP etch; 6:1 BOE 2 min before packaging.
+    substrate: sapphire
+    substrate_detail: Al2O3(0001)
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 35}
+  resonators:
+  - id: avg
+    geometry: cpw
+    Qi_low_power: 729000.0
+    stat: mean
+    gap_um: 3
+    fit_method: DCM
+    temperature_mK: 35
+    source: {kind: text, location: 'Results, resonator section'}
+    notes: average low-power Qi (δ_LP = 1.4e-6); f ≈ 5.5–6.5 GHz, Qc ≈ 2e5

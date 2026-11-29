@@ -565,10 +565,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2405.12417'
   kind: experiment
   priority: 7
+  record: schijndel2025_cryogenic
 - id: 10.1063/5.0241315
   title: Residual-$ZZ$-coupling suppression and fast two-qubit gate for Kerr-cat qubits based on level-degeneracy
     engineering
@@ -3676,9 +3677,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: fu2026_low
 - id: '2601.19581'
   title: Flux-tunable transmon incorporating a van der Waals superconductor via an Al/AlO$_x$/4Hb-TaS$_2$
     Josephson junction
