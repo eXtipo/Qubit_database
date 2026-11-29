@@ -266,7 +266,8 @@ def _gate_rows(record: Record, device: Device, by_stat: pd.DataFrame, headline: 
         rows.append({
             **ctx, **d,
             "qubits": ";".join(g.qubits) or None,
-            "qubit_type": ";".join(sorted({types[q] for q in qubit_ids})) or None,
+            # gates not tied to specific qubit entries inherit the device's qubit type if unambiguous
+            "qubit_type": ";".join(sorted({types[q] for q in qubit_ids} or set(types.values()))) or None,
             "error": error,
             "error_per_gate": epg,
             "coherence_limit_error": limit,
