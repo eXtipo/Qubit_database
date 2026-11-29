@@ -19,14 +19,19 @@ def test_time_values_bases():
         plots.time_values(df, "bogus")
 
 
+@pytest.fixture(scope="module")
+def tables():
+    return load_tables()
+
+
 @pytest.mark.parametrize("name", list(plots.FIGURES))
 @pytest.mark.parametrize("basis", plots.TIME_BASES)
-def test_every_figure_renders(name, basis):
-    fig = plots.FIGURES[name](load_tables(), basis)
+def test_every_figure_renders(tables, name, basis):
+    fig = plots.FIGURES[name](tables, basis)
     matplotlib.pyplot.close(fig)
 
 
-def test_vs_time_any_column():
-    t = load_tables()
+def test_vs_time_any_column(tables):
+    t = tables
     for table, col in [("qubits", "T2_echo_us"), ("gates", "duration_ns"), ("resonators", "Qi_high_power")]:
         matplotlib.pyplot.close(plots.vs_time(t[table], col, by="substrate"))
