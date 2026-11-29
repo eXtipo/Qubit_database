@@ -1,0 +1,312 @@
+paper:
+  key: wang2026_rhenium
+  title: Rhenium as a material platform for long-lived transmon qubits
+  authors:
+  - Yanhao Wang
+  - Suhas Ganjam
+  - Ishan Narra
+  - Luigi Frunzio
+  - Robert J. Schoelkopf
+  year: 2026
+  arxiv: '2603.11188'
+  arxiv_date: 2026-03-11
+  institutions:
+  - Yale University
+  purpose:
+  - materials
+  - coherence
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Transmon and resonator tables transcribed from arXiv source; materials from App. A.
+  tags:
+  - rhenium
+  - loss budget
+  - oxide-free
+  notes: 'Headline: Re-on-sapphire transmons, time-averaged T1 up to 407 µs (Q = 13e6); sample-average Q = 9.1(2.5)e6.'
+devices:
+- id: transmons
+  description: Five Re-pad transmons with Al/AlOx/Al Dolan junctions on annealed HEM sapphire
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane HEM, annealed 1200 °C 1 h in O2
+    substrate_treatment:
+    - piranha
+    - anneal
+    base_metal: Re
+    base_metal_detail: Tc onset 1.9 K, RRR 19, no native oxide (TEM)
+    base_thickness_nm: 150
+    deposition: sputtering
+    deposition_temperature_C: 900
+    etch: dry_rie
+    surface_treatment:
+    - other:concentrated H2SO4 at 100 °C (Re does not survive piranha)
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: 50 nm double-angle e-beam evaporation, lift-off; L_J ≈ 9 nH
+  environment: {architecture: 3d_cavity, packaging: '6061 Al tunnel package, hanger-coupled stripline readout +
+      Purcell filter', purcell_filter: true, mxc_temperature_mK: 20}
+  qubits:
+  - id: T1
+    type: transmon
+    subtype: 3D (stripline package)
+    tunable: false
+    frequency_GHz: 5.0
+    source: {kind: table, location: 'Table I (T1, Q_int)'}
+    coherence:
+    - quantity: T1
+      value_us: 297
+      uncertainty_us: 22
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: table, location: 'Table I (T1, Q_int)'}
+    - quantity: T2_star
+      value_us: 42
+      uncertainty_us: 19
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: table, location: 'App. table (T2R, T2E)'}
+    - quantity: T2_echo
+      value_us: 459
+      uncertainty_us: 33
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: table, location: 'App. table (T2R, T2E)'}
+  - id: T2
+    type: transmon
+    subtype: 3D (stripline package)
+    tunable: false
+    frequency_GHz: 5.45
+    source: {kind: table, location: 'Table I (T1, Q_int)'}
+    coherence:
+    - quantity: T1
+      value_us: 277
+      uncertainty_us: 18
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: table, location: 'Table I (T1, Q_int)'}
+    - quantity: T2_star
+      value_us: 21
+      uncertainty_us: 4
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: table, location: 'App. table (T2R, T2E)'}
+    - quantity: T2_echo
+      value_us: 51
+      uncertainty_us: 1
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: table, location: 'App. table (T2R, T2E)'}
+  - id: T3
+    type: transmon
+    subtype: 3D (stripline package)
+    tunable: false
+    frequency_GHz: 5.48
+    source: {kind: table, location: 'Table I (T1, Q_int)'}
+    coherence:
+    - quantity: T1
+      value_us: 201
+      uncertainty_us: 17
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: table, location: 'Table I (T1, Q_int)'}
+    - quantity: T2_star
+      value_us: 135
+      uncertainty_us: 44
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: table, location: 'App. table (T2R, T2E)'}
+    - quantity: T2_echo
+      value_us: 272
+      uncertainty_us: 17
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: table, location: 'App. table (T2R, T2E)'}
+  - id: T4
+    type: transmon
+    subtype: 3D (stripline package)
+    tunable: false
+    frequency_GHz: 5.26
+    source: {kind: table, location: 'Table I (T1, Q_int)'}
+    coherence:
+    - quantity: T1
+      value_us: 205
+      uncertainty_us: 40
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: table, location: 'Table I (T1, Q_int)'}
+    - quantity: T2_star
+      value_us: 62
+      uncertainty_us: 24
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: table, location: 'App. table (T2R, T2E)'}
+    - quantity: T2_echo
+      value_us: 110
+      uncertainty_us: 12
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: table, location: 'App. table (T2R, T2E)'}
+  - id: T5
+    type: transmon
+    subtype: 3D (stripline package)
+    tunable: false
+    frequency_GHz: 5.06
+    source: {kind: table, location: 'Table I (T1, Q_int)'}
+    coherence:
+    - quantity: T1
+      value_us: 407
+      uncertainty_us: 34
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: table, location: 'Table I (T1, Q_int)'}
+    - quantity: T2_star
+      value_us: 410
+      uncertainty_us: 60
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: table, location: 'App. table (T2R, T2E)'}
+    - quantity: T2_echo
+      value_us: 656
+      uncertainty_us: 28
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: table, location: 'App. table (T2R, T2E)'}
+- id: tripole
+  description: 'Re tripole stripline resonators (loss decomposition: surface / bulk / seam)'
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane HEM, annealed 1200 °C 1 h in O2
+    substrate_treatment:
+    - piranha
+    - anneal
+    base_metal: Re
+    base_metal_detail: Tc onset 1.9 K, RRR 19, no native oxide (TEM)
+    base_thickness_nm: 150
+    deposition: sputtering
+    deposition_temperature_C: 900
+    etch: dry_rie
+    surface_treatment:
+    - other:concentrated H2SO4 at 100 °C (Re does not survive piranha)
+  environment: {architecture: 3d_cavity, packaging: '6061 Al tunnel package, hanger-coupled stripline readout +
+      Purcell filter', mxc_temperature_mK: 20}
+  resonators:
+  - id: Tripole1-D1
+    geometry: stripline
+    Qi_low_power: 1700000.0
+    n_photon_low: 1
+    source: {kind: table, location: App. tripole stripline table}
+    notes: D1 mode (surface participation D1 > D2 > C); Re only, 10 µm strip; Qi interpolated at n̄=1 from TLS fit
+  - id: Tripole1-D2
+    geometry: stripline
+    Qi_low_power: 17200000.0
+    n_photon_low: 1
+    source: {kind: table, location: App. tripole stripline table}
+    notes: D2 mode (surface participation D1 > D2 > C); Re only, 10 µm strip; Qi interpolated at n̄=1 from TLS fit
+  - id: Tripole1-C
+    geometry: stripline
+    Qi_low_power: 8199999.999999999
+    n_photon_low: 1
+    source: {kind: table, location: App. tripole stripline table}
+    notes: C mode (surface participation D1 > D2 > C); Re only, 10 µm strip; Qi interpolated at n̄=1 from TLS fit
+  - id: Tripole2-D1
+    geometry: stripline
+    Qi_low_power: 1600000.0
+    n_photon_low: 1
+    source: {kind: table, location: App. tripole stripline table}
+    notes: D1 mode (surface participation D1 > D2 > C); Re only, 10 µm strip; Qi interpolated at n̄=1 from TLS fit
+  - id: Tripole2-D2
+    geometry: stripline
+    Qi_low_power: 21900000.0
+    n_photon_low: 1
+    source: {kind: table, location: App. tripole stripline table}
+    notes: D2 mode (surface participation D1 > D2 > C); Re only, 10 µm strip; Qi interpolated at n̄=1 from TLS fit
+  - id: Tripole2-C
+    geometry: stripline
+    Qi_low_power: 15800000.0
+    n_photon_low: 1
+    source: {kind: table, location: App. tripole stripline table}
+    notes: C mode (surface participation D1 > D2 > C); Re only, 10 µm strip; Qi interpolated at n̄=1 from TLS fit
+  - id: Tripole3-D1
+    geometry: stripline
+    Qi_low_power: 1900000.0
+    n_photon_low: 1
+    source: {kind: table, location: App. tripole stripline table}
+    notes: D1 mode (surface participation D1 > D2 > C); Re only, 10 µm strip; Qi interpolated at n̄=1 from TLS fit
+  - id: Tripole3-D2
+    geometry: stripline
+    Qi_low_power: 16399999.999999998
+    n_photon_low: 1
+    source: {kind: table, location: App. tripole stripline table}
+    notes: D2 mode (surface participation D1 > D2 > C); Re only, 10 µm strip; Qi interpolated at n̄=1 from TLS fit
+  - id: Tripole3-C
+    geometry: stripline
+    Qi_low_power: 13200000.0
+    n_photon_low: 1
+    source: {kind: table, location: App. tripole stripline table}
+    notes: C mode (surface participation D1 > D2 > C); Re only, 10 µm strip; Qi interpolated at n̄=1 from TLS fit
+  - id: Tripole4-D1
+    geometry: stripline
+    Qi_low_power: 2200000.0
+    n_photon_low: 1
+    source: {kind: table, location: App. tripole stripline table}
+    notes: D1 mode (surface participation D1 > D2 > C); Re only, 10 µm strip; Qi interpolated at n̄=1 from TLS fit
+  - id: Tripole4-D2
+    geometry: stripline
+    Qi_low_power: 20100000.0
+    n_photon_low: 1
+    source: {kind: table, location: App. tripole stripline table}
+    notes: D2 mode (surface participation D1 > D2 > C); Re only, 10 µm strip; Qi interpolated at n̄=1 from TLS fit
+  - id: Tripole4-C
+    geometry: stripline
+    Qi_low_power: 9200000.0
+    n_photon_low: 1
+    source: {kind: table, location: App. tripole stripline table}
+    notes: C mode (surface participation D1 > D2 > C); Re only, 10 µm strip; Qi interpolated at n̄=1 from TLS fit
+- id: segmented
+  description: Segmented Re/Al stripline resonators isolating the Re–Al interface loss
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane HEM, annealed 1200 °C 1 h in O2
+    substrate_treatment:
+    - piranha
+    - anneal
+    base_metal: Re
+    base_metal_detail: Tc onset 1.9 K, RRR 19, no native oxide (TEM)
+    base_thickness_nm: 150
+    deposition: sputtering
+    deposition_temperature_C: 900
+    etch: dry_rie
+    surface_treatment:
+    - other:concentrated H2SO4 at 100 °C (Re does not survive piranha)
+    fab_notes: alternating Re and Al segments (~310 pairs) replicating the transmon's Re–Al contact
+  environment: {architecture: 3d_cavity, packaging: '6061 Al tunnel package, hanger-coupled stripline readout +
+      Purcell filter', mxc_temperature_mK: 20}
+  resonators:
+  - id: Segmented1
+    geometry: stripline
+    Qi_low_power: 2000000.0
+    n_photon_low: 1
+    source: {kind: table, location: App. segmented stripline table}
+  - id: Segmented2
+    geometry: stripline
+    Qi_low_power: 1700000.0
+    n_photon_low: 1
+    source: {kind: table, location: App. segmented stripline table}

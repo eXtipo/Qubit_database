@@ -200,3 +200,4 @@ resonator_geometry:
   coaxial_stub: ["coaxial quarter-wave", "stub cavity"]
   microstrip: []
   trench_cpw: ["deep-etched cpw", "trenched cpw"]
+  stripline: ["tripole stripline", "segmented stripline", "stripline resonator"]

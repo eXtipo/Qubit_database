@@ -1,0 +1,174 @@
+paper:
+  key: kamal2016_improved
+  title: Improved superconducting qubit coherence with high-temperature substrate annealing
+  authors:
+  - Archana Kamal
+  - Jonilyn L. Yoder
+  - Fei Yan
+  - Theodore J. Gudmundsen
+  - David Hover
+  - Adam P. Sears
+  - Paul Welander
+  - Terry P. Orlando
+  - Simon Gustavsson
+  - William D. Oliver
+  year: 2016
+  arxiv: '1606.09262'
+  arxiv_date: 2016-06-29
+  institutions:
+  - MIT RLE
+  - MIT Lincoln Laboratory
+  purpose:
+  - materials
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Sweet-spot (bold) entries of Table I as qubit entries; off-sweet-spot T1s are in notes. Tφ^E from Table
+      II (exp+Gaussian echo fits).
+  tags:
+  - substrate anneal
+  - MBE aluminum
+  - IDC transmon
+  notes: Annealing sapphire (1100 °C furnace or 900 °C in-situ MBE) raises transmon Q by >10×; MBE vs e-beam Al
+    makes no difference. arXiv-only (no journal version found).
+devices:
+- id: E_noanneal
+  description: Al IDC (180 nm, deposited with the junction) on non-annealed sapphire
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    junction_detail: double-angle evaporation in conventional evaporator
+    deposition: ebeam_evaporation
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: S1
+    type: transmon
+    subtype: IDC-shunted, SQUID
+    tunable: true
+    frequency_GHz: 6.5
+    operating_point: sweet spot
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 0.29
+      stat: single
+      source: {kind: table, location: Table I}
+    notes: IDC finger width/spacing 10/10 µm.
+  - id: S2
+    type: transmon
+    subtype: IDC-shunted, SQUID
+    tunable: true
+    frequency_GHz: 8.0
+    operating_point: sweet spot
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 0.25
+      stat: single
+      source: {kind: table, location: Table I}
+    notes: IDC finger width/spacing 10/10 µm.
+- id: E_anneal
+  description: 150 nm e-beam Al IDC on sapphire furnace-annealed at 1100 °C (N2:O2 80:20)
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    junction_detail: double-angle evaporation in conventional evaporator
+    deposition: ebeam_evaporation
+    base_thickness_nm: 150
+    substrate_treatment:
+    - anneal
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: S3
+    type: transmon
+    subtype: IDC-shunted, SQUID
+    tunable: true
+    frequency_GHz: 3.68
+    operating_point: sweet spot
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 7.2
+      stat: single
+      source: {kind: table, location: Table I}
+    notes: IDC finger width/spacing 10/10 µm.
+  - id: S5
+    type: transmon
+    subtype: IDC-shunted, SQUID
+    tunable: true
+    frequency_GHz: 6.3
+    operating_point: sweet spot
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 14.5
+      stat: single
+      source: {kind: table, location: Table I}
+    notes: 'IDC finger width/spacing 10/20 µm. Off sweet spot: T1 = 15.7 µs @ 5.59 GHz, 20.2 µs @ 4.16 GHz.'
+  - id: S7
+    type: transmon
+    subtype: IDC-shunted, SQUID
+    tunable: true
+    frequency_GHz: 6.43
+    operating_point: sweet spot
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 13.2
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 11.8
+      tphi_from: T2_echo
+      source: {kind: table, location: Table II}
+      notes: from echo envelope fitted with combined exponential + Gaussian decay
+    notes: 'IDC finger width/spacing 25/25 µm. Off sweet spot: T1 = 13.5 µs @ 6.11, 28.7 µs @ 5.01, 35.3 µs @ 3.80
+      GHz (highest T1 in paper).'
+- id: M_anneal
+  description: 235 nm MBE Al IDC on sapphire annealed in situ at 900 °C (UHV)
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    junction_detail: double-angle evaporation in conventional evaporator
+    deposition: mbe
+    base_thickness_nm: 235
+    substrate_treatment:
+    - anneal
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: S4
+    type: transmon
+    subtype: IDC-shunted, SQUID
+    tunable: true
+    frequency_GHz: 5.5
+    operating_point: sweet spot
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 8.8
+      stat: single
+      source: {kind: table, location: Table I}
+    notes: 'IDC finger width/spacing 10/10 µm. Off sweet spot: T1 = 7.2 µs @ 4.0 GHz.'
+  - id: S6
+    type: transmon
+    subtype: IDC-shunted, SQUID
+    tunable: true
+    frequency_GHz: 5.29
+    operating_point: sweet spot
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 19.7
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 58.2
+      tphi_from: T2_echo
+      source: {kind: table, location: Table II}
+      notes: from echo envelope fitted with combined exponential + Gaussian decay
+    notes: 'IDC finger width/spacing 10/20 µm. Off sweet spot: T1 = 15.9 µs @ 5.07, 18.4 µs @ 4.41 GHz.'

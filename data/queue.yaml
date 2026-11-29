@@ -1893,7 +1893,8 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
+  record: joshi2026_beta
 - id: '2405.02955'
   title: Minimizing Kinetic Inductance in Tantalum-Based Superconducting Coplanar Waveguide Resonators
     for Alleviating Frequency Fluctuation Issues
@@ -2168,7 +2169,8 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
+  record: wang2026_rhenium
 - id: 10.1103/physrevb.85.024521
   title: Evidence for coherent quantum phase-slips across a Josephson junction array
   year: 2012
@@ -2414,7 +2416,8 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
+  record: kamal2016_improved
 - id: 10.1063/1.4813269
   title: Improved superconducting qubit coherence using titanium nitride
   year: 2013

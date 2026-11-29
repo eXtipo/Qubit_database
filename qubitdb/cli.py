@@ -116,6 +116,19 @@ def cmd_source(args) -> int:
     return 0
 
 
+def cmd_digest(args) -> int:
+    from . import digest, fetch
+
+    kind, ident = fetch.parse_identifier(args.identifier)
+    if kind == "doi":
+        ident = fetch.arxiv_find_by_doi(ident)
+        if not ident:
+            print("no arXiv version found for that DOI", file=sys.stderr)
+            return 1
+    print(digest.digest(fetch.download_source(ident), max_chars=args.max_chars))
+    return 0
+
+
 def cmd_candidates(args) -> int:
     from . import fetch
     from .queue import load_queue
@@ -139,6 +152,20 @@ def cmd_queue(args) -> int:
     if args.action == "import":
         added, skipped = queue.import_file(Path(args.file))
         print(f"added {added}, skipped {skipped} (already queued or no DOI/arXiv id)")
+    elif args.action == "triage":
+        from . import triage
+
+        print(triage.triage())
+        return 0
+    elif args.action == "next":
+        entries = [e for e in queue.load_queue() if e.get("status") == "todo"
+                   and (args.kind is None or e.get("kind") == args.kind)]
+        entries.sort(key=lambda e: (-(e.get("priority") or 0), -(e.get("year") or 0)))
+        for e in entries[: args.n]:
+            ax = e.get("arxiv") or ("" if not e["id"][:1].isdigit() or e["id"].startswith("10.") else e["id"])
+            print(f"{e.get('priority', ''):>3} {e.get('kind', ''):10s} {e['id']:38s} arXiv:{ax or '-':11s} "
+                  f"{e.get('year') or '':5} {(e.get('title') or '')[:80]}")
+        return 0
     elif args.action == "zotero":
         added, existing, no_id = queue.import_zotero(collection=args.collection)
         print(f"added {added}, refreshed {existing} already queued; {no_id} have no DOI/arXiv id (queued as zotero:<key>)")
@@ -202,14 +229,22 @@ def main(argv=None) -> int:
     s.add_argument("identifier")
     s.set_defaults(fn=cmd_source)
 
+    dg = sub.add_parser("digest", help="print the extraction-relevant parts of a paper's LaTeX source")
+    dg.add_argument("identifier")
+    dg.add_argument("--max-chars", type=int, default=40000)
+    dg.set_defaults(fn=cmd_digest)
+
     c = sub.add_parser("candidates", help="list recent arXiv papers not yet in the database")
     c.add_argument("--since", help="YYYY-MM-DD (default: 7 days ago)")
     c.add_argument("--max", type=int, default=200)
     c.set_defaults(fn=cmd_candidates)
 
     q = sub.add_parser("queue", help="manage the reading queue (data/queue.yaml)")
-    q.add_argument("action", choices=["zotero", "import", "list"],
-                   help="zotero: sync from the Zotero Web API; import: from a .bib/.json export; list")
+    q.add_argument("action", choices=["zotero", "import", "list", "triage", "next"],
+                   help="zotero: sync from the Zotero Web API; import: from a .bib/.json export; list; "
+                        "triage: resolve arXiv ids + rank by abstract; next: highest-priority todo entries")
+    q.add_argument("-n", type=int, default=20, help="next: how many")
+    q.add_argument("--kind", help="next: only this kind (experiment, theory, review, ...)")
     q.add_argument("file", nargs="?", help="Zotero export (.bib or CSL .json) for import")
     q.add_argument("--collection", help="zotero: only this collection (by name)")
     q.add_argument("--status", choices=["todo", "done", "skip"])

@@ -1,0 +1,477 @@
+paper:
+  key: joshi2026_beta
+  title: Beta Tantalum Transmon Qubits with Quality Factors Approaching 10 Million
+  authors:
+  - Atharv Joshi
+  - Apoorv Jindal
+  - Paal H. Prestegaard
+  - Faranak Bahrami
+  - Elizabeth Hedrick
+  - Matthew P. Bland
+  - Tunmay Gerg
+  - Guangming Cheng
+  - Nan Yao
+  - Robert J. Cava
+  - Andrew A. Houck
+  - Nathalie P. de Leon
+  year: 2026
+  arxiv: '2603.13174'
+  arxiv_date: 2026-03-13
+  institutions:
+  - Princeton University
+  purpose:
+  - materials
+  - coherence
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Qubit parameters and time-averaged coherence transcribed (parsed) from SI tables; materials from SI Sec.
+      S1–S2. Resonator Q_TLS,0/Q_other table not entered (no Qi column).
+  tags:
+  - beta tantalum
+  - tantalum
+  - kinetic inductance
+  notes: 'Headline: β-Ta transmons on sapphire, mean time-averaged Q = (5.6 ± 2.3)e6 over 11 qubits; best Q = 10.1e6
+    (Qubit 2, T1 = 585 µs).'
+devices:
+- id: D1
+  description: 11 fixed-frequency β-Ta transmons on sapphire (5 offset-charge-sensitive, 6 standard)
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane HEMEX, 500 µm
+    substrate_treatment:
+    - piranha
+    - anneal
+    base_metal: Ta
+    base_metal_detail: β-phase (tetragonal), Tc ≈ 0.5–1 K, λ ≈ 1.78 µm
+    deposition: sputtering
+    deposition_temperature_C: 20
+    etch: dry_icp
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_detail: 0.04–0.18 µm² overlap; UHV Plassys double-angle evaporation
+    surface_treatment:
+    - piranha
+    - boe
+    fab_notes: In-situ 300 °C 1 h substrate bake then RT DC magnetron sputter; Cl2/Ar ICP etch; post-fab piranha
+      + 10:1 BOE 20 min. Surface tanδ = 1.6e-3 (≈2× α-Ta).
+  environment: {architecture: 2d_planar, purcell_filter: true, notes: Base temperature 10–15 mK; Purcell-limited
+      T1 > 5 ms (simulated)}
+  qubits:
+  - id: Q1
+    type: transmon
+    subtype: offset-charge-sensitive
+    tunable: false
+    frequency_GHz: 2.613
+    EC_GHz: 0.252
+    EJ_GHz: 4.032
+    source: {kind: table, location: SI qubit parameter table, note: EJ = (EJ/EC)·EC}
+    coherence:
+    - quantity: T1
+      value_us: 397.0
+      uncertainty_us: 42.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 2036 measurements over 2–5 days; ± is std. dev.
+    - quantity: T2_star
+      value_us: 53.0
+      uncertainty_us: 46.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 295
+    - quantity: T2_echo
+      value_us: 216.0
+      uncertainty_us: 38.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 551
+    - quantity: Tphi
+      value_us: 300.0
+      uncertainty_us: 71.0
+      stat: mean
+      time_averaged: true
+      tphi_from: T2_echo
+      source: {kind: table, location: SI qubit coherence table}
+      notes: time-averaged from paired T1/T2E, N = 281
+  - id: Q2
+    type: transmon
+    subtype: offset-charge-sensitive
+    tunable: false
+    frequency_GHz: 2.736
+    EC_GHz: 0.245
+    EJ_GHz: 4.655
+    source: {kind: table, location: SI qubit parameter table, note: EJ = (EJ/EC)·EC}
+    coherence:
+    - quantity: T1
+      value_us: 585.0
+      uncertainty_us: 75.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 731 measurements over 2–5 days; ± is std. dev.
+    - quantity: T2_star
+      value_us: 136.0
+      uncertainty_us: 67.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 681
+    - quantity: T2_echo
+      value_us: 328.0
+      uncertainty_us: 54.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 753
+    - quantity: Tphi
+      value_us: 467.0
+      uncertainty_us: 102.0
+      stat: mean
+      time_averaged: true
+      tphi_from: T2_echo
+      source: {kind: table, location: SI qubit coherence table}
+      notes: time-averaged from paired T1/T2E, N = 725
+    - quantity: T2_star
+      value_us: 408
+      uncertainty_us: 15
+      stat: best
+      source: {kind: figure, location: 'SI Fig. (best T2,R of Qubit 2), caption'}
+  - id: Q3
+    type: transmon
+    subtype: offset-charge-sensitive
+    tunable: false
+    frequency_GHz: 2.799
+    EC_GHz: 0.24
+    EJ_GHz: 4.8
+    source: {kind: table, location: SI qubit parameter table, note: EJ = (EJ/EC)·EC}
+    coherence:
+    - quantity: T1
+      value_us: 400.0
+      uncertainty_us: 68.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 171 measurements over 2–5 days; ± is std. dev.
+    - quantity: T2_star
+      value_us: 86.0
+      uncertainty_us: 67.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 31
+    - quantity: T2_echo
+      value_us: 304.0
+      uncertainty_us: 52.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 125
+  - id: Q4
+    type: transmon
+    subtype: offset-charge-sensitive
+    tunable: false
+    frequency_GHz: 2.897
+    EC_GHz: 0.238
+    EJ_GHz: 5.236
+    source: {kind: table, location: SI qubit parameter table, note: EJ = (EJ/EC)·EC}
+    coherence:
+    - quantity: T1
+      value_us: 423.0
+      uncertainty_us: 64.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 680 measurements over 2–5 days; ± is std. dev.
+    - quantity: T2_star
+      value_us: 80.0
+      uncertainty_us: 57.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 603
+    - quantity: T2_echo
+      value_us: 123.0
+      uncertainty_us: 35.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 742
+    - quantity: Tphi
+      value_us: 151.0
+      uncertainty_us: 46.0
+      stat: mean
+      time_averaged: true
+      tphi_from: T2_echo
+      source: {kind: table, location: SI qubit coherence table}
+      notes: time-averaged from paired T1/T2E, N = 667
+  - id: Q5
+    type: transmon
+    subtype: offset-charge-sensitive
+    tunable: false
+    frequency_GHz: 3.193
+    EC_GHz: 0.23
+    EJ_GHz: 6.44
+    source: {kind: table, location: SI qubit parameter table, note: EJ = (EJ/EC)·EC}
+    coherence:
+    - quantity: T1
+      value_us: 329.0
+      uncertainty_us: 29.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 1449 measurements over 2–5 days; ± is std. dev.
+    - quantity: T2_star
+      value_us: 83.0
+      uncertainty_us: 21.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 180
+    - quantity: T2_echo
+      value_us: 159.0
+      uncertainty_us: 15.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 533
+    - quantity: Tphi
+      value_us: 205.0
+      uncertainty_us: 24.0
+      stat: mean
+      time_averaged: true
+      tphi_from: T2_echo
+      source: {kind: table, location: SI qubit coherence table}
+      notes: time-averaged from paired T1/T2E, N = 291
+  - id: Q6
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.696
+    EC_GHz: 0.202
+    EJ_GHz: 14.948
+    source: {kind: table, location: SI qubit parameter table, note: EJ = (EJ/EC)·EC}
+    coherence:
+    - quantity: T1
+      value_us: 236.0
+      uncertainty_us: 42.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 791 measurements over 2–5 days; ± is std. dev.
+    - quantity: T2_star
+      value_us: 19.0
+      uncertainty_us: 5.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 681
+    - quantity: T2_echo
+      value_us: 338.0
+      uncertainty_us: 69.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 791
+    - quantity: Tphi
+      value_us: 1300.0
+      uncertainty_us: 560.0
+      stat: mean
+      time_averaged: true
+      tphi_from: T2_echo
+      source: {kind: table, location: SI qubit coherence table}
+      notes: time-averaged from paired T1/T2E, N = 786
+  - id: Q7
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.822
+    EC_GHz: 0.202
+    EJ_GHz: 15.554
+    source: {kind: table, location: SI qubit parameter table, note: EJ = (EJ/EC)·EC}
+    coherence:
+    - quantity: T1
+      value_us: 148.0
+      uncertainty_us: 11.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 788 measurements over 2–5 days; ± is std. dev.
+    - quantity: T2_star
+      value_us: 205.0
+      uncertainty_us: 30.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 726
+    - quantity: T2_echo
+      value_us: 256.0
+      uncertainty_us: 23.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 788
+    - quantity: Tphi
+      value_us: 1800.0
+      uncertainty_us: 750.0
+      stat: mean
+      time_averaged: true
+      tphi_from: T2_echo
+      source: {kind: table, location: SI qubit coherence table}
+      notes: time-averaged from paired T1/T2E, N = 653
+  - id: Q8
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.91
+    EC_GHz: 0.2
+    EJ_GHz: 16.4
+    source: {kind: table, location: SI qubit parameter table, note: EJ = (EJ/EC)·EC}
+    coherence:
+    - quantity: T1
+      value_us: 97.0
+      uncertainty_us: 13.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 791 measurements over 2–5 days; ± is std. dev.
+    - quantity: T2_star
+      value_us: 111.0
+      uncertainty_us: 22.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 793
+    - quantity: T2_echo
+      value_us: 175.0
+      uncertainty_us: 25.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 791
+    - quantity: Tphi
+      value_us: 1420.0
+      uncertainty_us: 590.0
+      stat: mean
+      time_averaged: true
+      tphi_from: T2_echo
+      source: {kind: table, location: SI qubit coherence table}
+      notes: time-averaged from paired T1/T2E, N = 506
+  - id: Q9
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.145
+    EC_GHz: 0.19
+    EJ_GHz: 18.81
+    source: {kind: table, location: SI qubit parameter table, note: EJ = (EJ/EC)·EC}
+    coherence:
+    - quantity: T1
+      value_us: 111.0
+      uncertainty_us: 11.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 755 measurements over 2–5 days; ± is std. dev.
+    - quantity: T2_star
+      value_us: 107.0
+      uncertainty_us: 35.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 777
+    - quantity: T2_echo
+      value_us: 185.0
+      uncertainty_us: 26.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 770
+    - quantity: Tphi
+      value_us: 1270.0
+      uncertainty_us: 620.0
+      stat: mean
+      time_averaged: true
+      tphi_from: T2_echo
+      source: {kind: table, location: SI qubit coherence table}
+      notes: time-averaged from paired T1/T2E, N = 666
+  - id: Q10
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.356
+    EC_GHz: 0.198
+    EJ_GHz: 19.404
+    source: {kind: table, location: SI qubit parameter table, note: EJ = (EJ/EC)·EC}
+    coherence:
+    - quantity: T1
+      value_us: 137.0
+      uncertainty_us: 11.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 745 measurements over 2–5 days; ± is std. dev.
+    - quantity: T2_star
+      value_us: 11.0
+      uncertainty_us: 3.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 727
+    - quantity: T2_echo
+      value_us: 191.0
+      uncertainty_us: 45.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 61
+    - quantity: Tphi
+      value_us: 506.0
+      uncertainty_us: 100.0
+      stat: mean
+      time_averaged: true
+      tphi_from: T2_echo
+      source: {kind: table, location: SI qubit coherence table}
+      notes: time-averaged from paired T1/T2E, N = 6
+  - id: Q11
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.804
+    EC_GHz: 0.192
+    EJ_GHz: 23.424
+    source: {kind: table, location: SI qubit parameter table, note: EJ = (EJ/EC)·EC}
+    coherence:
+    - quantity: T1
+      value_us: 40.0
+      uncertainty_us: 6.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 768 measurements over 2–5 days; ± is std. dev.
+    - quantity: T2_star
+      value_us: 34.0
+      uncertainty_us: 9.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 788
+    - quantity: T2_echo
+      value_us: 78.0
+      uncertainty_us: 6.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: SI qubit coherence table}
+      notes: N = 391
+    - quantity: Tphi
+      value_us: 570.0
+      uncertainty_us: 166.0
+      stat: mean
+      time_averaged: true
+      tphi_from: T2_echo
+      source: {kind: table, location: SI qubit coherence table}
+      notes: time-averaged from paired T1/T2E, N = 233
+  resonators:
+  - id: F1-CPW-8
+    geometry: cpw
+    Qi_low_power: 1600000.0
+    notes: 21 nm film, s = 8 µm, L_k = 259 ± 33 pH/sq; Qi uncertainty ±0.1e6
+    source: {kind: text, location: 'main text, kinetic inductance section'}
