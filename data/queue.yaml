@@ -52,9 +52,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: hofele2026_teleportation
 - id: '2611.17511'
   title: Non-ergodic Area Scaling of Andreev Transport in Al/AlO$_x$/Al Tunnel Junctions
   year: 2026
@@ -3180,9 +3181,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: alegria2024_growth
 - id: 10.1063/5.0102555
   title: Fabrication of airbridges with gradient exposure
   year: 2022
@@ -3469,9 +3471,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: same NUDT 8-mon device family as fu2026_low; coherence only plotted vs flux
 - id: '2512.11756'
   title: CNOT gates in inductively coupled multi-fluxonium systems
   year: 2025
@@ -3746,9 +3749,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: design proposal / simulation, no measured devices
 - id: '2601.21616'
   title: A biased-erasure cavity qubit with hardware-efficient quantum error detection
   year: 2026

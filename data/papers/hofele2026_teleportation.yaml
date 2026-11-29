@@ -1,0 +1,87 @@
+paper:
+  key: hofele2026_teleportation
+  title: Teleportation of Logical Qubits using Lattice Surgery with Superconducting Circuits
+  authors:
+  - Luca Hofele
+  - Yongxin Song
+  - Áron Márton
+  - Ian Hesner
+  - Ilya Besedin
+  - Jakob Ekert
+  - Jonathan Trebst
+  - François Swiadek
+  - Felix Henrich
+  - Dante Colao Zanúz
+  - Mohsen Bahrami Panah
+  - Lukas Bödeker
+  - Nicholas Gialouris
+  - Chrysander D. Hagen
+  - Marek Pechal
+  - Jean Claude Besse
+  - Markus Müller
+  - Christoph Hellings
+  - Andreas Wallraff
+  year: 2026
+  arxiv: '2611.23165'
+  arxiv_date: 2026-11-17
+  institutions:
+  - ETH Zurich
+  - Paul Scherrer Institute
+  - RWTH Aachen
+  purpose:
+  - error_correction
+  - processor
+  - gates
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Device means from text (macro definitions resolved). Uncertainties in source are spreads (std) across
+      qubits.
+  tags:
+  - surface code
+  - lattice surgery
+  - logical teleportation
+  notes: Logical-qubit teleportation via lattice surgery on a 41-qubit device; mean 1q error 1.2e-3, CZ error 1.6e-2,
+    readout error 1.3e-2.
+devices:
+- id: D1
+  description: '41-qubit surface-code device: flux-tunable transmons, static CPW couplers, individual Purcell filters'
+  n_qubits_on_chip: 41
+  environment: {architecture: 2d_planar, purcell_filter: true}
+  qubits:
+  - id: all
+    type: transmon
+    tunable: true
+    n_qubits: 41
+    source: {kind: text, location: Device description (Sec. II)}
+  gates:
+  - kind: single
+    name: clifford
+    fidelity: 0.9988
+    uncertainty: 0.0009
+    stat: mean
+    n_gates: 41
+    method: rb
+    source: {kind: text, location: Device description (Sec. II)}
+    notes: mean gate error 1.2(9)e-3; ± is spread over qubits
+  - kind: two
+    name: CZ
+    fidelity: 0.984
+    uncertainty: 0.008
+    stat: mean
+    method: irb
+    mechanism: flux_tuned_direct
+    coupler: static CPW coupler
+    source: {kind: text, location: Device description (Sec. II)}
+    notes: mean CZ error 1.6(8)e-2; flux-activated CZ
+  readout:
+  - fidelity: 0.987
+    uncertainty: 0.012
+    definition: assignment
+    stat: mean
+    n_qubits: 41
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: text, location: Device description (Sec. II)}
+    notes: mean 2-state assignment error 1.3(12)e-2

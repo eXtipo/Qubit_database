@@ -1,0 +1,58 @@
+paper:
+  key: alegria2024_growth
+  title: Growth and Structure of alpha-Ta films for Quantum Circuit Integration
+  authors:
+  - Loren D. Alegria
+  - Alex Abelson
+  - Eunjeong Kim
+  - Soohyun Im
+  - Paul M. Voyles
+  - Vincenzo Lordi
+  - Jonathan L Dubois
+  - Yaniv J. Rosen
+  year: 2024
+  arxiv: '2405.07388'
+  arxiv_date: 2024-05-12
+  institutions:
+  - Lawrence Livermore National Laboratory
+  - University at Buffalo
+  - UW-Madison
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: From arXiv PDF text. Q_TLS (TLS-limited Qi from power-dependence fit) used as Qi_low_power.
+  tags:
+  - tantalum
+  - sputter growth
+  - airbridge nucleation
+  notes: Sputtered α-Ta on c-plane sapphire (RRR ~60, 220 nm) and Si; CPW resonators on sapphire Q_TLS = 1.3 ± 0.3e6
+    at 10 mK.
+devices:
+- id: sapphire
+  description: CPW resonators from α-Ta sputtered at elevated temperature on c-plane sapphire
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    substrate_treatment:
+    - anneal
+    base_metal: Ta
+    base_metal_detail: fully oriented α-Ta, RRR ~ 60 (220 nm films)
+    deposition: sputtering
+    fab_notes: magnetron sputtering, ~625 °C growth and low DC power found optimal; 3 min in-situ anneal before
+      growth
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10}
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 1300000.0
+    stat: mean
+    Qc: 500000.0
+    center_width_um: 6
+    gap_um: 3
+    temperature_mK: 10
+    source: {kind: text, location: Abstract / resonator section}
+    notes: mean Q_TLS ± 0.3e6 from TLS fits
