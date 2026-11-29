@@ -1,0 +1,74 @@
+paper:
+  key: sun2026_junction
+  title: Junction-Intrinsic Dissipation in Hybrid Superconductor-Semiconductor Gatemon Qubits
+  authors:
+  - Zhenhai Sun
+  - David Feldstein-Bofill
+  - Ksenia Shagalov
+  - Amalie T. J. Paulsen
+  - Casper Wied
+  - Shikhar Singh
+  - Brian D. Isakov
+  - Jacob Hastrup
+  - Christopher W. Warren
+  - Svend Krøjer
+  - Anders Kringhøj
+  - András Gyenis
+  - Morten Kjaergaard
+  year: 2026
+  arxiv: '2603.29498'
+  arxiv_date: 2026-03-31
+  institutions:
+  - Niels Bohr Institute, University of Copenhagen
+  purpose:
+  - noise_study
+  - novel_qubit
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Representative single-device values from text; multi-chip summary only plotted.
+  tags:
+  - gatemon
+  - InAs/Al nanowire
+  - co-fabricated reference transmon
+  notes: 'Co-fabricated gatemons and SIS transmons: representative T1 4.5 µs (gatemon) vs 25.8 µs (transmon); gatemon
+    loss is junction-intrinsic.'
+devices:
+- id: gatemon
+  description: Full-shell InAs/Al nanowire gatemon
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    fab_notes: gatemon and transmon share layout, gate dielectric and control lines
+    junction_material: InAs_nanowire
+    junction_style: nanowire
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 30}
+  qubits:
+  - id: G1
+    type: gatemon
+    tunable: true
+    frequency_GHz: 3.7
+    source: {kind: text, location: Sec. II (T1 vs frequency)}
+    coherence:
+    - quantity: T1
+      value_us: 4.5
+      source: {kind: text, location: Sec. II (T1 vs frequency)}
+- id: transmon_ref
+  description: Co-fabricated fixed-frequency SIS transmon reference
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    fab_notes: gatemon and transmon share layout, gate dielectric and control lines
+    junction_material: Al/AlOx/Al
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 30}
+  qubits:
+  - id: T1ref
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.21
+    source: {kind: text, location: Sec. II (T1 vs frequency)}
+    coherence:
+    - quantity: T1
+      value_us: 25.8
+      source: {kind: text, location: Sec. II (T1 vs frequency)}

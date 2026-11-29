@@ -1398,9 +1398,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: sun2026_junction
 - id: '2606.17866'
   title: Experimental Characterization and Modeling of Measurement-Induced State-Transitions in a Fluxonium
     Superconducting Qubit
@@ -1468,9 +1469,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: an2025_zz
 - id: 10.1109/qce60285.2024.00141
   title: 'Tantalum thin films sputtered on silicon and on different seed layers: material characterization
     and coplanar waveguide resonator performance'
@@ -2622,9 +2624,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: quasiparticle tunneling-rate study; coherence only as a range pooled over Nb and Ta devices
 - id: 10.1103/physrevapplied.22.014079
   title: Flux-pulse-assisted Readout of a Fluxonium Qubit
   year: 2024
@@ -3293,9 +3296,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: stability/thermal-cycling study; T1 only in plots (single example values in text)
 - id: '2602.07617'
   title: Effect of metal encapsulation on bulk superconducting properties of niobium thin films used in
     qubits

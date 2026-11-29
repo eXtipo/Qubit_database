@@ -1,0 +1,150 @@
+paper:
+  key: an2025_zz
+  title: ZZ-Free Two-Transmon CZ Gate Mediated by a Fluxonium Coupler
+  authors:
+  - Junyoung An
+  - Helin Zhang
+  - Qi Ding
+  - Leon Ding
+  - Youngkyu Sung
+  - Roni Winik
+  - Junghyun Kim
+  - Ilan T. Rosen
+  - Kate Azar
+  - Renee DePencier Piñero
+  - Jeffrey M. Gertler
+  - Michael Gingras
+  - Bethany M. Niedzielski
+  - Hannah Stickler
+  - Mollie E. Schwartz
+  - Joel Î-j. Wang
+  - Terry P. Orlando
+  - Simon Gustavsson
+  - Max Hays
+  - Jeffrey A. Grover
+  - Kyle Serniak
+  - William D. Oliver
+  year: 2025
+  arxiv: '2511.02115'
+  arxiv_date: 2025-11-03
+  institutions: [MIT RLE, MIT Lincoln Laboratory]
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Hamiltonian table + text fidelities. Coherence times only plotted vs flux.
+  tags:
+  - TFT
+  - fluxonium coupler
+  - ZZ-free
+  - CZ
+  notes: 'Transmon–fluxonium–transmon (TFT): fluxonium coupler cancels ZZ at large qubit detuning; CZ 99.64% (70
+    ns, dev A) and 99.68% (20 ns, dev B).'
+devices:
+- id: A
+  description: Two transmons coupled via a fluxonium coupler (EL = 0.511 GHz)
+  n_qubits_on_chip: 2
+  environment: {architecture: 2d_planar, notes: TWPA readout}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    EC_GHz: 0.225
+    source: {kind: table, location: Table I}
+    frequency_GHz: 3.991
+    EJ_GHz: 9.875
+  - id: Q2
+    type: transmon
+    tunable: true
+    EC_GHz: 0.227
+    source: {kind: table, location: Table I}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - Q1
+    fidelity: 0.99934
+    uncertainty: 2.0e-05
+    per_clifford: false
+    method: rb
+    simultaneous: false
+    source: {kind: text, location: Sec. IV benchmarking}
+    notes: '''average gate fidelity'' from Clifford RB'
+  - kind: single
+    name: clifford
+    qubits:
+    - Q1
+    fidelity: 0.99924
+    uncertainty: 2.0e-05
+    per_clifford: false
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: text, location: Sec. IV benchmarking}
+    notes: '''average gate fidelity'' from Clifford RB'
+  - kind: single
+    name: clifford
+    qubits:
+    - Q2
+    fidelity: 0.99897
+    uncertainty: 2.0e-05
+    per_clifford: false
+    method: rb
+    simultaneous: false
+    source: {kind: text, location: Sec. IV benchmarking}
+    notes: '''average gate fidelity'' from Clifford RB'
+  - kind: single
+    name: clifford
+    qubits:
+    - Q2
+    fidelity: 0.99864
+    uncertainty: 2.0e-05
+    per_clifford: false
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: text, location: Sec. IV benchmarking}
+    notes: '''average gate fidelity'' from Clifford RB'
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9964
+    uncertainty: 0.0006
+    method: irb
+    duration_ns: 70
+    mechanism: tunable_coupler
+    coupler: fluxonium coupler (flux-biased)
+    source: {kind: text, location: Sec. IV benchmarking}
+    notes: adiabatic coupler-flux CZ; long-term average 99.51(6)%
+- id: B
+  description: TFT device with 2× stronger interaction
+  n_qubits_on_chip: 2
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    EC_GHz: 0.2
+    source: {kind: table, location: Table I}
+    frequency_GHz: 4.243
+    EJ_GHz: 12.6
+  - id: Q2
+    type: transmon
+    tunable: true
+    EC_GHz: 0.187
+    source: {kind: table, location: Table I}
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9968
+    uncertainty: 0.0008
+    method: irb
+    duration_ns: 20
+    mechanism: tunable_coupler
+    coupler: fluxonium coupler (flux-biased)
+    source: {kind: text, location: Sec. IV benchmarking}
