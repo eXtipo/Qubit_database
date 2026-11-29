@@ -1,0 +1,139 @@
+paper:
+  key: schirk2025_subharmonic
+  title: Subharmonic Control of a Fluxonium Qubit via a Purcell-Protected Flux Line
+  authors:
+  - J. Schirk
+  - F. Wallner
+  - L. Huang
+  - I. Tsitsilin
+  - N. Bruckmoser
+  - L. Koch
+  - D. Bunch
+  - N.J. Glaser
+  - G.B.P. Huber
+  - M. Knudsen
+  - G. Krylov
+  - A. Marx
+  - F. Pfeiffer
+  - L. Richard
+  - F.A. Roy
+  - J.H. Romeiro
+  - M. Singh
+  - L. Södergren
+  - E. Dionis
+  - D. Sugny
+  - M. Werninghaus
+  - K. Liegener
+  - C.M.F. Schneider
+  - S. Filipp
+  year: 2025
+  journal: PRX Quantum
+  publication_date: 2025-07-29
+  arxiv: '2410.00495'
+  arxiv_date: 2024-10-01
+  doi: 10.1103/yx15-jyl7
+  institutions:
+  - TU Munich
+  - Walther-Meißner-Institut
+  purpose:
+  - gates
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Coherence table (filtered vs unfiltered line) and IRB fidelities from text; materials not stated in text
+      read.
+  tags:
+  - fluxonium
+  - sub-harmonic flux drive
+  - Purcell-protected flux line
+  notes: 'Fluxonium (1.32 GHz) driven via low-pass-filtered flux line: T1 31→168 µs, T2E 22→223 µs vs unfiltered;
+    3rd-subharmonic gates 99.941%.'
+devices:
+- id: unfiltered
+  description: Fluxonium driven through an unfiltered flux line
+  environment: {architecture: 2d_planar, magnetic_shielding: true}
+  qubits:
+  - id: Q
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 1.32
+    EJ_GHz: 1.69
+    EL_GHz: 1.07
+    EC_GHz: 0.68
+    effective_temperature_mK: 245
+    source: {kind: table, location: 'Table I (coherence, UF vs LP)'}
+    notes: same qubit, unfiltered flux-line configuration
+    coherence:
+    - quantity: T1
+      value_us: 31
+      uncertainty_us: 5
+      source: {kind: table, location: 'Table I (coherence, UF vs LP)'}
+    - quantity: T2_star
+      value_us: 22
+      uncertainty_us: 4
+      source: {kind: table, location: 'Table I (coherence, UF vs LP)'}
+    - quantity: T2_echo
+      value_us: 22
+      uncertainty_us: 8
+      source: {kind: table, location: 'Table I (coherence, UF vs LP)'}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - Q
+    fidelity: 0.99878
+    uncertainty: 5.0e-05
+    method: irb
+    duration_ns: 64
+    source: {kind: text, location: Sec. IV benchmarking}
+    notes: resonant flux drive; coherence limit 99.87(2)%
+- id: LP_filtered
+  description: Same fluxonium, flux line switched to 950 MHz low-pass filter (Purcell protection)
+  environment: {architecture: 2d_planar, magnetic_shielding: true}
+  qubits:
+  - id: Q
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 1.32
+    EJ_GHz: 1.69
+    EL_GHz: 1.07
+    EC_GHz: 0.68
+    effective_temperature_mK: 28
+    source: {kind: table, location: 'Table I (coherence, UF vs LP)'}
+    notes: same qubit, LP-filtered flux line
+    coherence:
+    - quantity: T1
+      value_us: 168
+      uncertainty_us: 20
+      source: {kind: table, location: 'Table I (coherence, UF vs LP)'}
+    - quantity: T2_star
+      value_us: 75
+      uncertainty_us: 9
+      source: {kind: table, location: 'Table I (coherence, UF vs LP)'}
+    - quantity: T2_echo
+      value_us: 223
+      uncertainty_us: 37
+      source: {kind: table, location: 'Table I (coherence, UF vs LP)'}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - Q
+    fidelity: 0.99941
+    uncertainty: 4.0e-05
+    method: irb
+    duration_ns: 64
+    source: {kind: text, location: Sec. IV benchmarking}
+    notes: 3rd sub-harmonic flux drive (~440 MHz)
+  - kind: single
+    name: clifford
+    qubits:
+    - Q
+    fidelity: 0.99969
+    uncertainty: 2.0e-05
+    method: irb
+    duration_ns: 64
+    source: {kind: text, location: Sec. IV benchmarking}
+    notes: conventional resonant microwave (charge) drive; coherence limit 99.965(4)%

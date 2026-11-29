@@ -1,0 +1,83 @@
+paper:
+  key: mai2026_biased
+  title: A biased-erasure cavity qubit with hardware-efficient quantum error detection
+  authors:
+  - Jiasheng Mai
+  - Qiyu Liu
+  - Xiaowei Deng
+  - Yanyan Cai
+  - Zhongchu Ni
+  - Libo Zhang
+  - Ling Hu
+  - Pan Zheng
+  - Song Liu
+  - Yuan Xu
+  - Dapeng Yu
+  year: 2026
+  arxiv: '2601.21616'
+  arxiv_date: 2026-01-29
+  institutions:
+  - International Quantum Academy (Shenzhen)
+  - Hefei National Laboratory
+  purpose:
+  - error_correction
+  - novel_qubit
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Parameter table + text. Cavity mode recorded as qubit type other:cavity Fock qubit.
+  tags:
+  - erasure qubit
+  - bosonic
+  - 3D coaxial cavity
+  notes: Biased-erasure qubit in a 5N5 Al coaxial cavity (T1,c = 466 µs, T2 = 735 µs) with transmon ancilla; >99.3%
+    leakage→erasure conversion.
+devices:
+- id: D1
+  description: High-purity Al coaxial storage cavity + transmon ancilla + readout resonator
+  materials: {base_metal: Al, base_metal_detail: 5N5 Al machined coaxial cavity}
+  environment: {architecture: coaxial, packaging: 5N5 Al coaxial (stub) cavity}
+  qubits:
+  - id: cavity
+    type: other:cavity Fock-state qubit
+    frequency_GHz: 6.592
+    excited_population: 0.0072
+    source: {kind: table, location: Table S1 (system parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 466
+      source: {kind: table, location: Table S1 (system parameters)}
+    - quantity: T2_star
+      value_us: 735
+      source: {kind: table, location: Table S1 (system parameters)}
+    - quantity: Tphi
+      value_us: 3073
+      tphi_from: T2_star
+      source: {kind: table, location: Table S1 (system parameters)}
+  - id: ancilla
+    type: transmon
+    frequency_GHz: 5.249
+    anharmonicity_MHz: -222.96
+    excited_population: 0.0534
+    source: {kind: table, location: Table S1 (system parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 141
+      source: {kind: table, location: Table S1 (system parameters)}
+    - quantity: T2_star
+      value_us: 117
+      source: {kind: table, location: Table S1 (system parameters)}
+    - quantity: Tphi
+      value_us: 200
+      tphi_from: T2_star
+      source: {kind: table, location: Table S1 (system parameters)}
+    notes: table lists T2 without specifying Ramsey/echo; recorded as T2*
+  readout:
+  - qubits:
+    - ancilla
+    fidelity: 0.994
+    duration_ns: 800
+    qnd_fidelity: 0.99
+    method: dispersive
+    source: {kind: supplement, location: readout section}

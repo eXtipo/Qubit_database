@@ -1,0 +1,49 @@
+paper:
+  key: blumenthal2026_flux
+  title: Flux-tunable transmon incorporating a van der Waals superconductor via an Al/AlO$_x$/4Hb-TaS$_2$ Josephson
+    junction
+  authors:
+  - Eliya Blumenthal
+  - Ilay Mangel
+  - Amit Kanigel
+  - Shay Hacohen-Gourgy
+  year: 2026
+  arxiv: '2601.19581'
+  arxiv_date: 2026-01-27
+  institutions:
+  - Technion
+  purpose:
+  - novel_qubit
+  extraction: {by: claude, date: 2026-11-29, verified: false, notes: T1 values from text; T2* below 16 ns resolution
+      (not recorded).}
+  tags:
+  - van der Waals superconductor
+  - hybrid junction
+  notes: 'Flux-tunable transmon with a van der Waals superconductor in the Josephson element (via Al/AlOx contact):
+    T1 0.08–0.69 µs.'
+devices:
+- id: D1
+  description: SQUID-like transmon incorporating a vdW superconductor flake
+  materials: {junction_material: 'other:vdW superconductor / Al/AlOx contact'}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: 1A
+    type: transmon
+    subtype: vdW-superconductor junction
+    tunable: true
+    source: {kind: text, location: Coherence section}
+    coherence:
+    - quantity: T1
+      value_us: 0.08
+      uncertainty_us: 0.01
+      source: {kind: text, location: Coherence section}
+  - id: 2A
+    type: transmon
+    subtype: vdW-superconductor junction
+    tunable: true
+    source: {kind: text, location: Coherence section}
+    coherence:
+    - quantity: T1
+      value_us: 0.69
+      uncertainty_us: 0.03
+      source: {kind: text, location: Coherence section}

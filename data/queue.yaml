@@ -1387,10 +1387,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2407.17407'
   kind: experiment
   priority: 7
+  reason: qudit control; coherence only plotted (table has spectra only)
 - id: '2603.29498'
   title: Junction-Intrinsic Dissipation in Hybrid Superconductor-Semiconductor Gatemon Qubits
   year: 2026
@@ -1699,10 +1700,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2410.00495'
   kind: experiment
   priority: 7
+  record: schirk2025_subharmonic
 - id: quant-ph/0405025
   title: Implementing quantum information processing with atoms, ions and photons
   year: 2004
@@ -3718,9 +3720,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: blumenthal2026_flux
 - id: '2601.23100'
   title: Andreev bound states in a superconducting qubit at odd parity
   year: 2026
@@ -3765,9 +3768,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: mai2026_biased
 - id: '2411.16648'
   title: 'Protomon: A Multimode Qubit in the Fluxonium Molecule'
   year: 2024
