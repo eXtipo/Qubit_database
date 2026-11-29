@@ -1,0 +1,134 @@
+paper:
+  key: lin2025_24
+  title: 24 Days-Stable CNOT Gate on Fluxonium Qubits with Over 99.9% Fidelity
+  authors:
+  - Wei-Ju Lin
+  - Hyunheung Cho
+  - Yinqi Chen
+  - Maxim G. Vavilov
+  - Chen Wang
+  - Vladimir E. Manucharyan
+  year: 2025
+  journal: PRX Quantum
+  publication_date: 2025-03-11
+  doi: 10.1103/prxquantum.6.010349
+  institutions:
+  - University of Maryland
+  - UW-Madison
+  - UMass Amherst
+  - EPFL
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Qubit table, abstract and text from arXiv source. Materials not described in paper.
+  tags:
+  - fluxonium
+  - CNOT
+  - selective darkening
+  - stability
+  notes: 'Headline: 60 ns direct CNOT on inductively coupled fluxoniums, F = 99.94% (IRB), >99.9% for 24 days without
+    recalibration.'
+devices:
+- id: D1
+  description: Two inductively coupled fluxoniums with individual charge drive lines, in a 3D Cu cavity (joint readout)
+  n_qubits_on_chip: 2
+  environment: {architecture: 3d_cavity, packaging: '3D copper cavity, single-shot joint readout'}
+  qubits:
+  - id: A
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.15
+    anharmonicity_MHz: 4510
+    EC_GHz: 0.98
+    EL_GHz: 0.763
+    EJ_GHz: 5.591
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I; EC/EL/EJ from App. simulation-parameter table}
+    coherence:
+    - quantity: T1
+      value_us: 260
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 100
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 200
+      source: {kind: table, location: Table I}
+  - id: B
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.23
+    anharmonicity_MHz: 4540
+    EC_GHz: 0.993
+    EL_GHz: 1.155
+    EJ_GHz: 6.271
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I; EC/EL/EJ from App. simulation-parameter table}
+    coherence:
+    - quantity: T1
+      value_us: 160
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 110
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 150
+      source: {kind: table, location: Table I}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - A
+    fidelity: 0.99976
+    per_clifford: true
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table I}
+    notes: Table I 'single-qubit Clifford-gate fidelity' (taken as per Clifford); gate duration not stated
+  - kind: single
+    name: clifford
+    qubits:
+    - A
+    fidelity: 0.9993
+    per_clifford: true
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Table I}
+    notes: Table I 'single-qubit Clifford-gate fidelity' (taken as per Clifford); gate duration not stated
+  - kind: single
+    name: clifford
+    qubits:
+    - B
+    fidelity: 0.9996
+    per_clifford: true
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table I}
+    notes: Table I 'single-qubit Clifford-gate fidelity' (taken as per Clifford); gate duration not stated
+  - kind: single
+    name: clifford
+    qubits:
+    - B
+    fidelity: 0.99913
+    per_clifford: true
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Table I}
+    notes: Table I 'single-qubit Clifford-gate fidelity' (taken as per Clifford); gate duration not stated
+  - kind: two
+    name: CNOT
+    qubits:
+    - A
+    - B
+    fidelity: 0.9994
+    stat: best
+    method: irb
+    duration_ns: 60
+    mechanism: cross_resonance
+    coupler: direct inductive coupling
+    source: {kind: abstract}
+    notes: Direct CNOT by selective darkening (CR variant). Stays > 99.9% for 24 days without recalibration; 60
+      ns identity gate fidelity 99.96%.

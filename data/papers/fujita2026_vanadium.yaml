@@ -1,0 +1,215 @@
+paper:
+  key: fujita2026_vanadium
+  title: Vanadium superconducting microwave resonators on silicon wafers
+  authors:
+  - Y. Fujita
+  - Y. Urade
+  - Y. Hibino
+  - M. Tsujimoto
+  - K. Inomata
+  - G. Fujii
+  - W. Mizubayashi
+  year: 2026
+  arxiv: '2607.00809'
+  arxiv_date: 2026-07-01
+  institutions: [AIST]
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Qi values are only plotted; Qi_low_power computed as 1/(δ_other + Fδ_TLS,0) and Qi_high_power as 1/δ_other
+      from the TLS-fit table.
+  tags:
+  - vanadium
+  - Nb buffer
+  - Ta capping
+  notes: V CPW resonators on Si with/without 5 nm Nb buffer and 5 nm Ta cap; Nb buffer lowers Qi despite better
+    texture.
+devices:
+- id: Si_Nb_V_Ta
+  description: λ/4 CPW resonators, Si/Nb/V/Ta stack
+  materials:
+    substrate: silicon
+    substrate_detail: (001), ≥15 kΩ·cm, 4-inch
+    substrate_treatment:
+    - boe
+    base_metal: V
+    base_thickness_nm: 200
+    deposition: sputtering
+    deposition_temperature_C: 20
+    etch: dry_rie
+    surface_treatment:
+    - boe
+    encapsulation: 5 nm Ta cap (Kr-sputtered)
+    base_metal_detail: on 5 nm Nb buffer
+    fab_notes: DC sputtering at RT; BHF 1 min before deposition and before cooldown; >100 nm Si over-etch.
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10}
+  resonators: []
+- id: Si_Nb_V
+  description: λ/4 CPW resonators, Si/Nb/V stack
+  materials:
+    substrate: silicon
+    substrate_detail: (001), ≥15 kΩ·cm, 4-inch
+    substrate_treatment:
+    - boe
+    base_metal: V
+    base_thickness_nm: 200
+    deposition: sputtering
+    deposition_temperature_C: 20
+    etch: dry_rie
+    surface_treatment:
+    - boe
+    encapsulation: none
+    base_metal_detail: on 5 nm Nb buffer
+    fab_notes: DC sputtering at RT; BHF 1 min before deposition and before cooldown; >100 nm Si over-etch.
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10}
+  resonators:
+  - id: Resonator1
+    geometry: cpw
+    frequency_GHz: 10.1281
+    Qi_low_power: 358809
+    Qi_high_power: 375799
+    tls_loss: 1.26e-07
+    temperature_mK: 10
+    fit_method: S21 fit (Khalil/Geerlings) + TLS model
+    source: {kind: table, location: TLS-fit parameter table, note: 'Qi computed from δ_other and Fδ_TLS,0 (n→0 limit)'}
+  - id: Resonator2
+    geometry: cpw
+    frequency_GHz: 10.4303
+    Qi_low_power: 352734
+    Qi_high_power: 366166
+    tls_loss: 1.0399999999999999e-07
+    temperature_mK: 10
+    fit_method: S21 fit (Khalil/Geerlings) + TLS model
+    source: {kind: table, location: TLS-fit parameter table, note: 'Qi computed from δ_other and Fδ_TLS,0 (n→0 limit)'}
+  - id: Resonator3
+    geometry: cpw
+    frequency_GHz: 10.7531
+    Qi_low_power: 333222
+    Qi_high_power: 362450
+    tls_loss: 2.4199999999999997e-07
+    temperature_mK: 10
+    fit_method: S21 fit (Khalil/Geerlings) + TLS model
+    source: {kind: table, location: TLS-fit parameter table, note: 'Qi computed from δ_other and Fδ_TLS,0 (n→0 limit)'}
+  - id: Resonator4
+    geometry: cpw
+    frequency_GHz: 11.014
+    Qi_low_power: 333556
+    Qi_high_power: 353982
+    tls_loss: 1.7299999999999997e-07
+    temperature_mK: 10
+    fit_method: S21 fit (Khalil/Geerlings) + TLS model
+    source: {kind: table, location: TLS-fit parameter table, note: 'Qi computed from δ_other and Fδ_TLS,0 (n→0 limit)'}
+- id: Si_V_Ta
+  description: λ/4 CPW resonators, Si/V/Ta stack
+  materials:
+    substrate: silicon
+    substrate_detail: (001), ≥15 kΩ·cm, 4-inch
+    substrate_treatment:
+    - boe
+    base_metal: V
+    base_thickness_nm: 200
+    deposition: sputtering
+    deposition_temperature_C: 20
+    etch: dry_rie
+    surface_treatment:
+    - boe
+    encapsulation: 5 nm Ta cap (Kr-sputtered)
+    base_metal_detail: directly on Si
+    fab_notes: DC sputtering at RT; BHF 1 min before deposition and before cooldown; >100 nm Si over-etch.
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10}
+  resonators:
+  - id: Resonator1
+    geometry: cpw
+    frequency_GHz: 10.2576
+    Qi_low_power: 888889
+    Qi_high_power: 1457726
+    tls_loss: 4.39e-07
+    temperature_mK: 10
+    fit_method: S21 fit (Khalil/Geerlings) + TLS model
+    source: {kind: table, location: TLS-fit parameter table, note: 'Qi computed from δ_other and Fδ_TLS,0 (n→0 limit)'}
+  - id: Resonator2
+    geometry: cpw
+    frequency_GHz: 10.565
+    Qi_low_power: 756430
+    Qi_high_power: 1264223
+    tls_loss: 5.31e-07
+    temperature_mK: 10
+    fit_method: S21 fit (Khalil/Geerlings) + TLS model
+    source: {kind: table, location: TLS-fit parameter table, note: 'Qi computed from δ_other and Fδ_TLS,0 (n→0 limit)'}
+  - id: Resonator3
+    geometry: cpw
+    frequency_GHz: 10.8909
+    Qi_low_power: 892857
+    Qi_high_power: 1240695
+    tls_loss: 3.14e-07
+    temperature_mK: 10
+    fit_method: S21 fit (Khalil/Geerlings) + TLS model
+    source: {kind: table, location: TLS-fit parameter table, note: 'Qi computed from δ_other and Fδ_TLS,0 (n→0 limit)'}
+  - id: Resonator4
+    geometry: cpw
+    frequency_GHz: 11.1609
+    Qi_low_power: 884956
+    Qi_high_power: 1262626
+    tls_loss: 3.38e-07
+    temperature_mK: 10
+    fit_method: S21 fit (Khalil/Geerlings) + TLS model
+    source: {kind: table, location: TLS-fit parameter table, note: 'Qi computed from δ_other and Fδ_TLS,0 (n→0 limit)'}
+- id: Si_V
+  description: λ/4 CPW resonators, Si/V stack
+  materials:
+    substrate: silicon
+    substrate_detail: (001), ≥15 kΩ·cm, 4-inch
+    substrate_treatment:
+    - boe
+    base_metal: V
+    base_thickness_nm: 200
+    deposition: sputtering
+    deposition_temperature_C: 20
+    etch: dry_rie
+    surface_treatment:
+    - boe
+    encapsulation: none
+    base_metal_detail: directly on Si
+    fab_notes: DC sputtering at RT; BHF 1 min before deposition and before cooldown; >100 nm Si over-etch.
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10}
+  resonators:
+  - id: Resonator1
+    geometry: cpw
+    frequency_GHz: 10.2094
+    Qi_low_power: 423370
+    Qi_high_power: 512821
+    tls_loss: 4.12e-07
+    temperature_mK: 10
+    fit_method: S21 fit (Khalil/Geerlings) + TLS model
+    source: {kind: table, location: TLS-fit parameter table, note: 'Qi computed from δ_other and Fδ_TLS,0 (n→0 limit)'}
+  - id: Resonator2
+    geometry: cpw
+    frequency_GHz: 10.5149
+    Qi_low_power: 459982
+    Qi_high_power: 500751
+    tls_loss: 1.7699999999999998e-07
+    temperature_mK: 10
+    fit_method: S21 fit (Khalil/Geerlings) + TLS model
+    source: {kind: table, location: TLS-fit parameter table, note: 'Qi computed from δ_other and Fδ_TLS,0 (n→0 limit)'}
+  - id: Resonator3
+    geometry: cpw
+    frequency_GHz: 10.8384
+    Qi_low_power: 451875
+    Qi_high_power: 480538
+    tls_loss: 1.32e-07
+    temperature_mK: 10
+    fit_method: S21 fit (Khalil/Geerlings) + TLS model
+    source: {kind: table, location: TLS-fit parameter table, note: 'Qi computed from δ_other and Fδ_TLS,0 (n→0 limit)'}
+  - id: Resonator4
+    geometry: cpw
+    frequency_GHz: 11.1483
+    Qi_low_power: 419992
+    Qi_high_power: 474608
+    tls_loss: 2.74e-07
+    temperature_mK: 10
+    fit_method: S21 fit (Khalil/Geerlings) + TLS model
+    source: {kind: table, location: TLS-fit parameter table, note: 'Qi computed from δ_other and Fδ_TLS,0 (n→0 limit)'}

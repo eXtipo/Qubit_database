@@ -1979,9 +1979,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: fujita2026_vanadium
 - id: zotero:I29VKN5I
   title: 'Lecture notes: Qubit representations and rotations'
   year: null
@@ -2142,10 +2143,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2407.15783'
   kind: experiment
   priority: 7
+  record: lin2025_24
 - id: 10.1023/a:1011279908265
   title: Novel fabrication methods for submicrometer Josephson junction qubits
   year: 2001
