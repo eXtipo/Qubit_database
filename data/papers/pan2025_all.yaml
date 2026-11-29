@@ -1,0 +1,76 @@
+paper:
+  key: pan2025_all
+  title: All-optical control and multiplexed readout of multiple superconducting qubits
+  authors:
+  - Xiaoxuan Pan
+  - Chuanlong Ma
+  - Jia-Qi Wang
+  - Zheng-Xu Zhu
+  - Linze Li
+  - Jiajun Chen
+  - Yuan-Hao Yang
+  - Yilong Zhou
+  - Jia-Hua Zou
+  - Xin-Biao Xu
+  - Weiting Wang
+  - Baile Chen
+  - Haifeng Yu
+  - Chang-Ling Zou
+  - Luyan Sun
+  year: 2025
+  arxiv: '2512.21199'
+  arxiv_date: 2025-12-24
+  institutions:
+  - Beijing Academy of Quantum Information Sciences
+  - Tsinghua University (IIIS)
+  - Hefei National Laboratory
+  purpose:
+  - gates
+  - readout
+  extraction: {by: claude, date: 2026-11-29, verified: false, notes: Values from text; coax baseline fidelity inferred
+      as 99.59% + 0.19%.}
+  tags:
+  - optical I/O
+  - photodiode control
+  - electro-optic readout
+  notes: 'All-optical control (photodiodes) and multiplexed readout (transducers) of transmons: 1q RB 99.59% optical
+    vs 99.78% coax; no coherence degradation.'
+devices:
+- id: D1
+  description: Transmons driven via cryogenic photodiodes and read out via electro-optic transducers
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    source: {kind: text, location: Results}
+    coherence:
+    - quantity: T1
+      value_us: 51.0
+      stat: typical
+      source: {kind: text, location: Results}
+    - quantity: T2_star
+      value_us: 8.8
+      stat: typical
+      source: {kind: text, location: Results}
+    - quantity: T2_echo
+      value_us: 16.2
+      stat: typical
+      source: {kind: text, location: Results}
+    notes: same values in all four microwave/optical I/O configurations
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - Q
+    fidelity: 0.9959
+    method: rb
+    source: {kind: text, location: Results}
+    notes: optically delivered drive
+  - kind: single
+    name: clifford
+    qubits:
+    - Q
+    fidelity: 0.9978
+    method: rb
+    source: {kind: text, location: Results}
+    notes: coaxial baseline (= optical + 0.19%)

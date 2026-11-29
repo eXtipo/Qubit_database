@@ -2056,9 +2056,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: charge-parity noise study; single illustrative T2* values only
 - id: 10.1038/nature13171
   title: Superconducting quantum circuits at the surface code threshold for fault tolerance
   year: 2014
@@ -2524,10 +2525,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2406.10386'
   kind: experiment
   priority: 7
+  record: medahinne2025_magnetic
 - id: '1411.5823'
   title: Electrodynamics of a planar Archimedean spiral resonator
   year: 2014
@@ -3029,10 +3031,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2409.10626'
   kind: experiment
   priority: 7
+  record: zhou2025_observation
 - id: 10.1103/physrevlett.106.060401
   title: Deterministic entanglement of photons in two superconducting microwave resonators
   year: 2011
@@ -3835,9 +3838,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: pan2025_all
 - id: 10.1103/physrevx.13.041005
   title: Disentangling Losses in Tantalum Superconducting Circuits
   year: 2023

@@ -1,0 +1,50 @@
+paper:
+  key: zhou2025_observation
+  title: Observation of interface piezoelectricity in superconducting devices on silicon
+  authors:
+  - Haoxin Zhou
+  - Eric Li
+  - Kadircan Godeneli
+  - Zi-Huai Zhang
+  - Shahin Jahanbani
+  - Kangdi Yu
+  - Mutasem Odeh
+  - Shaul Aloni
+  - Sinéad Griffin
+  - Alp Sipahigil
+  year: 2025
+  journal: Nature Communications
+  publication_date: 2025-12-05
+  arxiv: '2409.10626'
+  arxiv_date: 2024-09-16
+  doi: 10.1038/s41467-025-67066-z
+  institutions:
+  - UC Berkeley
+  - Lawrence Berkeley National Laboratory
+  purpose:
+  - noise_study
+  - materials
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Only the reference-resonator Qi (approximate, text) is a database quantity here.
+  tags:
+  - interface piezoelectricity
+  - Al on Si
+  - SAW
+  notes: Piezoelectric transduction at Al/Si interfaces (K² ~ 2e-7) as a qubit loss channel; reference resonators
+    Qi ≈ 1e6 at single photon.
+devices:
+- id: G
+  description: Etched Al-on-Si CPW resonators from the same heterostructure as the IDTs
+  materials: {substrate: silicon, substrate_detail: (100), base_metal: Al}
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: approx
+    geometry: cpw
+    Qi_low_power: 1000000.0
+    n_photon_low: 1
+    stat: typical
+    source: {kind: supplement, location: Supp. resonator figure (text)}
+    notes: '''Q_i ≈ 10^6'''

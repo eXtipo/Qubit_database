@@ -1,0 +1,44 @@
+paper:
+  key: medahinne2025_magnetic
+  title: Magnetic-field-tolerant superconducting spiral resonators for circuit quantum electrodynamics
+  authors:
+  - Mihirangi Medahinne
+  - Yadav P. Kandel
+  - Suraj Thapa Magar
+  - Elizabeth Champion
+  - John M. Nichol
+  - Machiel S. Blok
+  year: 2025
+  journal: Physical Review Applied
+  publication_date: 2025-01-28
+  arxiv: '2406.10386'
+  arxiv_date: 2024-06-14
+  doi: 10.1103/physrevapplied.23.014070
+  institutions:
+  - University of Rochester
+  purpose:
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Q_TLS,0 given only as ranges per resonator; recorded the text's typical Qint ~1e5.
+  tags:
+  - spiral resonator
+  - magnetic field
+  - geometric inductance
+  notes: 'Nb (50 nm) spiral resonators on Si with high geometric inductance (Zc up to 7 kΩ): Qint ~1e5 maintained
+    to ~1 T in-plane.'
+devices:
+- id: D1
+  description: Nb spiral resonators inductively coupled to a CPW feedline
+  materials: {substrate: silicon, substrate_detail: intrinsic, base_metal: Nb, base_thickness_nm: 50}
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: typical
+    geometry: spiral
+    Qi_low_power: 100000.0
+    stat: typical
+    n_resonators: 4
+    source: {kind: text, location: Introduction/Results}
+    notes: Q_TLS,0 per resonator ranges 0.36e5–7.4e5 (table)
