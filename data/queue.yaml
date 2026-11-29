@@ -153,10 +153,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2304.06087'
   kind: experiment
   priority: 5
+  record: ding2023_fidelity
 - id: '2508.03188'
   title: Probing strongly driven and strongly coupled superconducting qubit-resonator system
   year: 2025

@@ -173,7 +173,10 @@ def gather_metadata(identifier: str) -> dict:
                 pass
     else:
         meta.update(crossref_metadata(ident))
-        ax = arxiv_find_by_doi(ident)
+        from .queue import load_queue  # the triage may already have resolved the arXiv id
+
+        queued = {e["id"]: e.get("arxiv") for e in load_queue()}
+        ax = queued.get(ident.lower()) or queued.get(ident) or arxiv_find_by_doi(ident)
         if ax:
             am = arxiv_metadata(ax)
             meta["arxiv"] = ax

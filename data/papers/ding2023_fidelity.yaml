@@ -1,0 +1,179 @@
+paper:
+  key: ding2023_fidelity
+  title: High-Fidelity, Frequency-Flexible Two-Qubit Fluxonium Gates with a Transmon Coupler
+  authors:
+  - Leon Ding
+  - Max Hays
+  - Youngkyu Sung
+  - Bharath Kannan
+  - Junyoung An
+  - Agustin Di Paolo
+  - Amir H. Karamlou
+  - Thomas M. Hazard
+  - Kate Azar
+  - David K. Kim
+  - Bethany M. Niedzielski
+  - Alexander Melville
+  - Mollie E. Schwartz
+  - Jonilyn L. Yoder
+  - Terry P. Orlando
+  - Simon Gustavsson
+  - Jeffrey A. Grover
+  - Kyle Serniak
+  - William D. Oliver
+  year: 2023
+  journal: Physical Review X
+  publication_date: 2023-09-25
+  arxiv: '2304.06087'
+  arxiv_date: 2023-04-12
+  doi: 10.1103/physrevx.13.031035
+  institutions:
+  - MIT RLE
+  - MIT Lincoln Laboratory
+  - Google Research
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Hamiltonian/coherence table (Devices A and B), CZ numbers from text. Single-qubit fidelities are only
+      plotted; text states 'consistently near or above 99.99%' (recorded as typical). Materials not described.
+  tags:
+  - fluxonium
+  - FTF
+  - transmon coupler
+  - reinforcement learning
+  notes: 'Headline: fluxonium–transmon–fluxonium (FTF) CZ up to 99.922 ± 0.009% in 50 ns (RL-optimised, time-averaged);
+    single-qubit gates ≈ 99.99%.'
+devices:
+- id: A
+  description: 'FTF device A: two fluxoniums capacitively coupled via a tunable transmon coupler'
+  n_qubits_on_chip: 2
+  materials: {superinductor: jj_array}
+  environment: {architecture: 2d_planar, notes: JTWPA + HEMT readout chain; Bluefors XLD600}
+  qubits:
+  - id: F1
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.333
+    EC_GHz: 1.41
+    EL_GHz: 0.8
+    EJ_GHz: 6.27
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I (Hamiltonian parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 560
+      source: {kind: table, location: Table I (Hamiltonian parameters)}
+    - quantity: T2_star
+      value_us: 160
+      source: {kind: table, location: Table I (Hamiltonian parameters)}
+    - quantity: T2_echo
+      value_us: 200
+      source: {kind: table, location: Table I (Hamiltonian parameters)}
+    notes: 'Superinductor: 102-junction array'
+  - id: F2
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.242
+    EC_GHz: 1.3
+    EL_GHz: 0.59
+    EJ_GHz: 5.71
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I (Hamiltonian parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 1090
+      source: {kind: table, location: Table I (Hamiltonian parameters)}
+    - quantity: T2_star
+      value_us: 70
+      source: {kind: table, location: Table I (Hamiltonian parameters)}
+    - quantity: T2_echo
+      value_us: 190
+      source: {kind: table, location: Table I (Hamiltonian parameters)}
+    notes: 'Superinductor: 102-junction array'
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - F1
+    - F2
+    fidelity: 0.99922
+    uncertainty: 9.0e-05
+    stat: mean
+    method: irb
+    duration_ns: 50
+    mechanism: fluxonium_transition
+    coupler: flux-tunable transmon coupler
+    source: {kind: text, location: 'Results, CZ benchmarking'}
+    notes: RL-optimised pulse; averaged over ~1 h between training runs. Drives |101>↔|102> (non-computational).
+  - kind: two
+    name: CZ
+    qubits:
+    - F1
+    - F2
+    fidelity: 0.9989
+    uncertainty: 0.0002
+    stat: single
+    method: irb
+    duration_ns: 85
+    mechanism: fluxonium_transition
+    coupler: flux-tunable transmon coupler
+    source: {kind: text, location: 'Results, CZ benchmarking'}
+    notes: physics-calibrated cosine pulse at optimal gate time
+  - kind: single
+    name: average_1q
+    fidelity: 0.9999
+    stat: typical
+    n_gates: 2
+    method: rb
+    duration_ns: 18
+    source: {kind: text, location: 'Results, single-qubit gates (Fig. 2)'}
+    notes: '''consistently near or above 99.99%'' for 10–42 ns pulses; exact values only in figure'
+- id: B
+  description: FTF device B (same design)
+  n_qubits_on_chip: 2
+  materials: {superinductor: jj_array}
+  environment: {architecture: 2d_planar, notes: JTWPA + HEMT readout chain; Bluefors XLD600}
+  qubits:
+  - id: F1
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.426
+    EC_GHz: 1.41
+    EL_GHz: 0.88
+    EJ_GHz: 5.7
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I (Hamiltonian parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 450
+      source: {kind: table, location: Table I (Hamiltonian parameters)}
+    - quantity: T2_star
+      value_us: 230
+      source: {kind: table, location: Table I (Hamiltonian parameters)}
+    - quantity: T2_echo
+      value_us: 240
+      source: {kind: table, location: Table I (Hamiltonian parameters)}
+    notes: 'Superinductor: 102-junction array'
+  - id: F2
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.281
+    EC_GHz: 1.33
+    EL_GHz: 0.6
+    EJ_GHz: 5.4
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I (Hamiltonian parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 1200
+      source: {kind: table, location: Table I (Hamiltonian parameters)}
+    - quantity: T2_star
+      value_us: 135
+      source: {kind: table, location: Table I (Hamiltonian parameters)}
+    - quantity: T2_echo
+      value_us: 310
+      source: {kind: table, location: Table I (Hamiltonian parameters)}
+    notes: 'Superinductor: 102-junction array'
