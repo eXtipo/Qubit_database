@@ -1,0 +1,88 @@
+paper:
+  key: somoroff2023_millisecond
+  title: Millisecond coherence in a superconducting qubit
+  authors:
+  - Aaron Somoroff
+  - Quentin Ficheux
+  - Raymond A. Mencia
+  - Haonan Xiong
+  - Roman V. Kuzmin
+  - Vladimir E. Manucharyan
+  year: 2023
+  journal: Physical Review Letters
+  publication_date: 2023-06-29
+  arxiv: '2103.08578'
+  arxiv_date: 2021-03-15
+  doi: 10.1103/PhysRevLett.130.267001
+  institutions:
+  - University of Maryland
+  purpose:
+  - coherence
+  - gates
+  - noise_study
+  tags:
+  - fluxonium
+  - millisecond
+  - quasiparticles
+  extraction: {by: claude, date: 2026-11-29, verified: false, notes: Extracted from arXiv source (main + supplement)
+      and Fig. 3 legend.}
+  notes: 'Headline: T2* up to 1.48 ms; average physical single-qubit gate fidelity 0.99991.'
+devices:
+- id: D1
+  description: Fluxonium on sapphire (design of Nguyen 2019 moved from Si to sapphire) in a 3D Cu cavity
+  n_qubits_on_chip: 1
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    superinductor: jj_array
+    fab_notes: Superinductance from an array of ~100 junctions; fabrication details not given.
+  environment: {architecture: 3d_cavity, packaging: '3D copper cavity, 7.54 GHz, κ/2π = 20.2 MHz', mxc_temperature_mK: 8}
+  qubits:
+  - id: Q1
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.163
+    EJ_GHz: 5.57
+    EC_GHz: 1.08
+    EL_GHz: 0.64
+    operating_point: half flux quantum
+    effective_temperature_mK: 25
+    excited_population: 0.422
+    source: {kind: supplement, location: Supp. Note 1–2}
+    coherence:
+    - quantity: T1
+      value_us: 1200
+      uncertainty_us: 30
+      stat: mean
+      time_averaged: true
+      duration_h: 12
+      source: {kind: text, location: Fig. 2 caption}
+      notes: fit to the decay averaged over 48 interleaved measurements
+    - quantity: T2_star
+      value_us: 1160
+      uncertainty_us: 50
+      stat: mean
+      time_averaged: true
+      duration_h: 12
+      source: {kind: text, location: Fig. 2 caption}
+      notes: fit to averaged Ramsey fringes
+    - quantity: T2_star
+      value_us: 1480
+      uncertainty_us: 130
+      stat: best
+      source: {kind: abstract}
+    notes: Thermal population p1 ≈ 0.42 at 163 MHz (p0 = 0.578, T_eff = 25 mK). Pure dephasing ≈ 4.5 ms, attributed
+      to ~4e-4 thermal cavity photons. tanδ_C ≈ (1.5–4.5)e-6 from T1^02 vs flux.
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q1
+    fidelity: 0.99991
+    uncertainty: 1.0e-05
+    method: irb
+    coherence_limit_reported: 6.0e-05
+    source: {kind: figure, location: Fig. 3 caption}
+    notes: Average of IRB physical-gate fidelities (±X, ±Y, ±X/2, ±Y/2); reference RB Clifford error 1.7e-4. Decoherence-limited
+      error 0.6e-4 from purity benchmarking. Gate duration not stated in text.

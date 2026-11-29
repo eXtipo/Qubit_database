@@ -1,0 +1,74 @@
+paper:
+  key: walter2017_rapid
+  title: Rapid High-Fidelity Single-Shot Dispersive Readout of Superconducting Qubits
+  authors:
+  - T. Walter
+  - P. Kurpiers
+  - S. Gasparinetti
+  - P. Magnard
+  - A. Potočnik
+  - Y. Salathé
+  - M. Pechal
+  - M. Mondal
+  - M. Oppliger
+  - C. Eichler
+  - A. Wallraff
+  year: 2017
+  journal: Physical Review Applied
+  publication_date: 2017-05-26
+  arxiv: '1701.06933'
+  arxiv_date: 2017-01-24
+  doi: 10.1103/physrevapplied.7.054020
+  institutions:
+  - ETH Zurich
+  purpose:
+  - readout
+  extraction: {by: claude, date: 2026-11-29, verified: false, notes: Extracted from arXiv source text.}
+  tags:
+  - Purcell filter
+  - fast readout
+  notes: 'Headline: F = 98.25% in 48 ns, 99.2% in 88 ns (F defined as 1 - P(e|g) - P(g|e)).'
+devices:
+- id: D1
+  description: Single transmon with readout resonator + individual Purcell filter (κ_eff/2π = 37.5 MHz, χ/2π = -7.9
+    MHz)
+  n_qubits_on_chip: 1
+  materials:
+    substrate: sapphire
+    base_metal: Nb
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    fab_notes: Qubit is shadow-evaporated Al; resonator, Purcell filter and other elements are sputtered Nb (photolithography
+      + RIE).
+  environment: {architecture: 2d_planar, purcell_filter: true, mxc_temperature_mK: 10}
+  qubits:
+  - id: Q1
+    type: transmon
+    frequency_GHz: 6.316
+    anharmonicity_MHz: -340
+    source: {kind: text, location: device description}
+    coherence:
+    - quantity: T1
+      value_us: 7.6
+      source: {kind: text, location: device description}
+  readout:
+  - qubits:
+    - Q1
+    fidelity: 0.9825
+    uncertainty: 0.0005
+    definition: total
+    duration_ns: 48
+    method: dispersive_purcell
+    amplifier: other:Josephson parametric dimer (phase-sensitive)
+    source: {kind: text, location: 'results, short-integration configuration'}
+    notes: Integration time minimised; measurement efficiency η = 0.66.
+  - qubits:
+    - Q1
+    fidelity: 0.992
+    definition: total
+    duration_ns: 88
+    method: dispersive_purcell
+    amplifier: other:Josephson parametric dimer (phase-sensitive)
+    source: {kind: text, location: 'results, max-fidelity configuration'}
+    notes: Reduced-bandwidth configuration maximising fidelity; limited mainly by T1 = 7.6 µs.

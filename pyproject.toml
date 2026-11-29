@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qubitdb"
+version = "0.1.0"
+description = "Curated database of superconducting qubit coherence, gate, readout and resonator data"
+requires-python = ">=3.10"
+dependencies = [
+  "pydantic>=2",
+  "pyyaml",
+  "pandas>=2",
+  "matplotlib>=3.7",
+  "requests",
+]
+
+[project.optional-dependencies]
+parquet = ["pyarrow"]
+dev = ["pytest"]
+
+[project.scripts]
+qubitdb = "qubitdb.cli:main"
+
+[tool.setuptools]
+packages = ["qubitdb"]
+
+[tool.setuptools.package-data]
+qubitdb = ["vocab.yaml"]

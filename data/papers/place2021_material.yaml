@@ -1,0 +1,1094 @@
+paper:
+  key: place2021_material
+  title: New material platform for superconducting transmon qubits with coherence times exceeding 0.3 milliseconds
+  authors:
+  - Alexander P. M. Place
+  - Lila V. H. Rodgers
+  - Pranav Mundada
+  - Basil M. Smitham
+  - Mattias Fitzpatrick
+  - Zhaoqi Leng
+  - Anjali Premkumar
+  - Jacob Bryon
+  - Andrei Vrajitoarea
+  - Sara Sussman
+  - Guangming Cheng
+  - Trisha Madhavan
+  - Harshvardhan K. Babla
+  - Xuan Hoang Le
+  - Youqi Gang
+  - Berthold Jäck
+  - András Gyenis
+  - Nan Yao
+  - Robert J. Cava
+  - Nathalie P. de Leon
+  - Andrew A. Houck
+  year: 2021
+  journal: Nature Communications
+  publication_date: 2021-03-19
+  arxiv: '2003.00024'
+  arxiv_date: 2020-02-28
+  doi: 10.1038/s41467-021-22030-5
+  institutions:
+  - Princeton University
+  purpose:
+  - materials
+  - coherence
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Transcribed from Table S1 (all 31 rows) + text. Qubit frequencies are inferred from the table's Q column.
+      arXiv v1 source; published-version numbers not cross-checked.
+  tags:
+  - tantalum
+  - 2D transmon record
+  notes: 'Headline: time-averaged T1 > 0.3 ms (18a, 303 µs; peak 362 µs); mean T1 0.23 ms over 8 optimized devices.'
+devices:
+- id: Ta_RIE
+  description: Ta on sapphire, reactive-ion-etched (Devices 1–6)
+  n_qubits_on_chip: 1
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane, 0.53 mm, double-side polished (Crystec)
+    base_metal: Ta
+    base_metal_detail: α-phase, (110)-oriented columnar grains, Tc = 4.38 K
+    deposition: sputtering
+    deposition_temperature_C: 500
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_oxidation: static
+    junction_detail: ~0.03 µm² overlap; in-situ Ar ion mill; 15 nm Al, 15 min @ 200 mbar O2, 54 nm Al (Plassys MEB
+      550S)
+    substrate_treatment:
+    - piranha
+    - o2_ash
+    etch: dry_rie
+    fab_notes: Devices 1a/1b had no Purcell filter; piranha before e-beam resist from 4a on.
+  environment:
+    architecture: 2d_planar
+    packaging: PCB in Al-coated OFHC Cu enclosure, Al can + mu-metal can
+    purcell_filter: null
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: MXC 9–20 mK; HEMT-only readout (no parametric amplifier); Purcell filter from Device 2a on
+  qubits:
+  - id: 1a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 3.09
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 98.0
+      uncertainty_us: 2.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 99.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: none'
+  - id: 1b
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 3.13
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 127.0
+      uncertainty_us: 4.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 130.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: none'
+  - id: 2a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 4.46
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 150.0
+      uncertainty_us: 2.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 151.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter'
+  - id: 2b
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 4.46
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 157.0
+      uncertainty_us: 19.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 179.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_star
+      value_us: 98.0
+      uncertainty_us: 8.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 153.0
+      uncertainty_us: 12.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding'
+  - id: 2c
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 4.44
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 147.0
+      uncertainty_us: 15.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 181.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding'
+  - id: 2d
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 4.47
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 171.0
+      uncertainty_us: 26.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 223.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding'
+  - id: 3a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 3.92
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 146.0
+      uncertainty_us: 2.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 151.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding'
+  - id: 4a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 4.22
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 200.0
+      uncertainty_us: 11.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 219.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_star
+      value_us: 40.0
+      uncertainty_us: 4.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 44.0
+      uncertainty_us: 7.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist'
+  - id: 5a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 4.8
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 146.0
+      uncertainty_us: 9.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 169.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_star
+      value_us: 47.0
+      uncertainty_us: 5.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 76.0
+      uncertainty_us: 7.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist'
+  - id: 6a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 4.94
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 58.0
+      uncertainty_us: 2.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 58.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist'
+- id: Ta_wet_v1
+  description: Ta on sapphire, initial wet etch (Devices 7–8)
+  n_qubits_on_chip: 1
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane, 0.53 mm, double-side polished (Crystec)
+    base_metal: Ta
+    base_metal_detail: α-phase, (110)-oriented columnar grains, Tc = 4.38 K
+    deposition: sputtering
+    deposition_temperature_C: 500
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_oxidation: static
+    junction_detail: ~0.03 µm² overlap; in-situ Ar ion mill; 15 nm Al, 15 min @ 200 mbar O2, 54 nm Al (Plassys MEB
+      550S)
+    substrate_treatment:
+    - piranha
+    - o2_ash
+    etch: wet
+    fab_notes: Early HF:HNO3:H2O wet etch; rough sidewalls (Fig. S2C).
+  environment:
+    architecture: 2d_planar
+    packaging: PCB in Al-coated OFHC Cu enclosure, Al can + mu-metal can
+    purcell_filter: true
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: MXC 9–20 mK; HEMT-only readout (no parametric amplifier)
+  qubits:
+  - id: 7a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 5.18
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 166.0
+      uncertainty_us: 1.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 176.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_star
+      value_us: 18.0
+      uncertainty_us: 1.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 49.0
+      uncertainty_us: 1.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist'
+  - id: 7b
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 5.28
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 184.0
+      uncertainty_us: 18.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 220.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist'
+  - id: 8a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 5.31
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 135.0
+      uncertainty_us: 1.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 135.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist'
+- id: Ta_wet_v1_SE
+  description: Ta on sapphire, initial wet etch, sapphire acid etch (Devices 9–10)
+  n_qubits_on_chip: 1
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane, 0.53 mm, double-side polished (Crystec)
+    base_metal: Ta
+    base_metal_detail: α-phase, (110)-oriented columnar grains, Tc = 4.38 K
+    deposition: sputtering
+    deposition_temperature_C: 500
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_oxidation: static
+    junction_detail: ~0.03 µm² overlap; in-situ Ar ion mill; 15 nm Al, 15 min @ 200 mbar O2, 54 nm Al (Plassys MEB
+      550S)
+    substrate_treatment:
+    - solvent_clean
+    - piranha
+    - other:hot H2SO4 sapphire etch (150 °C, 20 min)
+    etch: wet
+    fab_notes: Early wet etch; rough sidewalls.
+  environment:
+    architecture: 2d_planar
+    packaging: PCB in Al-coated OFHC Cu enclosure, Al can + mu-metal can
+    purcell_filter: true
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: MXC 9–20 mK; HEMT-only readout (no parametric amplifier)
+  qubits:
+  - id: 9a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 3.76
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 127.0
+      uncertainty_us: 1.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 133.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist,
+      sapphire H2SO4 etch'
+  - id: 10a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 4.47
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 139.0
+      uncertainty_us: 3.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 139.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist,
+      sapphire H2SO4 etch'
+- id: Ta_wet_opt_SE
+  description: Ta on sapphire, optimized wet etch, sapphire acid etch (Devices 11–14, 17)
+  n_qubits_on_chip: 1
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane, 0.53 mm, double-side polished (Crystec)
+    base_metal: Ta
+    base_metal_detail: α-phase, (110)-oriented columnar grains, Tc = 4.38 K
+    deposition: sputtering
+    deposition_temperature_C: 500
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_oxidation: static
+    junction_detail: ~0.03 µm² overlap; in-situ Ar ion mill; 15 nm Al, 15 min @ 200 mbar O2, 54 nm Al (Plassys MEB
+      550S)
+    substrate_treatment:
+    - solvent_clean
+    - piranha
+    - other:hot H2SO4 sapphire etch (150 °C, 20 min)
+    etch: wet
+    fab_notes: Optimized 1:1:1 HF:HNO3:H2O etch with thick AZ1518 resist; TAMI + piranha cleans between steps.
+  environment:
+    architecture: 2d_planar
+    packaging: PCB in Al-coated OFHC Cu enclosure, Al can + mu-metal can
+    purcell_filter: true
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: MXC 9–20 mK; HEMT-only readout (no parametric amplifier)
+  qubits:
+  - id: 11a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 3.9
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 212.0
+      uncertainty_us: 11.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 255.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_star
+      value_us: 41.0
+      uncertainty_us: 1.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 53.0
+      uncertainty_us: 4.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist,
+      sapphire H2SO4 etch, optimized wet etch'
+  - id: 11b
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 3.91
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 273.0
+      uncertainty_us: 27.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 303.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_star
+      value_us: 101.0
+      uncertainty_us: 5.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 144.0
+      uncertainty_us: 9.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist,
+      sapphire H2SO4 etch, optimized wet etch, enclosure lid removed'
+  - id: 11c
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 3.84
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 257.0
+      uncertainty_us: 19.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 301.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_star
+      value_us: 68.0
+      uncertainty_us: 6.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 87.0
+      uncertainty_us: 9.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T2_CPMG
+      value_us: 281.0
+      uncertainty_us: 20.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist,
+      sapphire H2SO4 etch, optimized wet etch, enclosure lid removed'
+  - id: 12a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 3.77
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 253.0
+      uncertainty_us: 11.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 290.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_star
+      value_us: 53.0
+      uncertainty_us: 2.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 71.0
+      uncertainty_us: 2.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist,
+      sapphire H2SO4 etch, optimized wet etch'
+  - id: 13a
+    type: transmon
+    subtype: xmon
+    tunable: false
+    frequency_GHz: 3.65
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 288.0
+      uncertainty_us: 35.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 351.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_star
+      value_us: 68.0
+      uncertainty_us: 6.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist,
+      sapphire H2SO4 etch, optimized wet etch'
+  - id: 13b
+    type: transmon
+    subtype: xmon
+    tunable: false
+    frequency_GHz: 3.61
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 247.0
+      uncertainty_us: 22.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 277.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist,
+      sapphire H2SO4 etch, optimized wet etch'
+  - id: 14a
+    type: transmon
+    subtype: xmon
+    tunable: false
+    frequency_GHz: 4.13
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 154.0
+      uncertainty_us: 9.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 175.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 18.0
+      uncertainty_us: 1.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist,
+      sapphire H2SO4 etch, optimized wet etch'
+  - id: 17a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 3.88
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 205.0
+      uncertainty_us: 8.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 217.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_star
+      value_us: 58.0
+      uncertainty_us: 1.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 78.0
+      uncertainty_us: 4.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T2_CPMG
+      value_us: 93.0
+      uncertainty_us: 6.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist,
+      sapphire H2SO4 etch, optimized wet etch, enclosure lid removed'
+- id: Ta_wet_opt
+  description: Ta on sapphire, optimized wet etch, piranha/O2 substrate clean (Devices 15, 16, 18)
+  n_qubits_on_chip: 1
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane, 0.53 mm, double-side polished (Crystec)
+    base_metal: Ta
+    base_metal_detail: α-phase, (110)-oriented columnar grains, Tc = 4.38 K
+    deposition: sputtering
+    deposition_temperature_C: 500
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_oxidation: static
+    junction_detail: ~0.03 µm² overlap; in-situ Ar ion mill; 15 nm Al, 15 min @ 200 mbar O2, 54 nm Al (Plassys MEB
+      550S)
+    substrate_treatment:
+    - piranha
+    - o2_ash
+    etch: wet
+    fab_notes: Optimized wet etch; 18a used a thin (15/19 nm) Al junction stack.
+  environment:
+    architecture: 2d_planar
+    packaging: PCB in Al-coated OFHC Cu enclosure, Al can + mu-metal can
+    purcell_filter: true
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: MXC 9–20 mK; HEMT-only readout (no parametric amplifier)
+  qubits:
+  - id: 15a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 3.77
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 194.0
+      uncertainty_us: 13.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 215.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 123.0
+      uncertainty_us: 7.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist,
+      optimized wet etch, enclosure lid removed'
+  - id: 16a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 3.54
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 247.0
+      uncertainty_us: 14.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 283.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 62.0
+      uncertainty_us: 2.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T2_CPMG
+      value_us: 122.0
+      uncertainty_us: 4.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist,
+      optimized wet etch, enclosure lid removed'
+  - id: 18a
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 3.73
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 303.0
+      uncertainty_us: 32.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 362.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_star
+      value_us: 105.0
+      uncertainty_us: 3.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 201.0
+      uncertainty_us: 28.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T2_CPMG
+      value_us: 377.0
+      uncertainty_us: 111.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding, piranha clean before e-beam resist,
+      optimized wet etch, enclosure lid removed, thin Al junction layer (15/19 nm)'
+- id: Nb_cool
+  description: Nb control, substrate heated to 350 °C then cooled before deposition (Nb1)
+  n_qubits_on_chip: 1
+  materials:
+    substrate: sapphire
+    base_metal: Nb
+    deposition: sputtering
+    etch: dry_rie
+    substrate_treatment:
+    - piranha
+    - o2_ash
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_oxidation: static
+    junction_detail: ~0.03 µm² overlap; in-situ Ar ion mill; 15 nm Al, 15 min @ 200 mbar O2, 54 nm Al (Plassys MEB
+      550S)
+  environment:
+    architecture: 2d_planar
+    packaging: PCB in Al-coated OFHC Cu enclosure, Al can + mu-metal can
+    purcell_filter: false
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: MXC 9–20 mK; HEMT-only readout (no parametric amplifier)
+  qubits:
+  - id: Nb1
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 2.77
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 23.0
+      uncertainty_us: 1.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 23.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 42.0
+      uncertainty_us: 1.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: none'
+- id: Nb_hot
+  description: Nb control sputtered at ~500 °C (Nb2)
+  n_qubits_on_chip: 1
+  materials:
+    substrate: sapphire
+    base_metal: Nb
+    deposition: sputtering
+    deposition_temperature_C: 500
+    etch: dry_rie
+    substrate_treatment:
+    - piranha
+    - o2_ash
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_oxidation: static
+    junction_detail: ~0.03 µm² overlap; in-situ Ar ion mill; 15 nm Al, 15 min @ 200 mbar O2, 54 nm Al (Plassys MEB
+      550S)
+  environment:
+    architecture: 2d_planar
+    packaging: PCB in Al-coated OFHC Cu enclosure, Al can + mu-metal can
+    purcell_filter: true
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: MXC 9–20 mK; HEMT-only readout (no parametric amplifier)
+  qubits:
+  - id: Nb2
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 4.03
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 79.0
+      uncertainty_us: 1.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 82.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding'
+- id: Ta_Si
+  description: Ta (~200 nm) on high-resistivity silicon (Si1)
+  n_qubits_on_chip: 1
+  materials:
+    substrate: silicon
+    substrate_detail: high resistivity
+    base_metal: Ta
+    base_thickness_nm: 200
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_oxidation: static
+    junction_detail: ~0.03 µm² overlap; in-situ Ar ion mill; 15 nm Al, 15 min @ 200 mbar O2, 54 nm Al (Plassys MEB
+      550S)
+    fab_notes: RIE roughened the Si surface (17 nm RMS)
+  environment:
+    architecture: 2d_planar
+    packaging: PCB in Al-coated OFHC Cu enclosure, Al can + mu-metal can
+    purcell_filter: true
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: MXC 9–20 mK; HEMT-only readout (no parametric amplifier)
+  qubits:
+  - id: Si1
+    type: transmon
+    subtype: double-pad
+    tunable: false
+    frequency_GHz: 3.1
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 118.0
+      uncertainty_us: 2.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 124.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_star
+      value_us: 44.0
+      uncertainty_us: 2.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: Purcell filter, Al-coated enclosure, mylar shielding'
+- id: Ta_3D_RIE
+  description: Ta double-pad transmon in 8.0 GHz Al rectangular cavity, RIE (3D1)
+  n_qubits_on_chip: 1
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane, 0.53 mm, double-side polished (Crystec)
+    base_metal: Ta
+    base_metal_detail: α-phase, (110)-oriented columnar grains, Tc = 4.38 K
+    deposition: sputtering
+    deposition_temperature_C: 500
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_oxidation: static
+    junction_detail: ~0.03 µm² overlap; in-situ Ar ion mill; 15 nm Al, 15 min @ 200 mbar O2, 54 nm Al (Plassys MEB
+      550S)
+    substrate_treatment:
+    - piranha
+    - o2_ash
+    etch: dry_rie
+    fab_notes: Stray Al on chip sidewall shifted cavity modes.
+  environment: {architecture: 3d_cavity, packaging: 'etched Al rectangular cavity, 250 kHz linewidth, In seal',
+    magnetic_shielding: true}
+  qubits:
+  - id: 3D1
+    type: transmon
+    subtype: 3D double-pad
+    tunable: false
+    frequency_GHz: 4.08
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 203.0
+      uncertainty_us: 20.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 239.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    - quantity: T2_star
+      value_us: 20.0
+      uncertainty_us: 1.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 145.0
+      uncertainty_us: 17.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: mylar shielding'
+- id: Ta_3D_wet
+  description: Ta double-pad transmon in 8.0 GHz Al rectangular cavity, early wet etch (3D2)
+  n_qubits_on_chip: 1
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane, 0.53 mm, double-side polished (Crystec)
+    base_metal: Ta
+    base_metal_detail: α-phase, (110)-oriented columnar grains, Tc = 4.38 K
+    deposition: sputtering
+    deposition_temperature_C: 500
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_oxidation: static
+    junction_detail: ~0.03 µm² overlap; in-situ Ar ion mill; 15 nm Al, 15 min @ 200 mbar O2, 54 nm Al (Plassys MEB
+      550S)
+    substrate_treatment:
+    - solvent_clean
+    - piranha
+    - other:hot H2SO4 sapphire etch (150 °C, 20 min)
+    etch: wet
+  environment: {architecture: 3d_cavity, packaging: 'etched Al rectangular cavity, 250 kHz linewidth, In seal',
+    magnetic_shielding: true}
+  qubits:
+  - id: 3D2
+    type: transmon
+    subtype: 3D double-pad
+    tunable: false
+    frequency_GHz: 4.19
+    source: {kind: table, location: Table S1, note: f01 inferred as Q/(2π·T1avg) from the table's Q (2 s.f.)}
+    coherence:
+    - quantity: T1
+      value_us: 148.0
+      uncertainty_us: 10.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table S1}
+    - quantity: T1
+      value_us: 173.0
+      stat: best
+      source: {kind: table, location: Table S1}
+    notes: 'Table S1 flags: mylar shielding, piranha clean before e-beam resist, sapphire H2SO4 etch'
+- id: Ta_fluxonium
+  description: Light fluxonium with Ta capacitor pads and Al junctions
+  materials: {substrate: sapphire, base_metal: Ta, deposition: sputtering, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: F1
+    type: fluxonium
+    subtype: light
+    tunable: true
+    EJ_GHz: 0.92
+    EC_GHz: 3.6
+    EL_GHz: 0.53
+    source: {kind: supplement, location: Supp. 'Tantalum Fluxonium'}
+    coherence:
+    - quantity: T1
+      value_us: 1900
+      uncertainty_us: 200
+      stat: best
+      source: {kind: supplement, location: Supp. 'Tantalum Fluxonium'}
+      notes: maximum fluxon T1; ms-scale temporal fluctuations
+    notes: Plasmon T1 = 63 ± 4 µs. Fluxon frequency of the max-T1 point not stated. Dielectric loss tangent 1–3e-6
+      from T1 vs frequency.

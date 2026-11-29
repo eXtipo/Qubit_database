@@ -1,0 +1,202 @@
+# Controlled vocabularies.
+#
+# Each category maps a canonical value -> list of accepted aliases (case-insensitive).
+# Records are normalised to the canonical value at load time, so sorting/grouping works.
+#
+# Any field may instead use a free-text value of the form "other:<text>" when nothing
+# here fits. If an "other:" value keeps recurring, promote it to a canonical entry.
+
+qubit_type:
+  transmon: [xmon, "3d transmon", coaxmon, "concentric transmon", "merged-element transmon", "double-pad transmon"]
+  cpb: ["cooper pair box", "charge qubit", quantronium]
+  flux: ["persistent current", "persistent-current qubit", "flux qubit", "3jj flux", rf-squid]
+  csfq: ["c-shunt flux", "capacitively shunted flux", "c-shunted flux qubit"]
+  fluxonium: ["heavy fluxonium", "light fluxonium"]
+  phase: ["phase qubit"]
+  zero_pi: ["0-pi", "0-π", "zero-pi"]
+  bifluxon: []
+  unimon: []
+  gatemon: []
+  kite: ["kinetic interference cotunneling element"]
+  quarton: []
+  cos2phi: ["cos 2phi", "cos(2φ)"]
+  bosonic_cat: ["cat qubit", "kerr cat", "dissipative cat"]
+  bosonic_binomial: ["binomial code"]
+  bosonic_gkp: [gkp]
+  dual_rail: ["dual-rail", "dual rail erasure"]
+
+stat:
+  single: ["one", "single device"]
+  best: [max, maximum, champion]
+  median: []
+  mean: [average, avg]
+  worst: [min, minimum]
+  typical: ["~"]
+
+substrate:
+  silicon: [si, "high-resistivity silicon", "hr-si", "float-zone silicon", fz-si]
+  sapphire: [al2o3, "c-plane sapphire", "annealed sapphire"]
+  quartz: [sio2_crystal, "fused silica"]
+  gaas: []
+  sic: ["silicon carbide"]
+  soi: ["silicon on insulator"]
+
+metal:
+  Al: [aluminum, aluminium]
+  Nb: [niobium]
+  Ta: [tantalum, alpha-ta, "α-ta", "alpha-tantalum"]
+  TiN: ["titanium nitride"]
+  NbTiN: []
+  NbN: ["niobium nitride"]
+  Re: [rhenium]
+  Ti: [titanium]
+  V: [vanadium]
+  Hf: [hafnium]
+  Mo: []
+  MoRe: []
+  In: [indium]
+
+deposition:
+  ebeam_evaporation: ["e-beam", "electron beam evaporation", "ebeam", "double-angle evaporation", "shadow evaporation"]
+  thermal_evaporation: []
+  sputtering: [sputter, "dc sputtering", "magnetron sputtering", "rf sputtering"]
+  hipims: ["high-power impulse magnetron sputtering"]
+  mbe: ["molecular beam epitaxy"]
+  ald: ["atomic layer deposition"]
+  cvd: []
+
+etch:
+  wet: ["wet etch"]
+  dry_rie: [rie, "reactive ion etch", "dry etch"]
+  dry_icp: [icp, "icp-rie"]
+  liftoff: ["lift-off"]
+  ion_mill: ["ion milling", "argon mill"]
+
+junction_material:
+  Al/AlOx/Al: ["al-alox-al", "al/al2o3/al", "aluminum oxide junction"]
+  Nb/AlOx/Nb: ["nb trilayer", "nb/al/alox/nb", "nb/al-alox/nb"]
+  NbN/AlN/NbN: []
+  Ta/AlOx/Al: []
+  InAs_nanowire: ["inas nanowire", "semiconductor nanowire"]
+  InAs_2DEG: ["inas 2deg", "inas/al 2deg"]
+  graphene: []
+  weak_link: ["constriction", "dayem bridge"]
+
+junction_style:
+  dolan: ["dolan bridge", "suspended bridge"]
+  manhattan: [cross, "cross-type", "manhattan-style"]
+  bridge_free: ["bridge-free", "bfjf"]
+  overlap: ["patch", "bandage", "overlap junction"]
+  trilayer: []
+  nanowire: []
+
+junction_oxidation:
+  static: ["static oxidation", "thermal oxidation"]
+  dynamic: ["dynamic oxidation"]
+  plasma: ["plasma oxidation"]
+
+superinductor:
+  jj_array: ["josephson junction array", "jja", "junction array"]
+  granular_al: ["grain-al", "granular aluminum", "graal"]
+  nanowire_kinetic: ["nbn nanowire", "nbtin nanowire", "kinetic inductance nanowire"]
+  geometric: ["geometric inductance"]
+
+treatment:
+  hf_dip: [hf, "hf clean", "hydrofluoric acid"]
+  boe: ["buffered oxide etch", bhf]
+  piranha: []
+  rca: ["rca clean"]
+  solvent_clean: [solvent, acetone, ipa]
+  anneal: [annealing, "high-temperature anneal"]
+  o2_ash: ["oxygen plasma", "o2 plasma", ashing, descum]
+  uv_ozone: []
+  ion_mill: ["argon ion mill", "ar mill", "in-situ ion mill"]
+  nanostrip: []
+  hmds: []
+  encapsulation: [capping]
+
+architecture:
+  2d_planar: [planar, 2d]
+  3d_cavity: ["3d", "cavity", "3d waveguide"]
+  coaxial: [coax, coaxmon, "coaxial line"]
+  flip_chip: ["flip-chip", "bump bonded"]
+  tsv: ["through-silicon via", "through silicon via"]
+  multilayer: []
+
+purpose:
+  coherence: []
+  materials: []
+  fabrication: [fab]
+  gates: []
+  readout: []
+  processor: [multi-qubit, "quantum processor"]
+  resonators: [resonator]
+  error_correction: [qec]
+  novel_qubit: ["new qubit"]
+  noise_study: [noise, decoherence, tls, quasiparticles]
+
+gate_name:
+  # single-qubit
+  average_1q: ["average physical gate", "average 1q gate", "fg"]  # average over the physical generator set
+  clifford: ["average clifford", "1q clifford", "single-qubit clifford"]
+  X90: ["x/2", "pi/2", "sx"]
+  X180: [x, pi, "x pi"]
+  Y90: []
+  Y180: []
+  idle: [identity]
+  # two-qubit
+  CZ: ["controlled-z", "cphase(pi)"]
+  CNOT: [cx, "controlled-not"]
+  iSWAP: []
+  sqrt_iSWAP: ["√iswap", "sqrt-iswap"]
+  bSWAP: []
+  CPHASE: ["controlled phase"]
+  fSim: []
+  ECR: ["echoed cross resonance"]
+  2q_clifford: ["two-qubit clifford", "2q clifford"]
+  MS: ["molmer-sorensen"]
+
+gate_mechanism:
+  flux_tuned_direct: ["direct flux tuning", "flux-tuned"]
+  tunable_coupler: ["tunable coupler", "flux-tunable coupler"]
+  cross_resonance: [cr, "cross-resonance"]
+  parametric_flux: ["parametric", "parametric modulation"]
+  microwave_activated: ["all-microwave", "microwave-driven", "stark-shift"]
+  resonator_mediated: ["bus", "resonator bus"]
+  differential_ac_stark: []
+  fluxonium_transition: ["non-computational transition", "via higher levels"]
+
+benchmark_method:
+  rb: ["randomized benchmarking", "standard rb"]
+  irb: ["interleaved rb", "interleaved randomized benchmarking"]
+  simultaneous_rb: ["simultaneous rb"]
+  xeb: ["cross-entropy benchmarking", "cross entropy"]
+  gst: ["gate set tomography"]
+  cycle_benchmarking: [cb]
+  process_tomography: [qpt, "quantum process tomography"]
+  purity_benchmarking: []
+  character_benchmarking: []
+
+amplifier:
+  jpa: ["josephson parametric amplifier", "paramp"]
+  impa: ["impedance-matched jpa"]
+  jtwpa: [twpa, "traveling-wave parametric amplifier"]
+  kinetic_twpa: ["kit-wpa", "kinetic inductance twpa"]
+  snail_pa: ["snail parametric amplifier", spa]
+  jpc: ["josephson parametric converter"]
+  hemt_only: [hemt, "no paramp"]
+
+readout_method:
+  dispersive: []
+  dispersive_purcell: ["dispersive with purcell filter"]
+  shelving: ["excited-state promotion"]
+  latching: ["bifurcation", jba, "switching"]
+  photon_counter: []
+
+resonator_geometry:
+  cpw: ["coplanar waveguide", "quarter-wave cpw", "half-wave cpw", "lambda/4"]
+  lumped: ["lumped element", "lc"]
+  3d_cavity: ["3d", "rectangular cavity", "cylindrical cavity"]
+  coaxial_stub: ["coaxial quarter-wave", "stub cavity"]
+  microstrip: []
+  trench_cpw: ["deep-etched cpw", "trenched cpw"]

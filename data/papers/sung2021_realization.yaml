@@ -1,0 +1,194 @@
+paper:
+  key: sung2021_realization
+  title: Realization of High-Fidelity CZ and <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline">
+    <mml:mi>Z</mml:mi> <mml:mi>Z</mml:mi> </mml:math> -Free iSWAP Gates with a Tunable Coupler
+  authors:
+  - Youngkyu Sung
+  - Leon Ding
+  - Jochen Braumüller
+  - Antti Vepsäläinen
+  - Bharath Kannan
+  - Morten Kjaergaard
+  - Ami Greene
+  - Gabriel O. Samach
+  - Chris McNally
+  - David Kim
+  - Alexander Melville
+  - Bethany M. Niedzielski
+  - Mollie E. Schwartz
+  - Jonilyn L. Yoder
+  - Terry P. Orlando
+  - Simon Gustavsson
+  - William D. Oliver
+  year: 2021
+  journal: Physical Review X
+  publication_date: 2021-06-16
+  arxiv: '2011.01261'
+  arxiv_date: 2020-11-02
+  doi: 10.1103/physrevx.11.021058
+  institutions:
+  - MIT RLE
+  - MIT Lincoln Laboratory
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: 'Extracted from arXiv source: device table (Table I of appendix), text, Fig. S RB legends.'
+  tags:
+  - tunable coupler
+  - CZ
+  - iSWAP
+  - leakage
+  notes: Two-qubit 'interaction fidelities' from interleaved RB (virtual-Z corrected for CZ; single-qubit Z-correction
+    contribution subtracted for iSWAP).
+devices:
+- id: D1
+  description: Two fixed/tunable transmons coupled via a flux-tunable transmon coupler (CPLR, 5.45 GHz idle, η=-90
+    MHz)
+  n_qubits_on_chip: 2
+  materials:
+    junction_detail: 'large-area junctions (paper: ''1–3 µm × 200 µm''); asymmetric SQUIDs for QB2 and coupler'
+    fab_notes: Fabricated at MIT Lincoln Laboratory; film/substrate materials not described in the paper.
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10, magnetic_shielding: true, notes: Superconducting
+      can + Cryoperm-10; JTWPA readout pre-amplification}
+  qubits:
+  - id: QB1
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.16
+    anharmonicity_MHz: -220
+    EJ_GHz: 12.2
+    EC_GHz: 0.195
+    operating_point: fixed frequency
+    source: {kind: table, location: App. device-parameter table}
+    coherence:
+    - quantity: T1
+      value_us: 60
+      stat: typical
+      source: {kind: table, location: App. device-parameter table}
+    - quantity: T2_star
+      value_us: 66
+      stat: typical
+      source: {kind: table, location: App. device-parameter table}
+    - quantity: T2_echo
+      value_us: 103
+      stat: typical
+      source: {kind: table, location: App. device-parameter table}
+    notes: Coherence monitored for 16.5 h at the idling configuration (time-series figure); table values used.
+  - id: QB2
+    type: transmon
+    tunable: true
+    subtype: asymmetric SQUID
+    frequency_GHz: 4.0
+    anharmonicity_MHz: -210
+    operating_point: off sweet spot (idling, to avoid TLSs)
+    source: {kind: table, location: App. device-parameter table}
+    coherence:
+    - quantity: T1
+      value_us: 30
+      stat: typical
+      source: {kind: table, location: App. device-parameter table}
+    - quantity: T2_star
+      value_us: 5
+      stat: typical
+      source: {kind: table, location: App. device-parameter table}
+    - quantity: T2_echo
+      value_us: 16
+      stat: typical
+      source: {kind: table, location: App. device-parameter table}
+    notes: Dephasing limited by 1/f flux noise away from sweet spot (S_Φ(1 Hz) ≈ (1.4 µΦ0)²/Hz).
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - QB1
+    - QB2
+    fidelity: 0.9976
+    uncertainty: 0.0007
+    method: irb
+    duration_ns: 60
+    mechanism: tunable_coupler
+    coupler: flux-tunable transmon coupler
+    leakage: 0.0006
+    coherence_limit_reported: 0.0015
+    source: {kind: text, location: Sec. IV / abstract}
+    notes: Slepian-based optimal pulse; ~70% lower error than square pulse. T1 limit 99.85% from master equation.
+  - kind: two
+    name: iSWAP
+    qubits:
+    - QB1
+    - QB2
+    fidelity: 0.9987
+    uncertainty: 0.0023
+    method: irb
+    duration_ns: 30
+    mechanism: tunable_coupler
+    coupler: flux-tunable transmon coupler
+    coherence_limit_reported: 0.0009
+    source: {kind: text, location: Sec. V / abstract}
+    notes: ZZ-free iSWAP (qubits on resonance at 4.16 GHz). T1 limit 99.91%.
+  - kind: single
+    name: average_1q
+    qubits:
+    - QB1
+    fidelity: 0.9996
+    uncertainty: 1.4e-05
+    method: rb
+    simultaneous: false
+    duration_ns: 30
+    source: {kind: figure, location: App. single-qubit RB figure (CZ idling config.)}
+    notes: Legend 'Fg' read as error per physical XY gate (consistent with the decay vs Clifford number).
+  - kind: single
+    name: average_1q
+    qubits:
+    - QB1
+    fidelity: 0.9994
+    uncertainty: 2.3e-05
+    method: simultaneous_rb
+    simultaneous: true
+    duration_ns: 30
+    source: {kind: figure, location: App. single-qubit RB figure (CZ idling config.)}
+    notes: Legend 'Fg' read as error per physical XY gate (consistent with the decay vs Clifford number).
+  - kind: single
+    name: average_1q
+    qubits:
+    - QB2
+    fidelity: 0.99913
+    uncertainty: 2.2e-05
+    method: rb
+    simultaneous: false
+    duration_ns: 30
+    source: {kind: figure, location: App. single-qubit RB figure (CZ idling config.)}
+    notes: Legend 'Fg' read as error per physical XY gate (consistent with the decay vs Clifford number).
+  - kind: single
+    name: average_1q
+    qubits:
+    - QB2
+    fidelity: 0.999
+    uncertainty: 2.9e-05
+    method: simultaneous_rb
+    simultaneous: true
+    duration_ns: 30
+    source: {kind: figure, location: App. single-qubit RB figure (CZ idling config.)}
+    notes: Legend 'Fg' read as error per physical XY gate (consistent with the decay vs Clifford number).
+  readout:
+  - qubits:
+    - QB1
+    fidelity: 0.9606
+    duration_ns: 3000
+    method: dispersive
+    amplifier: jtwpa
+    source: {kind: table, location: App. assignment-probability table}
+    notes: Computed as 1-[P(1|0)+P(0|1)]/2 from the 3-state assignment matrix (P(1|0)=0.0115, P(0|1)=0.0673); includes
+      state-prep error.
+  - qubits:
+    - QB2
+    fidelity: 0.9588
+    duration_ns: 3000
+    method: dispersive
+    amplifier: jtwpa
+    source: {kind: table, location: App. assignment-probability table}
+    notes: Computed as 1-[P(1|0)+P(0|1)]/2 from the 3-state assignment matrix (P(1|0)=0.0053, P(0|1)=0.0772); includes
+      state-prep error.

@@ -1,0 +1,249 @@
+paper:
+  key: barends2014_quantum
+  title: Superconducting quantum circuits at the surface code threshold for fault tolerance
+  authors:
+  - R. Barends
+  - J. Kelly
+  - A. Megrant
+  - A. Veitia
+  - D. Sank
+  - E. Jeffrey
+  - T. C. White
+  - J. Mutus
+  - A. G. Fowler
+  - B. Campbell
+  - Y. Chen
+  - Z. Chen
+  - B. Chiaro
+  - A. Dunsworth
+  - C. Neill
+  - P. O’Malley
+  - P. Roushan
+  - A. Vainsencher
+  - J. Wenner
+  - A. N. Korotkov
+  - A. N. Cleland
+  - John M. Martinis
+  year: 2014
+  journal: Nature
+  arxiv: '1402.4848'
+  arxiv_date: 2014-02-19
+  doi: 10.1038/nature13171
+  institutions:
+  - UC Santa Barbara
+  purpose:
+  - gates
+  - processor
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: 'Extracted from the arXiv PDF (text layer): Tables S1–S5 and Fig. S1 text. Per-qubit T1 is not tabulated;
+      only the stated typical 20–40 µs range is recorded.'
+  tags:
+  - xmon
+  - surface code threshold
+  - CZ
+  notes: 'Headline: average single-qubit gate fidelity 0.9992, CZ up to 0.9944 (5-qubit Xmon array).'
+devices:
+- id: D1
+  description: Five-qubit linear Xmon array with nearest-neighbour capacitive coupling
+  n_qubits_on_chip: 5
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    deposition: mbe
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    airbridges: false
+    junction_detail: e-beam lithography, in-situ Ar ion mill, double-angle shadow evaporation
+    fab_notes: BCl3/Cl2 RIE; control-wiring crossovers use 200 nm e-beam SiO2 dielectric (lossy) + Al.
+  environment: {architecture: 2d_planar, packaging: multiplexed readout on a single line}
+  qubits:
+  - id: Q0
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 5.805
+    anharmonicity_MHz: -217
+    operating_point: f10 listed at zero flux (max); idle points alternate ~5.5 / 4.7 GHz
+    source: {kind: table, location: Table S1}
+    coherence:
+    - quantity: T1
+      range_us:
+      - 20
+      - 40
+      stat: typical
+      source: {kind: supplement, location: 'Supp. ''Coherence Times'', Fig. S1', note: typical 20–40 µs over 4–6
+          GHz for all qubits}
+  - id: Q1
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 5.238
+    anharmonicity_MHz: -226
+    operating_point: f10 listed at zero flux (max); idle points alternate ~5.5 / 4.7 GHz
+    source: {kind: table, location: Table S1}
+    coherence:
+    - quantity: T1
+      range_us:
+      - 20
+      - 40
+      stat: typical
+      source: {kind: supplement, location: 'Supp. ''Coherence Times'', Fig. S1', note: typical 20–40 µs over 4–6
+          GHz for all qubits}
+  - id: Q2
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 5.78
+    anharmonicity_MHz: -214
+    operating_point: f10 listed at zero flux (max); idle points alternate ~5.5 / 4.7 GHz
+    source: {kind: table, location: Table S1}
+    coherence:
+    - quantity: T1
+      range_us:
+      - 20
+      - 40
+      stat: typical
+      source: {kind: supplement, location: 'Supp. ''Coherence Times'', Fig. S1', note: typical 20–40 µs over 4–6
+          GHz for all qubits}
+  - id: Q3
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 5.06
+    anharmonicity_MHz: -212
+    operating_point: f10 listed at zero flux (max); idle points alternate ~5.5 / 4.7 GHz
+    source: {kind: table, location: Table S1}
+    coherence:
+    - quantity: T1
+      range_us:
+      - 20
+      - 40
+      stat: typical
+      source: {kind: supplement, location: 'Supp. ''Coherence Times'', Fig. S1', note: typical 20–40 µs over 4–6
+          GHz for all qubits}
+  - id: Q4
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 5.696
+    anharmonicity_MHz: -223
+    operating_point: f10 listed at zero flux (max); idle points alternate ~5.5 / 4.7 GHz
+    source: {kind: table, location: Table S1}
+    coherence:
+    - quantity: T1
+      range_us:
+      - 20
+      - 40
+      stat: typical
+      source: {kind: supplement, location: 'Supp. ''Coherence Times'', Fig. S1', note: typical 20–40 µs over 4–6
+          GHz for all qubits}
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q0
+    fidelity: 0.9992
+    uncertainty: 5.0e-05
+    method: irb
+    duration_ns: 20
+    source: {kind: table, location: Table S2}
+    notes: average over the interleaved gates I, ±X, ±Y, ±X/2, ±Y/2, H, Z, Z/2 (per physical gate); duration = XY
+      π/2 time (Table S3)
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q1
+    fidelity: 0.9992
+    uncertainty: 5.0e-05
+    method: irb
+    duration_ns: 20
+    source: {kind: table, location: Table S2}
+    notes: average over the interleaved gates I, ±X, ±Y, ±X/2, ±Y/2, H, Z, Z/2 (per physical gate); duration = XY
+      π/2 time (Table S3)
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q2
+    fidelity: 0.9994
+    uncertainty: 5.0e-05
+    method: irb
+    duration_ns: 12
+    source: {kind: table, location: Table S2}
+    notes: average over the interleaved gates I, ±X, ±Y, ±X/2, ±Y/2, H, Z, Z/2 (per physical gate); duration = XY
+      π/2 time (Table S3)
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q3
+    fidelity: 0.9991
+    uncertainty: 5.0e-05
+    method: irb
+    duration_ns: 12
+    source: {kind: table, location: Table S2}
+    notes: average over the interleaved gates I, ±X, ±Y, ±X/2, ±Y/2, H, Z, Z/2 (per physical gate); duration = XY
+      π/2 time (Table S3); π rotations 18 ns
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q4
+    fidelity: 0.9992
+    uncertainty: 5.0e-05
+    method: irb
+    duration_ns: 12
+    source: {kind: table, location: Table S2}
+    notes: average over the interleaved gates I, ±X, ±Y, ±X/2, ±Y/2, H, Z, Z/2 (per physical gate); duration = XY
+      π/2 time (Table S3)
+  - kind: two
+    name: CZ
+    qubits:
+    - Q0
+    - Q1
+    fidelity: 0.9924
+    uncertainty: 0.0005
+    method: irb
+    duration_ns: 45
+    mechanism: flux_tuned_direct
+    coupler: fixed capacitive, g/2π ≈ 30 MHz
+    source: {kind: table, location: Table S4}
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9936
+    uncertainty: 0.0004
+    method: irb
+    duration_ns: 43
+    mechanism: flux_tuned_direct
+    coupler: fixed capacitive, g/2π ≈ 30 MHz
+    source: {kind: table, location: Table S4}
+  - kind: two
+    name: CZ
+    qubits:
+    - Q2
+    - Q3
+    fidelity: 0.9944
+    uncertainty: 0.0005
+    method: irb
+    duration_ns: 43
+    mechanism: flux_tuned_direct
+    coupler: fixed capacitive, g/2π ≈ 30 MHz
+    source: {kind: table, location: Table S4}
+    leakage: 0.0015
+    coherence_limit_reported: 0.0039
+    notes: 'Error budget (Table S5): decoherence Q2 ≥ 0.0017 + Q3 0.0022; control: phase ≤ 0.0017, leakage 0.0015.'
+  - kind: two
+    name: CZ
+    qubits:
+    - Q3
+    - Q4
+    fidelity: 0.99
+    uncertainty: 0.0006
+    method: irb
+    duration_ns: 38
+    mechanism: flux_tuned_direct
+    coupler: fixed capacitive, g/2π ≈ 30 MHz
+    source: {kind: table, location: Table S4}

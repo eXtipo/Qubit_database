@@ -1,0 +1,125 @@
+# Every available field, with example values. Delete what the paper doesn't state.
+# Units are fixed by suffix; fidelities are fractions. See docs/extraction_guide.md.
+paper:
+  key: doe2024_example            # = file name stem: <firstauthor><year>_<word>
+  title: Example paper
+  authors: [Jane Doe, John Roe]
+  year: 2024                      # publication year (arXiv year if unpublished)
+  journal: Physical Review X
+  publication_date: 2024-05-01
+  arxiv: '2401.00001'
+  arxiv_date: 2024-01-01
+  doi: 10.1103/example
+  institutions: [Example University]
+  zotero_key: ABCD1234
+  purpose: [coherence, materials]  # vocab: purpose
+  tags: [free, text, tags]
+  extraction: {by: claude, date: 2024-06-01, verified: false, verified_by: null, notes: what was extracted}
+  notes: headline result in one line
+devices:
+- id: D1
+  description: what this device / recipe is
+  n_qubits_on_chip: 2
+  materials:
+    substrate: silicon            # vocab: substrate
+    substrate_detail: FZ (100), >10 kΩ·cm
+    substrate_treatment: [hf_dip, anneal]          # vocab: treatment
+    base_metal: Ta                # vocab: metal
+    base_metal_detail: α-phase
+    base_thickness_nm: 200
+    deposition: sputtering        # vocab: deposition
+    deposition_temperature_C: 500
+    etch: wet                     # vocab: etch
+    junction_material: Al/AlOx/Al # vocab: junction_material
+    junction_style: dolan         # vocab: junction_style
+    junction_oxidation: static    # vocab: junction_oxidation
+    junction_detail: 0.2 × 0.2 µm²
+    superinductor: jj_array       # vocab: superinductor
+    airbridges: true
+    encapsulation: none
+    surface_treatment: [boe]
+    fab_notes: anything else
+  environment:
+    architecture: 2d_planar       # vocab: architecture
+    packaging: Cu box + PCB
+    purcell_filter: true
+    mxc_temperature_mK: 10
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: amplifier chain etc.
+  qubits:
+  - id: Q1
+    type: transmon                # vocab: qubit_type
+    subtype: xmon
+    tunable: true
+    n_qubits: 1                   # >1 for a summary entry over several qubits
+    frequency_GHz: 4.5            # f01 at the operating point
+    anharmonicity_MHz: -200
+    EJ_GHz: 15.0
+    EC_GHz: 0.2
+    EL_GHz: null
+    operating_point: sweet spot
+    excited_population: 0.01
+    effective_temperature_mK: 40
+    source: {kind: table, location: Table S1}
+    coherence:
+    - quantity: T1                # T1 | T2_star | T2_echo | T2_CPMG | Tphi
+      value_us: 150
+      uncertainty_us: 10
+      stat: median                # single | best | median | mean | worst | typical
+      range_us: [80, 300]
+      time_averaged: true
+      duration_h: 12
+      source: {kind: figure, location: Fig. 2b, note: histogram median}
+      notes: null
+    - {quantity: T2_CPMG, value_us: 300, n_pulses: 64, stat: median}
+    - {quantity: Tphi, value_us: 400, tphi_from: T2_echo}
+    notes: null
+  - {id: Q2, type: transmon}
+  gates:
+  - kind: single                  # single | two
+    name: X90                     # vocab: gate_name
+    qubits: [Q1]
+    fidelity: 0.9995
+    uncertainty: 0.0001
+    stat: single
+    n_gates: 1
+    per_clifford: false
+    method: irb                   # vocab: benchmark_method
+    duration_ns: 20
+    leakage: 1.0e-05
+    simultaneous: false
+    coherence_limit_reported: 0.0001
+    source: {kind: text, location: Sec. III}
+  - kind: two
+    name: CZ
+    qubits: [Q1, Q2]
+    fidelity: 0.995
+    method: irb
+    duration_ns: 60
+    mechanism: tunable_coupler    # vocab: gate_mechanism
+    coupler: transmon coupler
+  readout:
+  - qubits: [Q1]
+    fidelity: 0.99
+    definition: assignment        # assignment | total | separation | other
+    duration_ns: 200
+    method: dispersive_purcell    # vocab: readout_method
+    amplifier: jtwpa              # vocab: amplifier
+    multiplexed: true
+    qnd_fidelity: 0.99
+  resonators:
+  - id: R1
+    geometry: cpw                 # vocab: resonator_geometry
+    frequency_GHz: 6.0
+    Qi_low_power: 1.0e+06
+    n_photon_low: 1
+    Qi_high_power: 1.0e+07
+    Qc: 5.0e+05
+    tls_loss: 5.0e-07
+    center_width_um: 10
+    gap_um: 6
+    stat: median
+    n_resonators: 8
+    temperature_mK: 10
+    fit_method: DCM

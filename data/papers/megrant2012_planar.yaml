@@ -1,0 +1,322 @@
+paper:
+  key: megrant2012_planar
+  title: Planar superconducting resonators with internal quality factors above one million
+  authors:
+  - A. Megrant
+  - C. Neill
+  - R. Barends
+  - B. Chiaro
+  - Yu Chen
+  - L. Feigl
+  - J. Kelly
+  - Erik Lucero
+  - Matteo Mariantoni
+  - P. J. J. O’Malley
+  - D. Sank
+  - A. Vainsencher
+  - J. Wenner
+  - T. C. White
+  - Y. Yin
+  - J. Zhao
+  - C. J. Palmstrøm
+  - John M. Martinis
+  - A. N. Cleland
+  year: 2012
+  journal: Applied Physics Letters
+  publication_date: 2012-03-12
+  arxiv: '1201.3384'
+  arxiv_date: 2012-01-16
+  doi: 10.1063/1.3693409
+  institutions:
+  - UC Santa Barbara
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Transcribed from Table I. Values are long-term averages (Qi fluctuates up to 30% over hours). The summary's
+      'high-power Qi ~12.7e7' is taken as the table's 12.7e6.
+  tags:
+  - MBE aluminum
+  - substrate anneal
+  - CPW resonator
+  notes: 'Headline: Qi(n~1) up to 1.72e6 (MBE Al, 850 °C anneal in activated O2). Process comparison A–F.'
+devices:
+- id: proc_A
+  description: 'Process A: Sputtered Al, 100 eV Ar+ mill 2 min; quarter-wave CPW resonators'
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    substrate_treatment:
+    - solvent_clean
+    - ion_mill
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: sputtering
+    deposition_temperature_C: 20
+    etch: dry_icp
+    fab_notes: 300 W BCl3/Cl2 ICP etch; deposited at room temperature.
+  environment:
+    architecture: 2d_planar
+    packaging: Al sample box, Al wire bonds; ADR at 50 mK
+    mxc_temperature_mK: 50
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: Non-magnetic hardware inside 4 K magnetic shield (3 mG residual field).
+  resonators:
+  - id: w3
+    geometry: cpw
+    frequency_GHz: 3.833
+    Qi_low_power: 160000.0
+    n_photon_low: 1
+    Qi_high_power: 4300000.0
+    center_width_um: 3
+    gap_um: 2.0
+    stat: mean
+    temperature_mK: 50
+    fit_method: inverse S21 circle fit with impedance-mismatch angle
+    source: {kind: table, location: Table I}
+  - id: w15
+    geometry: cpw
+    frequency_GHz: 6.129
+    Qi_low_power: 300000.0
+    n_photon_low: 1
+    Qi_high_power: 4500000.0
+    center_width_um: 15
+    gap_um: 10.0
+    stat: mean
+    temperature_mK: 50
+    fit_method: inverse S21 circle fit with impedance-mismatch angle
+    source: {kind: table, location: Table I}
+- id: proc_B
+  description: 'Process B: E-beam evaporated Al, 60 eV Ar+ mill 10 s; quarter-wave CPW resonators'
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    substrate_treatment:
+    - solvent_clean
+    - ion_mill
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: ebeam_evaporation
+    deposition_temperature_C: 20
+    etch: dry_icp
+    fab_notes: 300 W BCl3/Cl2 ICP etch; deposited at room temperature.
+  environment:
+    architecture: 2d_planar
+    packaging: Al sample box, Al wire bonds; ADR at 50 mK
+    mxc_temperature_mK: 50
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: Non-magnetic hardware inside 4 K magnetic shield (3 mG residual field).
+  resonators:
+  - id: w3
+    geometry: cpw
+    frequency_GHz: 3.81
+    Qi_low_power: 660000.0
+    n_photon_low: 1
+    Qi_high_power: 9900000.0
+    center_width_um: 3
+    gap_um: 2.0
+    stat: mean
+    temperature_mK: 50
+    fit_method: inverse S21 circle fit with impedance-mismatch angle
+    source: {kind: table, location: Table I}
+  - id: w15
+    geometry: cpw
+    frequency_GHz: 6.089
+    Qi_low_power: 720000.0
+    n_photon_low: 1
+    Qi_high_power: 4400000.0
+    center_width_um: 15
+    gap_um: 10.0
+    stat: mean
+    temperature_mK: 50
+    fit_method: inverse S21 circle fit with impedance-mismatch angle
+    source: {kind: table, location: Table I}
+- id: proc_C
+  description: 'Process C: MBE Al, no in-vacuo cleaning; quarter-wave CPW resonators'
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    substrate_treatment:
+    - solvent_clean
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: mbe
+    deposition_temperature_C: 20
+    etch: dry_icp
+    fab_notes: 300 W BCl3/Cl2 ICP etch; deposited at room temperature.
+  environment:
+    architecture: 2d_planar
+    packaging: Al sample box, Al wire bonds; ADR at 50 mK
+    mxc_temperature_mK: 50
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: Non-magnetic hardware inside 4 K magnetic shield (3 mG residual field).
+  resonators:
+  - id: w6
+    geometry: cpw
+    frequency_GHz: 4.973
+    Qi_low_power: 530000.0
+    n_photon_low: 1
+    Qi_high_power: 5700000.0
+    center_width_um: 6
+    gap_um: 4.0
+    stat: mean
+    temperature_mK: 50
+    fit_method: inverse S21 circle fit with impedance-mismatch angle
+    source: {kind: table, location: Table I}
+  - id: w15
+    geometry: cpw
+    frequency_GHz: 6.12
+    Qi_low_power: 760000.0
+    n_photon_low: 1
+    Qi_high_power: 4330000.0
+    center_width_um: 15
+    gap_um: 10.0
+    stat: mean
+    temperature_mK: 50
+    fit_method: inverse S21 circle fit with impedance-mismatch angle
+    source: {kind: table, location: Table I}
+- id: proc_D
+  description: 'Process D: MBE Al, 200 °C load-lock anneal; quarter-wave CPW resonators'
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    substrate_treatment:
+    - solvent_clean
+    - anneal
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: mbe
+    deposition_temperature_C: 20
+    etch: dry_icp
+    fab_notes: 300 W BCl3/Cl2 ICP etch; deposited at room temperature.
+  environment:
+    architecture: 2d_planar
+    packaging: Al sample box, Al wire bonds; ADR at 50 mK
+    mxc_temperature_mK: 50
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: Non-magnetic hardware inside 4 K magnetic shield (3 mG residual field).
+  resonators:
+  - id: w3
+    geometry: cpw
+    frequency_GHz: 3.773
+    Qi_low_power: 750000.0
+    n_photon_low: 1
+    Qi_high_power: 6580000.0
+    center_width_um: 3
+    gap_um: 2.0
+    stat: mean
+    temperature_mK: 50
+    fit_method: inverse S21 circle fit with impedance-mismatch angle
+    source: {kind: table, location: Table I}
+  - id: w15
+    geometry: cpw
+    frequency_GHz: 6.125
+    Qi_low_power: 800000.0
+    n_photon_low: 1
+    Qi_high_power: 5380000.0
+    center_width_um: 15
+    gap_um: 10.0
+    stat: mean
+    temperature_mK: 50
+    fit_method: inverse S21 circle fit with impedance-mismatch angle
+    source: {kind: table, location: Table I}
+- id: proc_E
+  description: 'Process E: MBE Al, load-lock + 850 °C anneal; quarter-wave CPW resonators'
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    substrate_treatment:
+    - solvent_clean
+    - anneal
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: mbe
+    deposition_temperature_C: 20
+    etch: dry_icp
+    fab_notes: 300 W BCl3/Cl2 ICP etch; deposited at room temperature.
+  environment:
+    architecture: 2d_planar
+    packaging: Al sample box, Al wire bonds; ADR at 50 mK
+    mxc_temperature_mK: 50
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: Non-magnetic hardware inside 4 K magnetic shield (3 mG residual field).
+  resonators:
+  - id: w3
+    geometry: cpw
+    frequency_GHz: 3.876
+    Qi_low_power: 1150000.0
+    n_photon_low: 1
+    Qi_high_power: 10100000.0
+    center_width_um: 3
+    gap_um: 2.0
+    stat: mean
+    temperature_mK: 50
+    fit_method: inverse S21 circle fit with impedance-mismatch angle
+    source: {kind: table, location: Table I}
+  - id: w15
+    geometry: cpw
+    frequency_GHz: 6.127
+    Qi_low_power: 920000.0
+    n_photon_low: 1
+    Qi_high_power: 6400000.0
+    center_width_um: 15
+    gap_um: 10.0
+    stat: mean
+    temperature_mK: 50
+    fit_method: inverse S21 circle fit with impedance-mismatch angle
+    source: {kind: table, location: Table I}
+- id: proc_F
+  description: 'Process F: MBE Al, load-lock + 850 °C anneal in activated O2; quarter-wave CPW resonators'
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    substrate_treatment:
+    - solvent_clean
+    - anneal
+    - other:850 °C anneal in RF-plasma activated O2
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: mbe
+    deposition_temperature_C: 20
+    etch: dry_icp
+    fab_notes: 300 W BCl3/Cl2 ICP etch; deposited at room temperature.
+  environment:
+    architecture: 2d_planar
+    packaging: Al sample box, Al wire bonds; ADR at 50 mK
+    mxc_temperature_mK: 50
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: Non-magnetic hardware inside 4 K magnetic shield (3 mG residual field).
+  resonators:
+  - id: w3
+    geometry: cpw
+    frequency_GHz: 3.767
+    Qi_low_power: 1100000.0
+    n_photon_low: 1
+    Qi_high_power: 12700000.0
+    center_width_um: 3
+    gap_um: 2.0
+    stat: mean
+    temperature_mK: 50
+    fit_method: inverse S21 circle fit with impedance-mismatch angle
+    source: {kind: table, location: Table I}
+  - id: w15
+    geometry: cpw
+    frequency_GHz: 6.121
+    Qi_low_power: 1720000.0
+    n_photon_low: 1
+    Qi_high_power: 8500000.0
+    center_width_um: 15
+    gap_um: 10.0
+    stat: mean
+    temperature_mK: 50
+    fit_method: inverse S21 circle fit with impedance-mismatch angle
+    source: {kind: table, location: Table I}
