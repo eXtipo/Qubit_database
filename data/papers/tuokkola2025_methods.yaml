@@ -1,0 +1,137 @@
+paper:
+  key: tuokkola2025_methods
+  title: Methods to achieve near-millisecond energy relaxation and dephasing times for a superconducting transmon
+    qubit
+  authors:
+  - Mikko Tuokkola
+  - Yoshiki Sunada
+  - Heidi Kivijärvi
+  - Jonatan Albanese
+  - Leif Grönberg
+  - Jukka-Pekka Kaikkonen
+  - Visa Vesterinen
+  - Joonas Govenius
+  - Mikko Möttönen
+  year: 2025
+  journal: Nature Communications
+  publication_date: 2025-07-08
+  arxiv: '2407.18778'
+  arxiv_date: 2024-07-26
+  doi: 10.1038/s41467-025-61126-0
+  institutions:
+  - Aalto University
+  - VTT
+  purpose:
+  - coherence
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Table I (first cooldown, medians) for Q1/Q3/Q4; Q2 from text — T1 median/max from the headline measurement,
+      T2,echo median/max from the first cooldown (Q2 T1 unreliable in cooldown 1).
+  tags:
+  - near-millisecond transmon
+  - niobium
+  notes: 'Nb-on-Si transmon Q2 (2.89 GHz): median T1 425 µs (max 666 µs), median T2,echo 541 µs (max 1057 µs).'
+devices:
+- id: D1
+  description: Four transmons (Nb pads, Al/AlOx/Al junctions) with shared Purcell filter
+  n_qubits_on_chip: 4
+  materials:
+    substrate: silicon
+    substrate_detail: 6-inch (100) intrinsic, >10 kΩ·cm, 675 µm
+    substrate_treatment:
+    - anneal
+    base_metal: Nb
+    base_thickness_nm: 200
+    deposition: sputtering
+    deposition_temperature_C: 20
+    etch: other:CF4 plasma
+    junction_material: Al/AlOx/Al
+    junction_oxidation: static
+    junction_detail: static oxidation 1.2 mbar 5 min; Ti gettering before each evaporation; Ar-milled 30/60/60 nm
+      leads
+    airbridges: false
+    surface_treatment:
+    - uv_ozone
+    fab_notes: 300 °C vacuum bake before sputtering; pre-dicing before lift-off; wire-bond airbridges; 150 °C vapor-prime
+      anneal.
+  environment: {architecture: 2d_planar, purcell_filter: true, notes: TWPA + HEMT readout; Bluefors XLD400sl}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.047
+    source: {kind: table, location: 'Table I (first cooldown, medians)'}
+    coherence:
+    - quantity: T1
+      value_us: 195
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: 'Table I (first cooldown, medians)'}
+    - quantity: T2_echo
+      value_us: 237
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: 'Table I (first cooldown, medians)'}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 2.89
+    source: {kind: table, location: 'Table I (first cooldown, medians)'}
+    coherence:
+    - quantity: T1
+      value_us: 425
+      stat: median
+      time_averaged: true
+      source: {kind: text, location: Abstract / Results}
+    - quantity: T1
+      value_us: 666
+      uncertainty_us: 33
+      stat: best
+      source: {kind: text, location: Abstract / Results}
+    - quantity: T2_echo
+      value_us: 541
+      stat: median
+      time_averaged: true
+      source: {kind: text, location: Abstract / Results}
+    - quantity: T2_echo
+      value_us: 1057
+      uncertainty_us: 138
+      stat: best
+      source: {kind: text, location: Abstract / Results}
+    notes: Q = 7.7e6 (paper, at 2.89 GHz)
+  - id: Q3
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.593
+    source: {kind: table, location: 'Table I (first cooldown, medians)'}
+    coherence:
+    - quantity: T1
+      value_us: 44
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: 'Table I (first cooldown, medians)'}
+    - quantity: T2_echo
+      value_us: 32
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: 'Table I (first cooldown, medians)'}
+    notes: Short coherence attributed to unremoved Al inside SQUID loop (lift-off failure)
+  - id: Q4
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.295
+    source: {kind: table, location: 'Table I (first cooldown, medians)'}
+    coherence:
+    - quantity: T1
+      value_us: 154
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: 'Table I (first cooldown, medians)'}
+    - quantity: T2_echo
+      value_us: 114
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: 'Table I (first cooldown, medians)'}

@@ -4364,10 +4364,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2407.18778'
   kind: experiment
   priority: 7
+  record: tuokkola2025_methods
 - id: '2506.17474'
   title: Improving the lifetime of aluminum-based superconducting qubits through atomic layer etching
     and deposition
@@ -4377,9 +4378,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: mahuli2025_improving
 - id: '2506.18228'
   title: Correlated Error Bursts in a Gap-Engineered Superconducting Qubit Array
   year: 2025

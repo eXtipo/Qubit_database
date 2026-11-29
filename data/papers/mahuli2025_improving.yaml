@@ -1,0 +1,92 @@
+paper:
+  key: mahuli2025_improving
+  title: Improving the lifetime of aluminum-based superconducting qubits through atomic layer etching and deposition
+  authors:
+  - Neha Mahuli
+  - Joaquin Minguzzi
+  - Jiansong Gao
+  - Rachel Resnick
+  - Sandra Diez
+  - Cosmic Raj
+  - Guillaume Marcaud
+  - Matthew Hunt
+  - Loren Swenson
+  - Jefferson Rose
+  - Oskar Painter
+  - Ignace Jarrige
+  year: 2025
+  arxiv: '2506.17474'
+  arxiv_date: 2025-06-20
+  institutions:
+  - AWS Center for Quantum Computing
+  purpose:
+  - materials
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Medians of Q from e-PDFs (text); T1 values are the paper's conversion at f01 = 3 GHz. Qubits measured
+      over 2.3–4.9 GHz; resonator Qi only plotted.
+  tags:
+  - ALE
+  - ALD
+  - surface encapsulation
+  - aluminum
+  notes: 'Post-fab ALE (native AlOx removal) + 1 nm ALD Al2O3 encapsulation on Al-on-Si transmons: median Q 1.91e6
+    → 3.69e6, T1 101 → 196 µs (at 3 GHz).'
+devices:
+- id: untreated
+  description: Al transmons, untreated control
+  materials:
+    substrate: silicon
+    substrate_detail: '>20 kΩ·cm'
+    base_metal: Al
+    base_thickness_nm: 100
+    junction_material: Al/AlOx/Al
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10}
+  qubits:
+  - id: all
+    type: transmon
+    tunable: true
+    n_qubits: 4
+    frequency_GHz: 3.0
+    source: {kind: text, location: 'Results, transmon e-PDF/e-CDF'}
+    coherence:
+    - quantity: T1
+      value_us: 101
+      uncertainty_us: 10
+      stat: median
+      time_averaged: true
+      source: {kind: text, location: 'Results, transmon e-PDF/e-CDF'}
+      notes: median over T1 vs frequency sweeps, converted at 3 GHz
+    notes: 90th-percentile T1 = 142 µs (at 3 GHz)
+- id: ALE_ALD
+  description: Al transmons after ALE + 1 nm ALD Al2O3 (300 °C)
+  materials:
+    substrate: silicon
+    substrate_detail: '>20 kΩ·cm'
+    base_metal: Al
+    base_thickness_nm: 100
+    junction_material: Al/AlOx/Al
+    surface_treatment:
+    - other:atomic layer etching (ALE)
+    - encapsulation
+    encapsulation: 1 nm ALD Al2O3 (TMA/H2O)
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10}
+  qubits:
+  - id: all
+    type: transmon
+    tunable: true
+    n_qubits: 4
+    frequency_GHz: 3.0
+    source: {kind: text, location: 'Results, transmon e-PDF/e-CDF'}
+    coherence:
+    - quantity: T1
+      value_us: 196
+      uncertainty_us: 22
+      stat: median
+      time_averaged: true
+      source: {kind: text, location: 'Results, transmon e-PDF/e-CDF'}
+      notes: median over T1 vs frequency sweeps, converted at 3 GHz
+    notes: 90th-percentile T1 = 313 µs (at 3 GHz)
