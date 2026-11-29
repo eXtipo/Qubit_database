@@ -1,0 +1,60 @@
+paper:
+  key: kiyooka2024_gatemon
+  title: Gatemon Qubit on a Germanium Quantum-Well Heterostructure
+  authors:
+  - Elyjah Kiyooka
+  - Chotivut Tangchingchai
+  - Leo Noirot
+  - Axel Leblanc
+  - Boris Brun
+  - Simon Zihlmann
+  - Romain Maurand
+  - Vivien Schmitt
+  - Étienne Dumur
+  - Jean-Michel Hartmann
+  - Francois Lefloch
+  - Silvano De Franceschi
+  year: 2024
+  journal: Nano Letters
+  publication_date: 2024-12-17
+  arxiv: '2411.02367'
+  arxiv_date: 2024-11-04
+  doi: 10.1021/acs.nanolett.4c05539
+  institutions:
+  - CEA Grenoble (PHELIQS / LETI)
+  purpose:
+  - novel_qubit
+  extraction: {by: claude, date: 2026-11-29, verified: false, notes: Best values from abstract/text; resonator Qi
+      from text.}
+  tags:
+  - gatemon
+  - Ge/SiGe heterostructure
+  notes: 'Gatemon on a Ge/SiGe quantum-well heterostructure with Al circuit: T1 up to 119 ns, T2* up to 70 ns, 3.5
+    GHz gate tunability.'
+devices:
+- id: D1
+  description: Ge/SiGe gatemon with Al microwave circuit
+  materials: {substrate: 'other:Ge/SiGe heterostructure on Si', base_metal: Al, junction_material: 'other:Ge quantum
+      well (SiGe)'}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: G
+    type: gatemon
+    tunable: true
+    source: {kind: abstract}
+    coherence:
+    - quantity: T1
+      value_us: 0.119
+      stat: best
+      source: {kind: abstract}
+    - quantity: T2_star
+      value_us: 0.07
+      stat: best
+      source: {kind: abstract}
+  resonators:
+  - id: reference
+    frequency_GHz: 6.185
+    Qi_low_power: 14600
+    stat: typical
+    source: {kind: text, location: Results}
+    notes: reference resonator on the heterostructure (power not stated)

@@ -3991,10 +3991,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2406.09002'
   kind: experiment
   priority: 7
+  record: strickland2025_gatemonium
 - id: 10.1103/physrevb.93.155402
   title: 'Two-dimensional epitaxial superconductor-semiconductor heterostructures: A platform for topological
     superconducting networks'
@@ -4050,9 +4051,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: loss-mechanism study vs T and B; coherence values only plotted (52 MHz fluxonium)
 - id: 10.1103/prxquantum.2.030101
   title: 'Moving beyond the Transmon: Noise-Protected Superconducting Quantum Circuits'
   year: 2021
@@ -4284,10 +4286,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2411.02367'
   kind: experiment
   priority: 7
+  record: kiyooka2024_gatemon
 - id: 10.1002/adma.201908411
   title: Shadow epitaxy for in-situ growth of generic semiconductor/superconductor devices
   year: 2020
@@ -4406,9 +4409,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: radiation-impact / correlated error study; no device coherence summary
 - id: '2507.08089'
   title: Improving Transmon Qubit Performance with Fluorine-based Surface Treatments
   year: 2025

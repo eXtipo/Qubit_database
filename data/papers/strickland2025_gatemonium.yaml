@@ -1,0 +1,54 @@
+paper:
+  key: strickland2025_gatemonium
+  title: 'Gatemonium: A Voltage-Tunable Fluxonium'
+  authors:
+  - William M. Strickland
+  - Bassel Heiba Elfeky
+  - Lukas Baker
+  - Andrea Maiani
+  - Jaewoo Lee
+  - Ido Levy
+  - Jacob Issokson
+  - Andrei Vrajitoarea
+  - Javad Shabani
+  year: 2025
+  journal: PRX Quantum
+  publication_date: 2025-02-10
+  arxiv: '2406.09002'
+  arxiv_date: 2024-06-13
+  doi: 10.1103/prxquantum.6.010326
+  institutions:
+  - New York University
+  purpose:
+  - novel_qubit
+  extraction: {by: claude, date: 2026-11-29, verified: false, notes: Device table and text (Device B plasmon regime
+      T1).}
+  tags:
+  - gatemonium
+  - InAs/Al 2DEG
+  - superconductor-semiconductor
+  notes: 'Gatemonium: fluxonium-like qubit with an Al-InAs planar-JJ array superinductance and gate-tunable junction;
+    plasmon T1 = 78 ns (inductive-loss limited).'
+devices:
+- id: B
+  description: Gatemonium device B (400-junction Al-InAs array, EL/h = 4.97 GHz, EC/h = 150 MHz)
+  materials:
+    junction_material: InAs_2DEG
+    superinductor: jj_array
+    base_metal: Al
+    fab_notes: planar Al-InAs 2DEG JJs both for the gate-tunable junction and the superinductance array
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: B
+    type: fluxonium
+    subtype: gatemonium (plasmon regime)
+    tunable: true
+    EL_GHz: 4.97
+    EC_GHz: 0.15
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 0.078
+      uncertainty_us: 0.004
+      source: {kind: text, location: Time-domain section}
+    notes: inductive quality factor Q_L ~ 630 inferred; device A resonator Qi 5.5e3
