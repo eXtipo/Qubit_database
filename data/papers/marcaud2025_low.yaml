@@ -1,0 +1,106 @@
+paper:
+  key: marcaud2025_low
+  title: Low-loss superconducting resonators fabricated from tantalum films grown at room temperature
+  authors:
+  - Guillaume Marcaud
+  - David Perello
+  - Cliff Chen
+  - Esha Umbarkar
+  - Conan Weiland
+  - Jiansong Gao
+  - Sandra Diez
+  - Victor Ly
+  - Neha Mahuli
+  - Nathan D’Souza
+  - Yuan He
+  - Shahriar Aghaeimeibodi
+  - Rachel Resnick
+  - Cherno Jaye
+  - Abdul K. Rumaiz
+  - Daniel A. Fischer
+  - Matthew Hunt
+  - Oskar Painter
+  - Ignace Jarrige
+  year: 2025
+  journal: Communications Materials
+  publication_date: 2025-08-16
+  arxiv: '2501.09885'
+  arxiv_date: 2025-01-17
+  doi: 10.1038/s43246-025-00897-x
+  institutions:
+  - AWS Center for Quantum Computing
+  - NIST
+  - Brookhaven National Laboratory
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Table I (medians over all resonators and repeated measurements) from arXiv PDF text; Qi_low_power = 1/median
+      δ1ph.
+  tags:
+  - tantalum
+  - room-temperature sputtering
+  - Nb seed layer
+  notes: 'α-Ta sputtered at room temperature on a Nb seed vs high-temperature Ta on Si: resonator single-photon
+    loss comparable (median δ1ph 1.6–4.1e-7).'
+devices:
+- id: RT_Ta
+  description: α-Ta sputtered at room temperature on Nb seed layer
+  materials:
+    substrate: silicon
+    substrate_detail: (001)
+    base_metal: Ta
+    deposition: sputtering
+    base_metal_detail: α-Ta sputtered at room temperature on Nb seed layer
+    deposition_temperature_C: 20
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: w30
+    geometry: cpw
+    Qi_low_power: 6250000
+    n_photon_low: 1
+    stat: median
+    tls_loss: 1.0e-07
+    center_width_um: 30
+    source: {kind: table, location: Table I}
+    notes: median δ1ph = 1.6e-7 over all resonators/repeats
+  - id: w3
+    geometry: cpw
+    Qi_low_power: 2439024
+    n_photon_low: 1
+    stat: median
+    tls_loss: 3.7e-07
+    center_width_um: 3
+    source: {kind: table, location: Table I}
+    notes: median δ1ph = 4.1e-7 over all resonators/repeats
+- id: HT_Ta
+  description: α-Ta sputtered at high temperature
+  materials:
+    substrate: silicon
+    substrate_detail: (001)
+    base_metal: Ta
+    deposition: sputtering
+    base_metal_detail: α-Ta sputtered at high temperature
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: w30
+    geometry: cpw
+    Qi_low_power: 4166667
+    n_photon_low: 1
+    stat: median
+    tls_loss: 1.2e-07
+    center_width_um: 30
+    source: {kind: table, location: Table I}
+    notes: median δ1ph = 2.4e-7 over all resonators/repeats
+  - id: w3
+    geometry: cpw
+    Qi_low_power: 3448276
+    n_photon_low: 1
+    stat: median
+    tls_loss: 2.5e-07
+    center_width_um: 3
+    source: {kind: table, location: Table I}
+    notes: median δ1ph = 2.9e-7 over all resonators/repeats

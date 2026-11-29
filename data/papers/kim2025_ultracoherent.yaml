@@ -1,0 +1,108 @@
+paper:
+  key: kim2025_ultracoherent
+  title: Ultracoherent superconducting cavity-based multiqudit platform with error-resilient control
+  authors:
+  - Taeyoon Kim
+  - Tanay Roy
+  - Xinyuan You
+  - Andy C. Y. Li
+  - Henry Lamm
+  - Oleg Pronitchev
+  - Mustafa Bal
+  - Sabrina Garattoni
+  - Francesco Crisa
+  - Daniel Bafia
+  - Doga Kurkcuoglu
+  - Roman Pilipenko
+  - Paul Heidler
+  - Nicholas Bornman
+  - David van Zanten
+  - Silvia Zorzetti
+  - Roni Harnik
+  - Akshay Murthy
+  - Andrei Lunin
+  - Sergey Belomestnykh
+  - Shaojiang Zhu
+  - Changqing Wang
+  - Andre Vallieres
+  - Ziwen Huang
+  - Jens Koch
+  - Anna Grassellino
+  - Srivatsan Chakram
+  - Alexander Romanenko
+  - Yao Lu
+  year: 2025
+  arxiv: '2506.03286'
+  arxiv_date: 2025-06-03
+  institutions:
+  - Fermilab SQMS
+  - Northwestern University
+  purpose:
+  - coherence
+  - novel_qubit
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: System parameter table. Cavity modes recorded as 'other:cavity Fock-state qudit' qubit entries.
+  tags:
+  - SRF cavity
+  - niobium cavity
+  - qudit
+  - bosonic
+  notes: 'Two-mode high-purity Nb SRF cavity with transmon: cavity mode T1 = 20.6 ms and 15.6 ms (single photon),
+    transmon T1 = 147 µs.'
+devices:
+- id: D1
+  description: High-purity Nb (RRR ~300) two-cell SRF cavity (modes Alice/Bob) + ancilla transmon
+  materials: {base_metal: Nb, base_metal_detail: 'bulk RRR~300 Nb, BCP etched, 800 °C vacuum bake'}
+  environment: {architecture: 3d_cavity, packaging: CNC-machined high-purity Nb SRF cavity}
+  qubits:
+  - id: Alice
+    type: other:cavity Fock-state qudit
+    frequency_GHz: 5.779
+    source: {kind: table, location: System parameter table}
+    coherence:
+    - quantity: T1
+      value_us: 20600.0
+      source: {kind: table, location: System parameter table}
+    - quantity: T2_star
+      value_us: 21100.0
+      source: {kind: table, location: System parameter table}
+    - quantity: Tphi
+      value_us: 43200.0
+      tphi_from: T2_star
+      source: {kind: table, location: System parameter table}
+    notes: thermal population < 0.1%
+  - id: Bob
+    type: other:cavity Fock-state qudit
+    frequency_GHz: 6.872
+    source: {kind: table, location: System parameter table}
+    coherence:
+    - quantity: T1
+      value_us: 15600.0
+      source: {kind: table, location: System parameter table}
+    - quantity: T2_star
+      value_us: 20500.0
+      source: {kind: table, location: System parameter table}
+    - quantity: Tphi
+      value_us: 59800.0
+      tphi_from: T2_star
+      source: {kind: table, location: System parameter table}
+    notes: thermal population < 0.1%
+  - id: transmon
+    type: transmon
+    frequency_GHz: 6.402
+    anharmonicity_MHz: -245
+    excited_population: 0.0025
+    source: {kind: table, location: System parameter table}
+    coherence:
+    - quantity: T1
+      value_us: 147.4
+      source: {kind: table, location: System parameter table}
+    - quantity: T2_star
+      value_us: 47.3
+      source: {kind: table, location: System parameter table}
+    - quantity: T2_echo
+      value_us: 205.8
+      source: {kind: table, location: System parameter table}

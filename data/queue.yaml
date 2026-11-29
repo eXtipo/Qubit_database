@@ -5665,9 +5665,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: kim2025_ultracoherent
 - id: 10.1038/ncomms6836
   title: Measurement and control of quasiparticle dynamics in a superconducting qubit
   year: 2014
@@ -6515,9 +6516,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: arlt2025_q
 - id: 10.1038/s43246-025-00897-x
   title: Low-loss superconducting resonators fabricated from tantalum films grown at room temperature
   year: 2025
@@ -6526,10 +6528,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2501.09885'
   kind: experiment
   priority: 7
+  record: marcaud2025_low
 - id: 10.1063/5.0124821
   title: Tantalum microwave resonators with ultra-high intrinsic quality factors
   year: 2022
@@ -7398,9 +7401,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: wang2025_all
 - id: '2511.03853'
   title: Vortex-Controlled Quasiparticle Multiplication and Self-Growth Dynamics in Superconducting Resonators
   year: 2025

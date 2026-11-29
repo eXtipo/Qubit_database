@@ -1,0 +1,125 @@
+paper:
+  key: wang2025_all
+  title: All-nitride superconducting qubits based on atomic layer deposition
+  authors:
+  - Danqing Wang
+  - Yufeng Wu
+  - Naomi Pieczulewski
+  - Prachi Garg
+  - Manuel C. C. Pace
+  - C. G. L. Bøttcher
+  - Baishakhi Mazumder
+  - David A. Muller
+  - Hong X. Tang
+  year: 2025
+  arxiv: '2511.08931'
+  arxiv_date: 2025-11-12
+  institutions:
+  - Yale University
+  - Cornell University
+  - University at Buffalo
+  purpose:
+  - materials
+  - novel_qubit
+  extraction: {by: claude, date: 2026-11-29, verified: false, notes: Qubit parameter table transcribed.}
+  tags:
+  - NbN/AlN/NbN
+  - ALD
+  - all-nitride
+  - trilayer junction
+  notes: 'All-nitride transmons with ALD-grown NbN/AlN/NbN trilayer junctions on sapphire: T1 1.4–3.4 µs, T2* up
+    to 1.2 µs.'
+devices:
+- id: D1
+  description: Transmons with ALD NbN/AlN/NbN trilayer junctions (chips A and B)
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: NbN
+    deposition: ald
+    junction_material: NbN/AlN/NbN
+    junction_style: trilayer
+    fab_notes: remote-plasma ALD trilayer; cubic NbN on sapphire
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A1
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.063
+    EJ_GHz: 20.02
+    EC_GHz: 0.172
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 1.43
+      uncertainty_us: 0.03
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 0.74
+      uncertainty_us: 0.04
+      source: {kind: table, location: Table I}
+    notes: junction diameter 1 µm, junction participation p_J = 0.3
+  - id: A2
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.089
+    EJ_GHz: 11.79
+    EC_GHz: 0.196
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 2.87
+      uncertainty_us: 0.07
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 0.65
+      uncertainty_us: 0.04
+      source: {kind: table, location: Table I}
+    notes: junction diameter 0.8 µm, junction participation p_J = 0.2
+  - id: A3
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.057
+    EJ_GHz: 11.545
+    EC_GHz: 0.197
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 3.0
+      uncertainty_us: 0.03
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 1.2
+      uncertainty_us: 0.04
+      source: {kind: table, location: Table I}
+    notes: junction diameter 0.8 µm, junction participation p_J = 0.2
+  - id: B1
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.983
+    EJ_GHz: 11.98
+    EC_GHz: 0.182
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 2.66
+      uncertainty_us: 0.05
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 0.69
+      uncertainty_us: 0.04
+      source: {kind: table, location: Table I}
+    notes: junction diameter 2 µm, junction participation p_J = 0.75
+  - id: B2
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.907
+    EJ_GHz: 11.189
+    EC_GHz: 0.188
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 3.43
+      uncertainty_us: 0.08
+      source: {kind: table, location: Table I}
+    notes: junction diameter 2 µm, junction participation p_J = 0.74

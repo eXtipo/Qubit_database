@@ -1,0 +1,234 @@
+paper:
+  key: arlt2025_q
+  title: High-$Q$ superconducting resonators fabricated in an industry-scale semiconductor-fabrication facility
+  authors:
+  - Nicolas Arlt
+  - Karina Houska
+  - Jochen Braumüller
+  - Michael Kirsch
+  - Gerhard Metzger-Brückl
+  - Wolfgang Raberg
+  - Thomas Stangl
+  - Stefan Filipp
+  - Jash Banker
+  - Florian Brandl
+  year: 2025
+  arxiv: '2508.09577'
+  arxiv_date: 2025-08-13
+  institutions:
+  - Infineon Technologies
+  - Walther-Meißner-Institut
+  purpose:
+  - resonators
+  - materials
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Table 1 (mean low-power Qi and TLS-fit parameters per process). δ_0 is the power-independent loss.
+  tags:
+  - 200 mm wafer
+  - industrial fab
+  - tantalum
+  - niobium
+  - seed layer
+  notes: 'CPW resonators from a 200 mm industrial line: Nb and Nb-seeded Ta reach ⟨Qi^LP⟩ ≈ 1.2–1.3e6 after BOE;
+    bare Ta (β) only 5e4.'
+devices:
+- id: Nb
+  description: 'λ/4 CPW resonators: Nb'
+  materials:
+    substrate: silicon
+    substrate_detail: 200 mm (100), 3–8 kΩ·cm
+    substrate_treatment:
+    - rca
+    deposition: sputtering
+    deposition_temperature_C: 20
+    base_thickness_nm: 150
+    etch: dry_rie
+    fab_notes: industrial 200 mm line; i-line stepper; Cl-based dry etch
+    base_metal: Nb
+    surface_treatment: []
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 800000.0
+    stat: mean
+    Qi_high_power: 6250000
+    tls_loss: 1.5e-06
+    center_width_um: 10
+    gap_um: 6
+    fit_method: circle fit (Probst) + TLS model
+    source: {kind: table, location: Table 1}
+    notes: Qi_high_power = 1/δ_0 (power-independent loss from fit)
+- id: Nb_BOE
+  description: 'λ/4 CPW resonators: Nb BOE'
+  materials:
+    substrate: silicon
+    substrate_detail: 200 mm (100), 3–8 kΩ·cm
+    substrate_treatment:
+    - rca
+    deposition: sputtering
+    deposition_temperature_C: 20
+    base_thickness_nm: 150
+    etch: dry_rie
+    fab_notes: industrial 200 mm line; i-line stepper; Cl-based dry etch
+    base_metal: Nb
+    surface_treatment:
+    - boe
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 1300000.0
+    stat: mean
+    Qi_high_power: 5882353
+    tls_loss: 8.0e-07
+    center_width_um: 10
+    gap_um: 6
+    fit_method: circle fit (Probst) + TLS model
+    source: {kind: table, location: Table 1}
+    notes: Qi_high_power = 1/δ_0 (power-independent loss from fit)
+- id: Nb_airbridge
+  description: 'λ/4 CPW resonators: Nb airbridge'
+  materials:
+    substrate: silicon
+    substrate_detail: 200 mm (100), 3–8 kΩ·cm
+    substrate_treatment:
+    - rca
+    deposition: sputtering
+    deposition_temperature_C: 20
+    base_thickness_nm: 150
+    etch: dry_rie
+    fab_notes: industrial 200 mm line; i-line stepper; Cl-based dry etch
+    base_metal: Nb
+    surface_treatment: []
+    airbridges: true
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 1000000.0
+    stat: mean
+    Qi_high_power: 11111111
+    tls_loss: 1.4e-06
+    center_width_um: 10
+    gap_um: 6
+    fit_method: circle fit (Probst) + TLS model
+    source: {kind: table, location: Table 1}
+    notes: Qi_high_power = 1/δ_0 (power-independent loss from fit)
+- id: NbTa
+  description: 'λ/4 CPW resonators: NbTa'
+  materials:
+    substrate: silicon
+    substrate_detail: 200 mm (100), 3–8 kΩ·cm
+    substrate_treatment:
+    - rca
+    deposition: sputtering
+    deposition_temperature_C: 20
+    base_thickness_nm: 150
+    etch: dry_rie
+    fab_notes: industrial 200 mm line; i-line stepper; Cl-based dry etch
+    base_metal: Ta
+    surface_treatment: []
+    base_metal_detail: α-Ta on 5 nm Nb seed
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 1000000.0
+    stat: mean
+    Qi_high_power: 14492754
+    tls_loss: 1.13e-06
+    center_width_um: 10
+    gap_um: 6
+    fit_method: circle fit (Probst) + TLS model
+    source: {kind: table, location: Table 1}
+    notes: Qi_high_power = 1/δ_0 (power-independent loss from fit)
+- id: NbTa_BOE
+  description: 'λ/4 CPW resonators: NbTa BOE'
+  materials:
+    substrate: silicon
+    substrate_detail: 200 mm (100), 3–8 kΩ·cm
+    substrate_treatment:
+    - rca
+    deposition: sputtering
+    deposition_temperature_C: 20
+    base_thickness_nm: 150
+    etch: dry_rie
+    fab_notes: industrial 200 mm line; i-line stepper; Cl-based dry etch
+    base_metal: Ta
+    surface_treatment:
+    - boe
+    base_metal_detail: α-Ta on 5 nm Nb seed
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 1200000.0
+    stat: mean
+    Qi_high_power: 6666667
+    tls_loss: 7.599999999999999e-07
+    center_width_um: 10
+    gap_um: 6
+    fit_method: circle fit (Probst) + TLS model
+    source: {kind: table, location: Table 1}
+    notes: Qi_high_power = 1/δ_0 (power-independent loss from fit)
+- id: TaNTa
+  description: 'λ/4 CPW resonators: TaNTa'
+  materials:
+    substrate: silicon
+    substrate_detail: 200 mm (100), 3–8 kΩ·cm
+    substrate_treatment:
+    - rca
+    deposition: sputtering
+    deposition_temperature_C: 20
+    base_thickness_nm: 150
+    etch: dry_rie
+    fab_notes: industrial 200 mm line; i-line stepper; Cl-based dry etch
+    base_metal: Ta
+    surface_treatment: []
+    base_metal_detail: Ta on 5 nm TaN seed
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 400000.0
+    stat: mean
+    Qi_high_power: 20000000
+    tls_loss: 2.91e-06
+    center_width_um: 10
+    gap_um: 6
+    fit_method: circle fit (Probst) + TLS model
+    source: {kind: table, location: Table 1}
+    notes: Qi_high_power = 1/δ_0 (power-independent loss from fit)
+- id: Ta
+  description: 'λ/4 CPW resonators: Ta'
+  materials:
+    substrate: silicon
+    substrate_detail: 200 mm (100), 3–8 kΩ·cm
+    substrate_treatment:
+    - rca
+    deposition: sputtering
+    deposition_temperature_C: 20
+    base_thickness_nm: 150
+    etch: dry_rie
+    fab_notes: industrial 200 mm line; i-line stepper; Cl-based dry etch
+    base_metal: Ta
+    surface_treatment: []
+    base_metal_detail: Ta directly on Si (β-phase)
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 52000.0
+    stat: mean
+    Qi_high_power: 56180
+    tls_loss: 1.6e-06
+    center_width_um: 10
+    gap_um: 6
+    fit_method: circle fit (Probst) + TLS model
+    source: {kind: table, location: Table 1}
+    notes: Qi_high_power = 1/δ_0 (power-independent loss from fit)
