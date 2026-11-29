@@ -1,0 +1,98 @@
+paper:
+  key: moretti2024_transmon
+  title: Transmon qubit modeling and characterization for Dark Matter search
+  authors:
+  - R. Moretti
+  - D. Labranca
+  - P. Campana
+  - R. Carobene
+  - M. Gobbo
+  - M. A. Castellanos-Beltran
+  - D. Olaya
+  - P. F. Hopkins
+  - L. Banchi
+  - M. Borghesi
+  - A. Candido
+  - S. Carrazza
+  - H. A. Corti
+  - A. D'Elia
+  - M. Faverzani
+  - E. Ferri
+  - A. Nucciotti
+  - L. Origo
+  - A. Pasquale
+  - A. S. Piedjou Komnang
+  - A. Rettaroli
+  - S. Tocci
+  - C. Gatti
+  - A. Giachero
+  year: 2024
+  arxiv: '2409.05988'
+  arxiv_date: 2024-09-09
+  institutions:
+  - University of Milano-Bicocca
+  - INFN Milano-Bicocca
+  purpose:
+  - coherence
+  extraction: {by: claude, date: 2026-11-29, verified: false, notes: Measured columns of the results table (averaged
+      over ~50 h).}
+  tags:
+  - dark matter search
+  - EPR simulation
+  notes: 'Transmon prototypes for dark-matter detection: T1 1.5–1.9 µs, T2* 0.23–0.59 µs (below design expectation,
+    attributed to surface loss).'
+devices:
+- id: D1
+  description: Two transmons with readout resonators on a 7×7 mm Si chip
+  materials: {substrate: silicon, substrate_detail: 'high-resistivity, 380 µm'}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: QB-0
+    type: transmon
+    frequency_GHz: 5.766
+    anharmonicity_MHz: -198.6
+    source: {kind: table, location: Table II (measured)}
+    coherence:
+    - quantity: T1
+      value_us: 1.52
+      uncertainty_us: 0.05
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II (measured)}
+    - quantity: T2_star
+      value_us: 0.229
+      uncertainty_us: 0.007
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II (measured)}
+  - id: QB-1
+    type: transmon
+    frequency_GHz: 5.2483
+    anharmonicity_MHz: -185.0
+    source: {kind: table, location: Table II (measured)}
+    coherence:
+    - quantity: T1
+      value_us: 1.93
+      uncertainty_us: 0.14
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II (measured)}
+    - quantity: T2_star
+      value_us: 0.586
+      uncertainty_us: 0.053
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II (measured)}
+  resonators:
+  - id: r0
+    frequency_GHz: 7.57905
+    Qi_low_power: 15300
+    Qc: 4280
+    source: {kind: table, location: Table II (measured)}
+    notes: readout resonator; power not stated
+  - id: r1
+    frequency_GHz: 7.419143
+    Qi_low_power: 7620
+    Qc: 7300
+    source: {kind: table, location: Table II (measured)}
+    notes: readout resonator; power not stated

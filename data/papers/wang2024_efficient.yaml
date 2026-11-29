@@ -1,0 +1,85 @@
+paper:
+  key: wang2024_efficient
+  title: Efficient Initialization of Fluxonium Qubits based on Auxiliary Energy Levels
+  authors:
+  - Tenghui Wang
+  - Feng Wu
+  - Fei Wang
+  - Xizheng Ma
+  - Gengyan Zhang
+  - Jianjun Chen
+  - Hao Deng
+  - Ran Gao
+  - Ruizi Hu
+  - Lu Ma
+  - Zhijun Song
+  - Tian Xia
+  - Make Ying
+  - Huijuan Zhan
+  - Hui-Hai Zhao
+  - Chunqing Deng
+  year: 2024
+  journal: Physical Review Letters
+  publication_date: 2024-06-03
+  arxiv: '2402.06267'
+  arxiv_date: 2024-02-09
+  doi: 10.1103/physrevlett.132.230601
+  institutions:
+  - Alibaba DAMO Quantum Laboratory
+  purpose:
+  - novel_qubit
+  extraction: {by: claude, date: 2026-11-29, verified: false, notes: Device parameter table (2 of 5 fluxonia on
+      the processor).}
+  tags:
+  - fluxonium
+  - initialization
+  - sideband
+  notes: 'Fluxonium initialization via auxiliary |f> level and sideband drive: >99% in 300 ns; fluxonia at ~0.69
+    GHz with T1 ~31–36 µs.'
+devices:
+- id: D1
+  description: '5-fluxonium processor (2 used): TiN base layer, Al/AlOx/Al junctions'
+  materials:
+    substrate: sapphire
+    substrate_detail: c-cut, 2-inch
+    base_metal: TiN
+    base_thickness_nm: 100
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    junction_oxidation: static
+    superinductor: jj_array
+    junction_detail: 40 nm Al, 40 min RT oxidation at 6 Torr, 60 nm Al
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.696
+    EC_GHz: 1.531
+    EL_GHz: 0.685
+    EJ_GHz: 4.164
+    operating_point: half flux quantum
+    source: {kind: table, location: Table S1}
+    coherence:
+    - quantity: T1
+      value_us: 35.6
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 34.9
+      source: {kind: table, location: Table S1}
+  - id: B
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.672
+    EC_GHz: 1.524
+    EL_GHz: 0.693
+    EJ_GHz: 4.275
+    operating_point: half flux quantum
+    source: {kind: table, location: Table S1}
+    coherence:
+    - quantity: T1
+      value_us: 30.5
+      source: {kind: table, location: Table S1}
+    - quantity: T2_echo
+      value_us: 17.5
+      source: {kind: table, location: Table S1}

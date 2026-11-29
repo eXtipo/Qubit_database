@@ -1,0 +1,145 @@
+paper:
+  key: zikiy2026_investigation
+  title: Investigation of tantalum films growth for coplanar resonators with internal quality factors above ten
+    million
+  authors:
+  - E. V. Zikiy
+  - N. S. Smirnov
+  - E. A. Krivko
+  - A. R. Matanin
+  - A. I. Ivanov
+  - E. I. Malevannaya
+  - V. I. Polozov
+  - S. V. Bukatin
+  - D. A. Baklykov
+  - I. A. Stepanov
+  - S. A. Kotenkov
+  - S. P. Bychkov
+  - D. A. Fokin
+  - I. A. Ryzhikov
+  - A. V. Andriyash
+  - I. A. Rodionov
+  year: 2026
+  journal: Applied Physics Reviews
+  publication_date: 2026-06-05
+  arxiv: '2509.04917'
+  arxiv_date: 2025-09-05
+  doi: 10.1063/5.0308010
+  institutions:
+  - Bauman Moscow State Technical University (Shukhov Labs)
+  - Dukhov Automatics Research Institute
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Group-average Qi^LP values from text (time-averaged over 1 h). Pre-treatment comparison values also entered.
+  tags:
+  - tantalum
+  - Ta on Si
+  - deep trench
+  notes: 'α-Ta on Si (500 °C, ~150 nm with thin β sublayer): trenched (2 µm) compact CPW resonators Qi^LP > 10e6
+    after piranha+HF; planar ~3e6.'
+devices:
+- id: Al_poly_trench
+  description: Trenched CPW, polycrystalline Al (reference)
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity >10 kΩ·cm
+    deposition: sputtering
+    base_thickness_nm: 150
+    base_metal: Al
+    base_metal_detail: polycrystalline
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: avg
+    geometry: trench_cpw
+    Qi_low_power: 1600000.0
+    n_photon_low: 1
+    stat: mean
+    source: {kind: text, location: Sec. III resonator results}
+    notes: group-average time-averaged Qi^LP; compact CPW 4/10.5/4 µm
+- id: Al_epi_trench
+  description: Trenched CPW, epitaxial (SCULL) Al (reference)
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity >10 kΩ·cm
+    deposition: sputtering
+    base_thickness_nm: 150
+    base_metal: Al
+    base_metal_detail: epitaxial
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: avg
+    geometry: trench_cpw
+    Qi_low_power: 1800000.0
+    n_photon_low: 1
+    stat: mean
+    source: {kind: text, location: Sec. III resonator results}
+    notes: group-average time-averaged Qi^LP; compact CPW 4/10.5/4 µm
+- id: Ta_trench
+  description: Trenched α-Ta CPW, before chemical post-treatment
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity >10 kΩ·cm
+    deposition: sputtering
+    base_thickness_nm: 150
+    base_metal: Ta
+    base_metal_detail: α-Ta sputtered at 500 °C
+    deposition_temperature_C: 500
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: avg
+    geometry: trench_cpw
+    Qi_low_power: 2700000.0
+    n_photon_low: 1
+    stat: mean
+    source: {kind: text, location: Sec. III resonator results}
+    notes: group-average time-averaged Qi^LP; compact CPW 4/10.5/4 µm
+- id: Ta_planar_treated
+  description: Planar α-Ta CPW after piranha + HF
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity >10 kΩ·cm
+    deposition: sputtering
+    base_thickness_nm: 150
+    base_metal: Ta
+    base_metal_detail: α-Ta sputtered at 500 °C
+    deposition_temperature_C: 500
+    surface_treatment:
+    - piranha
+    - hf_dip
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: avg
+    geometry: cpw
+    Qi_low_power: 3000000.0
+    n_photon_low: 1
+    stat: mean
+    source: {kind: text, location: Sec. III resonator results}
+    notes: group-average time-averaged Qi^LP; compact CPW 4/10.5/4 µm
+- id: Ta_trench_treated
+  description: Trenched (2 µm) α-Ta CPW after piranha + HF
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity >10 kΩ·cm
+    deposition: sputtering
+    base_thickness_nm: 150
+    base_metal: Ta
+    base_metal_detail: α-Ta sputtered at 500 °C
+    deposition_temperature_C: 500
+    surface_treatment:
+    - piranha
+    - hf_dip
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: avg
+    geometry: trench_cpw
+    Qi_low_power: 10000000.0
+    n_photon_low: 1
+    stat: mean
+    source: {kind: text, location: Sec. III resonator results}
+    notes: 'group-average time-averaged Qi^LP; compact CPW 4/10.5/4 µm; text: ''exceeding 10×10^6'' (recorded as
+      1.0e7 lower bound)'

@@ -595,10 +595,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2402.06267'
   kind: experiment
   priority: 7
+  record: wang2024_efficient
 - id: 10.1103/physrevapplied.9.054046
   title: Driving forbidden transitions in the fluxonium artificial atom
   year: 2018
@@ -1847,9 +1848,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: moretti2024_transmon
 - id: 10.1103/prxquantum.2.040341
   title: 'Geometric Superinductance Qubits: Controlling Phase Delocalization across a Single Josephson
     Junction'
@@ -6570,9 +6572,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: zikiy2026_investigation
 - id: '2107.02270'
   title: Accessible Color Sequences for Data Visualization
   year: 2024
@@ -7374,9 +7377,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: mencia2025_raising
 - id: '2511.22365'
   title: Ultrafast Single Qubit Gates through Multi-Photon Transition Removal
   year: 2025

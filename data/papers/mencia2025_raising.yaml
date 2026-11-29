@@ -1,0 +1,105 @@
+paper:
+  key: mencia2025_raising
+  title: Raising the Cavity Frequency in cQED
+  authors:
+  - Raymond A. Mencia
+  - Taketo Imaizumi
+  - Igor A. Golovchanskiy
+  - Andrea Lizzit
+  - Vladimir E. Manucharyan
+  year: 2025
+  arxiv: '2511.22764'
+  arxiv_date: 2025-11-27
+  institutions:
+  - EPFL
+  purpose:
+  - readout
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Device table (A–D). T2* values marked * show double beating in Ramsey.
+  tags:
+  - high-frequency cavity
+  - 20 GHz readout
+  - 3D transmon
+  notes: 'Transmons read out via a ~21 GHz Al box cavity: T1 150–330 µs, T2E up to 280 µs (table); best interleaved
+    T1 250 µs, T2E 307 µs.'
+devices:
+- id: D1
+  description: Transmons on Si chips in a ~20.9 GHz aluminum box readout cavity
+  materials: {substrate: silicon, junction_material: Al/AlOx/Al}
+  environment: {architecture: 3d_cavity, packaging: 'Al box cavity, f_cav ≈ 20.9 GHz'}
+  qubits:
+  - id: A
+    type: transmon
+    subtype: 3D
+    frequency_GHz: 6.85
+    EJ_GHz: 26.2
+    EC_GHz: 0.24
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 150
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 160
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 70
+      source: {kind: table, location: Table I}
+      notes: double beating in Ramsey
+  - id: B
+    type: transmon
+    subtype: 3D
+    frequency_GHz: 6.5
+    EJ_GHz: 21.1
+    EC_GHz: 0.25
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 170
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 240
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 80
+      source: {kind: table, location: Table I}
+      notes: double beating in Ramsey
+  - id: C
+    type: transmon
+    subtype: 3D
+    frequency_GHz: 5.36
+    EJ_GHz: 15.4
+    EC_GHz: 0.26
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 270
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 275
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 100
+      source: {kind: table, location: Table I}
+  - id: D
+    type: transmon
+    subtype: 3D
+    frequency_GHz: 4.77
+    EJ_GHz: 12.2
+    EC_GHz: 0.26
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 330
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 280
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 70
+      source: {kind: table, location: Table I}
+      notes: double beating in Ramsey
