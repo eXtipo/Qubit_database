@@ -4401,9 +4401,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: gingras2025_improving
 - id: '2503.12288'
   title: Strongly-anharmonic gateless gatemon qubits based on InAs/Al 2D heterostructure
   year: 2025

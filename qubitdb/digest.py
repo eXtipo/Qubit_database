@@ -54,7 +54,7 @@ def digest(src: Path, max_chars: int = 40000) -> str:
         m = re.search(r"\\begin\{abstract\}(.*?)\\end\{abstract\}", tex, re.S)
         if m:
             out.append("[ABSTRACT] " + re.sub(r"\s+", " ", m.group(1)).strip())
-        for t in re.findall(r"\\begin\{(?:tabular\*?|longtable|tabularx)\}.*?\\end\{(?:tabular\*?|longtable|tabularx)\}",
+        for t in re.findall(r"\\begin\{(?:tabular\*?|longtable|tabularx|tblr|longtblr|NiceTabular)\}.*?\\end\{(?:tabular\*?|longtable|tabularx|tblr|longtblr|NiceTabular)\}",
                             tex, re.S):
             t = re.sub(r"@\{\\extracolsep\{\\fill\}\}\s*", "", t)
             out.append("[TABLE]\n" + re.sub(r"[ \t]+", " ", t).strip())
@@ -63,7 +63,7 @@ def digest(src: Path, max_chars: int = 40000) -> str:
             if c not in seen:
                 seen.add(c)
                 out.append("[CAPTION] " + c)
-        body = re.sub(r"\\begin\{(tabular|figure|table|longtable|tabularx)\*?\}.*?\\end\{\1\*?\}", " ", tex,
+        body = re.sub(r"\\begin\{(tabular|figure|table|longtable|tabularx|tblr|longtblr|NiceTabular)\*?\}.*?\\end\{\1\*?\}", " ", tex,
                       flags=re.S)
         for s in _sentences(body):
             s = s.strip()

@@ -1,0 +1,310 @@
+paper:
+  key: gingras2025_improving
+  title: Improving Transmon Qubit Performance with Fluorine-based Surface Treatments
+  authors:
+  - Michael A. Gingras
+  - Bethany M. Niedzielski
+  - Kevin A. Grossklaus
+  - Duncan Miller
+  - Felipe Contipelli
+  - Kate Azar
+  - Luke D. Burkhart
+  - Gregory Calusine
+  - Daniel Davis
+  - Renée DePencier Piñero
+  - Jeffrey M. Gertler
+  - Thomas M. Hazard
+  - Cyrus F. Hirjibehedin
+  - David K. Kim
+  - Jeffrey M. Knecht
+  - Alexander J. Melville
+  - Christopher O'Connell
+  - Robert A. Rood
+  - Ali Sabbah
+  - Hannah Stickler
+  - Jonilyn L. Yoder
+  - William D. Oliver
+  - Mollie E. Schwartz
+  - Kyle Serniak
+  year: 2025
+  arxiv: '2507.08089'
+  arxiv_date: 2025-07-10
+  institutions:
+  - MIT RLE
+  - MIT Lincoln Laboratory
+  purpose:
+  - fabrication
+  - materials
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Process table (medians ± quartiles) transcribed. Frequencies inferred as Q/(2π·T1) from the table medians
+      (qubits are fixed-frequency, individual frequencies not tabulated).
+  tags:
+  - junction surface treatment
+  - HF
+  - pad etch
+  - aluminum transmon
+  notes: 'Fluorine-based pre-junction Si surface treatments on Al-on-Si transmons (~200 qubits, 6 processes): best
+    (pad etch + Ar mill, no straps) median T1 334 µs, Q 6.6e6.'
+devices:
+- id: process_POR
+  description: 'Process POR: pre-JJ treatment None, Ar mill yes, straps no'
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), >10 kΩ·cm, 50 mm DSP
+    substrate_treatment:
+    - piranha
+    - hf_dip
+    base_metal: Al
+    etch: wet
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: MMA/Ge/ZEP Dolan-bridge mask; 30 nm / 160 nm Al (Plassys MEB550SL3)
+    surface_treatment:
+    - ion_mill
+    fab_notes: no straps
+  environment: {architecture: 2d_planar, packaging: '6061 Al package, Au-patterned alumina interposers'}
+  qubits:
+  - id: all
+    type: transmon
+    tunable: false
+    n_qubits: 59
+    frequency_GHz: 3.35
+    source: {kind: table, location: Table I (process summary), note: f01 inferred = Q/(2π T1) from medians}
+    coherence:
+    - quantity: T1
+      value_us: 157
+      range_us:
+      - 117
+      - 181
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: Table I}
+      notes: range = 25–75% quartiles
+    - quantity: T2_echo
+      value_us: 190
+      range_us:
+      - 163
+      - 244
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: Table I}
+      notes: range = 25–75% quartiles
+    notes: 59/60 qubits measured; median Q = 3.3e6
+- id: process_A
+  description: 'Process A: pre-JJ treatment HF, Ar mill no, straps yes'
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), >10 kΩ·cm, 50 mm DSP
+    substrate_treatment:
+    - piranha
+    - hf_dip
+    base_metal: Al
+    etch: wet
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: MMA/Ge/ZEP Dolan-bridge mask; 30 nm / 160 nm Al (Plassys MEB550SL3)
+    surface_treatment:
+    - hf_dip
+    fab_notes: Al straps (300 nm, ion-milled) connect JJ to base metal
+  environment: {architecture: 2d_planar, packaging: '6061 Al package, Au-patterned alumina interposers'}
+  qubits:
+  - id: all
+    type: transmon
+    tunable: false
+    n_qubits: 9
+    frequency_GHz: 3.2
+    source: {kind: table, location: Table I (process summary), note: f01 inferred = Q/(2π T1) from medians}
+    coherence:
+    - quantity: T1
+      value_us: 209
+      range_us:
+      - 165
+      - 335
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: Table I}
+      notes: range = 25–75% quartiles
+    notes: 9/12 qubits measured; median Q = 4.2e6
+- id: process_B
+  description: 'Process B: pre-JJ treatment HF, Ar mill yes, straps yes'
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), >10 kΩ·cm, 50 mm DSP
+    substrate_treatment:
+    - piranha
+    - hf_dip
+    base_metal: Al
+    etch: wet
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: MMA/Ge/ZEP Dolan-bridge mask; 30 nm / 160 nm Al (Plassys MEB550SL3)
+    surface_treatment:
+    - hf_dip
+    - ion_mill
+    fab_notes: Al straps (300 nm, ion-milled) connect JJ to base metal
+  environment: {architecture: 2d_planar, packaging: '6061 Al package, Au-patterned alumina interposers'}
+  qubits:
+  - id: all
+    type: transmon
+    tunable: false
+    n_qubits: 16
+    frequency_GHz: 3.43
+    source: {kind: table, location: Table I (process summary), note: f01 inferred = Q/(2π T1) from medians}
+    coherence:
+    - quantity: T1
+      value_us: 232
+      range_us:
+      - 189
+      - 286
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: Table I}
+      notes: range = 25–75% quartiles
+    - quantity: T2_echo
+      value_us: 283
+      range_us:
+      - 266
+      - 285
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: Table I}
+      notes: range = 25–75% quartiles
+    notes: 16/18 qubits measured; median Q = 5.0e6
+- id: process_C
+  description: 'Process C: pre-JJ treatment Pad Etch, Ar mill no, straps yes'
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), >10 kΩ·cm, 50 mm DSP
+    substrate_treatment:
+    - piranha
+    - hf_dip
+    base_metal: Al
+    etch: wet
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: MMA/Ge/ZEP Dolan-bridge mask; 30 nm / 160 nm Al (Plassys MEB550SL3)
+    surface_treatment:
+    - other:Al pad etch (fluorine-based, 10 s)
+    fab_notes: Al straps (300 nm, ion-milled) connect JJ to base metal
+  environment: {architecture: 2d_planar, packaging: '6061 Al package, Au-patterned alumina interposers'}
+  qubits:
+  - id: all
+    type: transmon
+    tunable: false
+    n_qubits: 28
+    frequency_GHz: 2.87
+    source: {kind: table, location: Table I (process summary), note: f01 inferred = Q/(2π T1) from medians}
+    coherence:
+    - quantity: T1
+      value_us: 283
+      range_us:
+      - 180
+      - 377
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: Table I}
+      notes: range = 25–75% quartiles
+    - quantity: T2_echo
+      value_us: 199
+      range_us:
+      - 161
+      - 231
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: Table I}
+      notes: range = 25–75% quartiles
+    notes: 28/30 qubits measured; median Q = 5.1e6
+- id: process_D
+  description: 'Process D: pre-JJ treatment Pad Etch, Ar mill yes, straps yes'
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), >10 kΩ·cm, 50 mm DSP
+    substrate_treatment:
+    - piranha
+    - hf_dip
+    base_metal: Al
+    etch: wet
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: MMA/Ge/ZEP Dolan-bridge mask; 30 nm / 160 nm Al (Plassys MEB550SL3)
+    surface_treatment:
+    - other:Al pad etch (fluorine-based, 10 s)
+    - ion_mill
+    fab_notes: Al straps (300 nm, ion-milled) connect JJ to base metal
+  environment: {architecture: 2d_planar, packaging: '6061 Al package, Au-patterned alumina interposers'}
+  qubits:
+  - id: all
+    type: transmon
+    tunable: false
+    n_qubits: 28
+    frequency_GHz: 3.22
+    source: {kind: table, location: Table I (process summary), note: f01 inferred = Q/(2π T1) from medians}
+    coherence:
+    - quantity: T1
+      value_us: 262
+      range_us:
+      - 132
+      - 359
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: Table I}
+      notes: range = 25–75% quartiles
+    - quantity: T2_echo
+      value_us: 254
+      range_us:
+      - 149
+      - 321
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: Table I}
+      notes: range = 25–75% quartiles
+    notes: 28/36 qubits measured; median Q = 5.3e6
+- id: process_E
+  description: 'Process E: pre-JJ treatment Pad Etch, Ar mill yes, straps no'
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), >10 kΩ·cm, 50 mm DSP
+    substrate_treatment:
+    - piranha
+    - hf_dip
+    base_metal: Al
+    etch: wet
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: MMA/Ge/ZEP Dolan-bridge mask; 30 nm / 160 nm Al (Plassys MEB550SL3)
+    surface_treatment:
+    - other:Al pad etch (fluorine-based, 10 s)
+    - ion_mill
+    fab_notes: no straps
+  environment: {architecture: 2d_planar, packaging: '6061 Al package, Au-patterned alumina interposers'}
+  qubits:
+  - id: all
+    type: transmon
+    tunable: false
+    n_qubits: 42
+    frequency_GHz: 3.14
+    source: {kind: table, location: Table I (process summary), note: f01 inferred = Q/(2π T1) from medians}
+    coherence:
+    - quantity: T1
+      value_us: 334
+      range_us:
+      - 248
+      - 423
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: Table I}
+      notes: range = 25–75% quartiles
+    - quantity: T2_echo
+      value_us: 271
+      range_us:
+      - 232
+      - 324
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: Table I}
+      notes: range = 25–75% quartiles
+    notes: 42/48 qubits measured; median Q = 6.6e6
