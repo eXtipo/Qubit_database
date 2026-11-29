@@ -64,8 +64,8 @@ def _load_cache() -> dict:
     return json.loads(ABSTRACTS_PATH.read_text()) if ABSTRACTS_PATH.exists() else {}
 
 
-def _s2_batch(ids: list[str]) -> list[dict | None]:
-    for attempt in range(10):
+def _s2_batch(ids: list[str], attempts: int = 4) -> list[dict | None]:
+    for attempt in range(attempts):
         r = requests.post(S2_BATCH, params={"fields": "title,abstract,externalIds,year,publicationTypes"},
                           json={"ids": ids}, headers=HEADERS, timeout=120)
         if r.status_code == 429 or r.status_code >= 500:
@@ -84,7 +84,12 @@ def fetch_abstracts(entries: list[dict], batch=100) -> dict:
     for i in range(0, len(todo), batch):
         chunk = todo[i:i + batch]
         ids = [f"ARXIV:{e['id']}" if re.match(r"^\d{4}\.\d{4,5}$", e["id"]) else f"DOI:{e['id']}" for e in chunk]
-        for e, res in zip(chunk, _s2_batch(ids)):
+        try:
+            results = _s2_batch(ids)
+        except requests.HTTPError as exc:  # rate-limited: keep what we have, classify the rest as unknown
+            print(f"stopping abstract fetch ({exc}); {len(todo) - i} entries left for a later run", flush=True)
+            break
+        for e, res in zip(chunk, results):
             ext = (res or {}).get("externalIds") or {}
             cache[e["id"]] = {"abstract": (res or {}).get("abstract"), "arxiv": ext.get("ArXiv"),
                               "types": (res or {}).get("publicationTypes"), "found": res is not None}
@@ -108,6 +113,13 @@ def triage(queue_path=QUEUE_PATH) -> dict:
             kind, score = "thesis", score - 2
         e["kind"], e["priority"] = kind, score
         counts[kind] = counts.get(kind, 0) + 1
+    # The same paper imported twice (journal DOI + arXiv preprint): keep the DOI entry.
+    by_id = {e["id"]: e for e in queue}
+    for e in queue:
+        twin = by_id.get(e.get("arxiv") or "")
+        if twin is not None and twin is not e and twin.get("status") == "todo":
+            twin.update(status="skip", reason=f"duplicate of {e['id']}")
+            counts["duplicate"] = counts.get("duplicate", 0) + 1
     save_queue(queue, queue_path)
     return counts
 

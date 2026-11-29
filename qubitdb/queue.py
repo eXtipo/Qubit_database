@@ -242,7 +242,7 @@ def sync_status_with_records(queue_path: Path = QUEUE_PATH) -> int:
     queue = load_queue(queue_path)
     changed = 0
     for e in queue:
-        key = ids.get(e["id"].lower()) or ids.get(e["id"])
+        key = ids.get(e["id"].lower()) or ids.get(e["id"]) or ids.get(e.get("arxiv") or "")
         if key and (e.get("status") != "done" or e.get("record") != key):
             e.update(status="done", record=key)
             changed += 1
