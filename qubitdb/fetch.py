@@ -134,7 +134,7 @@ def download_source(arxiv_id: str, dest: Path | None = None) -> Path:
 # --------------------------------------------------------------------------- Crossref
 def crossref_metadata(doi: str) -> dict:
     msg = _get(f"https://api.crossref.org/works/{doi}").json()["message"]
-    parts = (msg.get("published-print") or msg.get("published-online") or msg.get("issued") or {}).get("date-parts", [[None]])[0]
+    parts = (msg.get("published-online") or msg.get("published-print") or msg.get("issued") or {}).get("date-parts", [[None]])[0]
     pub = None
     if parts and parts[0]:
         pub = dt.date(parts[0], (parts[1] if len(parts) > 1 else 1), (parts[2] if len(parts) > 2 else 1))

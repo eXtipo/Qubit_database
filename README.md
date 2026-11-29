@@ -101,18 +101,35 @@ typical over champion values, use `build_tables(records, priority=[...])`.
 
 ## Figures (`qubitdb plot <name>`)
 
+Every quantity can be plotted against **time**. `--time-basis published` (the default) uses
+the journal's online publication date, falling back to the arXiv date if unpublished;
+`--time-basis arxiv` uses the first arXiv submission. Dates are fractional years. Papers
+known only to the year are spread within it.
+
 | name | what |
 |---|---|
-| `state_of_play` | best-reported T1 and T2 vs year, by qubit type |
-| `q_vs_year` | Q = 2πfT1 vs year |
-| `t1_vs_frequency` | T1 vs f₀₁ (log–log) with constant-Q lines |
-| `gate_error_vs_year` | single- and two-qubit error per gate vs year |
-| `gate_vs_coherence_limit` | measured gate error vs coherence-limited error |
-| `readout_vs_year` | readout assignment error vs year |
-| `resonator_qi` | low-power resonator Qi vs year, by base metal |
-| `q_by_metal`, `q_by_substrate` | strip plots of Q grouped by material |
+| `state_of_play` | best-reported T1 and T2 vs time, by qubit type |
+| `q_vs_time` | Q = 2πfT1 vs time |
+| `t1_vs_frequency` / `t1_vs_frequency_by_time` | T1 vs f₀₁ (log–log) with constant-Q lines / coloured by date |
+| `gate_error_vs_time` | single- and two-qubit error per gate vs time |
+| `gate_vs_coherence_limit` / `..._by_time` | measured gate error vs coherence-limited error / coloured by date |
+| `gate_limit_ratio_vs_time` | measured ÷ coherence-limited error vs time (1 = coherence-limited) |
+| `readout_vs_time` | readout assignment error vs time |
+| `resonator_qi_vs_time` | low-power resonator Qi vs time, by base metal |
+| `q_by_metal`, `q_by_substrate` (+ `_vs_time`) | Q grouped by material: strip plot / over time |
 
-`plots.compare(df, y=..., by=...)` makes the same strip plot for any column.
+Plot any column of any table against time, coloured by any column:
+
+```bash
+qubitdb plot-time qubits T2_echo_us --by junction_style
+```
+
+```bash
+qubitdb plot-time gates error_per_gate --by mechanism --query "kind == 'two'" --lower-is-better
+```
+
+In Python: `plots.vs_time(t["resonators"], "Qi_low_power", by="substrate")`, and
+`plots.compare(df, y=..., by=...)` for strip plots.
 
 ## Adding papers
 
@@ -125,14 +142,27 @@ metadata and downloads the LaTeX source to `cache/sources/<id>/`. Fill in `devic
 following **[docs/extraction_guide.md](docs/extraction_guide.md)**, then run `qubitdb validate`.
 `templates/paper_template.yaml` shows every field.
 
-Zotero: export the collection as BibTeX or CSL-JSON, then:
+**Zotero, via the Web API** (pulls the whole library, or one `--collection`, into
+`data/queue.yaml`; re-running refreshes metadata without touching statuses):
+
+```bash
+qubitdb queue zotero --collection Papers
+```
+
+The API key is never stored in the repo. In Claude Code cloud sessions it is a network
+secret on the environment, and the proxy adds it to requests to api.zotero.org. Elsewhere, set
+`ZOTERO_API_KEY` (read-only key from zotero.org/settings/keys). Queue entries get a rough
+`relevance` tag (likely / unclear / unlikely) from the title, and entries whose paper already
+has a record are marked `done` automatically.
+
+Or from an export (BibTeX or CSL-JSON):
 
 ```bash
 qubitdb queue import my_library.bib
 ```
 
 ```bash
-qubitdb queue list --status todo
+qubitdb queue list --status todo --relevance likely
 ```
 
 Finding new papers (arXiv quant-ph / supr-con keyword search, skipping papers already in

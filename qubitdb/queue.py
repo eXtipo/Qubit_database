@@ -16,6 +16,7 @@ import json
 import re
 from pathlib import Path
 
+import requests
 import yaml
 
 from .build import REPO_ROOT
@@ -49,7 +50,7 @@ def _arxiv_from_text(*texts) -> str | None:
     for t in texts:
         if not t:
             continue
-        m = re.search(r"arxiv[^0-9]{0,10}(\d{4}\.\d{4,5})", t, re.I)
+        m = re.search(r"(?:arxiv|alphaxiv)[^0-9]{0,15}(\d{4}\.\d{4,5})", t, re.I)
         if m:
             return m.group(1)
     return None
@@ -116,3 +117,134 @@ def import_file(path: Path, queue_path: Path = QUEUE_PATH) -> tuple[int, int]:
         added += 1
     save_queue(queue, queue_path)
     return added, skipped
+
+
+# --------------------------------------------------------------------------- Zotero Web API
+ZOTERO_API = "https://api.zotero.org"
+ZOTERO_TYPES = {"journalArticle", "preprint", "conferencePaper", "report", "manuscript", "thesis"}
+_LIKELY = re.compile(r"superconduct|transmon|fluxonium|xmon|josephson|qubit|resonator|quasiparticle|"
+                     r"two-level|tls|coheren|cavity|flux noise|tantalum|niobium|parametric", re.I)
+_UNLIKELY = re.compile(r"\b(trapped[- ]ion|ion trap|spin qubit|quantum dot|nv cent|neutral atom|photonic|"
+                       r"rydberg|silicon spin|majorana)\b", re.I)
+
+
+def _zotero_headers() -> dict:
+    """Auth is injected by the cloud-session proxy; elsewhere set ZOTERO_API_KEY."""
+    import os
+
+    headers = {"Zotero-API-Version": "3"}
+    if os.environ.get("ZOTERO_API_KEY"):
+        headers["Zotero-API-Key"] = os.environ["ZOTERO_API_KEY"]
+    return headers
+
+
+def _zotero_get(path: str, **params) -> list[dict]:
+    """GET all pages of a Zotero list endpoint."""
+    headers = _zotero_headers()
+    out, start = [], 0
+    while True:
+        r = requests.get(f"{ZOTERO_API}{path}", headers=headers, timeout=60,
+                         params={"format": "json", "limit": 100, "start": start, **params})
+        r.raise_for_status()
+        batch = r.json()
+        out += batch
+        total = int(r.headers.get("Total-Results", len(out)))
+        start += len(batch)
+        if not batch or start >= total:
+            return out
+
+
+def zotero_user_id() -> int:
+    r = requests.get(f"{ZOTERO_API}/keys/current", headers=_zotero_headers(), timeout=30)
+    r.raise_for_status()
+    return r.json()["userID"]
+
+
+def relevance(title: str | None, abstract: str | None = None) -> str:
+    """Rough triage from title/abstract: likely | unlikely | unclear."""
+    text = f"{title or ''} {abstract or ''}"
+    if _UNLIKELY.search(title or "") and not re.search(r"superconduct|transmon|fluxonium", title or "", re.I):
+        return "unlikely"
+    return "likely" if _LIKELY.search(text) else "unclear"
+
+
+def parse_zotero_items(items: list[dict], collections: dict[str, str]) -> list[dict]:
+    out = []
+    for it in items:
+        d = it["data"]
+        if d.get("itemType") not in ZOTERO_TYPES:
+            continue
+        year = re.search(r"(19|20)\d\d", d.get("date") or "")
+        arxiv = d.get("archiveID", "").replace("arXiv:", "") or _arxiv_from_text(
+            d.get("url"), d.get("extra"), d.get("DOI"))
+        out.append({
+            "doi": d.get("DOI") or None,
+            "arxiv": arxiv or None,
+            "title": d.get("title"),
+            "year": int(year.group(0)) if year else None,
+            "zotero_key": d["key"],
+            "type": d["itemType"],
+            "collections": [collections.get(c, c) for c in d.get("collections", [])],
+            "relevance": relevance(d.get("title"), d.get("abstractNote")),
+        })
+    return out
+
+
+def import_zotero(collection: str | None = None, queue_path: Path = QUEUE_PATH) -> tuple[int, int, int]:
+    """Import (or re-sync) the user's Zotero library into the queue.
+
+    Returns (added, already_queued, without_identifier). Items without a DOI/arXiv id are
+    still queued under ``zotero:<key>`` so nothing is silently dropped.
+    """
+    uid = zotero_user_id()
+    cols = {c["key"]: c["data"]["name"] for c in _zotero_get(f"/users/{uid}/collections")}
+    if collection:
+        keys = [k for k, n in cols.items() if n.lower() == collection.lower()]
+        if not keys:
+            raise ValueError(f"no collection {collection!r}; have {sorted(cols.values())}")
+        items = _zotero_get(f"/users/{uid}/collections/{keys[0]}/items/top")
+    else:
+        items = _zotero_get(f"/users/{uid}/items/top")
+    parsed = parse_zotero_items(items, cols)
+    queue = load_queue(queue_path)
+    by_id = {e["id"]: e for e in queue}
+    by_zkey = {e.get("zotero_key"): e for e in queue if e.get("zotero_key")}
+    added = existing = no_id = 0
+    for item in parsed:
+        ident = _norm_id(item)
+        if not ident:
+            ident, no_id = f"zotero:{item['zotero_key']}", no_id + 1
+        entry = by_id.get(ident) or by_zkey.get(item["zotero_key"])
+        if entry:  # re-sync: refresh metadata, never touch status/record/reason
+            entry.update({k: item[k] for k in ("title", "year", "zotero_key", "collections")})
+            if entry["id"].startswith("zotero:") and not ident.startswith("zotero:"):
+                entry["id"] = ident  # identifier found since last sync
+            existing += 1
+            continue
+        entry = {"id": ident, "title": item["title"], "year": item["year"], "zotero_key": item["zotero_key"],
+                 "type": item["type"], "collections": item["collections"], "relevance": item["relevance"],
+                 "status": "todo"}
+        queue.append(entry)
+        by_id[ident] = entry
+        added += 1
+    save_queue(queue, queue_path)
+    return added, existing, no_id
+
+
+def sync_status_with_records(queue_path: Path = QUEUE_PATH) -> int:
+    """Mark queue entries whose paper already has a record as done. Returns how many changed."""
+    from .build import load_all
+
+    ids = {}
+    for key, rec in load_all().records.items():
+        for ident in filter(None, [rec.paper.doi and rec.paper.doi.lower(), rec.paper.arxiv]):
+            ids[ident] = key
+    queue = load_queue(queue_path)
+    changed = 0
+    for e in queue:
+        key = ids.get(e["id"].lower()) or ids.get(e["id"])
+        if key and (e.get("status") != "done" or e.get("record") != key):
+            e.update(status="done", record=key)
+            changed += 1
+    save_queue(queue, queue_path)
+    return changed

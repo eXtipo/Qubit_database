@@ -17,6 +17,7 @@ Tables (all carry paper + device + materials + environment context columns):
 """
 from __future__ import annotations
 
+import datetime as dt
 import math
 import warnings
 from dataclasses import dataclass, field
@@ -85,6 +86,14 @@ def _flat(prefix: str, model) -> dict:
     return out
 
 
+def decimal_year(d) -> float | None:
+    """2021-07-02 -> 2021.5"""
+    if d is None:
+        return None
+    start = dt.date(d.year, 1, 1)
+    return d.year + (d - start).days / ((dt.date(d.year + 1, 1, 1) - start).days)
+
+
 def _context(record: Record, device: Device) -> dict:
     p = record.paper
     first = p.authors[0].split(",")[0].split()[-1] if p.authors else "?"
@@ -92,6 +101,10 @@ def _context(record: Record, device: Device) -> dict:
         "paper_key": p.key,
         "year": p.year,
         "arxiv_year": p.arxiv_date.year if p.arxiv_date else None,
+        # fractional-year dates for time axes (None when only the year is known)
+        "date_published": decimal_year(p.publication_date),
+        "date_arxiv": decimal_year(p.arxiv_date),
+        "is_published": bool(p.journal or p.publication_date),
         "first_author": first,
         "label": f"{first} {p.year}",
         "title": p.title,

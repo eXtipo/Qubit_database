@@ -54,7 +54,7 @@ def cmd_plot(args) -> int:
             print(f"unknown figure {name!r}; choose from {list(plots.FIGURES)}", file=sys.stderr)
             return 2
         try:
-            fig = plots.FIGURES[name](t)
+            fig = plots.FIGURES[name](t, args.time_basis)
         except (KeyError, ValueError, AttributeError) as exc:  # empty table etc.
             print(f"skip {name}: {exc}", file=sys.stderr)
             continue
@@ -62,6 +62,29 @@ def cmd_plot(args) -> int:
             path = out / f"{name}.{ext}"
             fig.savefig(path, dpi=args.dpi)
             print(f"wrote {path}")
+        matplotlib.pyplot.close(fig)
+    return 0
+
+
+def cmd_plot_time(args) -> int:
+    import matplotlib
+
+    matplotlib.use("Agg")
+    from . import plots
+
+    t = build.load_tables()
+    df = t[args.table]
+    if args.query:
+        df = df.query(args.query)
+    if args.y not in df:
+        print(f"no column {args.y!r} in {args.table}; columns: {', '.join(df.columns)}", file=sys.stderr)
+        return 2
+    fig = plots.vs_time(df, args.y, by=args.by, time_basis=args.time_basis, logy=not args.linear,
+                        best="min" if args.lower_is_better else "max", title=args.query)
+    out = Path(args.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(out, dpi=args.dpi)
+    print(f"wrote {out}")
     return 0
 
 
@@ -116,13 +139,20 @@ def cmd_queue(args) -> int:
     if args.action == "import":
         added, skipped = queue.import_file(Path(args.file))
         print(f"added {added}, skipped {skipped} (already queued or no DOI/arXiv id)")
+    elif args.action == "zotero":
+        added, existing, no_id = queue.import_zotero(collection=args.collection)
+        print(f"added {added}, refreshed {existing} already queued; {no_id} have no DOI/arXiv id (queued as zotero:<key>)")
+    if args.action in ("zotero", "import"):
+        print(f"marked {queue.sync_status_with_records()} queue entries done (record exists)")
     else:
         entries = queue.load_queue()
-        status = args.status
         for e in entries:
-            if status and e.get("status") != status:
+            if args.status and e.get("status") != args.status:
                 continue
-            print(f"[{e.get('status'):4s}] {e['id']:40s} {e.get('year') or '':5} {e.get('title') or ''}")
+            if args.relevance and e.get("relevance") != args.relevance:
+                continue
+            print(f"[{e.get('status'):4s}] {e.get('relevance', ''):8s} {e['id']:38s} {e.get('year') or '':5} "
+                  f"{(e.get('title') or '')[:90]}")
         counts = {s: sum(e.get("status") == s for e in entries) for s in queue.STATUSES}
         print(counts)
     return 0
@@ -145,7 +175,21 @@ def main(argv=None) -> int:
     pl.add_argument("--out", default="figures")
     pl.add_argument("--formats", default="png")
     pl.add_argument("--dpi", type=int, default=200)
+    pl.add_argument("--time-basis", choices=["published", "arxiv"], default="published",
+                    help="date used on time axes")
     pl.set_defaults(fn=cmd_plot)
+
+    pt = sub.add_parser("plot-time", help="plot any column of any table against time")
+    pt.add_argument("table", choices=["qubits", "qubits_by_stat", "coherence", "gates", "readout", "resonators"])
+    pt.add_argument("y", help="column to plot, e.g. T2_echo_us, error_per_gate, Qi_low_power")
+    pt.add_argument("--by", default="qubit_type", help="colour by this column (default: qubit type)")
+    pt.add_argument("--query", help="pandas query to filter rows, e.g. \"kind == 'two'\"")
+    pt.add_argument("--time-basis", choices=["published", "arxiv"], default="published")
+    pt.add_argument("--linear", action="store_true", help="linear y axis (default log)")
+    pt.add_argument("--lower-is-better", action="store_true", help="label the lowest point per paper")
+    pt.add_argument("--out", default="figures/custom_vs_time.png")
+    pt.add_argument("--dpi", type=int, default=200)
+    pt.set_defaults(fn=cmd_plot_time)
 
     n = sub.add_parser("new", help="draft a record from an arXiv id or DOI and fetch its source")
     n.add_argument("identifier")
@@ -164,9 +208,12 @@ def main(argv=None) -> int:
     c.set_defaults(fn=cmd_candidates)
 
     q = sub.add_parser("queue", help="manage the reading queue (data/queue.yaml)")
-    q.add_argument("action", choices=["import", "list"])
+    q.add_argument("action", choices=["zotero", "import", "list"],
+                   help="zotero: sync from the Zotero Web API; import: from a .bib/.json export; list")
     q.add_argument("file", nargs="?", help="Zotero export (.bib or CSL .json) for import")
+    q.add_argument("--collection", help="zotero: only this collection (by name)")
     q.add_argument("--status", choices=["todo", "done", "skip"])
+    q.add_argument("--relevance", choices=["likely", "unclear", "unlikely"])
     q.set_defaults(fn=cmd_queue)
 
     args = p.parse_args(argv)

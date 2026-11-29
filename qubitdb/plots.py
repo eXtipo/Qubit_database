@@ -5,8 +5,21 @@ Every function takes the ``tables`` dict (or a single DataFrame) and returns a
 
     from qubitdb import load_tables, plots
     t = load_tables()
-    fig = plots.state_of_play(t)
+    fig = plots.state_of_play(t, time_basis="arxiv")
     fig.savefig("sop.pdf")
+
+Time axes
+---------
+Every quantity can be plotted against time. ``time_basis`` selects the date used:
+
+* ``"published"`` (default): journal publication date; arXiv date if unpublished
+* ``"arxiv"``: first arXiv submission date, else the publication date
+
+Dates are fractional years. Papers with only a year are spread randomly within that
+year (seeded, so figures are reproducible). Figures that are not time series
+themselves (T1 vs frequency, gate error vs coherence limit, materials strip plots)
+either take ``color_by_time=True`` or have a ``*_vs_time`` companion. Use
+:func:`vs_time` to plot any column of any table against time.
 
 Colours and marker shapes are fixed per category, so a qubit type, or a metal, looks
 the same in every figure. Marker shape is the second cue, so a figure doesn't depend on colour alone.
@@ -19,6 +32,7 @@ from collections.abc import Iterable
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from matplotlib.colors import LinearSegmentedColormap, Normalize
 from matplotlib.lines import Line2D
 from matplotlib.ticker import MaxNLocator
 
@@ -29,6 +43,12 @@ OTHER_COLOR = "#8c8c8c"
 TEXT = "#191919"
 TEXT_2 = "#666666"
 GRID = "#e6e6e6"
+# Sequential single-hue ramp (blue 250 -> 700) for colour-by-time; light = older.
+TIME_CMAP = LinearSegmentedColormap.from_list(
+    "qubitdb_time", ["#84b9f3", "#519ced", "#257de0", "#1b64be", "#0f4a96", "#0e3d7e"])
+
+TIME_BASES = ("published", "arxiv")
+TIME_LABEL = {"published": "Publication date", "arxiv": "arXiv submission date"}
 
 # Fixed identity for the main qubit families; anything else folds into "other".
 QUBIT_TYPE_ORDER = ["transmon", "fluxonium", "csfq", "flux", "cpb", "phase", "bosonic", "novel"]
@@ -38,6 +58,17 @@ QUBIT_TYPE_LABEL = {
     "bosonic": "Bosonic encodings", "novel": "Protected / novel", "other": "Other",
 }
 _NOVEL = {"zero_pi", "bifluxon", "unimon", "kite", "quarton", "cos2phi", "gatemon"}
+
+COLUMN_LABEL = {
+    "T1_us": "$T_1$ (µs)", "T2_us": "$T_2$, echo else Ramsey (µs)", "T2_echo_us": "$T_{2,echo}$ (µs)",
+    "T2_star_us": "$T_2^*$ (µs)", "T2_CPMG_us": "$T_{2,CPMG}$ (µs)", "Tphi_echo_us": r"$T_\phi$ from echo (µs)",
+    "Tphi_ramsey_us": r"$T_\phi$ from Ramsey (µs)", "Q": r"$Q = 2\pi f\,T_1$", "Q_T2": r"$2\pi f\,T_2$",
+    "T2_over_2T1": "$T_2 / 2T_1$", "frequency_GHz": "$f_{01}$ (GHz)", "anharmonicity_MHz": "Anharmonicity (MHz)",
+    "error_per_gate": "Average error per gate", "error_over_limit": "Error / coherence limit",
+    "coherence_limit_error": "Coherence-limited error", "assignment_error": "Readout assignment error",
+    "duration_ns": "Duration (ns)", "Qi_low_power": "Low-power internal $Q_i$",
+    "Qi_high_power": "High-power internal $Q_i$", "fidelity": "Fidelity",
+}
 
 
 def qubit_family(t: str | None) -> str:
@@ -50,6 +81,26 @@ def qubit_family(t: str | None) -> str:
     if t in _NOVEL:
         return "novel"
     return t if t in QUBIT_TYPE_ORDER else "other"
+
+
+# --------------------------------------------------------------------------- helpers
+def time_values(df: pd.DataFrame, basis: str = "published", seed: int = 0) -> pd.Series:
+    """Fractional-year time coordinate for each row (see module docstring)."""
+    if basis not in TIME_BASES:
+        raise ValueError(f"time_basis must be one of {TIME_BASES}")
+    first, second = ("date_arxiv", "date_published") if basis == "arxiv" else ("date_published", "date_arxiv")
+    t = df[first].astype(float)
+    if basis == "published":
+        # unpublished: arXiv date; published but exact date unknown: spread within the year
+        t = t.fillna(df[second].astype(float).where(~df["is_published"].astype(bool)))
+    else:
+        t = t.fillna(df[second].astype(float))
+    # Same date for many rows of one paper is fine; only spread year-only rows.
+    missing = t.isna()
+    if missing.any():
+        rng = np.random.default_rng(seed)
+        t[missing] = df.loc[missing, "year"].astype(float) + rng.uniform(0.05, 0.95, missing.sum())
+    return t
 
 
 def _style(ax, xlabel=None, ylabel=None, logy=True, logx=False):
@@ -71,14 +122,24 @@ def _style(ax, xlabel=None, ylabel=None, logy=True, logx=False):
         ax.set_ylabel(ylabel, color=TEXT)
 
 
+def _time_axis(ax, min_span=4):
+    lo, hi = ax.get_xlim()
+    if hi - lo < min_span:
+        mid = (lo + hi) / 2
+        ax.set_xlim(mid - min_span / 2, mid + min_span / 2)
+    ax.xaxis.set_major_locator(MaxNLocator(integer=True))
+
+
 def _categories(values: Iterable, order: list[str] | None = None) -> dict[str, tuple[str, str]]:
-    """Assign (colour, marker) in fixed order. More than 8 categories fold into 'other'."""
+    """Assign (colour, marker) in fixed order. More than 8 categories fold into grey."""
     present = [v for v in pd.unique(pd.Series(list(values)).dropna())]
     if order:
         present = [v for v in order if v in present] + sorted(v for v in present if v not in order)
+    else:
+        present = sorted(present, key=lambda v: (v in ("unknown", "other"), str(v)))
     style = {}
     for i, v in enumerate(present):
-        if v == "other" or i >= len(PALETTE):
+        if v in ("other", "unknown") or i >= len(PALETTE):
             style[v] = (OTHER_COLOR, "o")
         else:
             style[v] = (PALETTE[i], MARKERS[i])
@@ -89,6 +150,16 @@ def _fixed_qubit_styles():
     return {fam: (PALETTE[i], MARKERS[i]) for i, fam in enumerate(QUBIT_TYPE_ORDER)} | {
         "other": (OTHER_COLOR, "o")
     }
+
+
+def _hue(df: pd.DataFrame, by: str):
+    """Return (category Series, styles, labels) for colouring by ``by``."""
+    if by in ("qubit_type", "family"):
+        cat = df.qubit_type.map(qubit_family)
+        styles = {k: v for k, v in _fixed_qubit_styles().items() if k in set(cat)}
+        return cat, styles, QUBIT_TYPE_LABEL
+    cat = df[by].fillna("unknown").astype(str)
+    return cat, _categories(cat), None
 
 
 def _scatter(ax, df, x, y, cat_col, styles, labels=None, hollow=None, size=42):
@@ -119,184 +190,212 @@ def _legend(fig_or_ax, styles, labels=None, title=None, extra=None, **kw):
     return leg
 
 
-def _jitter_year(years: pd.Series, width=0.25, seed=0) -> pd.Series:
-    rng = np.random.default_rng(seed)
-    return years + rng.uniform(-width, width, len(years))
-
-
 def _annotate(ax, df, x, y, max_labels=12, best="max", dy=3):
     """Label one point per paper (its best ``y``), for at most ``max_labels`` papers."""
+    df = df.dropna(subset=[y])
     if df.empty:
         return
-    pick = df.loc[df.groupby("paper_key")[y].idxmax() if best == "max" else df.groupby("paper_key")[y].idxmin()]
+    grp = df.groupby("paper_key")[y]
+    pick = df.loc[grp.idxmax() if best == "max" else grp.idxmin()]
     pick = pick.nlargest(max_labels, y) if best == "max" else pick.nsmallest(max_labels, y)
     for _, r in pick.iterrows():
         ax.annotate(r["label"], (r[x], r[y]), xytext=(4, dy), textcoords="offset points",
                     fontsize=7, color=TEXT_2)
 
 
-def _year_axis(ax, min_span=4):
-    lo, hi = ax.get_xlim()
-    if hi - lo < min_span:
-        mid = (lo + hi) / 2
-        ax.set_xlim(mid - min_span / 2, mid + min_span / 2)
-    ax.xaxis.set_major_locator(MaxNLocator(integer=True))
+def _summary_mask(df):
+    return ~df["stat"].isin(["best", "single"]) if "stat" in df else None
 
 
-def _headline(qubits: pd.DataFrame) -> pd.DataFrame:
-    return qubits.copy()  # the ``qubits`` table already holds one headline row per qubit entry
+_SUMMARY_HANDLE = Line2D([], [], linestyle="", marker="o", markerfacecolor="none",
+                         markeredgecolor=TEXT_2, label="median / mean / typical")
+
+
+def _time_panel(ax, df, y, cat, styles, labels=None, time_basis="published", hollow=None,
+                label_points=True, best="max", logy=True, ylabel=None):
+    """Scatter ``y`` vs time on ``ax``. ``cat`` is a Series of category keys for ``styles``."""
+    d = df.assign(_t=time_values(df, time_basis), _cat=cat).dropna(subset=[y])
+    _scatter(ax, d, "_t", y, "_cat", styles, labels,
+             hollow=None if hollow is None else hollow.reindex(d.index))
+    if label_points:
+        _annotate(ax, d, "_t", y, best=best, dy=3 if best == "max" else -9)
+    _style(ax, TIME_LABEL[time_basis], ylabel if ylabel is not None else COLUMN_LABEL.get(y, y), logy=logy)
+    _time_axis(ax)
+    return d
+
+
+# --------------------------------------------------------------------------- generic
+def vs_time(df: pd.DataFrame, y: str, by: str = "qubit_type", time_basis="published", logy=True,
+            ylabel=None, title=None, label_points=True, best="max", hollow_summaries=True, ax=None):
+    """Plot any column ``y`` of any table against time, coloured by ``by``.
+
+    Examples::
+
+        vs_time(t["qubits"], "T2_echo_us", by="junction_style")
+        vs_time(t["gates"].query("kind == 'two'"), "error_per_gate", by="mechanism", best="min")
+        vs_time(t["resonators"], "Qi_low_power", by="substrate")
+    """
+    d = df.dropna(subset=[y])
+    cat, styles, labels = _hue(d, by)
+    fig = None
+    if ax is None:
+        fig, ax = plt.subplots(figsize=(6.6, 4.2), constrained_layout=True)
+    hollow = _summary_mask(d) if hollow_summaries else None
+    _time_panel(ax, d, y, cat, styles, labels, time_basis, hollow, label_points, best, logy, ylabel)
+    if title:
+        ax.set_title(title, color=TEXT, loc="left")
+    extra = [_SUMMARY_HANDLE] if hollow is not None and hollow.any() else []
+    _legend(fig or ax.figure, styles, labels, title=None if by in ("qubit_type", "family") else by.replace("_", " "),
+            extra=extra, loc="outside right upper")
+    return fig or ax.figure
 
 
 # --------------------------------------------------------------------------- figures
-def state_of_play(tables, quantities=("T1_us", "T2_us"), label_points=True, year_col="year"):
-    """Best-reported coherence times vs year, one panel per quantity (log scale)."""
-    q = _headline(tables["qubits"])
-    q["family"] = q.qubit_type.map(qubit_family)
-    q["x"] = _jitter_year(q[year_col].astype(float))
-    styles = {k: v for k, v in _fixed_qubit_styles().items() if k in set(q.family)}
-    names = {"T1_us": "$T_1$", "T2_us": "$T_2$ (echo, else Ramsey)", "T2_echo_us": "$T_{2,echo}$",
-             "T2_star_us": "$T_2^*$", "T2_CPMG_us": "$T_{2,CPMG}$", "Tphi_echo_us": r"$T_\phi$ (echo)"}
+def state_of_play(tables, quantities=("T1_us", "T2_us"), time_basis="published", label_points=True):
+    """Best-reported coherence times vs time, one panel per quantity (log scale)."""
+    q = tables["qubits"]
+    cat, styles, labels = _hue(q, "qubit_type")
     fig, axes = plt.subplots(1, len(quantities), figsize=(5.2 * len(quantities), 4.2),
                              sharex=True, sharey=True, squeeze=False, constrained_layout=True)
     for ax, col in zip(axes[0], quantities):
-        sub = q.dropna(subset=[col])
-        _scatter(ax, sub, "x", col, "family", styles)
-        if label_points:
-            _annotate(ax, sub, "x", col)
-        _style(ax, "Year", "Time (µs)" if ax is axes[0][0] else None)
-        _year_axis(ax)
-        ax.set_title(names.get(col, col), color=TEXT, loc="left")
-    _legend(fig, styles, QUBIT_TYPE_LABEL, loc="outside right upper")
+        _time_panel(ax, q, col, cat, styles, labels, time_basis, label_points=label_points,
+                    ylabel="Time (µs)" if ax is axes[0][0] else "")
+        ax.set_title(COLUMN_LABEL.get(col, col).replace(" (µs)", ""), color=TEXT, loc="left")
+    _legend(fig, styles, labels, loc="outside right upper")
     return fig
 
 
-def quality_factor_vs_year(tables, label_points=True):
-    """Q = 2π f T1 vs year: removes the trivial frequency dependence of T1."""
-    q = _headline(tables["qubits"]).dropna(subset=["Q"])
-    q["family"] = q.qubit_type.map(qubit_family)
-    q["x"] = _jitter_year(q.year.astype(float))
-    styles = {k: v for k, v in _fixed_qubit_styles().items() if k in set(q.family)}
-    fig, ax = plt.subplots(figsize=(6.4, 4.2), constrained_layout=True)
-    _scatter(ax, q, "x", "Q", "family", styles)
-    if label_points:
-        _annotate(ax, q, "x", "Q")
-    _style(ax, "Year", r"$Q = 2\pi f\,T_1$")
-    _year_axis(ax)
-    _legend(fig, styles, QUBIT_TYPE_LABEL, loc="outside right upper")
-    return fig
+def quality_factor_vs_time(tables, time_basis="published", label_points=True):
+    """Q = 2π f T1 vs time: removes the trivial frequency dependence of T1."""
+    return vs_time(tables["qubits"], "Q", time_basis=time_basis, label_points=label_points)
 
 
-def t1_vs_frequency(tables, q_lines=(1e5, 1e6, 1e7, 1e8), label_points=True):
-    """T1 vs qubit frequency on log–log axes with lines of constant Q."""
-    q = _headline(tables["qubits"]).dropna(subset=["T1_us", "frequency_GHz"])
-    q["family"] = q.qubit_type.map(qubit_family)
-    styles = {k: v for k, v in _fixed_qubit_styles().items() if k in set(q.family)}
-    fig, ax = plt.subplots(figsize=(6.4, 4.6), constrained_layout=True)
-    f = np.logspace(np.log10(max(q.frequency_GHz.min() / 2, 1e-2)),
-                    np.log10(q.frequency_GHz.max() * 2), 50)
+def t1_vs_frequency(tables, q_lines=(1e5, 1e6, 1e7, 1e8), label_points=True,
+                    color_by_time=False, time_basis="published"):
+    """T1 vs qubit frequency (log–log) with lines of constant Q.
+
+    ``color_by_time=True`` colours points by date (marker shape still encodes qubit type).
+    """
+    q = tables["qubits"].dropna(subset=["T1_us", "frequency_GHz"]).copy()
+    cat, styles, labels = _hue(q, "qubit_type")
+    q["_cat"] = cat
+    fig, ax = plt.subplots(figsize=(6.8 if color_by_time else 6.4, 4.6), constrained_layout=True)
+    f = np.logspace(np.log10(max(q.frequency_GHz.min() / 2, 1e-2)), np.log10(q.frequency_GHz.max() * 2), 50)
     for Q in q_lines:
         t1 = Q / (2 * np.pi * f * 1e9) * 1e6
         ax.plot(f, t1, color=TEXT_2, lw=0.8, ls="--", zorder=1)
         ax.annotate(f"Q = 10$^{{{int(np.log10(Q))}}}$", (f[-1], t1[-1]), fontsize=7,
                     color=TEXT_2, xytext=(2, 0), textcoords="offset points", va="center")
-    _scatter(ax, q, "frequency_GHz", "T1_us", "family", styles)
+    if color_by_time:
+        q["_t"] = time_values(q, time_basis)
+        norm = Normalize(q._t.min() - 0.5, q._t.max() + 0.5)
+        for c, (_, marker) in styles.items():
+            sub = q[q._cat == c]
+            sc = ax.scatter(sub.frequency_GHz, sub.T1_us, c=sub._t, cmap=TIME_CMAP, norm=norm, marker=marker,
+                            s=42, edgecolor="white", linewidth=0.8, zorder=3)
+        cb = fig.colorbar(sc, ax=ax, pad=0.02)
+        cb.set_label(TIME_LABEL[time_basis], color=TEXT)
+        cb.outline.set_visible(False)
+        cb.ax.yaxis.set_major_locator(MaxNLocator(integer=True))
+        shape_styles = {k: (TEXT_2, m) for k, (_, m) in styles.items()}
+        _legend(fig, shape_styles, labels, loc="outside right lower")
+    else:
+        _scatter(ax, q, "frequency_GHz", "T1_us", "_cat", styles)
+        _legend(fig, styles, labels, loc="outside right upper")
     if label_points:
         _annotate(ax, q, "frequency_GHz", "T1_us")
-    ymin, ymax = q.T1_us.min(), q.T1_us.max()
-    ax.set_ylim(ymin / 3, ymax * 3)
+    ax.set_ylim(q.T1_us.min() / 3, q.T1_us.max() * 3)
     _style(ax, "Qubit frequency $f_{01}$ (GHz)", "$T_1$ (µs)", logx=True)
-    _legend(fig, styles, QUBIT_TYPE_LABEL, loc="outside right upper")
     return fig
 
 
-def gate_error_vs_year(tables, label_points=True):
-    """Error per physical gate vs year; single- and two-qubit gates side by side."""
-    g = tables["gates"].dropna(subset=["error_per_gate"]).copy()
-    g["family"] = g.qubit_type.map(qubit_family)
-    g["x"] = _jitter_year(g.year.astype(float))
-    styles = {k: v for k, v in _fixed_qubit_styles().items() if k in set(g.family)}
+def gate_error_vs_time(tables, time_basis="published", label_points=True):
+    """Error per physical gate vs time; single- and two-qubit gates side by side."""
+    g = tables["gates"].dropna(subset=["error_per_gate"])
+    cat, styles, labels = _hue(g, "qubit_type")
+    hollow = _summary_mask(g)
     fig, axes = plt.subplots(1, 2, figsize=(10.4, 4.2), sharex=True, sharey=True, constrained_layout=True)
-    summary = ~g.stat.isin(["best", "single"])
     for ax, kind, title in zip(axes, ["single", "two"], ["Single-qubit gates", "Two-qubit gates"]):
         sub = g[g.kind == kind]
-        _scatter(ax, sub, "x", "error_per_gate", "family", styles, hollow=summary)
-        if label_points:
-            _annotate(ax, sub, "x", "error_per_gate", best="min", dy=-9)
-        _style(ax, "Year", "Average error per gate" if kind == "single" else None)
-        _year_axis(ax)
+        _time_panel(ax, sub, "error_per_gate", cat.loc[sub.index], styles, labels, time_basis, hollow,
+                    label_points, best="min", ylabel=None if kind == "single" else "")
         ax.set_title(title, color=TEXT, loc="left")
-    extra = [Line2D([], [], linestyle="", marker="o", markerfacecolor="none", markeredgecolor=TEXT_2,
-                    label="median / mean / typical")] if summary.any() else []
-    _legend(fig, styles, QUBIT_TYPE_LABEL, extra=extra, loc="outside right upper")
+    _legend(fig, styles, labels, extra=[_SUMMARY_HANDLE] if hollow.any() else [], loc="outside right upper")
     return fig
 
 
-def gate_error_vs_coherence_limit(tables):
+def gate_error_vs_coherence_limit(tables, color_by_time=False, time_basis="published"):
     """Measured error vs the error coherence alone would allow (y = x is coherence-limited)."""
     g = tables["gates"].dropna(subset=["error_per_gate", "coherence_limit_error"]).copy()
-    g["family"] = g.qubit_type.map(qubit_family)
-    styles = {k: v for k, v in _fixed_qubit_styles().items() if k in set(g.family)}
-    fig, axes = plt.subplots(1, 2, figsize=(10.4, 4.6), constrained_layout=True)
+    cat, styles, labels = _hue(g, "qubit_type")
+    g["_cat"] = cat
+    g["_t"] = time_values(g, time_basis)
+    norm = Normalize(g._t.min() - 0.5, g._t.max() + 0.5) if len(g) else None
+    fig, axes = plt.subplots(1, 2, figsize=(10.8, 4.6), constrained_layout=True)
+    sc = None
     for ax, kind, title in zip(axes, ["single", "two"], ["Single-qubit gates", "Two-qubit gates"]):
         sub = g[g.kind == kind]
         if not sub.empty:
             lo = min(sub.error_per_gate.min(), sub.coherence_limit_error.min()) / 3
             hi = max(sub.error_per_gate.max(), sub.coherence_limit_error.max()) * 3
-            ref = np.array([lo, hi])
-            ax.plot(ref, ref, color=TEXT_2, lw=0.8, ls="--", zorder=1)
-            ax.annotate("coherence-limited", (ref[1], ref[1]), fontsize=7, color=TEXT_2,
-                        ha="right", va="bottom", xytext=(-4, 4), textcoords="offset points",
-                        rotation=45, rotation_mode="anchor")
+            ax.plot([lo, hi], [lo, hi], color=TEXT_2, lw=0.8, ls="--", zorder=1)
+            ax.annotate("coherence-limited", (hi, hi), fontsize=7, color=TEXT_2, ha="right", va="bottom",
+                        xytext=(-4, 4), textcoords="offset points", rotation=45, rotation_mode="anchor")
             ax.set_xlim(lo, hi)
             ax.set_ylim(lo, hi)
-            _scatter(ax, sub, "coherence_limit_error", "error_per_gate", "family", styles)
+            if color_by_time:
+                for c, (_, marker) in styles.items():
+                    s = sub[sub._cat == c]
+                    if len(s):
+                        sc = ax.scatter(s.coherence_limit_error, s.error_per_gate, c=s._t, cmap=TIME_CMAP,
+                                        norm=norm, marker=marker, s=42, edgecolor="white", linewidth=0.8, zorder=3)
+            else:
+                _scatter(ax, sub, "coherence_limit_error", "error_per_gate", "_cat", styles)
             _annotate(ax, sub, "coherence_limit_error", "error_per_gate", best="min")
         _style(ax, "Coherence-limited error", "Measured error per gate", logx=True)
         ax.set_title(title, color=TEXT, loc="left")
-    _legend(fig, styles, QUBIT_TYPE_LABEL, loc="outside right upper")
-    return fig
-
-
-def readout_error_vs_year(tables, label_points=True):
-    r = tables["readout"].dropna(subset=["assignment_error"]).copy()
-    r["family"] = r.qubit_type.map(qubit_family)
-    r["x"] = _jitter_year(r.year.astype(float))
-    styles = {k: v for k, v in _fixed_qubit_styles().items() if k in set(r.family)}
-    fig, ax = plt.subplots(figsize=(6.4, 4.2), constrained_layout=True)
-    _scatter(ax, r, "x", "assignment_error", "family", styles)
-    if label_points:
-        _annotate(ax, r, "x", "assignment_error", best="min")
-    _style(ax, "Year", "Readout assignment error  [P(0|1)+P(1|0)]/2")
-    _year_axis(ax)
-    _legend(fig, styles, QUBIT_TYPE_LABEL, loc="outside right upper")
-    return fig
-
-
-def resonator_qi(tables, by="base_metal", x="year", label_points=True):
-    """Low-power (≈single-photon) internal Q of resonators, coloured by ``by``."""
-    r = tables["resonators"].dropna(subset=["Qi_low_power"]).copy()
-    r[by] = r[by].fillna("unknown")
-    styles = _categories(r[by])
-    if x == "year":
-        r["x"] = _jitter_year(r.year.astype(float))
+    if color_by_time and sc is not None:
+        cb = fig.colorbar(sc, ax=axes, pad=0.02)
+        cb.set_label(TIME_LABEL[time_basis], color=TEXT)
+        cb.outline.set_visible(False)
+        cb.ax.yaxis.set_major_locator(MaxNLocator(integer=True))
+        _legend(fig, {k: (TEXT_2, m) for k, (_, m) in styles.items()}, labels, loc="outside right lower")
     else:
-        r["x"] = r[x]
-    fig, ax = plt.subplots(figsize=(6.4, 4.2), constrained_layout=True)
-    _scatter(ax, r, "x", "Qi_low_power", by, styles)
-    if label_points:
-        _annotate(ax, r, "x", "Qi_low_power")
-    _style(ax, "Year" if x == "year" else x, "Low-power internal $Q_i$")
-    if x == "year":
-        _year_axis(ax)
-    _legend(fig, styles, title=by.replace("_", " "), loc="outside right upper")
+        _legend(fig, styles, labels, loc="outside right upper")
     return fig
+
+
+def gate_limit_ratio_vs_time(tables, time_basis="published", label_points=True):
+    """Measured error ÷ coherence-limited error vs time (1 = coherence-limited)."""
+    g = tables["gates"].dropna(subset=["error_over_limit"])
+    cat, styles, labels = _hue(g, "qubit_type")
+    fig, axes = plt.subplots(1, 2, figsize=(10.4, 4.2), sharex=True, sharey=True, constrained_layout=True)
+    for ax, kind, title in zip(axes, ["single", "two"], ["Single-qubit gates", "Two-qubit gates"]):
+        sub = g[g.kind == kind]
+        _time_panel(ax, sub, "error_over_limit", cat.loc[sub.index], styles, labels, time_basis,
+                    label_points=label_points, best="min", ylabel=None if kind == "single" else "")
+        ax.axhline(1, color=TEXT_2, lw=0.8, ls="--", zorder=1)
+        ax.set_title(title, color=TEXT, loc="left")
+    _legend(fig, styles, labels, loc="outside right upper")
+    return fig
+
+
+def readout_error_vs_time(tables, time_basis="published", label_points=True):
+    return vs_time(tables["readout"], "assignment_error", time_basis=time_basis, best="min",
+                   label_points=label_points, ylabel="Readout assignment error  [P(0|1)+P(1|0)]/2")
+
+
+def resonator_qi(tables, by="base_metal", time_basis="published", label_points=True):
+    """Low-power (≈single-photon) internal Q of resonators vs time, coloured by ``by``."""
+    return vs_time(tables["resonators"], "Qi_low_power", by=by, time_basis=time_basis,
+                   label_points=label_points)
 
 
 def compare(df: pd.DataFrame, y="Q", by="base_metal", hue="qubit_type", logy=True,
             min_count=1, title=None):
     """Strip plot of ``y`` grouped by a materials/fab column, e.g. Q by base metal.
 
-    ``df`` is usually ``tables["qubits"]``, e.g. ``compare(t["qubits"], y="T1_us", by="substrate")``.
+    For the same comparison over time use ``vs_time(df, y, by=by)``.
     """
     d = df.dropna(subset=[y]).copy()
     d[by] = d[by].fillna("unknown")
@@ -304,13 +403,7 @@ def compare(df: pd.DataFrame, y="Q", by="base_metal", hue="qubit_type", logy=Tru
     groups = [g for g in counts.index if counts[g] >= min_count]
     d = d[d[by].isin(groups)]
     groups = sorted(groups, key=lambda g: -d.loc[d[by] == g, y].median())
-    if hue == "qubit_type":
-        d["_hue"] = d.qubit_type.map(qubit_family)
-        styles = {k: v for k, v in _fixed_qubit_styles().items() if k in set(d._hue)}
-        labels = QUBIT_TYPE_LABEL
-    else:
-        d["_hue"] = d[hue].fillna("unknown")
-        styles, labels = _categories(d._hue), None
+    d["_hue"], styles, labels = _hue(d, hue)
     pos = {g: i for i, g in enumerate(groups)}
     rng = np.random.default_rng(1)
     d["_x"] = d[by].map(pos) + rng.uniform(-0.18, 0.18, len(d))
@@ -320,7 +413,7 @@ def compare(df: pd.DataFrame, y="Q", by="base_metal", hue="qubit_type", logy=Tru
         ax.plot([i - 0.3, i + 0.3], [med, med], color=TEXT, lw=2, solid_capstyle="round", zorder=2)
     _scatter(ax, d, "_x", y, "_hue", styles, labels=labels)
     ax.set_xticks(range(len(groups)), [f"{g}\n(n={counts[g]})" for g in groups])
-    _style(ax, by.replace("_", " "), y, logy=logy)
+    _style(ax, by.replace("_", " "), COLUMN_LABEL.get(y, y), logy=logy)
     ax.grid(False, axis="x")
     if title:
         ax.set_title(title, color=TEXT, loc="left")
@@ -329,16 +422,31 @@ def compare(df: pd.DataFrame, y="Q", by="base_metal", hue="qubit_type", logy=Tru
     return fig
 
 
+# Backwards-compatible names
+quality_factor_vs_year = quality_factor_vs_time
+gate_error_vs_year = gate_error_vs_time
+readout_error_vs_year = readout_error_vs_time
+
+# name -> callable(tables, time_basis). Figures whose x-axis isn't time either colour by
+# time or come with a *_vs_time / *_by_time companion.
 FIGURES = {
-    "state_of_play": state_of_play,
-    "q_vs_year": quality_factor_vs_year,
-    "t1_vs_frequency": t1_vs_frequency,
-    "gate_error_vs_year": gate_error_vs_year,
-    "gate_vs_coherence_limit": gate_error_vs_coherence_limit,
-    "readout_vs_year": readout_error_vs_year,
-    "resonator_qi": resonator_qi,
-    "q_by_metal": lambda t: compare(t["qubits"], y="Q", by="base_metal",
-                                    title=r"$Q = 2\pi f T_1$ by base metal"),
-    "q_by_substrate": lambda t: compare(t["qubits"], y="Q", by="substrate",
-                                        title=r"$Q = 2\pi f T_1$ by substrate"),
+    "state_of_play": lambda t, tb: state_of_play(t, time_basis=tb),
+    "q_vs_time": lambda t, tb: quality_factor_vs_time(t, time_basis=tb),
+    "t1_vs_frequency": lambda t, tb: t1_vs_frequency(t),
+    "t1_vs_frequency_by_time": lambda t, tb: t1_vs_frequency(t, color_by_time=True, time_basis=tb),
+    "gate_error_vs_time": lambda t, tb: gate_error_vs_time(t, time_basis=tb),
+    "gate_vs_coherence_limit": lambda t, tb: gate_error_vs_coherence_limit(t),
+    "gate_vs_coherence_limit_by_time": lambda t, tb: gate_error_vs_coherence_limit(
+        t, color_by_time=True, time_basis=tb),
+    "gate_limit_ratio_vs_time": lambda t, tb: gate_limit_ratio_vs_time(t, time_basis=tb),
+    "readout_vs_time": lambda t, tb: readout_error_vs_time(t, time_basis=tb),
+    "resonator_qi_vs_time": lambda t, tb: resonator_qi(t, time_basis=tb),
+    "q_by_metal": lambda t, tb: compare(t["qubits"], y="Q", by="base_metal",
+                                        title=r"$Q = 2\pi f T_1$ by base metal"),
+    "q_by_metal_vs_time": lambda t, tb: vs_time(t["qubits"], "Q", by="base_metal", time_basis=tb,
+                                                title=r"$Q = 2\pi f T_1$ by base metal"),
+    "q_by_substrate": lambda t, tb: compare(t["qubits"], y="Q", by="substrate",
+                                            title=r"$Q = 2\pi f T_1$ by substrate"),
+    "q_by_substrate_vs_time": lambda t, tb: vs_time(t["qubits"], "Q", by="substrate", time_basis=tb,
+                                                    title=r"$Q = 2\pi f T_1$ by substrate"),
 }
