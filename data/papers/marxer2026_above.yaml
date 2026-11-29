@@ -1,0 +1,189 @@
+paper:
+  key: marxer2026_above
+  title: Above 99.9% Fidelity Single-Qubit Gates, Two-Qubit Gates, and Readout in a Single Superconducting Quantum
+    Device
+  authors:
+  - Fabian Marxer
+  - Jakub Mrożek
+  - Joona Andersson
+  - Leonid Abdurakhimov
+  - Janos Adam
+  - Ville Bergholm
+  - Rohit Beriwal
+  - Chun Fai Chan
+  - Saga Dahl
+  - Soumya Ranjan Das
+  - Frank Deppe
+  - Olexiy Fedorets
+  - Zheming Gao
+  - Alejandro Gomez Frieiro
+  - Daria Gusenkova
+  - Andrew Guthrie
+  - Tuukka Hiltunen
+  - Hao Hsu
+  - Eric Hyyppä
+  - Joni Ikonen
+  - Sinan Inel
+  - Shan W. Jolin
+  - Azad Karis
+  - Seung-Goo Kim
+  - William Kindel
+  - Anton Komlev
+  - Miikka Koistinen
+  - Roope Kokkoniemi
+  - Snigdha Kumar
+  - Hsiang-Sheng Ku
+  - Julia Lamprich
+  - Sami Laine
+  - Alessandro Landra
+  - Lan-Hsuan Lee
+  - Nizar Lethif
+  - Per Liebermann
+  - Wei Liu
+  - Kunal Mitra
+  - Tuomas Mylläri
+  - Caspar Ockeloen-Korppi
+  - Tuure Orell
+  - Alexander Plyshch
+  - Jukka Räbinä
+  - Arthur Rebello
+  - Michael Renger
+  - Outi Reentilä
+  - Jussi Ritvas
+  - Sampo Saarinen
+  - Otto Salmenkivi
+  - Matthew Sarsby
+  - Mykhailo Savytskyi
+  - Ville Selinmaa
+  - Matthew Steggles
+  - Eelis Takala
+  - Ivan Takmakov
+  - Brian Tarasinski
+  - Jani Tuorila
+  - Alpo Välimaa
+  - Jeroen Verjauw
+  - Jaap Wesdorp
+  - Nicola Wurz
+  - Wei Qiu
+  - Lihuang Zhu
+  - Juha Hassel
+  - Johannes Heinsoo
+  - Attila Geresdi
+  - Antti Vepsäläinen
+  year: 2026
+  journal: PRX Quantum
+  publication_date: 2026-05-20
+  arxiv: '2508.16437'
+  arxiv_date: 2025-08-22
+  doi: 10.1103/n86s-2b88
+  institutions:
+  - IQM Quantum Computers
+  purpose:
+  - gates
+  - readout
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Device table, readout table and text. Readout error taken as assignment error.
+  tags:
+  - tunable coupler
+  - CZ
+  - shelving readout
+  - iterative IRB
+  notes: 'IQM two-transmon + floating coupler: 40 h-averaged CZ 99.93% (33 ns), simultaneous 1q 99.98% (26 ns),
+    shelved readout >99.94% in 240 ns.'
+devices:
+- id: D1
+  description: Two flux-tunable transmons coupled via a floating transmon coupler; individual Purcell filters
+  n_qubits_on_chip: 2
+  environment: {architecture: 2d_planar, purcell_filter: true}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.799
+    anharmonicity_MHz: -191
+    operating_point: sweet spot (idling)
+    source: {kind: table, location: App. device-parameter table}
+    coherence:
+    - quantity: T1
+      value_us: 86
+      source: {kind: table, location: App. device-parameter table}
+    - quantity: T2_star
+      value_us: 74
+      source: {kind: table, location: App. device-parameter table}
+    - quantity: T2_echo
+      value_us: 140
+      source: {kind: table, location: App. device-parameter table}
+    - quantity: Tphi
+      value_us: 130
+      tphi_from: T2_star
+      source: {kind: table, location: App. device-parameter table}
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.91
+    anharmonicity_MHz: -191
+    operating_point: sweet spot (idling)
+    source: {kind: table, location: App. device-parameter table}
+    coherence:
+    - quantity: T1
+      value_us: 102
+      source: {kind: table, location: App. device-parameter table}
+    - quantity: T2_star
+      value_us: 63
+      source: {kind: table, location: App. device-parameter table}
+    - quantity: T2_echo
+      value_us: 104
+      source: {kind: table, location: App. device-parameter table}
+    - quantity: Tphi
+      value_us: 91
+      tphi_from: T2_star
+      source: {kind: table, location: App. device-parameter table}
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9993
+    stat: mean
+    method: irb
+    duration_ns: 33
+    mechanism: tunable_coupler
+    coupler: floating transmon coupler (33 ns incl. buffers)
+    source: {kind: text, location: Sec. III–IV}
+    notes: 40 h-averaged; iterative IRB
+  - kind: single
+    name: clifford
+    fidelity: 0.9998
+    n_gates: 2
+    simultaneous: true
+    method: simultaneous_rb
+    duration_ns: 26
+    source: {kind: text, location: Sec. III–IV}
+    notes: '''simultaneous single-qubit gate fidelities of 99.98%'' (purity RB, both qubits)'
+  readout:
+  - qubits:
+    - Q1
+    fidelity: 0.99943
+    definition: assignment
+    duration_ns: 240
+    method: shelving
+    amplifier: jtwpa
+    multiplexed: true
+    qnd_fidelity: 0.9894
+    source: {kind: table, location: Readout metrics table}
+    notes: 'shelved readout (|1>→|2> before measurement); QND-optimised mode: QND 99.3%'
+  - qubits:
+    - Q2
+    fidelity: 0.99946
+    definition: assignment
+    duration_ns: 240
+    method: shelving
+    amplifier: jtwpa
+    multiplexed: true
+    qnd_fidelity: 0.9889
+    source: {kind: table, location: Readout metrics table}
+    notes: 'shelved readout (|1>→|2> before measurement); QND-optimised mode: QND 99.3%'

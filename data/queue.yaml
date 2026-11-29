@@ -4914,9 +4914,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: marxer2026_above
 - id: 10.1103/physrevb.59.8444
   title: Two-level Hamiltonian of a superconducting quantum point contact
   year: 1999
@@ -5326,10 +5327,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2509.04776'
   kind: experiment
   priority: 7
+  reason: theory/simulation of CZ for integer fluxonium
 - id: '2509.04965'
   title: High-fidelity two-qubit gates with transmon qubits using bipolar flux pulses and tunable couplers
   year: 2025
