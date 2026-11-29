@@ -1,0 +1,144 @@
+paper:
+  key: acharya2026_ultra
+  title: Ultra-high Q-factor superconducting tantalum resonators on 300 mm Si wafers
+  authors:
+  - R. Acharya
+  - D. Perez Lozano
+  - Ts. Ivanov
+  - S. Massar
+  - C. Vrancken
+  - Y. Canvel
+  - Y. Li
+  - A. M. Vadiraj
+  - J. Van Damme
+  - S. Aghaeimeibodi
+  - A. Khalajhedayati
+  - M. Mongillo
+  - O. Painter
+  - D. Wan
+  - A. Potočnik
+  - K. De Greve
+  year: 2026
+  arxiv: '2606.10719'
+  arxiv_date: 2026-06-09
+  institutions:
+  - imec
+  - AWS Center for Quantum Computing
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: From arXiv PDF text (no LaTeX). Per-resonator values are only in figures; recorded the per-substrate
+      medians stated in text. 'Q_TLS' at single photon is used as Qi_low_power.
+  tags:
+  - tantalum
+  - 300 mm
+  - MCZ silicon
+  - substrate loss
+  notes: 'Headline: α-Ta (on Nb liner) resonators on 300 mm MCZ Si, median Qi > 40e6 at single photon; substrate
+    tanδ < 1e-8.'
+devices:
+- id: UHR_10k
+  description: α-Ta LE (70 µm gap) and CPW (1–60 µm) resonators on 300 mm MCZ, 10 kΩ·cm Si
+  materials:
+    substrate: silicon
+    substrate_detail: 300 mm MCZ, 10 kΩ·cm
+    substrate_treatment:
+    - hf_dip
+    base_metal: Ta
+    base_metal_detail: α-Ta grown at RT on 10 nm Nb liner (same chamber), 10 nm sacrificial SiOx cap
+    base_thickness_nm: 100
+    deposition: sputtering
+    deposition_temperature_C: 20
+    surface_treatment:
+    - o2_ash
+    - hf_dip
+    fab_notes: imec 300 mm pilot line; chlorine-based Ta dry etch (~100 nm Si recess); 1 min 10% HF < 18 h before
+      cooldown.
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10}
+  resonators:
+  - id: all
+    Qi_low_power: 36900000.0
+    n_photon_low: 1
+    stat: median
+    temperature_mK: 10
+    source: {kind: text, location: 'Results, substrate comparison (Fig. 2a)'}
+    notes: median single-photon Q_TLS over all resonators on this substrate (LE + CPW geometries)
+  - id: best
+    Qi_low_power: 48900000.0
+    n_photon_low: 1
+    stat: best
+    temperature_mK: 10
+    source: {kind: text, location: 'Results, time-dependent Qi (Fig. 2b)'}
+    notes: 'best resonator''s median Qi over ≥15 h time series; LE70 lumped-element resonator (Fig. 1e: median 48
+      million over 15 h)'
+    geometry: lumped
+- id: UHR_11k
+  description: α-Ta LE (70 µm gap) and CPW (1–60 µm) resonators on 300 mm MCZ, 11 kΩ·cm Si
+  materials:
+    substrate: silicon
+    substrate_detail: 300 mm MCZ, 11 kΩ·cm
+    substrate_treatment:
+    - hf_dip
+    base_metal: Ta
+    base_metal_detail: α-Ta grown at RT on 10 nm Nb liner (same chamber), 10 nm sacrificial SiOx cap
+    base_thickness_nm: 100
+    deposition: sputtering
+    deposition_temperature_C: 20
+    surface_treatment:
+    - o2_ash
+    - hf_dip
+    fab_notes: imec 300 mm pilot line; chlorine-based Ta dry etch (~100 nm Si recess); 1 min 10% HF < 18 h before
+      cooldown.
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10}
+  resonators:
+  - id: all
+    Qi_low_power: 20100000.0
+    n_photon_low: 1
+    stat: median
+    temperature_mK: 10
+    source: {kind: text, location: 'Results, substrate comparison (Fig. 2a)'}
+    notes: median single-photon Q_TLS over all resonators on this substrate (LE + CPW geometries)
+  - id: best
+    Qi_low_power: 26800000.0
+    n_photon_low: 1
+    stat: best
+    temperature_mK: 10
+    source: {kind: text, location: 'Results, time-dependent Qi (Fig. 2b)'}
+    notes: best resonator's median Qi over ≥15 h time series
+- id: REF_3k
+  description: α-Ta LE (70 µm gap) and CPW (1–60 µm) resonators on 300 mm MCZ, 3 kΩ·cm Si
+  materials:
+    substrate: silicon
+    substrate_detail: 300 mm MCZ, 3 kΩ·cm
+    substrate_treatment:
+    - hf_dip
+    base_metal: Ta
+    base_metal_detail: α-Ta grown at RT on 10 nm Nb liner (same chamber), 10 nm sacrificial SiOx cap
+    base_thickness_nm: 100
+    deposition: sputtering
+    deposition_temperature_C: 20
+    surface_treatment:
+    - o2_ash
+    - hf_dip
+    fab_notes: imec 300 mm pilot line; chlorine-based Ta dry etch (~100 nm Si recess); 1 min 10% HF < 18 h before
+      cooldown.
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10}
+  resonators:
+  - id: all
+    Qi_low_power: 20500000.0
+    n_photon_low: 1
+    stat: median
+    temperature_mK: 10
+    source: {kind: text, location: 'Results, substrate comparison (Fig. 2a)'}
+    notes: median single-photon Q_TLS over all resonators on this substrate (LE + CPW geometries)
+  - id: best
+    Qi_low_power: 27900000.0
+    n_photon_low: 1
+    stat: best
+    temperature_mK: 10
+    source: {kind: text, location: 'Results, time-dependent Qi (Fig. 2b)'}
+    notes: best resonator's median Qi over ≥15 h time series

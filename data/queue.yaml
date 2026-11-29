@@ -786,7 +786,8 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
+  record: olszewski2026_krypton
 - id: 10.1103/physrevapplied.20.034016
   title: Characterization of Loss Mechanisms in a Fluxonium Qubit
   year: 2023
@@ -1674,7 +1675,8 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
+  record: acharya2026_ultra
 - id: '2006.04130'
   title: Engineering Framework for Optimizing Superconducting Qubit Designs
   year: 2020
@@ -1829,7 +1831,8 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
+  record: olszewski2026_krypton
 - id: 10.1103/6h78-ypgn
   title: Volume dependence of microwave induced excess quasiparticles in superconducting resonators
   year: 2025
@@ -2151,7 +2154,8 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
+  record: tominaga2025_enhancing
 - id: 10.1103/physrevapplied.16.024023
   title: 'Merged-Element Transmons: Design and Qubit Performance'
   year: 2021

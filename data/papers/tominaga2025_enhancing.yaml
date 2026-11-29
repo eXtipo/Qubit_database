@@ -1,0 +1,136 @@
+paper:
+  key: tominaga2025_enhancing
+  title: Enhancing Intrinsic Quality Factors Approaching 10 Million in Superconducting Planar Resonators via Spiral
+    Geometry
+  authors:
+  - Yusuke Tominaga
+  - Shotaro Shirai
+  - Yuji Hishida
+  - Hirotaka Terai
+  - Atsushi Noguchi
+  year: 2025
+  arxiv: '2502.17901'
+  arxiv_date: 2025-02-25
+  institutions:
+  - RIKEN RQC
+  - University of Tokyo
+  - NICT
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Both tables transcribed. Qi_low_power is the paper's Q_i,0 = (p·δ_TLS)^-1 from TLS fits; Qi_high_power
+      = 1/δ_e.
+  tags:
+  - TiN
+  - epitaxial
+  - spiral resonator
+  - participation ratio
+  notes: 'Headline: epitaxial TiN-on-Si Archimedean spiral resonator Qi,0 = 9.6e6 (single photon), 9.9e7 high power.'
+devices:
+- id: D1
+  description: CPW and Archimedean-spiral resonators in epitaxial TiN on Si, shielded package
+  materials:
+    substrate: silicon
+    substrate_detail: (100), 20 kΩ·cm
+    base_metal: TiN
+    base_metal_detail: (200)-oriented, domain-matched epitaxial
+    base_thickness_nm: 100
+    etch: other:CF4 plasma dry etch
+  environment: {architecture: 2d_planar, packaging: PCB in Cu box with Al lid (12.3 × 12.3 × 1.5 mm cavity), mxc_temperature_mK: 10,
+    ir_shielding: true}
+  resonators:
+  - id: CPW1
+    geometry: cpw
+    frequency_GHz: 4.49
+    Qi_low_power: 1730000.0
+    n_photon_low: 1
+    Qi_high_power: 45500000.0
+    Qc: 1200000.0
+    tls_loss: 5.8e-07
+    center_width_um: 20
+    temperature_mK: 10
+    fit_method: circle fit (Probst) + TLS power-dependence fit
+    source: {kind: table, location: Table 2}
+    notes: w, f, Qc from Table 1
+  - id: CPW2
+    geometry: cpw
+    frequency_GHz: 5.34
+    Qi_low_power: 2580000.0
+    n_photon_low: 1
+    Qi_high_power: 38590000.0
+    Qc: 1400000.0
+    tls_loss: 3.88e-07
+    center_width_um: 12
+    temperature_mK: 10
+    fit_method: circle fit (Probst) + TLS power-dependence fit
+    source: {kind: table, location: Table 2}
+    notes: w, f, Qc from Table 1
+  - id: CPW3
+    geometry: cpw
+    frequency_GHz: 6.17
+    Qi_low_power: 813000.0
+    n_photon_low: 1
+    Qi_high_power: 23460000.0
+    Qc: 1700000.0
+    tls_loss: 1.23e-06
+    center_width_um: 8
+    temperature_mK: 10
+    fit_method: circle fit (Probst) + TLS power-dependence fit
+    source: {kind: table, location: Table 2}
+    notes: w, f, Qc from Table 1
+  - id: ASR1
+    geometry: spiral
+    frequency_GHz: 4.02
+    Qi_low_power: 6300000.0
+    n_photon_low: 1
+    Qi_high_power: 84500000.0
+    Qc: 1800000.0
+    tls_loss: 1.58e-07
+    center_width_um: 12
+    temperature_mK: 10
+    fit_method: circle fit (Probst) + TLS power-dependence fit
+    source: {kind: table, location: Table 2}
+    notes: w, f, Qc from Table 1; ASR spacing = w
+  - id: ASR2
+    geometry: spiral
+    frequency_GHz: 4.81
+    Qi_low_power: 4500000.0
+    n_photon_low: 1
+    Qi_high_power: 88000000.0
+    Qc: 1000000.0
+    tls_loss: 2.21e-07
+    center_width_um: 10
+    temperature_mK: 10
+    fit_method: circle fit (Probst) + TLS power-dependence fit
+    source: {kind: table, location: Table 2}
+    notes: w, f, Qc from Table 1; ASR spacing = w
+  - id: ASR3
+    geometry: spiral
+    frequency_GHz: 6.0
+    Qi_low_power: 9600000.0
+    n_photon_low: 1
+    Qi_high_power: 99100000.0
+    Qc: 1700000.0
+    tls_loss: 1.04e-07
+    center_width_um: 8
+    temperature_mK: 10
+    fit_method: circle fit (Probst) + TLS power-dependence fit
+    source: {kind: table, location: Table 2}
+    notes: w, f, Qc from Table 1; ASR spacing = w
+  - id: ASR4
+    geometry: spiral
+    frequency_GHz: 6.85
+    Qi_low_power: 8400000.0
+    n_photon_low: 1
+    Qi_high_power: 81800000.0
+    Qc: 1600000.0
+    tls_loss: 1.19e-07
+    center_width_um: 7
+    temperature_mK: 10
+    fit_method: circle fit (Probst) + TLS power-dependence fit
+    source: {kind: table, location: Table 2}
+    notes: w, f, Qc from Table 1; ASR spacing = w

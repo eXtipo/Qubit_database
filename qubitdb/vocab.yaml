@@ -201,3 +201,4 @@ resonator_geometry:
   microstrip: []
   trench_cpw: ["deep-etched cpw", "trenched cpw"]
   stripline: ["tripole stripline", "segmented stripline", "stripline resonator"]
+  spiral: ["archimedean spiral", "asr", "spiral resonator"]

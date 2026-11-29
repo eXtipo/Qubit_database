@@ -1,0 +1,608 @@
+paper:
+  key: olszewski2026_krypton
+  title: Krypton-sputtered tantalum films for scalable high-performance quantum devices
+  authors:
+  - Maciej W. Olszewski
+  - Lingda Kong
+  - Simon Reinhardt
+  - Daniel Tong
+  - Xinyi Du
+  - Gabriele Di Gianluca
+  - Haoran Lu
+  - Saswata Roy
+  - Luojia Zhang
+  - Aleksandra B. Biedron
+  - David A. Muller
+  - Valla Fatemi
+  year: 2026
+  journal: Nature Materials
+  publication_date: 2026-08-18
+  arxiv: '2601.20091'
+  arxiv_date: 2026-01-27
+  doi: 10.1038/s41563-026-02718-z
+  institutions:
+  - Cornell University
+  purpose:
+  - materials
+  - resonators
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: 'Resonator table: Qi_low_power = 1/median δ_LP per process row. Transmon table header reads ''Q1 (10^7)''
+      but text gives ''median quality factors as high as 14.4 million'', so units taken as 10^6. T1 values are inferred
+      as Q1/(2π f_q) from the table''s median Q1.'
+  tags:
+  - tantalum
+  - krypton sputtering
+  - BEOL-compatible
+  notes: 'Headline: Kr-sputtered α-Ta at 200–350 °C; CPW Qi ≈ 4.1e6 (single photon); transmons with median Q1 up
+    to 14.4e6.'
+devices:
+- id: res_ArRT_Nbseed_BOEN_shallow
+  description: CPW resonators, α-Ta sputtered in Ar at RT °C on 5 nm Nb seed, no post-BOE, shallow Si over-etch
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Ar sputter gas, 2 mTorr; 5 nm Nb seed layer
+    deposition_temperature_C: 20
+    surface_treatment: []
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 1030928
+    n_photon_low: 1
+    stat: median
+    n_resonators: 4
+    fit_method: DCM
+    source: {kind: table, location: App. resonator summary table}
+    notes: 1/median δ_LP (δ_LP = 9.7e-7) over 4 resonators on 1 chip(s)
+- id: res_ArRT_Nbseed_BOEY_shallow
+  description: CPW resonators, α-Ta sputtered in Ar at RT °C on 5 nm Nb seed, post-BOE, shallow Si over-etch
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Ar sputter gas, 2 mTorr; 5 nm Nb seed layer
+    deposition_temperature_C: 20
+    surface_treatment:
+    - boe
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 2092050
+    n_photon_low: 1
+    stat: median
+    n_resonators: 17
+    fit_method: DCM
+    source: {kind: table, location: App. resonator summary table}
+    notes: 1/median δ_LP (δ_LP = 4.78e-7) over 17 resonators on 3 chip(s)
+- id: res_ArRT_Nbseed_BOEA_shallow
+  description: CPW resonators, α-Ta sputtered in Ar at RT °C on 5 nm Nb seed, post-BOE + ≥5 weeks aging, shallow
+    Si over-etch
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Ar sputter gas, 2 mTorr; 5 nm Nb seed layer
+    deposition_temperature_C: 20
+    surface_treatment:
+    - boe
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 1020408
+    n_photon_low: 1
+    stat: median
+    n_resonators: 5
+    fit_method: DCM
+    source: {kind: table, location: App. resonator summary table}
+    notes: 1/median δ_LP (δ_LP = 9.8e-7) over 5 resonators on 1 chip(s)
+- id: res_Kr250_BOEY_shallow
+  description: CPW resonators, α-Ta sputtered in Kr at 250 °C, post-BOE, shallow Si over-etch
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Kr sputter gas, 2 mTorr
+    deposition_temperature_C: 250
+    surface_treatment:
+    - boe
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 3225806
+    n_photon_low: 1
+    stat: median
+    n_resonators: 16
+    fit_method: DCM
+    source: {kind: table, location: App. resonator summary table}
+    notes: 1/median δ_LP (δ_LP = 3.1e-7) over 16 resonators on 2 chip(s)
+- id: res_Kr250_BOEA_shallow
+  description: CPW resonators, α-Ta sputtered in Kr at 250 °C, post-BOE + ≥5 weeks aging, shallow Si over-etch
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Kr sputter gas, 2 mTorr
+    deposition_temperature_C: 250
+    surface_treatment:
+    - boe
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 1776199
+    n_photon_low: 1
+    stat: median
+    n_resonators: 8
+    fit_method: DCM
+    source: {kind: table, location: App. resonator summary table}
+    notes: 1/median δ_LP (δ_LP = 5.63e-7) over 8 resonators on 1 chip(s)
+- id: res_Kr350_BOEN_shallow
+  description: CPW resonators, α-Ta sputtered in Kr at 350 °C, no post-BOE, shallow Si over-etch
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Kr sputter gas, 2 mTorr
+    deposition_temperature_C: 350
+    surface_treatment: []
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 1358696
+    n_photon_low: 1
+    stat: median
+    n_resonators: 15
+    fit_method: DCM
+    source: {kind: table, location: App. resonator summary table}
+    notes: 1/median δ_LP (δ_LP = 7.36e-7) over 15 resonators on 2 chip(s)
+- id: res_Kr350_BOEY_shallow
+  description: CPW resonators, α-Ta sputtered in Kr at 350 °C, post-BOE, shallow Si over-etch
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Kr sputter gas, 2 mTorr
+    deposition_temperature_C: 350
+    surface_treatment:
+    - boe
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 4081633
+    n_photon_low: 1
+    stat: median
+    n_resonators: 15
+    fit_method: DCM
+    source: {kind: table, location: App. resonator summary table}
+    notes: 1/median δ_LP (δ_LP = 2.45e-7) over 15 resonators on 2 chip(s)
+- id: res_Kr350_BOEA_shallow
+  description: CPW resonators, α-Ta sputtered in Kr at 350 °C, post-BOE + ≥5 weeks aging, shallow Si over-etch
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Kr sputter gas, 2 mTorr
+    deposition_temperature_C: 350
+    surface_treatment:
+    - boe
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 1510574
+    n_photon_low: 1
+    stat: median
+    n_resonators: 8
+    fit_method: DCM
+    source: {kind: table, location: App. resonator summary table}
+    notes: 1/median δ_LP (δ_LP = 6.62e-7) over 8 resonators on 1 chip(s)
+- id: res_Kr350_BOEY_deep
+  description: CPW resonators, α-Ta sputtered in Kr at 350 °C, post-BOE, deep Si over-etch
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Kr sputter gas, 2 mTorr
+    deposition_temperature_C: 350
+    surface_treatment:
+    - boe
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 3584229
+    n_photon_low: 1
+    stat: median
+    n_resonators: 15
+    fit_method: DCM
+    source: {kind: table, location: App. resonator summary table}
+    notes: 1/median δ_LP (δ_LP = 2.79e-7) over 15 resonators on 2 chip(s)
+- id: res_Ar450_BOEY_shallow
+  description: CPW resonators, α-Ta sputtered in Ar at 450 °C, post-BOE, shallow Si over-etch
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Ar sputter gas, 2 mTorr
+    deposition_temperature_C: 450
+    surface_treatment:
+    - boe
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 3521127
+    n_photon_low: 1
+    stat: median
+    n_resonators: 16
+    fit_method: DCM
+    source: {kind: table, location: App. resonator summary table}
+    notes: 1/median δ_LP (δ_LP = 2.84e-7) over 16 resonators on 2 chip(s)
+- id: res_Ar600_BOEN_shallow
+  description: CPW resonators, α-Ta sputtered in Ar at 600 °C, no post-BOE, shallow Si over-etch
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Ar sputter gas, 2 mTorr
+    deposition_temperature_C: 600
+    surface_treatment: []
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 880282
+    n_photon_low: 1
+    stat: median
+    n_resonators: 5
+    fit_method: DCM
+    source: {kind: table, location: App. resonator summary table}
+    notes: 1/median δ_LP (δ_LP = 11.36e-7) over 5 resonators on 1 chip(s)
+- id: res_Ar600_BOEY_shallow
+  description: CPW resonators, α-Ta sputtered in Ar at 600 °C, post-BOE, shallow Si over-etch
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Ar sputter gas, 2 mTorr
+    deposition_temperature_C: 600
+    surface_treatment:
+    - boe
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 800000
+    n_photon_low: 1
+    stat: median
+    n_resonators: 1
+    fit_method: DCM
+    source: {kind: table, location: App. resonator summary table}
+    notes: 1/median δ_LP (δ_LP = 12.5e-7) over 1 resonators on 1 chip(s)
+- id: res_Kr600_BOEN_shallow
+  description: CPW resonators, α-Ta sputtered in Kr at 600 °C, no post-BOE, shallow Si over-etch
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Kr sputter gas, 2 mTorr
+    deposition_temperature_C: 600
+    surface_treatment: []
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 1223990
+    n_photon_low: 1
+    stat: median
+    n_resonators: 8
+    fit_method: DCM
+    source: {kind: table, location: App. resonator summary table}
+    notes: 1/median δ_LP (δ_LP = 8.17e-7) over 8 resonators on 1 chip(s)
+- id: res_Kr600_BOEY_shallow
+  description: CPW resonators, α-Ta sputtered in Kr at 600 °C, post-BOE, shallow Si over-etch
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Kr sputter gas, 2 mTorr
+    deposition_temperature_C: 600
+    surface_treatment:
+    - boe
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 1221001
+    n_photon_low: 1
+    stat: median
+    n_resonators: 15
+    fit_method: DCM
+    source: {kind: table, location: App. resonator summary table}
+    notes: 1/median δ_LP (δ_LP = 8.19e-7) over 15 resonators on 2 chip(s)
+- id: transmons_descumN
+  description: Transmons (20 µm pad gap) on Kr-sputtered 350 °C α-Ta; no descum before JJ deposition
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Kr sputter gas, 2 mTorr
+    deposition_temperature_C: 350
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    surface_treatment: []
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 2.461
+    source: {kind: table, location: App. transmon summary table, note: T1 = Q1/(2π f_q); Q1 units 10^6 (see extraction
+        notes)}
+    coherence:
+    - quantity: T1
+      value_us: 585.3
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table, note: T1 = Q1/(2π f_q); Q1 units 10^6 (see extraction
+          notes)}
+    - quantity: T2_star
+      value_us: 19
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table}
+    - quantity: T2_echo
+      value_us: 81
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table}
+    notes: Low anharmonicity suggests two junctions in series; EJ/EC not extracted.
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.169
+    source: {kind: table, location: App. transmon summary table, note: T1 = Q1/(2π f_q); Q1 units 10^6 (see extraction
+        notes)}
+    coherence:
+    - quantity: T1
+      value_us: 703.1
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table, note: T1 = Q1/(2π f_q); Q1 units 10^6 (see extraction
+          notes)}
+    - quantity: T2_star
+      value_us: 10
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table}
+    - quantity: T2_echo
+      value_us: 138
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table}
+    notes: EJ/EC = 40.8
+  - id: Q3
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.134
+    source: {kind: table, location: App. transmon summary table, note: T1 = Q1/(2π f_q); Q1 units 10^6 (see extraction
+        notes)}
+    coherence:
+    - quantity: T1
+      value_us: 731.3
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table, note: T1 = Q1/(2π f_q); Q1 units 10^6 (see extraction
+          notes)}
+    - quantity: T2_star
+      value_us: 17
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table}
+    - quantity: T2_echo
+      value_us: 80
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table}
+    notes: EJ/EC = 35.4
+- id: transmons_descumY
+  description: Transmons (20 µm pad gap) on Kr-sputtered 350 °C α-Ta; O2 descum before JJ deposition
+  materials:
+    substrate: silicon
+    substrate_detail: FZ (100), ≥10 kΩ·cm, 100 mm
+    substrate_treatment:
+    - rca
+    - boe
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    base_metal_detail: α-Ta, Kr sputter gas, 2 mTorr
+    deposition_temperature_C: 350
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    surface_treatment:
+    - o2_ash
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q4
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.812
+    source: {kind: table, location: App. transmon summary table, note: T1 = Q1/(2π f_q); Q1 units 10^6 (see extraction
+        notes)}
+    coherence:
+    - quantity: T1
+      value_us: 254.7
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table, note: T1 = Q1/(2π f_q); Q1 units 10^6 (see extraction
+          notes)}
+    - quantity: T2_star
+      value_us: 85
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table}
+    - quantity: T2_echo
+      value_us: 273
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table}
+    notes: EJ/EC = 55.5
+  - id: Q5
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.834
+    source: {kind: table, location: App. transmon summary table, note: T1 = Q1/(2π f_q); Q1 units 10^6 (see extraction
+        notes)}
+    coherence:
+    - quantity: T1
+      value_us: 107.9
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table, note: T1 = Q1/(2π f_q); Q1 units 10^6 (see extraction
+          notes)}
+    - quantity: T2_star
+      value_us: 32
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table}
+    - quantity: T2_echo
+      value_us: 92
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table}
+    notes: EJ/EC = 66.9
+  - id: Q6
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.801
+    source: {kind: table, location: App. transmon summary table, note: T1 = Q1/(2π f_q); Q1 units 10^6 (see extraction
+        notes)}
+    coherence:
+    - quantity: T1
+      value_us: 326.6
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table, note: T1 = Q1/(2π f_q); Q1 units 10^6 (see extraction
+          notes)}
+    - quantity: T2_star
+      value_us: 149
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table}
+    - quantity: T2_echo
+      value_us: 307
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table}
+    notes: EJ/EC = 55.3
+  - id: Q7
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.88
+    source: {kind: table, location: App. transmon summary table, note: T1 = Q1/(2π f_q); Q1 units 10^6 (see extraction
+        notes)}
+    coherence:
+    - quantity: T1
+      value_us: 299.4
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table, note: T1 = Q1/(2π f_q); Q1 units 10^6 (see extraction
+          notes)}
+    - quantity: T2_star
+      value_us: 109
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table}
+    - quantity: T2_echo
+      value_us: 215
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: App. transmon summary table}
+    notes: EJ/EC = 67.9
