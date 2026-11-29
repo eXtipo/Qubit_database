@@ -2440,9 +2440,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: iglesias2026_ultrastrong
 - id: '2603.28524'
   title: 'SesQ: A Surface Electrostatic Simulator for Precise Energy Participation Ratio Simulation in
     Superconducting Qubits'
@@ -3133,9 +3134,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: gao2026_flux
 - id: 10.1063/5.0146814
   title: Lower-temperature fabrication of airbridges by grayscale lithography to increase yield of nanowire
     transmons in circuit QED quantum processors
@@ -3322,9 +3324,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: roy2026_two
 - id: '2602.11912'
   title: Millisecond-Scale Calibration and Benchmarking of Superconducting Qubits
   year: 2026
@@ -3333,9 +3336,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: FPGA calibration-speed method; single illustrative T1 only
 - id: 10.1103/physrevx.12.021026
   title: Coherent Spin-Spin Coupling Mediated by Virtual Microwave Photons
   year: 2022

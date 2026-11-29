@@ -1,0 +1,82 @@
+paper:
+  key: roy2026_two
+  title: Two-Level System Spectroscopy from Correlated Multilevel Relaxation in Superconducting Qubits
+  authors:
+  - Tanay Roy
+  - Xinyuan You
+  - David van Zanten
+  - Francesco Crisa
+  - Sabrina Garattoni
+  - Shaojiang Zhu
+  - Anna Grassellino
+  - Alexander Romanenko
+  year: 2026
+  arxiv: '2602.11127'
+  arxiv_date: 2026-02-11
+  institutions:
+  - Fermilab SQMS
+  purpose:
+  - noise_study
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Device parameter table. Readout fidelity is 3-level (F3), recorded with definition 'other'.
+  tags:
+  - TLS spectroscopy
+  - multilevel relaxation
+  notes: Fixed-frequency Ta-capped Nb transmons on HEMEX sapphire; median T1 155 µs (A) and 111 µs (B); TLS spectroscopy
+    from |2> relaxation.
+devices:
+- id: D1
+  description: Uncoupled 2D transmons (Ta-capped Nb base metal, Al/AlOx junctions)
+  materials:
+    substrate: sapphire
+    substrate_detail: HEMEX
+    base_metal: Nb
+    encapsulation: Ta cap
+    junction_material: Al/AlOx/Al
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.82208
+    anharmonicity_MHz: -280.37
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 155
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: Table I}
+    notes: median T1 of |2> (T1f) = 64 µs
+  - id: B
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.81032
+    anharmonicity_MHz: -201.32
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 111
+      stat: median
+      time_averaged: true
+      source: {kind: table, location: Table I}
+    notes: median T1 of |2> (T1f) = 90 µs
+  readout:
+  - qubits:
+    - A
+    fidelity: 0.899
+    definition: other
+    method: dispersive
+    source: {kind: table, location: Table I}
+    notes: 3-state assignment fidelity F3
+  - qubits:
+    - B
+    fidelity: 0.901
+    definition: other
+    method: dispersive
+    source: {kind: table, location: Table I}
+    notes: 3-state assignment fidelity F3

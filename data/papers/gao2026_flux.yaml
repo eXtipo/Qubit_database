@@ -1,0 +1,61 @@
+paper:
+  key: gao2026_flux
+  title: Flux-Activated Resonant Control of a Bosonic Quantum Memory
+  authors:
+  - Yvonne Gao
+  - Fernando Valadares
+  - Aleksandr Dorogov
+  - Tanjung Krisnanda
+  - May Chee Loke
+  - Ni-Ni Huang
+  - Pengtao Song
+  year: 2026
+  publication_date: 2026-04-15
+  arxiv: '2602.18122'
+  arxiv_date: 2026-02-20
+  doi: 10.21203/rs.3.rs-9097048/v1
+  institutions:
+  - Centre for Quantum Technologies, NUS
+  purpose:
+  - coherence
+  - novel_qubit
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Cavity lifetime and transmon coherence from text. Cavity recorded as a resonator with Qi from ring-down
+      T1.
+  tags:
+  - bosonic memory
+  - resonant Jaynes-Cummings control
+  - flux-tunable transmon
+  notes: On-chip bosonic memory controlled by resonant JC dynamics with a flux-tunable transmon; cavity T1 up to
+    590 µs (Q ≈ 2.6e7).
+devices:
+- id: D1
+  description: Al transmon (SQUID) coupled to an on-chip bosonic mode (ω_c/2π = 6.869 GHz, g/2π = 12.1 MHz)
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al, fab_notes: Al ground plane / readout / flux lines;
+      Nb alignment markers}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: T
+    type: transmon
+    tunable: true
+    operating_point: lower sweet spot
+    source: {kind: text, location: Results}
+    coherence:
+    - quantity: T1
+      value_us: 23
+      stat: best
+      source: {kind: text, location: Results}
+    - quantity: T2_echo
+      value_us: 3.5
+      source: {kind: text, location: Results}
+  resonators:
+  - id: memory
+    frequency_GHz: 6.869
+    Qi_low_power: 26000000.0
+    stat: best
+    source: {kind: text, location: Results}
+    notes: single-photon lifetime T1 = 590 ± 40 µs at 260 MHz transmon detuning (inverse-Purcell suppressed); Q
+      quoted by paper

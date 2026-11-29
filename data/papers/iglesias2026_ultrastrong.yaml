@@ -1,0 +1,56 @@
+paper:
+  key: iglesias2026_ultrastrong
+  title: Ultrastrong Coupling and Coherent Dynamics in a Gate-Tunable Transmon Qubit
+  authors:
+  - I. Casal Iglesias
+  - F. J. Matute-Cañadas
+  - G. O. Steffensen
+  - A. Ibabe
+  - L. Splitthoff
+  - T. Kanne
+  - J. Nygard
+  - V. Rollano
+  - D. Granados
+  - A. Gomez
+  - R. Aguado
+  - A. Levy Yeyati
+  - E. J. H. Lee
+  year: 2026
+  arxiv: '2603.19438'
+  arxiv_date: 2026-03-19
+  institutions:
+  - Niels Bohr Institute
+  - IFIMAC / Universidad Autónoma de Madrid
+  - CSIC-INTA
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Values from text (time-resolved section); qubit frequency at that point not stated in text.
+  tags:
+  - gatemon
+  - ultrastrong coupling
+  - InAs/Al nanowire
+  notes: InAs/Al nanowire gatemon ultrastrongly coupled to a resonator; time-domain T1 = 1.1 µs, T2* = 1.2 µs at
+    a sweet spot.
+devices:
+- id: D1
+  description: Gatemon ultrastrongly coupled to a CPW resonator
+  materials: {junction_material: InAs_nanowire, junction_style: nanowire}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: G1
+    type: gatemon
+    tunable: true
+    operating_point: gate-voltage sweet spot
+    source: {kind: text, location: Time-domain section}
+    coherence:
+    - quantity: T1
+      value_us: 1.1
+      source: {kind: text, location: Time-domain section}
+    - quantity: T2_star
+      value_us: 1.2
+      source: {kind: text, location: Time-domain section}
+      notes: Gaussian envelope fit
