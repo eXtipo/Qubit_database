@@ -1,0 +1,6184 @@
+- id: '2611.33299'
+  title: 'Quditology: harnessing many levels for quantum information processing'
+  year: 2026
+  zotero_key: 8WKFFFST
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2611.03141'
+  title: Exact fermionic matrix elements from the Bethe-ansatz solution of the Richardson-Gaudin model
+  year: 2026
+  zotero_key: 3Z2QI62Y
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2611.17988'
+  title: A Concise Introduction to Quantum Electromagnetics
+  year: 2026
+  zotero_key: 3X47QCPS
+  type: preprint
+  collections:
+  - Textbooks
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.132.217001
+  title: Coexistence of nonequilibrium density and equilibrium energy distribution of quasiparticles in
+    a superconducting qubit
+  year: 2024
+  zotero_key: 3298ZC7B
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2611.23165'
+  title: Teleportation of Logical Qubits using Lattice Surgery with Superconducting Circuits
+  year: 2026
+  zotero_key: FTTDXELX
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2611.17511'
+  title: Non-ergodic Area Scaling of Andreev Transport in Al/AlO$_x$/Al Tunnel Junctions
+  year: 2026
+  zotero_key: NEIU8FVL
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2611.17562'
+  title: DRAG-Inspired Single Flux Quantum Control of Superconducting Qubits
+  year: 2026
+  zotero_key: NVYRJ7BI
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2611.14358'
+  title: High-Speed Control of a Fluxonium Qubit via Picosecond Pulses from Josephson Digital Circuits
+  year: 2026
+  zotero_key: J8AMBXWF
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41598-018-23468-2
+  title: Landau-Zener-Stückelberg interference in coherent charge oscillations of a one-electron double
+    quantum dot
+  year: 2018
+  zotero_key: 3BWXLGDQ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unlikely
+  status: todo
+- id: '2605.15554'
+  title: Interface Piezoelectric Loss in Superconducting Qubits
+  year: 2026
+  zotero_key: GJQKPBSF
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2609.32826'
+  title: Digital Etching of Single-Crystalline Silicon Fin Barriers Down to Sub-10 nm
+  year: 2026
+  zotero_key: 4GCQZBLQ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.12227'
+  title: A quasiparticle-protected superconducting qubit
+  year: 2026
+  zotero_key: 8J74KVWY
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.36365'
+  title: Suppressing microwave crosstalk in superconducting quantum processors by designing parasitic
+    drive capacitances
+  year: 2026
+  zotero_key: Y7VZ96NU
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevx.13.031035
+  title: High-Fidelity, Frequency-Flexible Two-Qubit Fluxonium Gates with a Transmon Coupler
+  year: 2023
+  zotero_key: 7EJB2Y8D
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2508.03188'
+  title: Probing strongly driven and strongly coupled superconducting qubit-resonator system
+  year: 2025
+  zotero_key: 8DSU2JAM
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2611.14391'
+  title: Implementing rapid reset of superconducting qubits with on-chip dissipation
+  year: 2026
+  zotero_key: UZF7XNJ6
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevx.14.011007
+  title: High-Sensitivity ac-Charge Detection with a MHz-Frequency Fluxonium Qubit
+  year: 2024
+  zotero_key: UFSMV2IX
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:7H284FDV
+  title: DEPARTMENT OF PHYSICS
+  year: null
+  zotero_key: 7H284FDV
+  type: journalArticle
+  collections:
+  - Thesis
+  relevance: unclear
+  status: todo
+- id: 10.1103/physrevlett.120.150504
+  title: Realization of a $Λ$ system with metastable states of a capacitively-shunted fluxonium
+  year: 2018
+  zotero_key: UHTTPW4L
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.105.100504
+  title: Improved Superconducting Qubit Readout by Qubit-Induced Nonlinearities
+  year: 2010
+  zotero_key: QBDXUMRJ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:MNBGM6F6
+  title: 1 Introduction to Legendre transforms
+  year: null
+  zotero_key: MNBGM6F6
+  type: journalArticle
+  collections:
+  - Textbooks
+  relevance: unclear
+  status: todo
+- id: zotero:4BZHLIUQ
+  title: Legendre Transform for Dummies
+  year: null
+  zotero_key: 4BZHLIUQ
+  type: conferencePaper
+  collections:
+  - Textbooks
+  relevance: unclear
+  status: todo
+- id: 10.1016/j.patter.2025.101372
+  title: Automating quantum computing laboratory experiments with an agent-based AI framework
+  year: 2025
+  zotero_key: ZPNKENQY
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.5015954
+  title: General method for extracting the quantum efficiency of dispersive qubit readout in circuit QED
+  year: 2018
+  zotero_key: AKTI5A2S
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2607.07614'
+  title: Multi-stage Quantum Amplifier Readout Chain
+  year: 2026
+  zotero_key: 58559ZKM
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.11071'
+  title: Analog quantum simulation of $φ^4$ field theory with a superconducting transmission line
+  year: 2026
+  zotero_key: KRI5LVKT
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.38604'
+  title: Pulse-Informed Physical Placement for Parallel Two-Qubit Gates in Qubit Arrays
+  year: 2026
+  zotero_key: YJZ9LRL9
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.35227'
+  title: A Control Line Multiplexing Framework for Scalable Quantum Computing
+  year: 2026
+  zotero_key: SLNBL65I
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.40638'
+  title: 'Entanglement diagnostics of stochastic-resetting steady states: theory and measurement on superconducting
+    qubits'
+  year: 2026
+  zotero_key: F5J24DLK
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.38635'
+  title: 'Quantum Gate Engineering in Superconducting NISQ Platforms: Experimental Methods and Emerging
+    Directions'
+  year: 2026
+  zotero_key: 2JHDHRYN
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.38049'
+  title: Perspective on AI and quantum open-source software
+  year: 2026
+  zotero_key: Z445AXBJ
+  type: preprint
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2610.40490'
+  title: Fast and accurate neural triage decoding of ultra-high-rate quantum LDPC codes
+  year: 2026
+  zotero_key: S4PXJLP4
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.37839'
+  title: 'Shor''s algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days'
+  year: 2026
+  zotero_key: B7E5BITY
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2005.05843'
+  title: Circuit-model formulas for external-Q factor of resonant cavities with capacitive and inductive
+    coupling
+  year: 2022
+  zotero_key: WR9I6TYB
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.79.180511
+  title: Using Sideband Transitions for Two-Qubit Operations in Superconducting Circuits
+  year: 2009
+  zotero_key: NZ5EYQYX
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.121.157701
+  title: Hot Nonequilibrium Quasiparticles in Transmon Qubits
+  year: 2018
+  zotero_key: QYTYZ33L
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/zglk-gd95
+  title: High-fidelity all-microwave CZ gate with partial erasure-error detection via a transmon coupler
+  year: 2026
+  zotero_key: FUJZHXYH
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2402.03208'
+  title: Synchronous Detection of Cosmic Rays and Correlated Errors in Superconducting Qubit Arrays
+  year: 2024
+  zotero_key: ZG4AJAI3
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.10432'
+  title: Dynamically protected erasure qubit via low-frequency charge driving
+  year: 2026
+  zotero_key: GG6JDE86
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:4VYLMGFJ
+  title: Design and modelling of long-coherence qubits using energy participation ratios
+  year: 2023
+  zotero_key: 4VYLMGFJ
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:C6ASBP8W
+  title: Superconducting Microwave Resonator Arrays for Submillimeter/Far-Infrared Imaging
+  year: null
+  zotero_key: C6ASBP8W
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: '2403.19614'
+  title: 'Optimizing Josephson Junction Reproducibility in 30 kV E-beam Lithography: Analysis of Backscattered
+    Electron Distribution'
+  year: 2024
+  zotero_key: QB9KE4IG
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2609.26880'
+  title: Bosonic Error Correction with Fluxonium
+  year: 2026
+  zotero_key: YWJF475J
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.106.214505
+  title: 'The scattering coefficients of superconducting microwave resonators: I. Transfer-matrix approach'
+  year: 2022
+  zotero_key: 792NQKHE
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.29901'
+  title: Superconducting parametric amplifiers based on arrays of unequal Josephson junction elements
+  year: 2026
+  zotero_key: AG8R5KAV
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2505.04902'
+  title: The spatial correlation of radiation-induced errors in superconducting devices decays over a
+    millimeter
+  year: 2025
+  zotero_key: WRXY3SZ4
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.34485'
+  title: Real-Time Correlation of Relaxation, Dephasing, and Two-level System Dynamics in Transmon Qubits
+  year: 2026
+  zotero_key: WWQAMAJY
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.31885'
+  title: Optimal Control of a Fluxonium Circuit with the Q-PRONTO Numerical Method
+  year: 2026
+  zotero_key: GCJWKTUU
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s43246-026-01352-1
+  title: Tantalum as a base material for superconducting integrated circuits
+  year: 2026
+  zotero_key: 35XY33R6
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.23.034025
+  title: Cryogenic growth of tantalum thin films for low-loss superconducting circuits
+  year: 2025
+  zotero_key: QEQWTPGN
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0241315
+  title: Residual-$ZZ$-coupling suppression and fast two-qubit gate for Kerr-cat qubits based on level-degeneracy
+    engineering
+  year: 2025
+  zotero_key: V7T38GVW
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.132.230601
+  title: Efficient Initialization of Fluxonium Qubits based on Auxiliary Energy Levels
+  year: 2024
+  zotero_key: FLBUDZNS
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.9.054046
+  title: Driving forbidden transitions in the fluxonium artificial atom
+  year: 2018
+  zotero_key: 2B72G35S
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/brdj-ggfj
+  title: Impact of Josephson junction array modes on fluxonium readout
+  year: 2025
+  zotero_key: EEGEWXVC
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:QWXVWBC2
+  title: 'Feasibility of Distributed Fault-Tolerant Quantum Computing: From Quantum Links to Algorithms'
+  year: null
+  zotero_key: QWXVWBC2
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2606.03815'
+  title: A Tutorial for Characterizing Transmon Qubits
+  year: 2026
+  zotero_key: G6RQUIJA
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.27743'
+  title: Multimode Parametric Amplifier for K-Band Quantum Measurements
+  year: 2026
+  zotero_key: DJQVDNIH
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:PNF69PLW
+  title: Quantum error correction well below the color code threshold
+  year: null
+  zotero_key: PNF69PLW
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1103/jszm-48h7
+  title: Erasure Conversion in Integer Fluxonium Qubits
+  year: 2026
+  zotero_key: TC2W725Q
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.99.174512
+  title: Circuit quantization in the presence of time-dependent external flux
+  year: 2019
+  zotero_key: C2V3Z8U8
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2610.21853'
+  title: Superconducting circuits host two-level systems with lifetimes exceeding one second
+  year: 2026
+  zotero_key: NT886LUL
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.20810'
+  title: Syndrome-Resolved Decoding of Qubit Readout Errors
+  year: 2026
+  zotero_key: CL2TN8RC
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.21435'
+  title: Accurate gap control of 3D-integrated superconducting quantum circuits using asymmetric indium
+    architecture and multi-angle flip-chip bonding
+  year: 2026
+  zotero_key: HPTFH9A3
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2006.10817'
+  title: Fast, Lifetime-Preserving Readout for High-Coherence Quantum Annealers
+  year: 2020
+  zotero_key: P8D8FUTE
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.4.030310
+  title: Single Flux Quantum-Based Digital Control of Superconducting Qubits in a Multichip Module
+  year: 2023
+  zotero_key: 7JFYI4AX
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.08580'
+  title: Physical Design Automation for Planar Superconducting Quantum Chips
+  year: 2026
+  zotero_key: T2JT6A9Y
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2603.09870'
+  title: Crosstalk in Multi-Qubit Fluxonium Architectures with Transmon Couplers
+  year: 2026
+  zotero_key: 3KJZUKF6
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.04820'
+  title: Sidewall spacer passivated epitaxial NbN/AlN/NbN Josephson junctions for superconducting qubit
+    applications
+  year: 2026
+  zotero_key: 5FZKFAI9
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.11125'
+  title: Sub-MHz SWAP spectroscopy of two-level systems in superconducting qubits
+  year: 2026
+  zotero_key: P5QWIDMG
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1126/science.aeh7535
+  title: Quantum jumps of sound
+  year: 2026
+  zotero_key: IY4QRDYJ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.11477'
+  title: Quantitative Rules for Parallel Calibration and Drift-Resilient Maintenance of Large-Scale Superconducting
+    Quantum Processors
+  year: 2026
+  zotero_key: NTK5HLYQ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.13417'
+  title: 'Modelling Josephson Junctions with Boundary Conditions: Towards High-Fidelity Models for Superconducting
+    Qubits'
+  year: 2026
+  zotero_key: CC38DGCP
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2610.12556'
+  title: TLS loss in superconducting resonators on epitaxial hBN thin films
+  year: 2026
+  zotero_key: KI5CNQ66
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1109/ucmmt67044.2025.11287786
+  title: Fermat Spiral Spoof Plasmonic Skyrmions for Ultra-Compact and High-Sensitivity Sensing
+  year: 2025
+  zotero_key: J7UWHJRI
+  type: conferencePaper
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2508.18027'
+  title: Automated, physics-guided, multi-parameter design optimization for superconducting quantum devices
+  year: 2025
+  zotero_key: LSAJXYZM
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2606.01647'
+  title: Extensible Fluxonium Architecture Using Tunable Couplers with Low Shunt Capacitance
+  year: 2026
+  zotero_key: HREEJQFA
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2607.00172'
+  title: 'Superconducting Spiral Inductors for RF Reflectometry: Operation at Elevated Temperatures and
+    Magnetic Fields'
+  year: 2026
+  zotero_key: ZVQKKT62
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.103.174103
+  title: Quantifying dynamics and interactions of individual spurious low-energy fluctuators in superconducting
+    circuits
+  year: 2021
+  zotero_key: MA5CP33P
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1140/epjqt/s40507-026-00465-3
+  title: Low crosstalk in a scalable superconducting quantum lattice
+  year: 2026
+  zotero_key: 6SEB3NU5
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.100.113601
+  title: Controllable coherent population transfers in superconducting qubits for quantum computing
+  year: 2008
+  zotero_key: XM55WTHH
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1109/mmm.2020.2993476
+  title: 'Superconducting Parametric Amplifiers: The State of the Art in Josephson Parametric Amplifiers'
+  year: 2020
+  zotero_key: C3EH9N56
+  type: journalArticle
+  collections:
+  - Misc
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0035945
+  title: Flux-pumped impedance-engineered broadband Josephson parametric amplifier
+  year: 2021
+  zotero_key: 76DXGTPK
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2410.00768'
+  title: High Mobility SiGe/Ge 2DHG Heterostructure Quantum Wells for Semiconductor Hole Spin Qubits
+  year: 2024
+  zotero_key: HDCYTWT9
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.22.064038
+  title: Measurement-induced state transitions in dispersive qubit readout schemes
+  year: 2024
+  zotero_key: WAZBNAMR
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41586-022-04566-8
+  title: Realizing repeated quantum error correction in a distance-three surface code
+  year: 2022
+  zotero_key: Q8VRX2VR
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1038/s41563-026-02718-z
+  title: Krypton-sputtered tantalum films for scalable high-performance quantum devices
+  year: 2026
+  zotero_key: PA6WL28I
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.20.034016
+  title: Characterization of Loss Mechanisms in a Fluxonium Qubit
+  year: 2023
+  zotero_key: JNRGVR7P
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.3693409
+  title: Planar Superconducting Resonators with Internal Quality Factors above One Million
+  year: 2012
+  zotero_key: 656MN63W
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: done
+  record: megrant2012_planar
+- id: '2412.18339'
+  title: Universal pulses for superconducting qudit ladder gates
+  year: 2025
+  zotero_key: JE2JPY24
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physreva.86.013814
+  title: 'Josephson-junction-embedded transmission-line resonators: From Kerr medium to in-line transmon'
+  year: 2012
+  zotero_key: JWE9X7NW
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.127.100501
+  title: Exploiting dynamic quantum circuits in a quantum algorithm with superconducting qubits
+  year: 2021
+  zotero_key: TW9NFE5L
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2607.22138'
+  title: Capacitive Loading in Two-dimensional Fluxonium Quantum Processors
+  year: 2026
+  zotero_key: 3FW3DQUA
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2601.21507'
+  title: Quantum Simulation with Fluxonium Qutrit Arrays
+  year: 2026
+  zotero_key: NN25VGWE
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2607.24946'
+  title: Numerical Modeling of Quasiparticle-Induced Dissipation in Fluxonium Qubits
+  year: 2026
+  zotero_key: WL236AHT
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.108.064512
+  title: Quasiparticle dynamics in superconducting quantum-classical hybrid circuits
+  year: 2023
+  zotero_key: KTC5BQHX
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2609.03059'
+  title: Flux noise without flux tunability in superconducting qubits
+  year: 2026
+  zotero_key: WICLT2Y4
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2608.25484'
+  title: Low-leakage superconducting-qubit measurement with sub-100-ns total duration
+  year: 2026
+  zotero_key: 36FGKRC8
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2607.29443'
+  title: Erasure surface code circuit without mid-circuit erasure checks
+  year: 2026
+  zotero_key: MTQMAGMM
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2608.27789'
+  title: Scaling Alternating-Bias-Assisted Annealing for Precision Transmon Frequency Targeting on Superconducting
+    Quantum Processors
+  year: 2026
+  zotero_key: 942Y3MX9
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1088/1361-6668/acaa64
+  title: Multi-mode architectures for noise-resilient superconducting qubits
+  year: 2023
+  zotero_key: WKUH6DQN
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/m348-gy75
+  title: Fast, High-Fidelity Transmon Readout with Intrinsic Purcell Protection via Nonperturbative Cross-Kerr
+    Coupling
+  year: 2026
+  zotero_key: EN929G9D
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2609.01334'
+  title: Fast Microwave-free State Preparation and Measurement of Superconducting Qubits
+  year: 2026
+  zotero_key: ZUI5BHY4
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1007/s10909-017-1787-x
+  title: Multiplexing Superconducting Qubit Circuit for Single Microwave Photon Generation
+  year: 2017
+  zotero_key: 2QJ4NQJF
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0233167
+  title: Comparative S/TEM study of superconducting Ta quantum resonators by wet and dry etching types
+  year: 2024
+  zotero_key: JH9M6T5W
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/mwsd-q1zm
+  title: Surface Optimization of Superconducting Aluminum Resonators for Robust Quantum Device Fabrication
+  year: 2026
+  zotero_key: 2JUQJYQC
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1149/1.1837195
+  title: Etching of Tantalum in Fluorine‐Containing High Density Plasmas
+  year: 1996
+  zotero_key: KNJQ5UQB
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1109/tasc.2026.3665269
+  title: Study on Etching Methods for Highly Vertical Sidewall Profiles in Niobium Films
+  year: 2026
+  zotero_key: BQRWFHJX
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:ENRY2ZDP
+  title: 'The scattering coeﬃcients of superconducting microwave resonators: I. Transfer-matrix approach'
+  year: null
+  zotero_key: ENRY2ZDP
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.106.214506
+  title: Scattering coefficients of superconducting microwave resonators. II. System-bath approach
+  year: 2022
+  zotero_key: 8HPLUDAN
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:GX2VC3VB
+  title: Quantum Annealing
+  year: 2018
+  zotero_key: GX2VC3VB
+  type: thesis
+  collections:
+  - Thesis
+  relevance: unclear
+  status: todo
+- id: '2506.18130'
+  title: Thermal phase slips in superconducting films
+  year: 2026
+  zotero_key: M92PIRVY
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:TUK6ECAR
+  title: Improving Coherence of Superconducting Qubits and Resonators
+  year: 2013
+  zotero_key: TUK6ECAR
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:LQAUFVHU
+  title: Design of tunable couplers and investigation of materials loss   mechanisms in superconducting
+    2D and 3D systems
+  year: 2023
+  zotero_key: LQAUFVHU
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: '2507.14394'
+  title: An Effective Reflection Mode Measurement for Hanger-Coupled Microwave Resonators
+  year: 2025
+  zotero_key: 8JYMEWRT
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.22.064027
+  title: Two-tone spectroscopy of high-frequency quantum circuits with a Josephson emitter
+  year: 2024
+  zotero_key: YG3W9RWS
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/pt.3.5291
+  title: Quasiparticle poisoning in superconducting quantum computers
+  year: 2023
+  zotero_key: JBF49PRA
+  type: journalArticle
+  collections:
+  - Misc
+  relevance: likely
+  status: todo
+- id: 10.1002/1521-3978(200009)48:9/11<771::aid-prop771>3.0.co;2-e
+  title: The Physical Implementation of Quantum Computation
+  year: 2000
+  zotero_key: 9TLSNWIQ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:RJR726UT
+  title: 'Extending Coherence in Superconducting Qubits: from microseconds to milliseconds'
+  year: 2013
+  zotero_key: RJR726UT
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: 10.1007/s13538-025-01983-8
+  title: 'Tutorial on Superconducting Quantum Circuits: From Basics to Applications'
+  year: 2026
+  zotero_key: LNK6VRUR
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.23.034046
+  title: Systematic study of High $E_J/E_C$ transmon qudits up to $d = 12$
+  year: 2025
+  zotero_key: P8GCVFQL
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2603.29498'
+  title: Junction-Intrinsic Dissipation in Hybrid Superconductor-Semiconductor Gatemon Qubits
+  year: 2026
+  zotero_key: PF9QI242
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2606.17866'
+  title: Experimental Characterization and Modeling of Measurement-Induced State-Transitions in a Fluxonium
+    Superconducting Qubit
+  year: 2026
+  zotero_key: EG8H896N
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/revmodphys.82.1155
+  title: Introduction to quantum noise, measurement, and amplification
+  year: 2010
+  zotero_key: TXPI59IE
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1103/physrevb.87.024510
+  title: 'Circuit QED with fluxonium qubits: theory of the dispersive regime'
+  year: 2013
+  zotero_key: RWVR7ZJR
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0017378
+  title: Materials loss measurements using superconducting microwave resonators
+  year: 2020
+  zotero_key: 5MRBQYEV
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2601.11086'
+  title: Converting qubit relaxation into erasures with a single fluxonium
+  year: 2026
+  zotero_key: L9SAJI7V
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.02115'
+  title: ZZ-Free Two-Transmon CZ Gate Mediated by a Fluxonium Coupler
+  year: 2025
+  zotero_key: HMZDNCXR
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1109/qce60285.2024.00141
+  title: 'Tantalum thin films sputtered on silicon and on different seed layers: material characterization
+    and coplanar waveguide resonator performance'
+  year: 2024
+  zotero_key: W87SVPRD
+  type: conferencePaper
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2607.27123'
+  title: Hardware-efficient erasure-error detection with an integer fluxonium
+  year: 2026
+  zotero_key: I4L66PYP
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2608.00990'
+  title: Revisiting Thermal Scalability for Large-Scale Superconducting Quantum Systems
+  year: 2026
+  zotero_key: ES8VF3R3
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:IXJKM5FH
+  title: Catching and Reversing a Quantum Jump Mid-Flight
+  year: 2018
+  zotero_key: IXJKM5FH
+  type: thesis
+  collections:
+  - Thesis
+  relevance: unclear
+  status: todo
+- id: 10.1103/np2t-48rm
+  title: Spatial addressing of qubits in a dispersive waveguide
+  year: 2025
+  zotero_key: WUAX8NDC
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2607.21329'
+  title: Quasiparticle-induced transitions in a fluxonium qubit
+  year: 2026
+  zotero_key: 3MV5886T
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.115.127002
+  title: Realization of Microwave Quantum Circuits Using Hybrid Superconducting-Semiconducting Nanowire
+    Josephson Elements
+  year: 2015
+  zotero_key: ZRXWP5ND
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.6.034008
+  title: Active resonator reset in the nonlinear dispersive regime of circuit QED
+  year: 2016
+  zotero_key: NNF8PHSR
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/revmodphys.93.025005
+  title: Circuit quantum electrodynamics
+  year: 2021
+  zotero_key: AV9433XL
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2408.03730'
+  title: Dynamic sweet spot of driven flopping-mode spin qubits in planar quantum dots
+  year: 2024
+  zotero_key: 9F5GITUV
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2409.12303'
+  title: Qubit-State Purity Oscillations from Anisotropic Transverse Noise
+  year: 2024
+  zotero_key: ZP2BYT7W
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2507.10676'
+  title: 'Manarat: A Scalable QICK-Based Control System for Superconducting Quantum Processors Supporting
+    Synchronized Control of 10 Flux-Tunable Qubits'
+  year: 2025
+  zotero_key: JCGVU6RR
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.22331/q-2021-11-17-583
+  title: 'Scqubits: a Python package for superconducting qubits'
+  year: 2021
+  zotero_key: HNS2LQJZ
+  type: journalArticle
+  collections:
+  - Misc
+  relevance: likely
+  status: todo
+- id: zotero:RSEW4C34
+  title: Frequency- and time-domain characterization of a transmon qubit in a transmission line
+  year: 2017
+  zotero_key: RSEW4C34
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:2G78QCEL
+  title: 'The C-shunt Flux Qubit:  A New Generation of Superconducting Flux Qubit'
+  year: 2014
+  zotero_key: 2G78QCEL
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:H4532S7A
+  title: Design and Measurement of Superconducting Spiral Microwave Resonators
+  year: 2013
+  zotero_key: H4532S7A
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:2SP4F2WM
+  title: Hamiltonian and materials engineering for superconducting qubit lifetime enhancement
+  year: 2023
+  zotero_key: 2SP4F2WM
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:RFKZ7RQA
+  title: Fast, Accurate State Measurement in Superconducting Qubits
+  year: 2014
+  zotero_key: RFKZ7RQA
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:53TUM7Z8
+  title: QUANTUM NONLINEARITIES IN STRONG COUPLING CIRCUIT QED
+  year: null
+  zotero_key: 53TUM7Z8
+  type: thesis
+  collections:
+  - Thesis
+  relevance: unclear
+  status: todo
+- id: 10.1103/yx15-jyl7
+  title: Subharmonic Control of a Fluxonium Qubit via a Purcell-Protected Flux Line
+  year: 2025
+  zotero_key: 3FH99TBR
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: quant-ph/0405025
+  title: Implementing quantum information processing with atoms, ions and photons
+  year: 2004
+  zotero_key: H9VRQCDB
+  type: preprint
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2607.02238'
+  title: Interfacial Strain and Structural Defects Govern the Performance of Tantalum Superconducting
+    Waveguide Resonators
+  year: 2026
+  zotero_key: F9LFN335
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2607.07798'
+  title: Observation of coherent flux-charge interaction in a gate-tunable fluxonium
+  year: 2026
+  zotero_key: XJL7PHMF
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/2l7h-zn9s
+  title: Broadband high-precision measurement of two-level-system loss using multiwavelength superconducting
+    resonators
+  year: 2026
+  zotero_key: 3HQ428TB
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.94.127002
+  title: Low- and High-Frequency Noise from Coherent Two-Level Systems
+  year: 2005
+  zotero_key: ZGIEQLDE
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/r4v5-wyyt
+  title: Balanced cross-Kerr coupling for superconducting qubit readout
+  year: 2025
+  zotero_key: WLVTFVJ4
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.94.144507
+  title: Quantization of inductively-shunted superconducting circuits
+  year: 2016
+  zotero_key: JF2QI27Y
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.122.010504
+  title: Nanowire Superinductance Fluxonium Qubit
+  year: 2019
+  zotero_key: UPS5ZS7B
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41467-023-39656-2
+  title: A superconducting qubit with noise-insensitive plasmon levels and decay-protected fluxon states
+  year: 2023
+  zotero_key: EZFS8E57
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2010.00620'
+  title: Energy-participation quantization of Josephson circuits
+  year: 2021
+  zotero_key: YXAVGBHQ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/lwn1-fznb
+  title: Interface-sensitive microwave loss in superconducting tantalum films sputtered on c-plane sapphire
+  year: 2025
+  zotero_key: 2DTMBZLL
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2409.05988'
+  title: Transmon qubit modeling and characterization for Dark Matter search
+  year: 2024
+  zotero_key: KRJFCKEU
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.2.040341
+  title: 'Geometric Superinductance Qubits: Controlling Phase Delocalization across a Single Josephson
+    Junction'
+  year: 2021
+  zotero_key: Y2KA5AZT
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.87.144518
+  title: Asymptotic expressions for charge-matrix elements of the fluxonium circuit
+  year: 2013
+  zotero_key: RQZW73DV
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.76.014524
+  title: 'Microwave bifurcation of a Josephson junction: Embedding-circuit requirements'
+  year: 2007
+  zotero_key: 5U4Q3PIL
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.2.040202
+  title: Practical Guide for Building Superconducting Quantum Devices
+  year: 2021
+  zotero_key: WB9BPW6A
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2603.17214'
+  title: A Dayem Loop Qubit Based on Interfering Superconducting Nanowires
+  year: 2026
+  zotero_key: HZUH27CQ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.11.034006
+  title: 'Bridging the Gap Between Nanowires and Josephson Junctions: A Superconducting Device Based on
+    Controlled Fluxon Transfer'
+  year: 2019
+  zotero_key: 42MCJSYU
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1088/0957-4484/21/44/445202
+  title: Tunable superconducting nanoinductors
+  year: 2010
+  zotero_key: ASLMXLS8
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.14.044055
+  title: Surpassing the resistance quantum with a geometric superinductor
+  year: 2020
+  zotero_key: C4PYRCH6
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/1rbn-c4xf
+  title: Energy-participation-ratio analysis for very anharmonic superconducting circuits
+  year: 2026
+  zotero_key: LAT59BXR
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:I6FL7JY3
+  title: SU(2) to SO(3) homomorphism
+  year: 2022
+  zotero_key: I6FL7JY3
+  type: journalArticle
+  collections:
+  - Textbooks
+  relevance: unclear
+  status: todo
+- id: 10.1103/physrevlett.108.240502
+  title: Black-Box Superconducting Circuit Quantization
+  year: 2012
+  zotero_key: LNINAIBZ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:H33R2247
+  title: Hopf Fibration and Spinors
+  year: null
+  zotero_key: H33R2247
+  type: journalArticle
+  collections:
+  - Textbooks
+  relevance: unclear
+  status: todo
+- id: '2607.00809'
+  title: Vanadium superconducting microwave resonators on silicon wafers
+  year: 2026
+  zotero_key: 865EZJV5
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:I29VKN5I
+  title: 'Lecture notes: Qubit representations and rotations'
+  year: null
+  zotero_key: I29VKN5I
+  type: journalArticle
+  collections:
+  - Textbooks
+  relevance: likely
+  status: todo
+- id: zotero:ZBSA6VMG
+  title: Mathematical Methods in Quantum Mechanics
+  year: null
+  zotero_key: ZBSA6VMG
+  type: journalArticle
+  collections:
+  - Textbooks
+  relevance: unclear
+  status: todo
+- id: 10.1088/0256-307x/30/8/088401
+  title: Microwave Transmissions through Superconducting Coplanar Waveguide Resonators with Different
+    Coupling Configurations
+  year: 2013
+  zotero_key: DYTK6CHL
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.21.024047
+  title: Improved coherence in optically defined niobium trilayer-junction qubits
+  year: 2024
+  zotero_key: VHXBPI3C
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2508.03973'
+  title: Charge sensitivity in the transmon regime
+  year: 2025
+  zotero_key: QXLFDYVU
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/nature13171
+  title: Superconducting quantum circuits at the surface code threshold for fault tolerance
+  year: 2014
+  zotero_key: 396345KJ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: done
+  record: barends2014_quantum
+- id: 10.1103/physrevx.2.031007
+  title: Layered Architecture for Quantum Computing
+  year: 2012
+  zotero_key: MQWU3HS7
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1063/1.4993577
+  title: Characterization and Reduction of Capacitive Loss Induced by Sub-Micron Josephson Junction Fabrication
+    in Superconducting Qubits
+  year: 2017
+  zotero_key: PX4VUJY3
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.5.030341
+  title: Dephasing in Fluxonium Qubits from Coherent Quantum Phase Slips
+  year: 2024
+  zotero_key: LFI863RV
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.01220'
+  title: Open-Source Highly Parallel Electromagnetic Simulations for Superconducting Circuits
+  year: 2025
+  zotero_key: PAIGW8EG
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2606.10719'
+  title: Ultra-high Q-factor superconducting tantalum resonators on 300 mm Si wafers
+  year: 2026
+  zotero_key: WLAAC2X7
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2006.04130'
+  title: Engineering Framework for Optimizing Superconducting Qubit Designs
+  year: 2020
+  zotero_key: YKAWUF6C
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41534-020-0269-1
+  title: Two-dimensional hard-core Bose–Hubbard model with superconducting qubits
+  year: 2020
+  zotero_key: 5J2UCMR4
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.6.010349
+  title: 24 Days-Stable CNOT Gate on Fluxonium Qubits with Over 99.9% Fidelity
+  year: 2025
+  zotero_key: KDVAPMCZ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1023/a:1011279908265
+  title: Novel fabrication methods for submicrometer Josephson junction qubits
+  year: 2001
+  zotero_key: RHBHPMFL
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1007/s11434-013-5882-3
+  title: Experimental demonstrations of high-Q superconducting coplanar waveguide resonators
+  year: 2013
+  zotero_key: FE4PB7KD
+  type: journalArticle
+  collections:
+  - Textbooks
+  relevance: likely
+  status: todo
+- id: '2604.16216'
+  title: A digitally controlled silicon quantum processing unit
+  year: 2026
+  zotero_key: SKIQZN59
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2604.13176'
+  title: Measuring quasiparticle dynamics for particle impact reconstruction in a superconducting qubit
+    chip
+  year: 2026
+  zotero_key: 2PHT5M5Z
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2604.21565'
+  title: Pulse Shaping for Superconducting Qubits
+  year: 2026
+  zotero_key: QJACF467
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41598-025-11744-x
+  title: Engineering high-Q superconducting tantalum microwave coplanar waveguide resonators for compact
+    coherent quantum circuit
+  year: 2025
+  zotero_key: N2IRIWIG
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.129.010502
+  title: 'Fluxonium: An Alternative Qubit Platform for High-Fidelity Operations'
+  year: 2022
+  zotero_key: 39AA6A8N
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1088/0953-2048/26/1/015004
+  title: Non-equilibrium superconductivity in superconducting resonators
+  year: 2013
+  zotero_key: LDBYG243
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.20.014059
+  title: Fano Interference in Microwave Resonator Measurements
+  year: 2023
+  zotero_key: ZIIVSHP4
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1016/j.nima.2005.12.075
+  title: Experimental study of the kinetic inductance fraction of superconducting coplanar waveguide
+  year: 2006
+  zotero_key: ME5ZZNVA
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.4794808
+  title: Operation of a titanium nitride superconducting microresonator detector in the nonlinear regime
+  year: 2013
+  zotero_key: 3SPRQQES
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0068255
+  title: Vacuum-gap transmon qubits realized using flip-chip technology
+  year: 2021
+  zotero_key: 72QMNLSK
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.21468/scipostphys.6.1.013
+  title: 'Non-equilibrium quasiparticles in superconducting circuits: photons vs. phonons'
+  year: 2019
+  zotero_key: 27UDS8XN
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2601.20091'
+  title: Krypton-sputtered tantalum films for scalable high-performance quantum devices
+  year: 2026
+  zotero_key: MN9LVQNB
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/6h78-ypgn
+  title: Volume dependence of microwave induced excess quasiparticles in superconducting resonators
+  year: 2025
+  zotero_key: S6CWAPTY
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2507.12141'
+  title: Material Loss Model Calibration for Tantalum Superconducting Resonators
+  year: 2025
+  zotero_key: CBV25N9Y
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.3517152
+  title: Readout-power heating and hysteretic switching between thermal quasiparticle states in kinetic
+    inductance detectors
+  year: 2010
+  zotero_key: JNVYV6FA
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.21.024058
+  title: 'Kinemon: An inductively shunted transmon artificial atom'
+  year: 2024
+  zotero_key: YWPX7I23
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+- id: '2603.16494'
+  title: Distinguishing types of correlated errors in superconducting qubits
+  year: 2026
+  zotero_key: E73AAI66
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2603.17194'
+  title: $\textit{Ab initio}$ Identification of Hydrogen Tunneling as Two-Level Systems in Nb$_2$O$_5$
+    and Ta$_2$O$_5$
+  year: 2026
+  zotero_key: YN3CVRAL
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2603.13174'
+  title: Beta Tantalum Transmon Qubits with Quality Factors Approaching 10 Million
+  year: 2026
+  zotero_key: VC3UMACQ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2405.02955'
+  title: Minimizing Kinetic Inductance in Tantalum-Based Superconducting Coplanar Waveguide Resonators
+    for Alleviating Frequency Fluctuation Issues
+  year: 2024
+  zotero_key: LF8FITS3
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2603.16993'
+  title: Chiral and bond-ordered phases in a triangular-ladder superconducting-qubit quantum simulator
+  year: 2026
+  zotero_key: Y75IYHAL
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2603.19438'
+  title: Ultrastrong Coupling and Coherent Dynamics in a Gate-Tunable Transmon Qubit
+  year: 2026
+  zotero_key: KM9XTVTX
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2603.28524'
+  title: 'SesQ: A Surface Electrostatic Simulator for Precise Energy Participation Ratio Simulation in
+    Superconducting Qubits'
+  year: 2026
+  zotero_key: 47B6BI5X
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2603.29525'
+  title: 'Non-perturbative CPMG scaling and qutrit-driven breakdown under compiled superconducting-qubit
+    control: a single-qubit study'
+  year: 2026
+  zotero_key: 7IJL74PM
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.4863835
+  title: Electrodynamics of a ring-shaped spiral resonator
+  year: 2014
+  zotero_key: MXKX4NKH
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1109/tasc.2017.2659225
+  title: Superconductive Ultracompact Magnetically Coupled Resonator With Twin-Spiral Structure
+  year: 2017
+  zotero_key: JSWN27PC
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:PHRRKW74
+  title: SUPERCONDUCTING COPLANAR WAVEGUIDE RESONATORS FOR QUANTUM COMPUTING
+  year: null
+  zotero_key: PHRRKW74
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:AV3BLR9M
+  title: 'Reciprocal lumped-element superconducting circuits: quantization, decomposition, and model extraction'
+  year: null
+  zotero_key: AV3BLR9M
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.23.014070
+  title: Magnetic-field-tolerant superconducting spiral resonators for circuit quantum electrodynamics
+  year: 2025
+  zotero_key: 3GE5IEYV
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '1411.5823'
+  title: Electrodynamics of a planar Archimedean spiral resonator
+  year: 2014
+  zotero_key: DJAXIYPT
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1109/lawp.2022.3146888
+  title: Wireless Rotation Sensor Using Dual-Layered Twofold Spiral Resonator
+  year: 2022
+  zotero_key: 3LC89UIQ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.3390/mi13112000
+  title: Novel Design Techniques for the Fermat Spiral in Antenna Arrays, for Maximum SLL Reduction
+  year: 2022
+  zotero_key: Z5QBFKD7
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1103/4ny9-9n5b
+  title: Vortex motion induced losses in tantalum resonators
+  year: 2026
+  zotero_key: YCRBXBLQ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1002/qute.202200145
+  title: Anomalous Loss Reduction Below Two‐Level System Saturation in Aluminum Superconducting Resonators
+  year: 2024
+  zotero_key: 798DGNUW
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.13.054079
+  title: Characterizing and optimizing qubit coherence based on SQUID geometry
+  year: 2020
+  zotero_key: Z2HWD8X6
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.4826271
+  title: Photon-induced thermal effects in superconducting coplanar waveguide resonators
+  year: 2013
+  zotero_key: AJDCA57T
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.132.017001
+  title: Quasiparticle Poisoning of Superconducting Qubits from Resonant Absorption of Pair-Breaking Photons
+  year: 2024
+  zotero_key: TJBE47FN
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2602.05806'
+  title: Assessing the Sensitivity of Niobium- and Tantalum-Based Superconducting Qubits to Infrared Radiation
+  year: 2026
+  zotero_key: 4TRI6T6S
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.22.014079
+  title: Flux-pulse-assisted Readout of a Fluxonium Qubit
+  year: 2024
+  zotero_key: WTRBFLXS
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2603.23636'
+  title: Characterization and Comparison of Energy Relaxation in Fluxonium Qubits
+  year: 2026
+  zotero_key: ACT88QQX
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2402.17395'
+  title: Electron-beam annealing of Josephson junctions for frequency tuning of quantum processors
+  year: 2024
+  zotero_key: A8NV5W9V
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.21105/joss.02004
+  title: 'CMasher: Scientific colormaps for making accessible, informative and ''cmashing'' plots'
+  year: 2020
+  zotero_key: F62XNRN5
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1063/1.4907935
+  title: Efficient and robust analysis of complex scattering data under noise in microwave resonators
+  year: 2015
+  zotero_key: URJRA44F
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevresearch.6.013329
+  title: 'Circle fit optimization for resonator quality factor measurements: Point redistribution for
+    maximal accuracy'
+  year: 2024
+  zotero_key: 3NKI727J
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2603.21003'
+  title: Proposal for erasure conversion in integer fluxonium qubits
+  year: 2026
+  zotero_key: TKDM2VLR
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41467-022-33997-0
+  title: Phonon downconversion to suppress correlated errors in superconducting qubits
+  year: 2022
+  zotero_key: 2YWF4KS8
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2502.17901'
+  title: Enhancing Intrinsic Quality Factors Approaching 10 Million in Superconducting Planar Resonators
+    via Spiral Geometry
+  year: 2025
+  zotero_key: APWNCYVQ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.16.024023
+  title: 'Merged-Element Transmons: Design and Qubit Performance'
+  year: 2021
+  zotero_key: UNWTV9L3
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2603.11188'
+  title: Rhenium as a material platform for long-lived transmon qubits
+  year: 2026
+  zotero_key: YSMFF5Z5
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.85.024521
+  title: Evidence for coherent quantum phase-slips across a Josephson junction array
+  year: 2012
+  zotero_key: VBQ7HU5C
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2602.18388'
+  title: 'Qubit error bursts in superconducting quantum processors of Quantum Inspire: quasiparticle pumping
+    and anomalous time dependence'
+  year: 2026
+  zotero_key: BWXVJ9PK
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1140/epjqt/s40507-019-0072-0
+  title: Engineering cryogenic setups for 100-qubit scale superconducting circuit systems
+  year: 2019
+  zotero_key: 34PU5NHY
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2603.03157'
+  title: Achieving speedup in Dark Matter search experiments with a transmon-based NISQ algorithm
+  year: 2026
+  zotero_key: LQSRXLYD
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2603.05583'
+  title: In-situ Characterization of Light-Matter Coupling in Multimode Circuit-QED Systems
+  year: 2026
+  zotero_key: 6N7DYB5L
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2405.20911'
+  title: Josephson junctions, superconducting circuits, and qubit for quantum technologies
+  year: 2024
+  zotero_key: NYZ4RNH5
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0075909
+  title: Operating in a deep underground facility improves the locking of gradiometric fluxonium qubits
+    at the sweet spots
+  year: 2022
+  zotero_key: SUYK68FC
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s43246-024-00659-1
+  title: Superconducting flux qubit with ferromagnetic Josephson π-junction operating at zero magnetic
+    field
+  year: 2024
+  zotero_key: A45RJ8SU
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.22331/q-2023-12-04-1193
+  title: 'The quartic Blochnium: an anharmonic quasicharge superconducting qubit'
+  year: 2023
+  zotero_key: L7A6G4J3
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/gjks-ctvm
+  title: Simultaneous sweet-spot locking of gradiometric fluxonium qubits
+  year: 2025
+  zotero_key: U5WY8U2L
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2512.03138'
+  title: The Pound-Drever-Hall Method for Superconducting-Qubit Readout
+  year: 2025
+  zotero_key: 8EG773X4
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.4940230
+  title: Concentric transmon qubit featuring fast tunability and an anisotropic magnetic dipole moment
+  year: 2016
+  zotero_key: D955EZCY
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2512.23336'
+  title: Novel qubits in hybrid semiconductor-superconductor nanostructures
+  year: 2025
+  zotero_key: CX9Y9BME
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2602.23888'
+  title: Characterization of Josephson Junction Aging and Annealing Under Different Environments
+  year: 2026
+  zotero_key: MVVMFM7D
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0230505
+  title: Millikelvin Nb nanoSQUID-embedded tuneable resonator fabricated with a neon focused-ion-beam
+  year: 2025
+  zotero_key: WWW6S4AI
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.109.137002
+  title: 'Microwave Characterization of Josephson Junction Arrays: Implementing a Low Loss Superinductance'
+  year: 2012
+  zotero_key: IVLDLZ69
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.78.180502
+  title: Vacuum Rabi splitting due to strong coupling of a flux qubit and a coplanar-waveguide resonator
+  year: 2008
+  zotero_key: RXWXNG4D
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.2898887
+  title: Microwave Dielectric Loss at Single Photon Energies and milliKelvin Temperatures
+  year: 2008
+  zotero_key: F8242E4P
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physreva.95.022306
+  title: Proposal for detecting a single electron spin in a microwave resonator
+  year: 2017
+  zotero_key: UCFFCM7Z
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41586-023-06097-2
+  title: Single-electron spin resonance detection by microwave photon counting
+  year: 2023
+  zotero_key: G42EZAA9
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2512.05096'
+  title: Pump Free Microwave-Optical Quantum Transduction
+  year: 2025
+  zotero_key: HQAT6CLM
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.3651277
+  title: Optical characterization of the quantum capacitance detector at 200 <i>μ</i> m
+  year: 2011
+  zotero_key: BWZXGABU
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1038/s41467-025-67066-z
+  title: Observation of interface piezoelectricity in superconducting devices on silicon
+  year: 2025
+  zotero_key: RFM4ASX3
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.106.060401
+  title: Deterministic entanglement of photons in two superconducting microwave resonators
+  year: 2011
+  zotero_key: 7RU8E3YX
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.17.034060
+  title: Mediated interactions beyond the nearest neighbor in an array of superconducting qubits
+  year: 2022
+  zotero_key: E7YJACSJ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.4792698
+  title: Long-lived, radiation-suppressed superconducting quantum bit in a planar geometry
+  year: 2013
+  zotero_key: UHZGJKK6
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '1606.09262'
+  title: Improved superconducting qubit coherence with high-temperature substrate annealing
+  year: 2016
+  zotero_key: 67LSSXXQ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.4813269
+  title: Improved superconducting qubit coherence using titanium nitride
+  year: 2013
+  zotero_key: 8WNJ2F7T
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.127.180501
+  title: Strong Quantum Computational Advantage Using a Superconducting Quantum Processor
+  year: 2021
+  zotero_key: GIXEF9WJ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2602.18103'
+  title: Polariton-polariton coherent coupling in a molecular spin-superconductor chip
+  year: 2026
+  zotero_key: 4UIT42HP
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2602.18345'
+  title: Mitigation of Magnetic Flux Trapping in Superconducting Electronics Using Moats
+  year: 2026
+  zotero_key: CCZP6ZLY
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2602.18122'
+  title: Flux-Activated Resonant Control of a Bosonic Quantum Memory
+  year: 2026
+  zotero_key: 9SUNBCGJ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0146814
+  title: Lower-temperature fabrication of airbridges by grayscale lithography to increase yield of nanowire
+    transmons in circuit QED quantum processors
+  year: 2023
+  zotero_key: YZ9W4IWB
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1016/s0167-9317(02)00468-9
+  title: Comparison of MIBK/IPA and water/IPA as PMMA developers for electron beam nanolithography
+  year: 2002
+  zotero_key: 94KVLKZ8
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1088/1367-2630/ab7d7d
+  title: 'Pseudo-2D superconducting quantum computing circuit for the surface code: the proposal and preliminary
+    tests'
+  year: 2020
+  zotero_key: A744ZSPR
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2405.07388'
+  title: Growth and Structure of alpha-Ta films for Quantum Circuit Integration
+  year: 2025
+  zotero_key: MPSSRHGZ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0102555
+  title: Fabrication of airbridges with gradient exposure
+  year: 2022
+  zotero_key: D7R76ETF
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:FEPTJ2X4
+  title: Analog Dialogue 51-07, July 2017
+  year: 2017
+  zotero_key: FEPTJ2X4
+  type: journalArticle
+  collections:
+  - Misc
+  relevance: unclear
+  status: todo
+- id: '2407.06425'
+  title: Precision frequency tuning of tunable transmon qubits using alternating-bias assisted annealing
+  year: 2024
+  zotero_key: QUUILWYQ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.113.267601
+  title: Fast Electrical Control of Single Electron Spins in Quantum Dots with Vanishing Influence from
+    Nuclear Spins
+  year: 2014
+  zotero_key: D8IZ8XVF
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1103/physrevlett.105.100502
+  title: High-Coherence Hybrid Superconducting Qubit
+  year: 2010
+  zotero_key: Y9MPZFJE
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2509.26024'
+  title: Gradiometric, Fully Tunable C-Shunted Flux Qubits
+  year: 2025
+  zotero_key: ARBTIX9S
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.2932341
+  title: Gradiometric micro-SQUID susceptometer for scanning measurements of mesoscopic samples
+  year: 2008
+  zotero_key: BTZACXVE
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1088/1367-2630/15/4/045001
+  title: Gradiometric flux qubits with tunable gap
+  year: 2013
+  zotero_key: PHCLKTLQ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.96.127001
+  title: Experimental Demonstration of an Oscillator Stabilized Josephson Flux Qubit
+  year: 2006
+  zotero_key: TZR7R754
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2602.07522'
+  title: Systematic Characterization of Transmon Qubit Stability with Thermal Cycling
+  year: 2026
+  zotero_key: XAEKY7I7
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2602.07617'
+  title: Effect of metal encapsulation on bulk superconducting properties of niobium thin films used in
+    qubits
+  year: 2026
+  zotero_key: 8SHIURE8
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2602.11127'
+  title: Two-Level System Spectroscopy from Correlated Multilevel Relaxation in Superconducting Qubits
+  year: 2026
+  zotero_key: CK22IH7H
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2602.11912'
+  title: Millisecond-Scale Calibration and Benchmarking of Superconducting Qubits
+  year: 2026
+  zotero_key: WYJJWYDD
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevx.12.021026
+  title: Coherent Spin-Spin Coupling Mediated by Virtual Microwave Photons
+  year: 2022
+  zotero_key: U8A3Y7MY
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/nature25769
+  title: A coherent spin–photon interface in silicon
+  year: 2018
+  zotero_key: MG76VTCT
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/31wk-5yqp
+  title: Coupling between a Si/SiGe Resonant Exchange Qubit and a High-Impedance Microwave Resonator
+  year: 2025
+  zotero_key: FAAGPUI6
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2411.15039'
+  title: Energy participation ratio analysis for very anharmonic superconducting circuits
+  year: 2024
+  zotero_key: XP9YPQMA
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.102.014512
+  title: Right-sizing fluxonium against charge noise
+  year: 2020
+  zotero_key: GZ6UB7DI
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.5.040317
+  title: High-Fidelity Two-Qubit Gates between Fluxonium Qubits with a Resonator Coupler
+  year: 2024
+  zotero_key: 3X8TW2JK
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.121.090502
+  title: Fluctuations of Energy-Relaxation Times in Superconducting Qubits
+  year: 2018
+  zotero_key: 4STC9IGC
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41467-022-34614-w
+  title: Unimon qubit
+  year: 2022
+  zotero_key: FRX8GECG
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2512.23015'
+  title: Effects of electron-electron interaction and spin-orbit coupling on Andreev pair qubits in quantum
+    dot Josephson junctions
+  year: 2026
+  zotero_key: NC7RSJ87
+  type: preprint
+  collections: []
+  relevance: unlikely
+  status: todo
+- id: '2402.04495'
+  title: Using bi-fluxon tunneling to protect the Fluxonium qubit
+  year: 2024
+  zotero_key: ZEIBACYI
+  type: preprint
+  collections: []
+  relevance: likely
+  status: todo
+- id: '2601.04975'
+  title: Fast, high-fidelity Transmon readout with intrinsic Purcell protection via nonperturbative cross-Kerr
+    coupling
+  year: 2026
+  zotero_key: KCRZQLRB
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2601.02137'
+  title: Flux-noise-resilient transmon qubit via a doubly-connected gradiometric design
+  year: 2026
+  zotero_key: 4RLHDBNX
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2512.11756'
+  title: CNOT gates in inductively coupled multi-fluxonium systems
+  year: 2025
+  zotero_key: W5L2YYQJ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s42254-022-00484-w
+  title: Review of performance metrics of spin qubits in gated semiconducting nanostructures
+  year: 2022
+  zotero_key: E5GS7CQX
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevresearch.2.012006
+  title: Flopping-mode electric dipole spin resonance
+  year: 2020
+  zotero_key: DNSNPGPL
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: zotero:9YZHHIC7
+  title: High coherence fluxonium manufactured with a wafer-scale uniformity process
+  year: null
+  zotero_key: 9YZHHIC7
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1126/science.adz8659
+  title: Challenges and opportunities for quantum information hardware
+  year: 2025
+  zotero_key: GYP5BMUB
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2602.06812'
+  title: Hybrid Coupling Topology with Dynamic ZZ Suppression for Optimizing Circuit Depth during Runtime
+    in Superconducting Quantum Processor
+  year: 2026
+  zotero_key: UB3ZA72J
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/v1b6-r6jm
+  title: Singlet-Triplet and Exchange-Only Flopping-Mode Spin Qubits
+  year: 2025
+  zotero_key: ASDW3HE8
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physreva.57.120
+  title: Quantum computation with quantum dots
+  year: 1998
+  zotero_key: 3VWKFPM3
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2601.07018'
+  title: 'Van der Waals superconducting electronics: materials, devices and circuit integration'
+  year: 2026
+  zotero_key: GHK9F8FI
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2602.03765'
+  title: Accelerating qubit reset through the Mpemba effect
+  year: 2026
+  zotero_key: 2RIBKASV
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2602.04831'
+  title: Review of Superconducting Qubit Devices and Their Large-Scale Integration
+  year: 2026
+  zotero_key: W7I4Y5LJ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2602.03938'
+  title: Detailed, interpretable characterization of mid-circuit measurement on a transmon qubit
+  year: 2026
+  zotero_key: 6IK2IAMI
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/revmodphys.95.025003
+  title: Semiconductor spin qubits
+  year: 2023
+  zotero_key: M8CWUWTC
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41467-024-51902-9
+  title: A singlet-triplet hole-spin qubit in MOS silicon
+  year: 2024
+  zotero_key: GYM9VWVJ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unlikely
+  status: todo
+- id: 10.1103/physrevb.100.125430
+  title: Electric-field control and noise protection of the flopping-mode spin qubit
+  year: 2019
+  zotero_key: CSIN8WKY
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unlikely
+  status: todo
+- id: '2512.08470'
+  title: Higher Josephson harmonics in a tunable double-junction transmon qubit
+  year: 2025
+  zotero_key: KEZJ38WZ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2512.21189'
+  title: Interaction-Resilient Scalable Fluxonium Architecture with All-Microwave Gates
+  year: 2025
+  zotero_key: X48PWK8L
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/nphys1400
+  title: Single-shot qubit readout in circuit Quantum Electrodynamics
+  year: 2009
+  zotero_key: DNQAIB4W
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.23.024068
+  title: Interferometric Purcell suppression of spontaneous emission in a superconducting qubit
+  year: 2025
+  zotero_key: 5P57389B
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2601.16416'
+  title: Low-Loss, High-Coherence Airbridge Interconnects Fabricated by Single-Step Lithography
+  year: 2026
+  zotero_key: CTNB5RMK
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2601.19581'
+  title: Flux-tunable transmon incorporating a van der Waals superconductor via an Al/AlO$_x$/4Hb-TaS$_2$
+    Josephson junction
+  year: 2026
+  zotero_key: 2B9LXTPI
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2601.23100'
+  title: Andreev bound states in a superconducting qubit at odd parity
+  year: 2026
+  zotero_key: BBA4Z6QP
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2602.03186'
+  title: A Tunable, Modeless, and Hybridization-free Cross-Kerr Coupler for Miniaturized Superconducting
+    Qubits
+  year: 2026
+  zotero_key: QZUPCLR7
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2601.21528'
+  title: 'High-Coherence and High-frequency Quantum Computing: The Design of a High-Frequency, High-Coherence
+    and Scalable Quantum Computing Architecture'
+  year: 2026
+  zotero_key: GVAPFAXC
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2601.21616'
+  title: A biased-erasure cavity qubit with hardware-efficient quantum error detection
+  year: 2026
+  zotero_key: RTAVGN2M
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2411.16648'
+  title: 'Protomon: A Multimode Qubit in the Fluxonium Molecule'
+  year: 2024
+  zotero_key: 8GAR2MJC
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2601.11714'
+  title: Experimental observation of dynamical blockade between transmon qubits via ZZ interaction engineering
+  year: 2026
+  zotero_key: CUXA4DL7
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2601.05226'
+  title: Fast convergence of Majorana Propagation for weakly interacting fermions
+  year: 2026
+  zotero_key: FK6LXLWF
+  type: preprint
+  collections:
+  - Papers
+  relevance: unlikely
+  status: todo
+- id: '2601.02183'
+  title: Developments in superconducting erasure qubits for hardware-efficient quantum error correction
+  year: 2026
+  zotero_key: XKZFWMFU
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2512.24992'
+  title: Mathieu Control of the Effective Coupling in Superconducting Qubits
+  year: 2025
+  zotero_key: SRE8CZTB
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2512.21199'
+  title: All-optical control and multiplexed readout of multiple superconducting qubits
+  year: 2025
+  zotero_key: VE996F3M
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevx.13.041005
+  title: Disentangling Losses in Tantalum Superconducting Circuits
+  year: 2023
+  zotero_key: TZ9GEBQI
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2503.16381'
+  title: Non-Markovian Relaxation Spectroscopy of Fluxonium Qubits
+  year: 2025
+  zotero_key: EDAFV6ER
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevx.11.011010
+  title: Universal Fast-Flux Control of a Coherent, Low-Frequency Qubit
+  year: 2021
+  zotero_key: 9E2ACBHN
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.130.267001
+  title: Millisecond Coherence in a Superconducting Qubit
+  year: 2023
+  zotero_key: WC6JR8MF
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: done
+  record: somoroff2023_millisecond
+- id: 10.1103/physrevb.96.235434
+  title: Input-output theory for spin-photon coupling in Si double quantum dots
+  year: 2017
+  zotero_key: NGEBN6AX
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2502.09243'
+  title: Approaching the ultrastrong coupling regime between an Andreev level and a microwave resonator
+  year: 2025
+  zotero_key: IYY967QS
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41534-021-00461-8
+  title: Energy-participation quantization of Josephson circuits
+  year: 2021
+  zotero_key: 7L43H3JE
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41467-025-56245-7
+  title: Gate- and flux-tunable sin(2φ) Josephson element with planar-Ge junctions
+  year: 2025
+  zotero_key: T7ZWXEKN
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/nature13017
+  title: Coherent suppression of electromagnetic dissipation due to superconducting quasiparticles
+  year: 2014
+  zotero_key: 2FZM4SK2
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physreva.75.032329
+  title: Quantum-information processing with circuit quantum electrodynamics
+  year: 2007
+  zotero_key: JHXMJL2S
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1103/prxquantum.6.010308
+  title: Blueprint for All-to-All-Connected Superconducting Spin Qubits
+  year: 2025
+  zotero_key: TQ7AVTQY
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.3.030311
+  title: Singlet-Doublet Transitions of a Quantum Dot Josephson Junction Detected in a Transmon Circuit
+  year: 2022
+  zotero_key: 9T4V4IJV
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.6.010326
+  title: 'Gatemonium: A Voltage-Tunable Fluxonium'
+  year: 2025
+  zotero_key: T4GVJH8S
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.93.155402
+  title: 'Two-dimensional epitaxial superconductor-semiconductor heterostructures: A platform for topological
+    superconducting networks'
+  year: 2016
+  zotero_key: S2UYLN24
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.21.034027
+  title: Using the inductive-energy participation ratio to characterize a superconducting quantum chip
+  year: 2024
+  zotero_key: PW5CIXG2
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2506.05306'
+  title: Full characterization of measurement-induced transitions of a superconducting qubit
+  year: 2025
+  zotero_key: Q3Z5W6F7
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2507.06943'
+  title: No physics required! A visual-based introduction to GKP qubits for computer scientists
+  year: 2025
+  zotero_key: 9HCALZG6
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2507.01175'
+  title: Temperature and Magnetic-Field Dependence of Energy Relaxation in a Fluxonium Qubit
+  year: 2025
+  zotero_key: NWYD6VKQ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.2.030101
+  title: 'Moving beyond the Transmon: Noise-Protected Superconducting Quantum Circuits'
+  year: 2021
+  zotero_key: HNW7ACBA
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2507.08953'
+  title: Universal scaling of microwave dissipation in superconducting circuits
+  year: 2025
+  zotero_key: FCEYHR79
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.11.064053
+  title: Magnetic-Field-Resilient Superconducting Coplanar-Waveguide Resonators for Hybrid Circuit Quantum
+    Electrodynamics Experiments
+  year: 2019
+  zotero_key: B7BUHDDK
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.117.190503
+  title: 'Measurement-induced state transitions in a superconducting qubit: Beyond the rotating wave approximation'
+  year: 2016
+  zotero_key: C6KFNBR3
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.14.064038
+  title: Gate-Tunable Field-Compatible Fluxonium
+  year: 2020
+  zotero_key: SCE4SW4C
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/nmat4176
+  title: Epitaxy of semiconductor–superconductor nanowires
+  year: 2015
+  zotero_key: SZDPVH8J
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41565-018-0207-y
+  title: Superconducting gatemon qubit based on a proximitized two-dimensional electron gas
+  year: 2018
+  zotero_key: UQJWET9H
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2505.06040'
+  title: Synthetic spin-orbit coupling in superconductor-semiconductor hybrid nanowires with micromagnet
+    arrays
+  year: 2025
+  zotero_key: LU6VTJ5U
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41467-024-50763-6
+  title: A gate tunable transmon qubit in planar Ge
+  year: 2024
+  zotero_key: L83MEVEL
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.134.097001
+  title: Eliminating Surface Oxides of Superconducting Circuits with Noble Metal Encapsulation
+  year: 2025
+  zotero_key: XMKBY35L
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41563-024-02095-5
+  title: A quantum dot in germanium proximitized by a superconductor
+  year: 2025
+  zotero_key: USCVANZV
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physreva.76.042319
+  title: Charge insensitive qubit design derived from the Cooper pair box
+  year: 2007
+  zotero_key: BKQWBWGQ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.104.174517
+  title: Microwave response of an Andreev bound state
+  year: 2021
+  zotero_key: 9TETLFKC
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.81.144519
+  title: Theoretical proposal for superconducting spin qubits
+  year: 2010
+  zotero_key: 8F4TUZ64
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2506.19762'
+  title: Fast readout of quantum dot spin qubits via Andreev spins
+  year: 2025
+  zotero_key: 4M8SNGWJ
+  type: preprint
+  collections:
+  - Papers
+  relevance: unlikely
+  status: todo
+- id: '2506.13988'
+  title: Resolving Andreev spin qubits in germanium-based Josephson junctions
+  year: 2025
+  zotero_key: K9CXVDF6
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2501.11627'
+  title: Andreev spin relaxation time in a shadow-evaporated InAs weak link
+  year: 2025
+  zotero_key: GE425ZLL
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41567-020-0952-3
+  title: Continuous monitoring of a trapped superconducting spin
+  year: 2020
+  zotero_key: SBURHN87
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1021/acs.nanolett.4c02055
+  title: Shadowed versus Etched Superconductor–Semiconductor Junctions in Al/InAs Nanowires
+  year: 2024
+  zotero_key: XFUXR4Q7
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1021/acs.nanolett.4c05539
+  title: Gatemon qubit on a germanium quantum-well heterostructure
+  year: 2025
+  zotero_key: S4MNFFE8
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1002/adma.201908411
+  title: Shadow epitaxy for in-situ growth of generic semiconductor/superconductor devices
+  year: 2020
+  zotero_key: EB4BASKD
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41467-024-54520-7
+  title: Strong hole-photon coupling in planar Ge for probing charge degree and strongly correlated states
+  year: 2024
+  zotero_key: VQ2RACQF
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41467-025-57252-4
+  title: Strong charge-photon coupling in planar germanium enabled by granular aluminium superinductors
+  year: 2025
+  zotero_key: 22N7ZARJ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.19.034021
+  title: Superconducting Resonators with Voltage-Controlled Frequency and Nonlinearity
+  year: 2023
+  zotero_key: 3RFFMCE3
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.5089550
+  title: A Quantum Engineer's Guide to Superconducting Qubits
+  year: 2019
+  zotero_key: D78YIX44
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.111.045304
+  title: Decoherence in Andreev spin qubits
+  year: 2025
+  zotero_key: 6DMAKIV7
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2507.13427'
+  title: 'Two-photon coupling via Josephson element II: Interaction renormalizations and cross-Kerr coupling'
+  year: 2025
+  zotero_key: PKAJABX2
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41467-025-61126-0
+  title: Methods to achieve near-millisecond energy relaxation and dephasing times for a superconducting
+    transmon qubit
+  year: 2025
+  zotero_key: VSTXXXYK
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2506.17474'
+  title: Improving the lifetime of aluminum-based superconducting qubits through atomic layer etching
+    and deposition
+  year: 2025
+  zotero_key: TRSSFUHE
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2506.18228'
+  title: Correlated Error Bursts in a Gap-Engineered Superconducting Qubit Array
+  year: 2025
+  zotero_key: WIY9UMRR
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2507.08089'
+  title: Improving Transmon Qubit Performance with Fluorine-based Surface Treatments
+  year: 2025
+  zotero_key: NTL6CHSK
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2503.12288'
+  title: Strongly-anharmonic gateless gatemon qubits based on InAs/Al 2D heterostructure
+  year: 2025
+  zotero_key: VI2K2IS3
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2507.06160'
+  title: How the Kerr-Cat Qubit Dies-And How to Rescue It
+  year: 2025
+  zotero_key: JI462WGL
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.107.245423
+  title: InAs-Al hybrid devices passing the topological gap protocol
+  year: 2023
+  zotero_key: L36PX9H8
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2503.01978'
+  title: 'Superconducting qubit based on a single molecule: the carbon nanotube gatemon'
+  year: 2025
+  zotero_key: UL3GW9A8
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41586-024-08445-2
+  title: Interferometric single-shot parity measurement in InAs–Al hybrid devices
+  year: 2025
+  zotero_key: DBPTZYKA
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevx.9.041041
+  title: High-Coherence Fluxonium Qubit
+  year: 2019
+  zotero_key: Q8E7SFKJ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0135297
+  title: Spin-relaxation mechanisms in InAs quantum well heterostructures
+  year: 2023
+  zotero_key: 67MJ34SX
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2506.24070'
+  title: Spectroscopy of drive-induced unwanted state transitions in superconducting circuits
+  year: 2025
+  zotero_key: JTGQ4ZDF
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2508.04007'
+  title: Transmon qubit using Sn as a junction superconductor
+  year: 2025
+  zotero_key: SJ55YKYJ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2508.09267'
+  title: Scalable Fluxonium-Transmon Architecture for Error Corrected Quantum Processors
+  year: 2025
+  zotero_key: XUAB4QXI
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2412.11611'
+  title: Gatemon Qubit Revisited for Improved Reliability and Stability
+  year: 2024
+  zotero_key: 9LK65ML5
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41467-021-22030-5
+  title: New material platform for superconducting transmon qubits with coherence times exceeding 0.3
+    milliseconds
+  year: 2021
+  zotero_key: 7C4B4C3I
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: done
+  record: place2021_material
+- id: 10.1126/science.abf0345
+  title: Coherent manipulation of an Andreev spin qubit
+  year: 2021
+  zotero_key: H62MS9UF
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unlikely
+  status: todo
+- id: 10.1103/prxquantum.5.030357
+  title: Direct Microwave Spectroscopy of Andreev Bound States in Planar Ge Josephson Junctions
+  year: 2024
+  zotero_key: 9ZDATAJ2
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41467-022-34727-2
+  title: Engineering superconducting qubits to reduce quasiparticles and charge noise
+  year: 2022
+  zotero_key: 5FHSKCBB
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s43246-023-00351-w
+  title: Hard superconducting gap in germanium
+  year: 2023
+  zotero_key: HUMZ77C2
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41567-024-02497-x
+  title: Strong tunable coupling between two distant superconducting spin qubits
+  year: 2024
+  zotero_key: B55GM8R7
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41534-019-0231-2
+  title: Superconducting circuit protected by two-Cooper-pair tunneling
+  year: 2020
+  zotero_key: FA7PVDB5
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41586-020-2587-z
+  title: 'The Kerr-Cat Qubit: Stabilization, Readout, and Gates'
+  year: 2020
+  zotero_key: CKLFWKJG
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41534-017-0019-1
+  title: Engineering the quantum states of light in a Kerr-nonlinear resonator by two-photon driving
+  year: 2017
+  zotero_key: IQGBDMFT
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/nnano.2014.306
+  title: Hard gap in epitaxial semiconductor-superconductor nanowires
+  year: 2015
+  zotero_key: 5Z553FV2
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.131.097001
+  title: Spectroscopy of spin-split Andreev levels in a quantum dot with superconducting leads
+  year: 2023
+  zotero_key: YCTT76PD
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41567-023-02071-x
+  title: Direct manipulation of a superconducting spin qubit strongly coupled to a transmon qubit
+  year: 2023
+  zotero_key: 7GSDLZK5
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0138811
+  title: Noise-specific beats in the higher-level Ramsey curves of a transmon qubit
+  year: 2023
+  zotero_key: 24FLRSVB
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.3.030307
+  title: Low-Frequency Correlated Charge-Noise Measurements Across Multiple Energy Transitions in a Tantalum
+    Transmon
+  year: 2022
+  zotero_key: MDCUBFQE
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0024124
+  title: A perspective on semiconductor-based superconducting qubits
+  year: 2020
+  zotero_key: Q8797IUF
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2508.06180'
+  title: Finite Length Effects and Coulomb Interaction in Ge Quantum Well-Based Josephson Junctions Probed
+    with Microwave Spectroscopy
+  year: 2025
+  zotero_key: 6QEYM3XD
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.19.054026
+  title: Flip-Chip-Based Microwave Spectroscopy of Andreev Bound States in a Planar Josephson Junction
+  year: 2023
+  zotero_key: 2DXQHKMX
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1117/12.2678477
+  title: 'Josephson tunnel junction arrays and Andreev weak links: linked by a single energy-phase relation'
+  year: 2023
+  zotero_key: 6EMWJ6T2
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2506.04959'
+  title: Gate-tunable spectrum and charge dispersion mitigation in a graphene superconducting qubit
+  year: 2025
+  zotero_key: P4CGCWNY
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2412.16116'
+  title: Kramers-protected hardware-efficient error correction with Andreev spin qubits
+  year: 2025
+  zotero_key: 7K6PZJIH
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevx.9.011010
+  title: Spin-Orbit Splitting of Andreev States Revealed by Microwave Spectroscopy
+  year: 2019
+  zotero_key: 9GHICQE5
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1103/physrevresearch.4.023170
+  title: Microwave sensing of Andreev bound states in a gate-defined superconducting quantum point contact
+  year: 2022
+  zotero_key: TJ8M476G
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2408.08487'
+  title: Microwave Andreev bound state spectroscopy in a semiconductor-based Planar Josephson junction
+  year: 2024
+  zotero_key: 49FUYX9G
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1021/acs.nanolett.2c03130
+  title: Controlling Andreev bound states with the magnetic vector potential
+  year: 2022
+  zotero_key: PVAZQ3W4
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.4.030339
+  title: Quasiparticle dynamics in epitaxial Al-InAs planar Josephson junctions
+  year: 2023
+  zotero_key: CWXRTQWY
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevx.14.041023
+  title: Measurement-Induced Transmon Ionization
+  year: 2024
+  zotero_key: 49GIPE63
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.114.240501
+  title: Thermal and Residual Excited-State Population in a 3D Transmon Qubit
+  year: 2015
+  zotero_key: FQ569I4C
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.3637047
+  title: Surface loss simulations of superconducting coplanar waveguide resonators
+  year: 2011
+  zotero_key: DPJYRIA5
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1016/j.mser.2021.100646
+  title: Material matters in superconducting qubits
+  year: 2021
+  zotero_key: YQPT8ET9
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1116/1.1524971
+  title: Low stress development of poly(methylmethacrylate) for high aspect ratio structures
+  year: 2002
+  zotero_key: YVUI9VVV
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2508.16437'
+  title: Above 99.9% Fidelity Single-Qubit Gates, Two-Qubit Gates, and Readout in a Single Superconducting
+    Quantum Device
+  year: 2025
+  zotero_key: AP5QFWEX
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.59.8444
+  title: Two-level Hamiltonian of a superconducting quantum point contact
+  year: 1999
+  zotero_key: F58RH5LR
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41578-021-00370-4
+  title: Engineering high-coherence superconducting qubits
+  year: 2021
+  zotero_key: K7TGJMIU
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41467-024-47857-6
+  title: Surpassing millisecond coherence in on chip superconducting quantum memories by optimizing materials
+    and circuit design
+  year: 2024
+  zotero_key: SW7Z74AZ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/revmodphys.87.1037
+  title: Random-matrix theory of Majorana fermions and topological superconductors
+  year: 2015
+  zotero_key: LASXUWCT
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1088/1361-6668/ab8617
+  title: Improving wafer-scale Josephson junction resistance variation in superconducting quantum coherent
+    circuits
+  year: 2020
+  zotero_key: ZFFDBKJM
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.106.077002
+  title: Quasiparticle Relaxation of Superconducting Qubits in the Presence of Flux
+  year: 2011
+  zotero_key: WCSK5XAR
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.103.217004
+  title: Charging Effects in the Inductively Shunted Josephson Junction
+  year: 2009
+  zotero_key: P4TB8PMD
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0037093
+  title: Simplified Josephson-junction fabrication process for reproducibly high-performance superconducting
+    qubits
+  year: 2021
+  zotero_key: 9ZL26RF5
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1016/j.mee.2013.02.036
+  title: Anti-charging process for electron beam observation and lithography
+  year: 2013
+  zotero_key: X2B87JTW
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1134/s0021364024602410
+  title: Effect of Etching Methods on Dielectric Losses in Transmons
+  year: 2024
+  zotero_key: C5M563B9
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.20.044054
+  title: 'Compact vacuum-gap transmon qubits: Selective and sensitive probes for superconductor surface
+    losses'
+  year: 2023
+  zotero_key: PV9UBE32
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41534-022-00600-9
+  title: Path toward manufacturable superconducting qubits with relaxation times exceeding 0.1 ms
+  year: 2022
+  zotero_key: JD7LDZMM
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41598-020-59749-y
+  title: Resolving the positions of defects in superconducting quantum bits
+  year: 2020
+  zotero_key: T8LM235S
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1109/tasc.2016.2629670
+  title: Investigating surface loss effects in superconducting transmon qubits
+  year: 2017
+  zotero_key: Q75GR23X
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41598-024-57248-y
+  title: Wiring surface loss of a superconducting transmon qubit
+  year: 2024
+  zotero_key: 2X5HDN3B
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.3390/app14041478
+  title: Characterization of a Transmon Qubit in a 3D Cavity for Quantum Machine Learning and Photon Counting
+  year: 2024
+  zotero_key: U4NTHBFD
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41598-023-39420-y
+  title: High-quality superconducting α-Ta film sputtered on the heated silicon substrate
+  year: 2023
+  zotero_key: XQPXBRTW
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:43CM3X2J
+  title: Improving Transmon Qubit Performance with Fluorine-based Surface Treatments
+  year: 2025
+  zotero_key: 43CM3X2J
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.4.030336
+  title: Superconducting Cavity Qubit with Tens of Milliseconds Single-Photon Coherence Time
+  year: 2023
+  zotero_key: YM3QLHIC
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41534-022-00530-6
+  title: Surface loss calculations and design of a superconducting transmon qubit with tapered wiring
+  year: 2022
+  zotero_key: 4UKE6VX9
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.6.020336
+  title: Millimeter-Wave Superconducting Qubit
+  year: 2025
+  zotero_key: WWIGGPH4
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '1509.01119'
+  title: Demonstration of superconducting micromachined cavities
+  year: 2015
+  zotero_key: ZYXDFNGR
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0203906
+  title: Superconducting quantum memory with a suspended coaxial resonator
+  year: 2024
+  zotero_key: WQBHJGTX
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0003907
+  title: High coherence superconducting microwave cavities with indium bump bonding
+  year: 2020
+  zotero_key: RRII2XKT
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2305.01872'
+  title: Microwave loss characterization using multi-mode superconducting resonators
+  year: 2023
+  zotero_key: EXW8626R
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/ncomms12964
+  title: The flux qubit revisited to enhance coherence and reproducibility
+  year: 2016
+  zotero_key: BP46TGUZ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2504.13718'
+  title: Fast microwave-driven two-qubit gates between fluxonium qubits with a transmon coupler
+  year: 2025
+  zotero_key: A95INUQP
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s42005-024-01790-8
+  title: Readout error mitigated quantum state tomography tested on superconducting qubits
+  year: 2024
+  zotero_key: IZ8PPLKB
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.3.037001
+  title: Blueprint for a High-Performance Fluxonium Quantum Processor
+  year: 2022
+  zotero_key: JDQKHTPA
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1016/j.xcrp.2024.102105
+  title: Quantum computing and chemistry
+  year: 2024
+  zotero_key: R5Q8N8LF
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1007/978-3-031-55657-9_3
+  title: 'Subgap states in semiconductor-superconductor devices for quantum technologies: Andreev qubits
+    and minimal Majorana chains'
+  year: 2024
+  zotero_key: RM4YNJXV
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2509.07935'
+  title: Cross-Resonant Gates in Hybrid Fluxonium-Transmon Systems
+  year: 2025
+  zotero_key: F3TQDVMR
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.124.246802
+  title: Observation of vanishing charge dispersion of a nearly-open superconducting island
+  year: 2020
+  zotero_key: JN2JK3GI
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2509.05126'
+  title: Suppression of measurement-induced state transitions in cosφ-coupling transmon readout
+  year: 2025
+  zotero_key: W47QET6W
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/qmds-z7gb
+  title: Transmon-assisted high-fidelity controlled-Z gates for integer fluxonium qubits
+  year: 2025
+  zotero_key: ZSCDIW76
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2509.04965'
+  title: High-fidelity two-qubit gates with transmon qubits using bipolar flux pulses and tunable couplers
+  year: 2025
+  zotero_key: 5Y55L5N3
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.95.115421
+  title: Robustness of Majorana bound states in the short-junction limit
+  year: 2017
+  zotero_key: 7A65KL6L
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unlikely
+  status: todo
+- id: 10.1088/1361-6668/ab6179
+  title: Geometric scaling of two-level-system loss in superconducting resonators
+  year: 2020
+  zotero_key: AHLLKCQP
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2508.10990'
+  title: Generation of frequency-bin-encoded dual-rail cluster states via time-frequency multiplexing
+    of microwave photonic qubits
+  year: 2025
+  zotero_key: F2TYCESR
+  type: preprint
+  collections:
+  - Papers
+  relevance: unlikely
+  status: todo
+- id: 10.1103/physrevb.97.060508
+  title: Anharmonicity of a superconducting qubit with a few-mode Josephson junction
+  year: 2018
+  zotero_key: 2PMJN2A3
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevresearch.3.013036
+  title: Circuit-QED with phase-biased Josephson weak links
+  year: 2021
+  zotero_key: 7LJTQP4N
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.90.087003
+  title: Andreev Level Qubit
+  year: 2003
+  zotero_key: C33UAQW4
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2504.21494'
+  title: Towards a $\cos(2\varphi)$ Josephson element using aluminum junctions with well-transmitted channels
+  year: 2025
+  zotero_key: 8CIK4XSX
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.125.077701
+  title: From Adiabatic to Dispersive Readout of Quantum Circuits
+  year: 2020
+  zotero_key: SRCAHEL2
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2505.00773'
+  title: Theory of Quasiparticle Generation by Microwave Drives in Superconducting Qubits
+  year: 2025
+  zotero_key: QVNRLHC8
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2406.08295'
+  title: Suppressing Counter-Rotating Errors for Fast Single-Qubit Gates with Fluxonium
+  year: 2024
+  zotero_key: 4H9A2K95
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2407.02722'
+  title: Pulse Design of Baseband Flux Control for Adiabatic Controlled-Phase Gates in Superconducting
+    Circuits
+  year: 2025
+  zotero_key: I3UTKL46
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2502.15459'
+  title: Non-degenerate noise-resilient superconducting qubit
+  year: 2025
+  zotero_key: LP8WQWQC
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.130.220602
+  title: Evolution of $1/f$ Flux Noise in Superconducting Qubits with Weak Magnetic Fields
+  year: 2023
+  zotero_key: NI7WN77F
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41567-024-02661-3
+  title: Implementing a synthetic magnetic vector potential in a 2D superconducting qubit array
+  year: 2024
+  zotero_key: TEXH7RAA
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1088/1367-2630/adb77b
+  title: Verifying the analogy between transversely coupled spin-1/2 systems and inductively-coupled fluxoniums
+  year: 2025
+  zotero_key: SWFA7IBR
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.20.064005
+  title: Longitudinal coupling between a Si/SiGe quantum dot and an off-chip TiN resonator
+  year: 2023
+  zotero_key: 94RFYXJA
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unlikely
+  status: todo
+- id: '2309.17273'
+  title: Characterizing losses in InAs two-dimensional electron gas-based gatemon qubits
+  year: 2024
+  zotero_key: EV8VDN4D
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2403.16780'
+  title: Integer Fluxonium Qubit
+  year: 2024
+  zotero_key: Y5GAFLWA
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2303.01481'
+  title: Fluxonium Qubits in a Flip-Chip Package
+  year: 2023
+  zotero_key: ZDIHAQ3Z
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2505.02416'
+  title: Flux-Trapping Fluxonium Qubit
+  year: 2025
+  zotero_key: 5VNB43HB
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0171047
+  title: Tuning the inductance of Josephson junction arrays without SQUIDs
+  year: 2023
+  zotero_key: X9B4H7GC
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2103.04491'
+  title: Arbitrary controlled-phase gate on fluxonium qubits using differential ac-Stark shifts
+  year: 2021
+  zotero_key: 2T9DH2RS
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.126.197701
+  title: Inelastic scattering of a photon by a quantum phase-slip
+  year: 2021
+  zotero_key: 8H3WB6WP
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.126.137701
+  title: Photon-instanton collider implemented by a superconducting circuit
+  year: 2021
+  zotero_key: FHM5KJ52
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41586-020-2687-9
+  title: The superconducting quasicharge qubit
+  year: 2020
+  zotero_key: K8A4ZL8A
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.2.040204
+  title: Superconducting Circuit Companion—an Introduction with Worked Examples
+  year: 2021
+  zotero_key: 7KZ5Y5UP
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.22331/q-2021-04-15-433
+  title: How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits
+  year: 2021
+  zotero_key: 8S2KWV6E
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2506.03286'
+  title: Ultracoherent superconducting cavity-based multiqudit platform with error-resilient control
+  year: 2025
+  zotero_key: TYBY6RPV
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/ncomms6836
+  title: Measurement and control of quasiparticle dynamics in a superconducting qubit
+  year: 2014
+  zotero_key: QLLUHDWG
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2311.04423'
+  title: Erasure detection of a dual-rail qubit encoded in a double-post superconducting cavity
+  year: 2023
+  zotero_key: 4UMZ9HQS
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2407.10940'
+  title: Quantum Control of an Oscillator with a Kerr-cat Qubit
+  year: 2024
+  zotero_key: AWC2REJ7
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41586-023-05782-6
+  title: Real-time quantum error correction beyond break-even
+  year: 2023
+  zotero_key: 43RU4RQW
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2212.11929'
+  title: A high on-off ratio beamsplitter interaction for gates on bosonically encoded qubits
+  year: 2023
+  zotero_key: 27IHX7G3
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1088/1361-6668/ac636d
+  title: Ac losses in field-cooled type I superconducting cavities
+  year: 2022
+  zotero_key: TWZ9R7R4
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41567-022-01776-9
+  title: Fast Universal Control of an Oscillator with Weak Dispersive Coupling to a Qubit
+  year: 2022
+  zotero_key: TJ57INLS
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1126/science.1226897
+  title: Quantum back-action of variable-strength measurement
+  year: 2013
+  zotero_key: 57LSXKZN
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.5138953
+  title: Free-standing silicon shadow masks for transmon qubit fabrication
+  year: 2020
+  zotero_key: 8ZITJDYI
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevx.8.021005
+  title: Coherent oscillations inside a quantum manifold stabilized by dissipation
+  year: 2018
+  zotero_key: 3XTCBZNI
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevx.8.021073
+  title: Programmable interference between two microwave quantum memories
+  year: 2018
+  zotero_key: M3WDHTSH
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.12.014052
+  title: Direct Dispersive Monitoring of Charge Parity in Offset-Charge-Sensitive Transmons
+  year: 2019
+  zotero_key: DIB89AHT
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevx.6.031041
+  title: Implementing and characterizing precise multi-qubit measurements
+  year: 2016
+  zotero_key: YPGWNKB5
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '1602.04768'
+  title: Demonstrating Quantum Error Correction that Extends the Lifetime of Quantum Information
+  year: 2016
+  zotero_key: K8YTMJZC
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2509.11535'
+  title: Combinatorial optimization enhanced by shallow quantum circuits with 104 superconducting qubits
+  year: 2025
+  zotero_key: LPBX42NN
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2505.09684'
+  title: Demonstration of low-overhead quantum error correction codes
+  year: 2025
+  zotero_key: 3GG2PBKB
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41534-022-00542-2
+  title: Quasiparticle tunneling as a probe of Josephson junction barrier and capacitor material in superconducting
+    qubits
+  year: 2022
+  zotero_key: IQQM73D3
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.4934486
+  title: Surface participation and dielectric loss in superconducting qubits
+  year: 2015
+  zotero_key: 4VBT28FZ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2503.14798'
+  title: 2D transmons with lifetimes and coherence times exceeding 1 millisecond
+  year: 2025
+  zotero_key: TGJALFQV
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2509.22593'
+  title: Investigation of Parasitic Two-Level Systems in Merged-Element Transmon Qubits
+  year: 2025
+  zotero_key: UILD5MTD
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2509.20480'
+  title: Revisiting dissipation-driven phase transition in a Josephson junction
+  year: 2025
+  zotero_key: 9CPMGKBD
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2509.17517'
+  title: Magnetic flux controlled current phase relationship in double Quantum Dot Josephson junction
+  year: 2025
+  zotero_key: GM4X67WD
+  type: preprint
+  collections:
+  - Papers
+  relevance: unlikely
+  status: todo
+- id: 10.1038/s42005-025-02237-4
+  title: Josephson diode effect in nanowire-based Andreev molecules
+  year: 2025
+  zotero_key: UDEMDQ3W
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2508.15174'
+  title: Identity and Quantify Various Dissipation Mechanisms of Josephson Junction in Superconducting
+    Circuits
+  year: 2025
+  zotero_key: ZQEZ8YXI
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2508.11768'
+  title: Andreev crystals in hybrid Josephson junction arrays
+  year: 2025
+  zotero_key: 9D8BQACP
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1088/2058-9565/aceb18
+  title: Tunable capacitor for superconducting qubits using an InAs/InGaAs heterostructure
+  year: 2023
+  zotero_key: FN27E6YH
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:2GQ6YII5
+  title: Manufacturing high-Q superconducting α-tantalum resonators on silicon wafers
+  year: null
+  zotero_key: 2GQ6YII5
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2505.20458'
+  title: Parasitic RF-SQUIDs in superconducting qubits due to wirebonds
+  year: 2025
+  zotero_key: 943F83VS
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1088/1361-6463/acf7cf
+  title: Shape optimization of superconducting transmon qubit for low surface dielectric loss
+  year: 2023
+  zotero_key: NWKERKAG
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.55.1543
+  title: Energy-Level Quantization in the Zero-Voltage State of a Current-Biased Josephson Junction
+  year: 1985
+  zotero_key: K4JUJZR2
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.5006888
+  title: Analysis and mitigation of interface losses in trenched superconducting coplanar waveguide resonators
+  year: 2018
+  zotero_key: A9MM38Z9
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2510.19928'
+  title: 'Mind the gaps: The fraught road to quantum advantage'
+  year: 2025
+  zotero_key: UUAPBMBA
+  type: preprint
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1103/physrevapplied.14.064006
+  title: Merged-Element Transmon
+  year: 2020
+  zotero_key: AEYWM4KJ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2510.20145'
+  title: Efficient Floating-Point Arithmetic on Fault-Tolerant Quantum Computers
+  year: 2025
+  zotero_key: 329L785W
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2510.20127'
+  title: Electronically-controlled one- and two-qubit gates for transmon quasicharge qubits
+  year: 2025
+  zotero_key: M73KBSAQ
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2510.19983'
+  title: A transmon qubit realized by exploiting the superconductor-insulator transition
+  year: 2025
+  zotero_key: 6BLCITAT
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2510.19794'
+  title: Passive quantum error correction of photon loss at breakeven
+  year: 2025
+  zotero_key: UNSVV9SD
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2509.26247'
+  title: 'Suppressing leakage and maintaining robustness in transmon qubits: Signatures of a trade-off
+    relation'
+  year: 2025
+  zotero_key: KH6PJSNC
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2508.11593'
+  title: Low barrier ZrO$_x$-based Josephson junctions
+  year: 2025
+  zotero_key: 5MBQYHH8
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2510.21029'
+  title: Characterizing Neon Thin Film Growth with an NbTiN Superconducting Resonator Array
+  year: 2025
+  zotero_key: W7BZYRW7
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2510.10064'
+  title: Broad nonlocal spectrum in the Pb-InSb hybrid three terminals for potential realization of Kitaev
+    chains
+  year: 2025
+  zotero_key: W9ZPRL92
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2510.14121'
+  title: Symmetry-protected states of interacting qubits in superconducting quantum circuits
+  year: 2025
+  zotero_key: MAY5Q2JV
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2509.26363'
+  title: Robust NbN on Si-SiGe hybrid superconducting-semiconducting microwave quantum circuit
+  year: 2025
+  zotero_key: NZMY29PA
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2510.05851'
+  title: Hybrid Sequential Quantum Computing
+  year: 2025
+  zotero_key: YDFEDLAL
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0021950
+  title: Comparison of Dielectric Loss in Titanium Nitride and Aluminum Superconducting Resonators
+  year: 2020
+  zotero_key: NKTJ5TE8
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1109/tasc.2019.2891883
+  title: Using Surface Engineering to Modulate Superconducting Coplanar Microwave Resonator Performance
+  year: 2019
+  zotero_key: P7KQMYWK
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.4893297
+  title: Characterization and reduction of microfabrication-induced decoherence in superconducting quantum
+    circuits
+  year: 2014
+  zotero_key: X6WD9XSY
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1088/1361-6668/aae548
+  title: Substrate surface engineering for high-quality silicon/aluminum superconducting resonators
+  year: 2018
+  zotero_key: PQ5Y7U9V
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1117/12.2192740
+  title: Characterizing a Four-Qubit Planar Lattice for Arbitrary Error Detection
+  year: 2015
+  zotero_key: 358X9GQ4
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41534-019-0168-5
+  title: Decoherence benchmarking of superconducting qubits
+  year: 2019
+  zotero_key: LDAQVE54
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1088/1361-6633/ab3a7e
+  title: Towards understanding two-level-systems in amorphous solids -- Insights from quantum circuits
+  year: 2019
+  zotero_key: 3DD97GED
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1088/1361-648x/ab98c8
+  title: Effects of device geometry and material properties on dielectric losses in superconducting coplanar-waveguide
+    resonators
+  year: 2020
+  zotero_key: 35SHV6T7
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.3552890
+  title: Study of loss in superconducting coplanar waveguide resonators
+  year: 2011
+  zotero_key: LJVBTTTN
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.95.210503
+  title: Decoherence in Josephson Qubits from Dielectric Loss
+  year: 2005
+  zotero_key: KE2JS4XL
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1088/0953-2048/29/4/044001
+  title: Bulk and surface loss in superconducting transmon qubits
+  year: 2016
+  zotero_key: BRKVNJMV
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1016/j.nima.2022.167716
+  title: First design of a superconducting qubit for the QUB-IT experiment
+  year: 2023
+  zotero_key: 2NVEBZRQ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41534-021-00510-2
+  title: Transmon qubit with relaxation time exceeding 0.5 milliseconds
+  year: 2022
+  zotero_key: 3NWLV3E5
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2207.04619'
+  title: Quantifying the effects of dissipation and temperature on dynamics of a superconducting qubit-cavity
+    system
+  year: 2022
+  zotero_key: 5HRFW7U8
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1109/tmtt.2020.2995894
+  title: Analytical modeling of participation reduction in superconducting coplanar resonator and qubit
+    designs through substrate trenching
+  year: 2020
+  zotero_key: S376FN6F
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:G44UYC3B
+  title: 'Supplementary Information: Surpassing millisecond coherence in on chip superconducting quantum
+    memories by optimizing materials and circuit design'
+  year: null
+  zotero_key: G44UYC3B
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2506.00193'
+  title: Statistics of Strongly Coupled Defects in Superconducting Qubits
+  year: 2025
+  zotero_key: DAM6U2AV
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.92.054501
+  title: Breakdown of the escape dynamics in Josephson junctions
+  year: 2015
+  zotero_key: 7MU2UU3Y
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41467-025-58745-y
+  title: The effects of disorder in superconducting materials on qubit coherence
+  year: 2025
+  zotero_key: 8VP9RMSF
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41586-024-07941-9
+  title: High-coherence superconducting qubits made using industry-standard, advanced semiconductor manufacturing
+  year: 2024
+  zotero_key: QCQ48EKV
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '1503.04364'
+  title: Traveling wave parametric amplifier with Josephson junctions using minimal resonator phase matching
+  year: 2015
+  zotero_key: 6W9B6BJD
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41586-024-07275-6
+  title: Probing single electrons across 300-mm spin qubit wafers
+  year: 2024
+  zotero_key: PYJEG2QF
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unlikely
+  status: todo
+- id: 10.1038/s41567-023-02247-5
+  title: Electron charge qubit with 0.1 millisecond coherence time
+  year: 2024
+  zotero_key: BAT7MYPN
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.2906373
+  title: Experimental evidence for a surface distribution of two-level systems in superconducting lithographed
+    microwave resonators
+  year: 2008
+  zotero_key: N9IMGSXT
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.20.024045
+  title: Characterization of Microwave Loss Using Multimode Superconducting Resonators
+  year: 2023
+  zotero_key: J7ZUQKB4
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.72.014517
+  title: Quasiparticle decay rate of Josephson charge qubit oscillations
+  year: 2005
+  zotero_key: 9EI8HNHV
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.68.224518
+  title: Accurate control of Josephson phase qubits
+  year: 2003
+  zotero_key: V3FVAUQ4
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: cond-mat/0411174
+  title: 'Superconducting Qubits: A Short Review'
+  year: 2004
+  zotero_key: 4VCY6U64
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2508.09577'
+  title: High-$Q$ superconducting resonators fabricated in an industry-scale semiconductor-fabrication
+    facility
+  year: 2025
+  zotero_key: 5AHXH7PE
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s43246-025-00897-x
+  title: Low-loss superconducting resonators fabricated from tantalum films grown at room temperature
+  year: 2025
+  zotero_key: U4G4PXGM
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0124821
+  title: Tantalum microwave resonators with ultra-high intrinsic quality factors
+  year: 2022
+  zotero_key: BJM96I7I
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0165137
+  title: Microwave characterization of tantalum superconducting resonators on silicon substrate with niobium
+    buffer layer
+  year: 2024
+  zotero_key: TYAJXHDQ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2509.04917'
+  title: Investigation of tantalum films growth for coplanar resonators with internal quality factors
+    above ten million
+  year: 2025
+  zotero_key: Z3UQP8G9
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2107.02270'
+  title: Accessible Color Sequences for Data Visualization
+  year: 2024
+  zotero_key: HD6H4FDD
+  type: preprint
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2511.05645'
+  title: Controlled generation of 3D vortices in driven atomic Josephson junctions
+  year: 2025
+  zotero_key: 57RZW8HS
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.06096'
+  title: Converting coherence into work with a fully quantum engine
+  year: 2025
+  zotero_key: XGY6YVNX
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.05365'
+  title: Mapping the positions of Two-Level-Systems on the surface of a superconducting transmon qubit
+  year: 2025
+  zotero_key: VMIB443L
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.06533'
+  title: Flux-modulated tunable interaction regimes in two strongly nonlinear oscillators
+  year: 2025
+  zotero_key: LGFRCE3Y
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.06291'
+  title: Spontaneous emission of a three-level artificial atom in a one-dimensional open waveguide
+  year: 2025
+  zotero_key: 39JSBAUI
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.03164'
+  title: Frequency- and Amplitude-Modulated Gates for Universal Quantum Control
+  year: 2025
+  zotero_key: PMN5AILM
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.04194'
+  title: Quantum Chip Co-Design for Fidelity and Entanglement Preservation
+  year: 2025
+  zotero_key: 8ZCPDAS6
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.01260'
+  title: High-fidelity all-microwave CZ gate with partial erasure-error detection via a transmon coupler
+  year: 2025
+  zotero_key: GSA2VSM3
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.02249'
+  title: Multiplexed double-transmon coupler scheme in scalable superconducting quantum processor
+  year: 2025
+  zotero_key: RDICWGIH
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41534-024-00868-z
+  title: Mitigation of interfacial dielectric loss in aluminum-on-silicon superconducting qubits
+  year: 2024
+  zotero_key: FKRR7AYZ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/x4ny-17lk
+  title: Disentangling the impact of quasiparticles and two-level systems on the statistics of superconducting-qubit
+    lifetime
+  year: 2025
+  zotero_key: LNKL9CR2
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41534-024-00840-x
+  title: Systematic improvements in transmon qubit coherence enabled by niobium surface encapsulation
+  year: 2024
+  zotero_key: K9N5EXAF
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0284028
+  title: Terahertz near-field imaging of sidewall-induced losses in superconducting qubits
+  year: 2025
+  zotero_key: JA3YY97V
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2504.03481'
+  title: Native-oxide-passivated trilayer junctions for superconducting qubits
+  year: 2025
+  zotero_key: 6JUEBAQY
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.20.054008
+  title: 'Measurement-induced state transitions in a superconducting qubit: Within the rotating-wave approximation'
+  year: 2023
+  zotero_key: NFKJTV9L
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevx.7.011030
+  title: Strong Coupling Cavity QED with Gate-Defined Double Quantum Dots Enabled by a High Impedance
+    Resonator
+  year: 2017
+  zotero_key: HNABBSJP
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2412.16730'
+  title: Interface-sensitive microwave loss in superconducting tantalum films sputtered on c-plane sapphire
+  year: 2025
+  zotero_key: TG6Y8MVU
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/ncomms15785
+  title: Quantum annealing with all-to-all connected nonlinear oscillators
+  year: 2017
+  zotero_key: K6VW2HU9
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.10.034040
+  title: Rapid High-fidelity Multiplexed Readout of Superconducting Qubits
+  year: 2018
+  zotero_key: EA3U9S4H
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41534-019-0185-4
+  title: Entanglement stabilization using ancilla-based parity detection and real-time feedback in superconducting
+    circuits
+  year: 2019
+  zotero_key: S3IPD6M8
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.125.240502
+  title: Implementation of Conditional-Phase Gates based on tunable ZZ-Interactions
+  year: 2020
+  zotero_key: PFNB2U8A
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/nature06184
+  title: Coupling Superconducting Qubits via a Cavity Bus
+  year: 2007
+  zotero_key: A9EDIMNP
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physreva.69.062320
+  title: 'Cavity quantum electrodynamics for superconducting electrical circuits: an architecture for
+    quantum computation'
+  year: 2004
+  zotero_key: MHHN652X
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1088/1367-2630/aad1ea
+  title: 'The quantum technologies roadmap: a European community view'
+  year: 2018
+  zotero_key: JNW9PYWK
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/nature05461
+  title: Resolving photon number states in a superconducting circuit
+  year: 2007
+  zotero_key: D2T7KPXH
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.95.060501
+  title: Approaching Unit Visibility for Control of a Superconducting Qubit with Dispersive Readout
+  year: 2005
+  zotero_key: 7KTULLWY
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/nature07112
+  title: Climbing the Jaynes-Cummings Ladder and Observing its Sqrt(n) Nonlinearity in a Cavity QED System
+  year: 2008
+  zotero_key: LSG3HUXL
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.3010859
+  title: Coplanar waveguide resonators for circuit quantum electrodynamics
+  year: 2008
+  zotero_key: 83B39ZA3
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1126/science.1244324
+  title: Photon-mediated interactions between distant artificial atoms
+  year: 2013
+  zotero_key: AY3CQT98
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.94.123602
+  title: AC-Stark Shift and Dephasing of a Superconducting Qubit Strongly Coupled to a Cavity Field
+  year: 2005
+  zotero_key: ZAYJCDYK
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physreva.74.042318
+  title: 'Qubit-photon interactions in a cavity: Measurement induced dephasing and number splitting'
+  year: 2006
+  zotero_key: TA48EAW9
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1126/science.1149858
+  title: Observation of Berry's Phase in a Solid State Qubit
+  year: 2007
+  zotero_key: I74EJJ82
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/nature10713
+  title: Implementation of a Toffoli Gate with Superconducting Circuits
+  year: 2012
+  zotero_key: JZ86FV29
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/1qhb-r4fb
+  title: Calibrating magnetic flux control in superconducting circuits by compensating distortions on
+    timescales from nanoseconds up to tens of microseconds
+  year: 2025
+  zotero_key: XYKVC52R
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.23.044054
+  title: Mitigating Losses of Superconducting Qubits Strongly Coupled to Defect Modes
+  year: 2025
+  zotero_key: H2FW5EHQ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.134.120601
+  title: Fast Flux-Activated Leakage Reduction for Superconducting Quantum Circuits
+  year: 2025
+  zotero_key: 62JCN244
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1021/acs.nanolett.4c01791
+  title: Electric Dipole Coupling of a Bilayer Graphene Quantum Dot to a High-Impedance Microwave Resonator
+  year: 2024
+  zotero_key: 3SHK2CIY
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unlikely
+  status: todo
+- id: 10.1103/prxquantum.5.040326
+  title: 'Enhancing Dispersive Readout of Superconducting Qubits through Dynamic Control of the Dispersive
+    Shift: Experiment and Theory'
+  year: 2024
+  zotero_key: WYQDMBES
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.17460'
+  title: Improved error correction with leakage reduction units built into qubit measurement in a superconducting
+    quantum processor
+  year: 2025
+  zotero_key: KUXGWG9K
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.22331/q-2023-09-25-1118
+  title: 'Analysis of arbitrary superconducting quantum circuits accompanied by a Python package: SQcircuit'
+  year: 2023
+  zotero_key: 8MUPEF7N
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.110.040502
+  title: Improving Quantum Gate Fidelities by Using a Qubit to Measure Microwave Pulse Distortions
+  year: 2013
+  zotero_key: HFJB39WJ
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41567-023-02082-8
+  title: Two-level system hyperpolarization using a quantum Szilard engine
+  year: 2023
+  zotero_key: HUAK8S8J
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.3.040332
+  title: Identification of Different Types of High-Frequency Defects in Superconducting Qubits
+  year: 2022
+  zotero_key: 6YR3VTBP
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41467-024-48230-3
+  title: Mechanically induced correlated errors on superconducting qubits with relaxation times exceeding
+    0.4 ms
+  year: 2024
+  zotero_key: M8NZ682U
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41534-020-00359-x
+  title: Quantum sensors for microscopic tunneling systems
+  year: 2021
+  zotero_key: 37TZNAPE
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41567-023-02321-y
+  title: Emergence of highly coherent two-level systems in a noisy and dense quantum network
+  year: 2024
+  zotero_key: 232K8BWU
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41598-022-21256-7
+  title: Experimentally revealing anomalously large dipoles in the dielectric of a quantum circuit
+  year: 2022
+  zotero_key: DFBDTK6I
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s43246-024-00596-z
+  title: Alternating-bias assisted annealing of amorphous oxide tunnel junctions
+  year: 2024
+  zotero_key: IP2C673S
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1038/s41467-025-63783-7
+  title: Strong coupling between a single-photon and a two-photon Fock state
+  year: 2025
+  zotero_key: W6WJ25P8
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevb.77.180502
+  title: Suppressing charge noise decoherence in superconducting charge qubits
+  year: 2008
+  zotero_key: N2IKRAPE
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.111.243602
+  title: Nonequilibrium and Nonperturbative Dynamics of Ultrastrong Coupling in Open Lines
+  year: 2013
+  zotero_key: N3TULH6J
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1103/physrevlett.105.177001
+  title: Lifetime and Coherence of Two-Level Defects in a Josephson Junction
+  year: 2010
+  zotero_key: 7LD2SFMN
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.4744901
+  title: A Josephson junction defect spectrometer for measuring two-level systems
+  year: 2012
+  zotero_key: 89Q76SFG
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/prxquantum.4.020356
+  title: Two-Level-System Dynamics in a Superconducting Qubit Due to Background Ionizing Radiation
+  year: 2023
+  zotero_key: 725ERX3I
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2510.24615'
+  title: Efficient magic state cultivation with lattice surgery
+  year: 2025
+  zotero_key: NG8W7ZAL
+  type: preprint
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: 10.1103/physrevlett.103.097002
+  title: Energy Decay in Superconducting Josephson-Junction Qubits from Nonequilibrium Quasiparticle Excitations
+  year: 2009
+  zotero_key: IIILEKE7
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1088/2058-9565/ad199c
+  title: Wafer-scale uniformity of Dolan-bridge and bridgeless Manhattan-style Josephson junctions for
+    superconducting quantum processors
+  year: 2024
+  zotero_key: NBWE3X5P
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.21443'
+  title: 'Making sense of quantum teleportation: An intervention study on students'' conceptions using
+    a diagrammatic approach'
+  year: 2025
+  zotero_key: 22W8WMN6
+  type: preprint
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2511.15177'
+  title: 'Fail fast: techniques to probe rare events in quantum error correction'
+  year: 2025
+  zotero_key: DW9SZYYN
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2501.17807'
+  title: Readout-induced leakage of the fluxonium qubit
+  year: 2025
+  zotero_key: DSFD9HDA
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2502.00255'
+  title: Stress Accommodation in Nanoscale Dolan Bridges Designed for Superconducting Qubits
+  year: 2025
+  zotero_key: FPUXKVZF
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevapplied.22.054021
+  title: Parametrically controlled microwave-photonic interface for the fluxonium
+  year: 2024
+  zotero_key: MKEN88F3
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.121.060502
+  title: Fast and Unconditional All-Microwave Reset of a Superconducting Qubit
+  year: 2018
+  zotero_key: J2ATUX8P
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2512.03853'
+  title: Modelling the Impact of Device Imperfections on Electron Shuttling in SiMOS devices
+  year: 2025
+  zotero_key: 2AQZBEIT
+  type: preprint
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2511.05465'
+  title: 'Helios: A 98-qubit trapped-ion quantum computer'
+  year: 2025
+  zotero_key: 328D3FJQ
+  type: preprint
+  collections:
+  - Papers
+  relevance: unlikely
+  status: todo
+- id: '2511.22580'
+  title: Superconducting Qubit Gates Robust to Parameter Fluctuations
+  year: 2025
+  zotero_key: 5HTM3IPR
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.22764'
+  title: Raising the Cavity Frequency in cQED
+  year: 2025
+  zotero_key: M8E8VBKP
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.22365'
+  title: Ultrafast Single Qubit Gates through Multi-Photon Transition Removal
+  year: 2025
+  zotero_key: DQJUSW7W
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.21972'
+  title: Experimental signatures of a $σ_zσ_x$ beam-splitter interaction between a Kerr-cat and transmon
+    qubit
+  year: 2025
+  zotero_key: ZW4ZXN6P
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.08931'
+  title: All-nitride superconducting qubits based on atomic layer deposition
+  year: 2025
+  zotero_key: QHXYTBGP
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2511.03853'
+  title: Vortex-Controlled Quasiparticle Multiplication and Self-Growth Dynamics in Superconducting Resonators
+  year: 2025
+  zotero_key: KSMD6II6
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2509.01579'
+  title: Superstrong Dynamics and Directional Emission of a Giant Atom in a Structured Bath
+  year: 2025
+  zotero_key: MJV2S6DA
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2508.13150'
+  title: Driven-Dissipative Interpretation of Measurement-Induced State Transitions Beyond Semiclassical
+    Predictions
+  year: 2025
+  zotero_key: AFPVRMAW
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1088/1361-6633/adb072
+  title: Perturbative framework for engineering arbitrary Floquet Hamiltonian
+  year: 2025
+  zotero_key: Y7D7KU7P
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: unclear
+  status: todo
+- id: '2506.18232'
+  title: Towards a hybrid 3D transmon qubit with topological insulator-based Josephson junctions
+  year: 2025
+  zotero_key: F6I2VAUP
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2402.02118'
+  title: Generalized transmon Hamiltonian for Andreev spin qubits
+  year: 2024
+  zotero_key: 3YIF5GTC
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41563-021-01187-w
+  title: Hexagonal Boron Nitride (hBN) as a Low-loss Dielectric for Superconducting Quantum Circuits and
+    Qubits
+  year: 2022
+  zotero_key: F79T6NUC
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1021/acs.nanolett.1c04160
+  title: Miniaturizing transmon qubits using van der Waals materials
+  year: 2021
+  zotero_key: QFKQP6A7
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1038/s41586-023-05777-3
+  title: Universal logic with encoded spin qubits in silicon
+  year: 2023
+  zotero_key: QPGBWC3A
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevlett.107.240501
+  title: Observation of High Coherence in Josephson Junction Qubits Measured in a Three-Dimensional Circuit
+    QED Architecture
+  year: 2011
+  zotero_key: JNITLZ3E
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/yljv-b4kj
+  title: Offset Charge Dependence of Measurement-Induced Transitions in Transmons
+  year: 2025
+  zotero_key: EFE8B2KL
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: '2501.18521'
+  title: Impact of qubit anharmonicity on near-resonant Rabi oscillations
+  year: 2025
+  zotero_key: SMCBZ5FD
+  type: preprint
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1063/1.3529457
+  title: Quantitative evaluation of defect-models in superconducting phase qubits
+  year: 2010
+  zotero_key: U9CDNFYI
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: 10.1103/physrevx.10.011001
+  title: High-Fidelity Measurement of Qubits Encoded in Multilevel Superconducting Circuits
+  year: 2020
+  zotero_key: 6GYURHM7
+  type: journalArticle
+  collections:
+  - Papers
+  relevance: likely
+  status: todo
+- id: zotero:JL8X3EF6
+  title: Quantum measurement and entanglement of spin quantum bits in diamond
+  year: 2013
+  zotero_key: JL8X3EF6
+  type: thesis
+  collections:
+  - Thesis
+  relevance: unclear
+  status: todo
+- id: 10.1557/mrs.2013.229
+  title: Materials in superconducting quantum bits
+  year: 2013
+  zotero_key: ZAZU7QIA
+  type: journalArticle
+  collections:
+  - Misc
+  relevance: likely
+  status: todo
+- id: zotero:I8UBDW8U
+  title: Learn to Control Transmon Qubits Through Optimization
+  year: 2023
+  zotero_key: I8UBDW8U
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:GPRJIVGG
+  title: Heterogeneous Architectures for Superconducting Quantum Computing
+  year: 2024
+  zotero_key: GPRJIVGG
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:XDXUKXNV
+  title: Design of Microwave Superconducting Resonators for Materials Characterization
+  year: 2023
+  zotero_key: XDXUKXNV
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:GIJ3MCYM
+  title: Fast control of low-frequency fluxonium qubits
+  year: 2023
+  zotero_key: GIJ3MCYM
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:QBWUZ74Z
+  title: Circuit Quantum Electrodynamics
+  year: 2007
+  zotero_key: QBWUZ74Z
+  type: thesis
+  collections:
+  - Thesis
+  relevance: unclear
+  status: todo
+- id: zotero:JIZ89J7J
+  title: Increasing Lifetimes of Superconducting Qubits
+  year: 2022
+  zotero_key: JIZ89J7J
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:QJ46QVXU
+  title: Metrology of Quantum Control and Measurement in Superconducting Qubits
+  year: 2018
+  zotero_key: QJ46QVXU
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:CDQE94PV
+  title: The Physics of Superconducting Microwave Resonators
+  year: 2008
+  zotero_key: CDQE94PV
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:A6L3KNTV
+  title: Disentangling Losses in Tantalum Superconducting Circuits
+  year: 2025
+  zotero_key: A6L3KNTV
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:AXAYB4HF
+  title: Engineering Light Matter Interactions with Metastable States in a Heavy Fluxonium
+  year: 2019
+  zotero_key: AXAYB4HF
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:VJWUSI92
+  title: Building Blocks for Modular Circuit QED Quantum Computing
+  year: 2018
+  zotero_key: VJWUSI92
+  type: thesis
+  collections:
+  - Thesis
+  relevance: unclear
+  status: todo
+- id: zotero:BRPYR582
+  title: Thin-film 3D resonators for Superconducting Quantum Circuits
+  year: 2022
+  zotero_key: BRPYR582
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:JS9D9AUZ
+  title: Circuit Quantum Electrodynamics with Silicon Charge and Spin Qubits
+  year: 2018
+  zotero_key: JS9D9AUZ
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:RSIQPDAR
+  title: Towards the Fluxonium Quantum Processor
+  year: 2020
+  zotero_key: RSIQPDAR
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:5UKHH89U
+  title: Mitigating Leakage and Noise in Superconducting Quantum Computing
+  year: 2022
+  zotero_key: 5UKHH89U
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:ZAQVYPM8
+  title: Improving the Coherence of Superconducting Quantum Circuits through Loss Characterization and
+    Design Optimization
+  year: 2023
+  zotero_key: ZAQVYPM8
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:T8J5FUCX
+  title: Approaches to Building a Quantum Computer Based on Semiconductors
+  year: 2019
+  zotero_key: T8J5FUCX
+  type: thesis
+  collections:
+  - Thesis
+  relevance: unclear
+  status: todo
+- id: zotero:ACXWQUVZ
+  title: Design of Protected Superconducting Qubits
+  year: 2019
+  zotero_key: ACXWQUVZ
+  type: thesis
+  collections:
+  - Thesis
+  relevance: likely
+  status: todo
+- id: zotero:KTXHAXQ6
+  title: 'Lecture notes: Superconductivity'
+  year: null
+  zotero_key: KTXHAXQ6
+  type: journalArticle
+  collections:
+  - Textbooks
+  relevance: likely
+  status: todo
+- id: '2507.23169'
+  title: Effect of quasiparticles on the parameters of a gap-engineered transmon
+  year: 2025
+  zotero_key: RMD88RHM
+  type: preprint
+  collections: []
+  relevance: likely
+  status: todo
+- id: 10.1063/5.0016463
+  title: High quality three-dimensional aluminum microwave cavities
+  year: 2020
+  zotero_key: 8GZGFFT7
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+- id: 10.1038/nature05018
+  title: Supercurrent reversal in quantum dots
+  year: 2006
+  zotero_key: 64ZL3CBT
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+- id: zotero:JICMYFPI
+  title: Magnetic field compatible hybrid circuit quantum electrodynamics
+  year: 2019
+  zotero_key: JICMYFPI
+  type: thesis
+  collections:
+  - Thesis
+  relevance: unclear
+  status: todo
+- id: zotero:9LNPVBN9
+  title: Reducing the losses of the ﬂuxonium artiﬁcial atom
+  year: 2012
+  zotero_key: 9LNPVBN9
+  type: thesis
+  collections:
+  - Thesis
+  relevance: unclear
+  status: todo
+- id: zotero:RAJEYFJR
+  title: Realizing an Andreev Spin Qubit
+  year: 2012
+  zotero_key: RAJEYFJR
+  type: thesis
+  collections:
+  - Thesis
+  relevance: unlikely
+  status: todo
+- id: '2507.11536'
+  title: Understanding Quantum Information and Computation
+  year: 2025
+  zotero_key: 8ENW27IF
+  type: preprint
+  collections:
+  - Textbooks
+  relevance: unclear
+  status: todo
+- id: zotero:A34AYN6I
+  title: Quantum Mechanics for Engineers
+  year: null
+  zotero_key: A34AYN6I
+  type: journalArticle
+  collections:
+  - Textbooks
+  relevance: unclear
+  status: todo
+- id: zotero:AK2CFL67
+  title: Superconducting Qubits and the Physics of Josephson Junctions
+  year: null
+  zotero_key: AK2CFL67
+  type: journalArticle
+  collections:
+  - Textbooks
+  relevance: likely
+  status: todo
+- id: zotero:IZXU8M4C
+  title: Superinductance
+  year: 2012
+  zotero_key: IZXU8M4C
+  type: thesis
+  collections:
+  - Thesis
+  relevance: unclear
+  status: todo
