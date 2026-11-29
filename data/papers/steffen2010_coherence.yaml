@@ -1,0 +1,62 @@
+paper:
+  key: steffen2010_coherence
+  title: High-Coherence Hybrid Superconducting Qubit
+  authors:
+  - Matthias Steffen
+  - Shwetank Kumar
+  - David P. DiVincenzo
+  - J. R. Rozen
+  - George A. Keefe
+  - Mary Beth Rothwell
+  - Mark B. Ketchen
+  year: 2010
+  journal: Physical Review Letters
+  publication_date: 2010-09-01
+  arxiv: '1003.3054'
+  arxiv_date: 2010-03-16
+  doi: 10.1103/physrevlett.105.100502
+  institutions:
+  - IBM T.J. Watson Research Center
+  purpose:
+  - novel_qubit
+  - coherence
+  extraction: {by: claude, date: 2026-11-29, verified: false, notes: Values from text (Results).}
+  tags:
+  - capacitively shunted flux qubit
+  - low-impedance flux qubit
+  notes: 'Early capacitively shunted (''low-impedance'') three-junction flux qubit: T1 = 1.6 µs, T2* = 1.3 µs, echo
+    1.5 µs at the sweet spot (4.42 GHz).'
+devices:
+- id: D1
+  description: Three-junction flux qubit with 100 fF Al interdigitated shunt across the small junction (α ≈ 0.3)
+  materials:
+    substrate: silicon
+    substrate_detail: 200 mm, >1 kΩ·cm, no thermal oxide
+    base_metal: Nb
+    base_thickness_nm: 200
+    deposition: other:PVD
+    junction_material: Al/AlOx/Al
+    junction_detail: shadow evaporation through LOR5A/Ge/PMMA trilayer mask
+    fab_notes: Shunt capacitor is Al deposited with the junctions; Nb feedline/resonator/ground plane.
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: csfq
+    subtype: low-impedance three-junction
+    tunable: true
+    frequency_GHz: 4.4225
+    anharmonicity_MHz: 400
+    operating_point: sweet spot
+    source: {kind: text, location: Results}
+    coherence:
+    - quantity: T1
+      value_us: 1.6
+      source: {kind: text, location: Results}
+    - quantity: T2_star
+      value_us: 1.3
+      source: {kind: text, location: Results}
+    - quantity: T2_echo
+      value_us: 1.5
+      source: {kind: text, location: Results}
+      notes: data not shown in paper
+    notes: 'Positive anharmonicity (ω12 > ω10), ~400 MHz. At 7.12 GHz: T1 = 0.86 µs.'

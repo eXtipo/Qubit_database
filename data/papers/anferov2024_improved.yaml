@@ -1,0 +1,67 @@
+paper:
+  key: anferov2024_improved
+  title: Improved coherence in optically defined niobium trilayer-junction qubits
+  authors:
+  - Alexander Anferov
+  - Kan-Heng Lee
+  - Fang Zhao
+  - Jonathan Simon
+  - David I. Schuster
+  year: 2024
+  journal: Physical Review Applied
+  publication_date: 2024-02-23
+  arxiv: '2306.05883'
+  arxiv_date: 2023-06-09
+  doi: 10.1103/physrevapplied.21.024047
+  institutions:
+  - University of Chicago
+  - Stanford University
+  purpose:
+  - materials
+  - fabrication
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Per-qubit T1/T2 vs frequency are only plotted; recorded the best T1 (62.4 µs, frequency not stated in
+      text) as a summary entry without frequency, and the mean Q in notes.
+  tags:
+  - niobium trilayer
+  - Nb/Al/AlOx/Nb
+  - sidewall spacer
+  notes: 'All-Nb trilayer-junction transmons (optical lithography, SiO2 sidewall spacer removed after fab): T1 up
+    to 62.4 µs, mean Q1 = 2.57e5.'
+devices:
+- id: D1
+  description: Transmons with Nb/Al/AlOx/Nb trilayer junctions on sapphire (several wafers)
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane, annealed and chemically etched
+    substrate_treatment:
+    - solvent_clean
+    - piranha
+    - anneal
+    base_metal: Nb
+    base_thickness_nm: 160
+    deposition: ebeam_evaporation
+    etch: dry_icp
+    junction_material: Nb/AlOx/Nb
+    junction_style: trilayer
+    junction_detail: 80 nm Nb / 8 nm Al (oxidised in situ) / 150 nm Nb counter-electrode; SiO2 sidewall spacer
+    surface_treatment:
+    - other:NH4F/acetic acid (AlPAD) dip to remove SiO2 spacer
+    fab_notes: Plassys e-beam trilayer; Cl2/BCl3/Ar, CF4/CHF3/Ar and SF6/CHF3/O2/Ar plasma etches; ion-milled contacts.
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: all
+    type: transmon
+    n_qubits: 1
+    source: {kind: text, location: Results (Fig. 3)}
+    coherence:
+    - quantity: T1
+      value_us: 62.4
+      stat: best
+      source: {kind: text, location: Results (Fig. 3)}
+    notes: Average Q1 = ωT1 = 2.57e5 across devices (text); T2* within 2× of T1; less quasiparticle-sensitive above
+      160 mK.

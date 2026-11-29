@@ -2027,10 +2027,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2306.05883'
   kind: experiment
   priority: 7
+  record: anferov2024_improved
 - id: '2508.03973'
   title: Charge sensitivity in the transmon regime
   year: 2025
@@ -2729,10 +2730,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2103.09163'
   kind: experiment
   priority: 7
+  record: mamin2021_merged
 - id: '2603.11188'
   title: Rhenium as a material platform for long-lived transmon qubits
   year: 2026
@@ -3069,10 +3071,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1303.4071'
   kind: experiment
   priority: 7
+  record: chang2013_improved
 - id: 10.1103/physrevlett.127.180501
   title: Strong Quantum Computational Advantage Using a Superconducting Quantum Processor
   year: 2021
@@ -3221,10 +3224,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1003.3054'
   kind: experiment
   priority: 7
+  record: steffen2010_coherence
 - id: '2509.26024'
   title: Gradiometric, Fully Tunable C-Shunted Flux Qubits
   year: 2025

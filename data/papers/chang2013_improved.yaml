@@ -1,0 +1,114 @@
+paper:
+  key: chang2013_improved
+  title: Improved superconducting qubit coherence using titanium nitride
+  authors:
+  - Josephine B. Chang
+  - Michael R. Vissers
+  - Antonio D. Córcoles
+  - Martin Sandberg
+  - Jiansong Gao
+  - David W. Abraham
+  - Jerry M. Chow
+  - Jay M. Gambetta
+  - Mary Beth Rothwell
+  - George A. Keefe
+  - Matthias Steffen
+  - David P. Pappas
+  year: 2013
+  journal: Applied Physics Letters
+  publication_date: 2013-07-03
+  arxiv: '1303.4071'
+  arxiv_date: 2013-03-17
+  doi: 10.1063/1.4813269
+  institutions:
+  - IBM T.J. Watson Research Center
+  - NIST Boulder
+  purpose:
+  - materials
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Table I transcribed; Al comparison (~18 µs) is not attached to a specific device so not entered.
+  tags:
+  - TiN
+  - IDC transmon
+  notes: 'TiN-capacitor transmons on Si with SiN seed: T1 ≈ T2* ≈ 55–60 µs vs ~18 µs for lift-off Al.'
+devices:
+- id: D1
+  description: Transmons with TiN interdigitated shunt capacitors, Al/AlOx/Al shadow-evaporated junctions
+  materials:
+    substrate: silicon
+    substrate_detail: intrinsic, >20 kΩ·cm
+    substrate_treatment:
+    - hf_dip
+    base_metal: TiN
+    base_metal_detail: (200)-textured on ~2 nm SiN seed formed by Ar:N2 plasma
+    base_thickness_nm: 30
+    deposition: sputtering
+    etch: dry_icp
+    junction_material: Al/AlOx/Al
+    fab_notes: Reactive sputtering from Ti target; Cl2/BCl3 ICP etch, 125 nm Si recess.
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 15}
+  qubits:
+  - id: A
+    type: transmon
+    subtype: IDC-shunted
+    frequency_GHz: 2.989
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 53
+      stat: typical
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 58
+      stat: typical
+      source: {kind: table, location: Table I}
+    notes: IDC finger pitch 30 µm
+  - id: B
+    type: transmon
+    subtype: IDC-shunted
+    frequency_GHz: 2.954
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 55
+      stat: typical
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 56
+      stat: typical
+      source: {kind: table, location: Table I}
+    notes: IDC finger pitch 30 µm
+  - id: C
+    type: transmon
+    subtype: IDC-shunted
+    frequency_GHz: 3.235
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 26
+      stat: typical
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 21
+      stat: typical
+      source: {kind: table, location: Table I}
+    notes: IDC finger pitch 5 µm
+  - id: D
+    type: transmon
+    subtype: IDC-shunted
+    frequency_GHz: 3.31
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 26
+      stat: typical
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 2
+      stat: typical
+      source: {kind: table, location: Table I}
+    notes: IDC finger pitch 5 µm; T2* limited by poorly thermalised feed lines

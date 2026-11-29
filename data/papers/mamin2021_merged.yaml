@@ -1,0 +1,306 @@
+paper:
+  key: mamin2021_merged
+  title: 'Merged-Element Transmons: Design and Qubit Performance'
+  authors:
+  - H.J. Mamin
+  - E. Huang
+  - S. Carnevale
+  - C.T. Rettner
+  - N. Arellano
+  - M.H. Sherwood
+  - C. Kurter
+  - B. Trimm
+  - M. Sandberg
+  - R.M. Shelby
+  - M.A. Mueed
+  - B.A. Madon
+  - A. Pushp
+  - M. Steffen
+  - D. Rugar
+  year: 2021
+  journal: Physical Review Applied
+  publication_date: 2021-08-13
+  arxiv: '2103.09163'
+  arxiv_date: 2021-03-16
+  doi: 10.1103/physrevapplied.16.024023
+  institutions:
+  - IBM Almaden Research Center
+  purpose:
+  - novel_qubit
+  - coherence
+  extraction: {by: claude, date: 2026-11-29, verified: false, notes: Qubit table transcribed (best / mean ± std
+      over several hours).}
+  tags:
+  - merged-element transmon
+  - junction anneal
+  notes: Merged-element transmons (1.4–1.9 µm² Al/AlOx/Al junction is its own shunt capacitor, p_JJ ≈ 0.93); annealed
+    devices mean T1 up to ~90 µs.
+devices:
+- id: annealed
+  description: MET qubits with post-fab junction anneal (375–425 °C, 5 min)
+  materials:
+    substrate: silicon
+    substrate_detail: intrinsic high-resistivity (100)
+    base_metal: Nb
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_oxidation: static
+    junction_detail: bridgeless Manhattan, 50 nm Al1 / 100 nm Al2, 1 h oxidation at 600 torr; junction = shunt capacitor
+    surface_treatment:
+    - anneal
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: J4
+    type: transmon
+    subtype: merged-element
+    tunable: false
+    frequency_GHz: 3.808
+    anharmonicity_MHz: -414
+    source: {kind: table, location: Table II}
+    coherence:
+    - quantity: T1
+      value_us: 234
+      stat: best
+      source: {kind: table, location: Table II}
+    - quantity: T1
+      value_us: 89.9
+      uncertainty_us: 75.9
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II}
+    notes: junction area 1.4 µm², EJ/EC = 21; table lists |α|/2π, stored negative (transmon)
+  - id: K7
+    type: transmon
+    subtype: merged-element
+    tunable: false
+    frequency_GHz: 3.747
+    anharmonicity_MHz: -343
+    source: {kind: table, location: Table II}
+    coherence:
+    - quantity: T1
+      value_us: 109
+      stat: best
+      source: {kind: table, location: Table II}
+    - quantity: T1
+      value_us: 88.1
+      uncertainty_us: 12.6
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II}
+    - quantity: T2_echo
+      value_us: 50
+      stat: best
+      source: {kind: table, location: Table II}
+    - quantity: T2_echo
+      value_us: 41.1
+      uncertainty_us: 3.8
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II}
+    notes: junction area 1.9 µm², EJ/EC = 27; table lists |α|/2π, stored negative (transmon)
+  - id: J7
+    type: transmon
+    subtype: merged-element
+    tunable: false
+    frequency_GHz: 3.748
+    anharmonicity_MHz: -362
+    source: {kind: table, location: Table II}
+    coherence:
+    - quantity: T1
+      value_us: 154
+      stat: best
+      source: {kind: table, location: Table II}
+    - quantity: T1
+      value_us: 87.4
+      uncertainty_us: 52.5
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II}
+    notes: junction area 1.9 µm², EJ/EC = 25; table lists |α|/2π, stored negative (transmon)
+  - id: K5
+    type: transmon
+    subtype: merged-element
+    tunable: false
+    frequency_GHz: 3.771
+    anharmonicity_MHz: -339
+    source: {kind: table, location: Table II}
+    coherence:
+    - quantity: T1
+      value_us: 65
+      stat: best
+      source: {kind: table, location: Table II}
+    - quantity: T1
+      value_us: 50.3
+      uncertainty_us: 8.7
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II}
+    - quantity: T2_echo
+      value_us: 39
+      stat: best
+      source: {kind: table, location: Table II}
+    - quantity: T2_echo
+      value_us: 33.4
+      uncertainty_us: 3.1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II}
+    notes: junction area 1.9 µm², EJ/EC = 27; table lists |α|/2π, stored negative (transmon)
+  - id: J6
+    type: transmon
+    subtype: merged-element
+    tunable: false
+    frequency_GHz: 3.758
+    anharmonicity_MHz: -368
+    source: {kind: table, location: Table II}
+    coherence:
+    - quantity: T1
+      value_us: 41
+      stat: best
+      source: {kind: table, location: Table II}
+    - quantity: T1
+      value_us: 38.1
+      uncertainty_us: 1.6
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II}
+    - quantity: T2_echo
+      value_us: 46
+      stat: best
+      source: {kind: table, location: Table II}
+    - quantity: T2_echo
+      value_us: 43.3
+      uncertainty_us: 2.2
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II}
+    notes: junction area 1.9 µm², EJ/EC = 24; table lists |α|/2π, stored negative (transmon)
+- id: unannealed
+  description: MET qubits without junction anneal
+  materials:
+    substrate: silicon
+    substrate_detail: intrinsic high-resistivity (100)
+    base_metal: Nb
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_oxidation: static
+    junction_detail: bridgeless Manhattan, 50 nm Al1 / 100 nm Al2, 1 h oxidation at 600 torr; junction = shunt capacitor
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A6
+    type: transmon
+    subtype: merged-element
+    tunable: false
+    frequency_GHz: 4.978
+    anharmonicity_MHz: -404
+    source: {kind: table, location: Table II}
+    coherence:
+    - quantity: T1
+      value_us: 41
+      stat: best
+      source: {kind: table, location: Table II}
+    - quantity: T1
+      value_us: 34.4
+      uncertainty_us: 3.9
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II}
+    - quantity: T2_echo
+      value_us: 28
+      stat: best
+      source: {kind: table, location: Table II}
+    - quantity: T2_echo
+      value_us: 21.1
+      uncertainty_us: 2.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II}
+    notes: junction area 1.9 µm², EJ/EC = 32; table lists |α|/2π, stored negative (transmon)
+  - id: B9
+    type: transmon
+    subtype: merged-element
+    tunable: false
+    frequency_GHz: 4.521
+    anharmonicity_MHz: -439
+    source: {kind: table, location: Table II}
+    coherence:
+    - quantity: T1
+      value_us: 23
+      stat: best
+      source: {kind: table, location: Table II}
+    - quantity: T1
+      value_us: 16.9
+      uncertainty_us: 6.4
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II}
+    notes: junction area 1.4 µm², EJ/EC = 25; table lists |α|/2π, stored negative (transmon)
+  - id: A9
+    type: transmon
+    subtype: merged-element
+    tunable: false
+    frequency_GHz: 4.61
+    anharmonicity_MHz: -426
+    source: {kind: table, location: Table II}
+    coherence:
+    - quantity: T1
+      value_us: 29
+      stat: best
+      source: {kind: table, location: Table II}
+    - quantity: T1
+      value_us: 16.1
+      uncertainty_us: 8.6
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II}
+    notes: junction area 1.4 µm², EJ/EC = 26; table lists |α|/2π, stored negative (transmon)
+  - id: A5
+    type: transmon
+    subtype: merged-element
+    tunable: false
+    frequency_GHz: 5.032
+    anharmonicity_MHz: -417
+    source: {kind: table, location: Table II}
+    coherence:
+    - quantity: T1
+      value_us: 32
+      stat: best
+      source: {kind: table, location: Table II}
+    - quantity: T1
+      value_us: 14.6
+      uncertainty_us: 6.2
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II}
+    - quantity: T2_echo
+      value_us: 32
+      stat: best
+      source: {kind: table, location: Table II}
+    - quantity: T2_echo
+      value_us: 20.5
+      uncertainty_us: 6.8
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II}
+    notes: junction area 1.9 µm², EJ/EC = 31; table lists |α|/2π, stored negative (transmon)
+  - id: B7
+    type: transmon
+    subtype: merged-element
+    tunable: false
+    frequency_GHz: 4.503
+    anharmonicity_MHz: -376
+    source: {kind: table, location: Table II}
+    coherence:
+    - quantity: T1
+      value_us: 15
+      stat: best
+      source: {kind: table, location: Table II}
+    - quantity: T1
+      value_us: 11.8
+      uncertainty_us: 2.3
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table II}
+    notes: junction area 1.9 µm², EJ/EC = 30; table lists |α|/2π, stored negative (transmon)
