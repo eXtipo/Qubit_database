@@ -1,0 +1,271 @@
+paper:
+  key: abraham2026_fast
+  title: Fast Microwave-free State Preparation and Measurement of Superconducting Qubits
+  authors:
+  - R. Abraham
+  - F. Amet
+  - P. Anderson
+  - M. Arrigo
+  - J. Arteaga
+  - C. J. Ballard
+  - C. Barker
+  - T. Barnes
+  - P. Bechmann
+  - R. Bhatt
+  - K. Blaine
+  - T. M. Borman
+  - J. Botimer
+  - G. R. Boyd
+  - P. Bradley
+  - A. D. Brandon
+  - T. K. Bristol
+  - A. Bulkos
+  - R. M. Burnett
+  - D. Burrowes
+  - D. N. Cakan
+  - N. Carniero
+  - T. Chamberlin
+  - D. Chen
+  - M. Chilcote
+  - B. G. Christensen
+  - I. Christie
+  - J. Clark
+  - D. Clarke
+  - J. M. Cochran
+  - J. C. Collini
+  - K. Connolly
+  - G. Costa
+  - D. Cowger
+  - B. Dalfort
+  - R. D. Dawson
+  - D. Davies
+  - S. Deitemeyer
+  - N. DeNigris
+  - F. Densmore
+  - S. J. Di Giacomo
+  - S. G. Diamond
+  - R. DiCiro
+  - S. M. Disseler
+  - K. Dixon
+  - J. Donnelly
+  - E. Donohue
+  - M. Downing
+  - B. Eastin
+  - N. Edwards
+  - M. Ehsani
+  - S. Ellis
+  - R. Epstein
+  - D. Ferguson
+  - P. Fischer
+  - S. Friedensen
+  - D. Gabriel
+  - M. A. Gettelman
+  - A. Gillam
+  - G. Gilmore
+  - J. Goode
+  - E. Goodwin
+  - M. Gottschalk
+  - A. L. Graninger
+  - T. Graves-Abe
+  - J. Hackley
+  - N. Hartman
+  - B. Heacock
+  - B. Heischmidt
+  - P. Helms
+  - R. Hinkey
+  - B. Hong
+  - S. T. Howard
+  - D. Jensen
+  - N. Johns
+  - D. R. Johnson
+  - J. Johnson
+  - H. Kaplan
+  - Z. Keane
+  - S. Keebaugh
+  - C. Kegerreis
+  - K. Kelcourse-Oquendo
+  - M. S. Khalil
+  - D. Killeen
+  - A. S. Knutson
+  - T. Kohler
+  - M. Kornecki
+  - F. Koutsouli
+  - A. Krick
+  - K. L. Krycka
+  - J. Kuan
+  - D. Lad
+  - J. R. Lane
+  - N. J. Laurita
+  - A. C. Lee
+  - A. R. Lemmon
+  - E. M. Leonard
+  - L. M. D. Leonard
+  - J. Leventis
+  - M. P. Lilly
+  - A. Lisiewski
+  - L. Llano
+  - M. Longo
+  - C. Lostoski
+  - Z. Lou
+  - M. G. Loving
+  - D. Ludwig
+  - N. Luhrs
+  - J. L. Lund
+  - K. A. Maddock
+  - R. J. Magyar
+  - K. Mahmud
+  - T. A. Manning
+  - A. I. Marakov
+  - A. D. McCreary
+  - P. F. McLaughlin
+  - J. R. Medford
+  - E. Metz
+  - A. L. Middleton
+  - A. Miklich
+  - R. Miller
+  - J. Mlack
+  - M. Mucci
+  - N. Mungo
+  - T. Murphy
+  - R. E. Murray
+  - O. Naaman
+  - J. Nakamura
+  - M. Noevere
+  - S. Novikov
+  - M. E. Nowakowski
+  - C. Nunez
+  - K. N. Ogg
+  - B. Oshokoya
+  - D. Paz
+  - A. Pesetski
+  - T. Pillsbury
+  - C. Pinion
+  - A. D. Pitcock
+  - A. J. Przybysz
+  - P. Quarterman
+  - D. Queen
+  - I. Ramos
+  - S. L. Reed
+  - D. Reitz
+  - M. Rennie
+  - S. Reza
+  - B. Richman
+  - K. H. Rigdon
+  - C. Rotella
+  - M. Rudolph
+  - E. Sadler
+  - T. Safford
+  - D. Saha
+  - A. E. Saia
+  - D. I. Santiago
+  - R. Schwartz
+  - A. Schwarzkopf
+  - M. Scott-Jones
+  - S. L. Sendelbach
+  - S. J. Shapiro
+  - A. N. Sharma
+  - M. E. Sherwin
+  - A. Sierakowski
+  - J. N. Sills
+  - R. Simha
+  - N. Siwak
+  - J. Smith
+  - C. Snyder
+  - H. Solomon
+  - N. S. Sperlein
+  - L. St. Marie
+  - K. Stalpes
+  - S. F. Steers
+  - Z. Stegen
+  - R. M. Stein
+  - T. I. Stephenson
+  - M. Stoutimore
+  - J. D. Strand
+  - J. A. Strong
+  - E. Swain
+  - S. Swami
+  - A. Tamang
+  - I. Thompson
+  - A. B. Tokarchik
+  - N. Tralshawala
+  - D. Tran
+  - S. Tyler
+  - L. Upton
+  - G. Van Dyke
+  - J. Vannucci
+  - K. Vempati
+  - J. S. Vogel
+  - R. Vyas
+  - M. Wagner
+  - P. Warner
+  - N. Washington
+  - B. Way
+  - M. A. Wayne
+  - D. Wehella-Gamage
+  - M. E. Weippert
+  - T. Weitzel
+  - J. Wenner
+  - L. White
+  - S. Whitsitt
+  - A. Wilkinson
+  - R. Willey
+  - I. Yandow
+  - J. Yang
+  - L. Yu
+  - F. Yumiceva
+  - V. Zheng
+  - R. Zimmerman
+  - C. Zinn
+  - J. Ziskind
+  year: 2026
+  arxiv: '2609.01334'
+  arxiv_date: 2026-09-01
+  institutions:
+  - Northrop Grumman Mission Systems
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: From arXiv PDF text (no LaTeX). Computational-qubit circuit type not specified in the text read; SPAM
+      fidelity definition not stated, recorded as 'other'.
+  tags:
+  - SFQ-compatible
+  - flux qubit readout
+  - quantum flux parametron
+  - microwave-free
+  notes: 'Microwave-free SPAM: adiabatic swap of the computational qubit into a flux qubit, ~10 ns readout, ~99%
+    across 282 qubits, best 99.7%.'
+devices:
+- id: D1
+  description: Computational qubit (~7 GHz) read out via inductively coupled flux qubit (~18 GHz) and QFP chain
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: CQ
+    type: other:computational qubit with flux-qubit readout
+    frequency_GHz: 7
+    source: {kind: text, location: Introduction / Discussion}
+    coherence:
+    - quantity: T1
+      value_us: 50
+      source: {kind: supplement, location: Fig. S2B text}
+    notes: frequency approximate (~7 GHz)
+  readout:
+  - fidelity: 0.997
+    stat: best
+    definition: other
+    duration_ns: 10
+    method: other:adiabatic swap to flux qubit
+    amplifier: other:quantum flux parametron (QFP) chain
+    source: {kind: text, location: Introduction / Discussion}
+    notes: state preparation + measurement fidelity
+  - fidelity: 0.99
+    stat: typical
+    n_qubits: 282
+    definition: other
+    duration_ns: 10
+    method: other:adiabatic swap to flux qubit
+    amplifier: other:quantum flux parametron (QFP) chain
+    source: {kind: text, location: Introduction / Discussion}
+    notes: '''consistent fidelities approaching 99%'' across 282 qubits'

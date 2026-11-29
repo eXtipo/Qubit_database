@@ -1107,9 +1107,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: theory (flux-noise coupling model)
 - id: '2608.25484'
   title: Low-leakage superconducting-qubit measurement with sub-100-ns total duration
   year: 2026
@@ -1165,10 +1166,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2601.04975'
   kind: experiment
   priority: 7
+  record: beaulieu2026_fast
 - id: '2609.01334'
   title: Fast Microwave-free State Preparation and Measurement of Superconducting Qubits
   year: 2026
@@ -1177,9 +1179,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: abraham2026_fast
 - id: 10.1007/s10909-017-1787-x
   title: Multiplexing Superconducting Qubit Circuit for Single Microwave Photon Generation
   year: 2017
@@ -1717,9 +1720,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: singer2026_interfacial
 - id: '2607.07798'
   title: Observation of coherent flux-charge interaction in a gate-tunable fluxonium
   year: 2026
@@ -3448,10 +3452,11 @@
   collections:
   - Papers
   relevance: likely
-  status: skip
+  status: done
   kind: experiment
   priority: 7
   reason: duplicate of 10.1103/m348-gy75
+  record: beaulieu2026_fast
 - id: '2601.02137'
   title: Flux-noise-resilient transmon qubit via a doubly-connected gradiometric design
   year: 2026

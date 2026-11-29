@@ -1,0 +1,104 @@
+paper:
+  key: singer2026_interfacial
+  title: Interfacial Strain and Structural Defects Govern the Performance of Tantalum Superconducting Waveguide
+    Resonators
+  authors:
+  - Moritz Singer
+  - Harsh Gupta
+  - Benedikt Schoof
+  - Elena Willinger
+  - Anton Orekhov
+  - Marc Tornow
+  year: 2026
+  arxiv: '2607.02238'
+  arxiv_date: 2026-07-02
+  institutions:
+  - TU Munich
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Qi at n≈1 from text (resonator section); TaN-seed value only plotted.
+  tags:
+  - tantalum
+  - seed layer
+  - strain
+  notes: '200 nm Ta sputtered on Si at 20–600 °C or on ~10 nm Nb/TiN/TaN seeds: n≈1 Qi up to 1.46e6 (Ta on Nb);
+    20 °C β-Ta only 5e4.'
+devices:
+- id: Ta_20C
+  description: Ta sputtered on Si at 20 °C (β-phase)
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (100)
+    base_metal: Ta
+    base_thickness_nm: 200
+    deposition: sputtering
+    deposition_temperature_C: 20
+    base_metal_detail: β-Ta
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: best
+    geometry: cpw
+    Qi_low_power: 50000.0
+    n_photon_low: 1
+    temperature_mK: 100
+    source: {kind: text, location: Resonator measurements section}
+    notes: almost power independent
+- id: Ta_600C
+  description: Ta sputtered on Si at 600 °C (α-phase)
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (100)
+    base_metal: Ta
+    base_thickness_nm: 200
+    deposition: sputtering
+    deposition_temperature_C: 600
+    base_metal_detail: α-Ta
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: best
+    geometry: cpw
+    Qi_low_power: 1270000.0
+    n_photon_low: 1
+    temperature_mK: 100
+    source: {kind: text, location: Resonator measurements section}
+- id: Ta_on_TiN
+  description: Ta sputtered at 20 °C on ~10 nm TiN seed
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (100)
+    base_metal: Ta
+    base_thickness_nm: 200
+    deposition: sputtering
+    deposition_temperature_C: 20
+    base_metal_detail: α-Ta on TiN seed
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: best
+    geometry: cpw
+    Qi_low_power: 910000.0
+    n_photon_low: 1
+    temperature_mK: 100
+    source: {kind: text, location: Resonator measurements section}
+- id: Ta_on_Nb
+  description: Ta sputtered at 20 °C on ~10 nm Nb seed
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (100)
+    base_metal: Ta
+    base_thickness_nm: 200
+    deposition: sputtering
+    deposition_temperature_C: 20
+    base_metal_detail: α-Ta on Nb seed
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: best
+    geometry: cpw
+    Qi_low_power: 1460000.0
+    n_photon_low: 1
+    temperature_mK: 100
+    source: {kind: text, location: Resonator measurements section}
