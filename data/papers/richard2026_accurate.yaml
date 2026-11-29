@@ -1,0 +1,113 @@
+paper:
+  key: richard2026_accurate
+  title: Accurate gap control of 3D-integrated superconducting quantum circuits using asymmetric indium architecture
+    and multi-angle flip-chip bonding
+  authors:
+  - L. Richard
+  - N. Bruckmoser
+  - J. Feigl
+  - D. Bunch
+  - A. Bhattacharjee
+  - L. Koch
+  - I. Tsitsilin
+  - V. P. Bader
+  - H. Hu
+  - L. Södergren
+  - S. Filipp
+  year: 2026
+  arxiv: '2610.21435'
+  arxiv_date: 2026-10-15
+  institutions:
+  - TU Munich
+  - Walther-Meißner-Institut
+  purpose:
+  - fabrication
+  - coherence
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Averages from text (Device characterization). Per-qubit values only in violin plots.
+  tags:
+  - flip-chip
+  - indium bumps
+  notes: 'Asymmetric-indium flip-chip bonding (20 µm bumps on control chip, 200 nm pads on qubit chip): T1 avg 159
+    µs, T2,echo avg 294 µs, comparable to planar.'
+devices:
+- id: flipchip
+  description: 'Flip-chip module: qubit chip bonded to control chip via asymmetric In bumps (SU-8 spacers)'
+  materials:
+    substrate: silicon
+    substrate_detail: 100 mm DSP
+    substrate_treatment:
+    - piranha
+    - boe
+    base_metal: Nb
+    base_thickness_nm: 150
+    deposition: sputtering
+    fab_notes: Thick In (thermal evap) + SU-8 spacers only on control chip; 200 nm In pads on qubit chip; multi-angle
+      bonding.
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: all
+    type: transmon
+    n_qubits: 6
+    frequency_GHz: 3.75
+    source: {kind: text, location: Sec. V Device characterization}
+    coherence:
+    - quantity: T1
+      value_us: 159
+      uncertainty_us: 14
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: text, location: Sec. V Device characterization}
+      notes: average over 6 qubits × 100 measurements; individual T1 > 200 µs
+    - quantity: T2_echo
+      value_us: 294
+      uncertainty_us: 42
+      stat: mean
+      time_averaged: true
+      duration_h: 24
+      source: {kind: text, location: Sec. V Device characterization}
+    notes: f_q = 3.75 ± 0.06 GHz average over the six isolated qubits
+  resonators:
+  - id: qubit_chip
+    geometry: cpw
+    Qi_low_power: 1930000.0
+    n_photon_low: 1
+    stat: mean
+    source: {kind: text, location: Conclusion}
+    notes: ± 0.40e6; resonators on the qubit chip, 4–8 GHz
+  - id: control_chip
+    geometry: cpw
+    Qi_low_power: 900000.0
+    n_photon_low: 1
+    stat: mean
+    source: {kind: text, location: Conclusion}
+    notes: resonators on the control chip (SU-8/thick In environment)
+- id: planar_ref
+  description: Planar transmon reference sample, same process
+  materials:
+    substrate: silicon
+    substrate_detail: 100 mm DSP
+    substrate_treatment:
+    - piranha
+    - boe
+    base_metal: Nb
+    base_thickness_nm: 150
+    deposition: sputtering
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: all
+    type: transmon
+    n_qubits: 6
+    source: {kind: text, location: Sec. V Device characterization}
+    coherence:
+    - quantity: T1
+      value_us: 167
+      uncertainty_us: 34
+      stat: mean
+      time_averaged: true
+      source: {kind: text, location: Sec. V Device characterization}

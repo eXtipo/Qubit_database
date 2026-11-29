@@ -248,3 +248,19 @@ def sync_status_with_records(queue_path: Path = QUEUE_PATH) -> int:
             changed += 1
     save_queue(queue, queue_path)
     return changed
+
+
+def set_status(ident: str, status: str, reason: str | None = None, queue_path: Path = QUEUE_PATH) -> dict:
+    """Set the status of one queue entry, matched by id or resolved arXiv id."""
+    if status not in STATUSES:
+        raise ValueError(f"status must be one of {STATUSES}")
+    queue = load_queue(queue_path)
+    hits = [e for e in queue if ident in (e["id"], e.get("arxiv"))]
+    if not hits:
+        raise KeyError(f"{ident} not in queue")
+    for e in hits:
+        e["status"] = status
+        if reason:
+            e["reason"] = reason
+    save_queue(queue, queue_path)
+    return hits[0]

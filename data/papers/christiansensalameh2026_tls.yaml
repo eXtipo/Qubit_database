@@ -1,0 +1,91 @@
+paper:
+  key: christiansensalameh2026_tls
+  title: TLS loss in superconducting resonators on epitaxial hBN thin films
+  authors:
+  - J. Christiansen-Salameh
+  - D. J. Temples
+  - R. Linehan
+  - S. Sussman
+  - Aloyse Maille
+  - F. Abouzahr
+  - L. Alexis
+  - K. Anyang
+  - D. Bowring
+  - G. Bratrud
+  - E. Celi
+  - A. H. Colón Cesaní
+  - R. Khatiwada
+  - D. Molenaar
+  - O. Peek
+  - A. Rodriguez
+  - O. Seidel
+  - D. Schlom
+  - D. Sotir
+  - S. Uemura
+  - Y. Wu
+  - E. Figueroa-Feliciano
+  - D. Baxter
+  - Z. Tian
+  year: 2026
+  arxiv: '2610.12556'
+  arxiv_date: 2026-10-08
+  institutions:
+  - Fermilab
+  - Northwestern University
+  - Illinois Institute of Technology
+  - Cornell University
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Per-substrate medians from text; Qi_low_power = 1/median δ_i^LP. Resonator f/Qc table not entered.
+  tags:
+  - hBN
+  - 2D materials
+  - phonon
+  notes: 'Nb CPW resonators on MBE few-layer (~3 nm) hBN on c-plane sapphire vs control: median δ_LP 4.5e-6 vs 1.65e-6.'
+devices:
+- id: hBN
+  description: Nb CPW resonators on ~3 nm epitaxial hBN (MBE) on sapphire
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Nb
+    base_thickness_nm: 61
+    deposition: sputtering
+    fab_notes: few-layer hBN grown by MBE, rotationally aligned to sapphire; Nb sputtered in same batch as control
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 222222
+    n_photon_low: 1
+    stat: median
+    n_resonators: 8
+    tls_loss: 5.54e-06
+    fit_method: DCM
+    source: {kind: text, location: Results}
+    notes: 1/median δ_i^LP (δ = 4.5e-06); Kopas 2022 open-source 8-resonator layout, 4.3–6.8 GHz
+- id: control
+  description: Nb CPW resonators directly on sapphire (control, same batch)
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Nb
+    base_thickness_nm: 61
+    deposition: sputtering
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 606061
+    n_photon_low: 1
+    stat: median
+    n_resonators: 8
+    tls_loss: 3.43e-06
+    fit_method: DCM
+    source: {kind: text, location: Results}
+    notes: 1/median δ_i^LP (δ = 1.65e-06); Kopas 2022 open-source 8-resonator layout, 4.3–6.8 GHz

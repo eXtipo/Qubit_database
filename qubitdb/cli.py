@@ -166,6 +166,11 @@ def cmd_queue(args) -> int:
             print(f"{e.get('priority', ''):>3} {e.get('kind', ''):10s} {e['id']:38s} arXiv:{ax or '-':11s} "
                   f"{e.get('year') or '':5} {(e.get('title') or '')[:80]}")
         return 0
+    elif args.action == "skip":
+        for ident in args.ids:
+            e = queue.set_status(ident, "skip", args.reason)
+            print(f"skipped {e['id']}: {args.reason}")
+        return 0
     elif args.action == "zotero":
         added, existing, no_id = queue.import_zotero(collection=args.collection)
         print(f"added {added}, refreshed {existing} already queued; {no_id} have no DOI/arXiv id (queued as zotero:<key>)")
@@ -240,12 +245,14 @@ def main(argv=None) -> int:
     c.set_defaults(fn=cmd_candidates)
 
     q = sub.add_parser("queue", help="manage the reading queue (data/queue.yaml)")
-    q.add_argument("action", choices=["zotero", "import", "list", "triage", "next"],
+    q.add_argument("action", choices=["zotero", "import", "list", "triage", "next", "skip"],
                    help="zotero: sync from the Zotero Web API; import: from a .bib/.json export; list; "
                         "triage: resolve arXiv ids + rank by abstract; next: highest-priority todo entries")
     q.add_argument("-n", type=int, default=20, help="next: how many")
     q.add_argument("--kind", help="next: only this kind (experiment, theory, review, ...)")
     q.add_argument("file", nargs="?", help="Zotero export (.bib or CSL .json) for import")
+    q.add_argument("--ids", nargs="+", default=[], help="skip: queue ids or arXiv ids")
+    q.add_argument("--reason", help="skip: why (no extractable numbers, theory, ...)")
     q.add_argument("--collection", help="zotero: only this collection (by name)")
     q.add_argument("--status", choices=["todo", "done", "skip"])
     q.add_argument("--relevance", choices=["likely", "unclear", "unlikely"])

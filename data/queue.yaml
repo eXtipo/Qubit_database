@@ -532,9 +532,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: TLS/excursion dynamics study; coherence only shown as time traces, no summary values
 - id: '2610.31885'
   title: Optimal Control of a Fluxonium Circuit with the Q-PRONTO Numerical Method
   year: 2026
@@ -719,9 +720,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: richard2026_accurate
 - id: '2006.10817'
   title: Fast, Lifetime-Preserving Readout for High-Coherence Quantum Annealers
   year: 2020
@@ -776,9 +778,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: junction I-V / Jc characterisation only; no qubit or resonator Q
 - id: '2610.11125'
   title: Sub-MHz SWAP spectroscopy of two-level systems in superconducting qubits
   year: 2026
@@ -811,9 +814,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: calibration-method study; only bounds (1q XEB error < 0.4%), no tabulated fidelities/coherence
 - id: '2610.13417'
   title: 'Modelling Josephson Junctions with Boundary Conditions: Towards High-Fidelity Models for Superconducting
     Qubits'
@@ -834,9 +838,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: christiansensalameh2026_tls
 - id: 10.1109/ucmmt67044.2025.11287786
   title: Fermat Spiral Spoof Plasmonic Skyrmions for Ultra-Compact and High-Sensitivity Sensing
   year: 2025
@@ -879,9 +884,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: no coherence/gate/readout/resonator-Q data (method, calibration, packaging or etch study)
 - id: 10.1103/physrevb.103.174103
   title: Quantifying dynamics and interactions of individual spurious low-energy fluctuators in superconducting
     circuits
@@ -1228,9 +1234,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: no coherence/gate/readout/resonator-Q data (method, calibration, packaging or etch study)
 - id: zotero:ENRY2ZDP
   title: 'The scattering coeﬃcients of superconducting microwave resonators: I. Transfer-matrix approach'
   year: null
