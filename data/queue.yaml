@@ -5884,9 +5884,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: bland2025_2d
 - id: '2509.22593'
   title: Investigation of Parasitic Two-Level Systems in Merged-Element Transmon Qubits
   year: 2025
