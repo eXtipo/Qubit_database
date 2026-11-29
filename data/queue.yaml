@@ -4524,9 +4524,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: purkayastha2025_transmon
 - id: '2508.09267'
   title: Scalable Fluxonium-Transmon Architecture for Error Corrected Quantum Processors
   year: 2025
@@ -6737,9 +6738,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: sethi2025_native
 - id: 10.1103/physrevapplied.20.054008
   title: 'Measurement-induced state transitions in a superconducting qubit: Within the rotating-wave approximation'
   year: 2023
@@ -7040,9 +7042,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: xin2026_improved
 - id: 10.22331/q-2023-09-25-1118
   title: 'Analysis of arbitrary superconducting quantum circuits accompanied by a Python package: SQcircuit'
   year: 2023
@@ -7288,9 +7291,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: bista2025_readout
 - id: '2502.00255'
   title: Stress Accommodation in Nanoscale Dolan Bridges Designed for Superconducting Qubits
   year: 2025

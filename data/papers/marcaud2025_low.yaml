@@ -56,6 +56,8 @@ devices:
     deposition: sputtering
     base_metal_detail: α-Ta sputtered at room temperature on Nb seed layer
     deposition_temperature_C: 20
+    surface_treatment:
+    - boe
   environment: {architecture: 2d_planar}
   resonators:
   - id: w30
@@ -67,6 +69,7 @@ devices:
     center_width_um: 30
     source: {kind: table, location: Table I}
     notes: median δ1ph = 1.6e-7 over all resonators/repeats
+    gap_um: 30
   - id: w3
     geometry: cpw
     Qi_low_power: 2439024
@@ -76,6 +79,7 @@ devices:
     center_width_um: 3
     source: {kind: table, location: Table I}
     notes: median δ1ph = 4.1e-7 over all resonators/repeats
+    gap_um: 3
 - id: HT_Ta
   description: α-Ta sputtered at high temperature
   materials:
@@ -84,6 +88,8 @@ devices:
     base_metal: Ta
     deposition: sputtering
     base_metal_detail: α-Ta sputtered at high temperature
+    surface_treatment:
+    - boe
   environment: {architecture: 2d_planar}
   resonators:
   - id: w30
@@ -95,6 +101,7 @@ devices:
     center_width_um: 30
     source: {kind: table, location: Table I}
     notes: median δ1ph = 2.4e-7 over all resonators/repeats
+    gap_um: 30
   - id: w3
     geometry: cpw
     Qi_low_power: 3448276
@@ -104,3 +111,4 @@ devices:
     center_width_um: 3
     source: {kind: table, location: Table I}
     notes: median δ1ph = 2.9e-7 over all resonators/repeats
+    gap_um: 3

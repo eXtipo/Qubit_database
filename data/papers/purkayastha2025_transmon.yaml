@@ -1,0 +1,63 @@
+paper:
+  key: purkayastha2025_transmon
+  title: Transmon qubit using Sn as a junction superconductor
+  authors:
+  - Amrita Purkayastha
+  - Amritesh Sharma
+  - Param J. Patel
+  - An-Hsi Chen
+  - Connor P. Dempsey
+  - Shreyas Asodekar
+  - Subhayan Sinha
+  - Maxime Tomasian
+  - Mihir Pendharkar
+  - Christopher J. Palmstrøm
+  - Moïra Hocevar
+  - Kun Zuo
+  - Michael Hatridge
+  - Sergey M. Frolov
+  year: 2025
+  arxiv: '2508.04007'
+  arxiv_date: 2025-08-06
+  institutions:
+  - University of Pittsburgh
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Best values from text; T1 and T2 maxima occur at different gate points.
+  tags:
+  - gatemon
+  - Sn
+  - InAs nanowire
+  notes: 'Gatemon with InAs nanowire coated by superconducting Sn: T1 up to 26.9 µs at 3.494 GHz, T2E up to 1.8
+    µs; 3 GHz gate tuning.'
+devices:
+- id: D1
+  description: Transmon with Sn/InAs nanowire junction
+  materials: {junction_material: 'other:InAs nanowire with Sn shell', junction_style: nanowire}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: lowf
+    type: gatemon
+    tunable: true
+    frequency_GHz: 3.494
+    source: {kind: text, location: Coherence times section}
+    coherence:
+    - quantity: T1
+      value_us: 26.9
+      uncertainty_us: 0.7
+      stat: best
+      source: {kind: text, location: Coherence times section}
+  - id: highf
+    type: gatemon
+    tunable: true
+    source: {kind: text, location: Coherence times section}
+    coherence:
+    - quantity: T2_echo
+      value_us: 1.8
+      stat: best
+      source: {kind: text, location: Coherence times section}
+    notes: longest echo dephasing at higher gate-tuned frequencies

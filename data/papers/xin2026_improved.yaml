@@ -1,0 +1,95 @@
+paper:
+  key: xin2026_improved
+  title: Improved Error Correction with Leakage Reduction Units Built into Qubit Measurement in a Superconducting
+    Quantum Processor
+  authors:
+  - Yuejie Xin
+  - Sean L. M. van der Meer
+  - Marc Serra-Peralta
+  - Tim H. F. Vroomans
+  - Matvey Finkel
+  - Hendrik M. Veen
+  - Marc W. Beekman
+  - Leonardo DiCarlo
+  year: 2026
+  journal: PRX Quantum
+  publication_date: 2026-09-21
+  arxiv: '2511.17460'
+  arxiv_date: 2025-11-21
+  doi: 10.1103/y66v-988s
+  institutions:
+  - QuTech / TU Delft
+  - TNO
+  purpose:
+  - error_correction
+  - readout
+  - processor
+  extraction: {by: claude, date: 2026-11-29, verified: false, notes: Supplementary parameter table (device averages
+      ± spread).}
+  tags:
+  - leakage reduction unit
+  - three-level readout
+  - surface code
+  notes: Leakage-reduction units built into readout (98.4% leakage removal) for QEC memory/stability experiments
+    on a transmon processor.
+devices:
+- id: D1
+  description: Surface-code transmon processor with individual Purcell filters
+  environment: {architecture: 2d_planar, purcell_filter: true}
+  qubits:
+  - id: data
+    type: transmon
+    n_qubits: 1
+    source: {kind: table, location: SM parameter table}
+    coherence:
+    - quantity: T1
+      value_us: 20
+      uncertainty_us: 9
+      stat: mean
+      source: {kind: table, location: SM parameter table}
+    notes: average over data qubits
+  - id: measure
+    type: transmon
+    n_qubits: 1
+    source: {kind: table, location: SM parameter table}
+    coherence:
+    - quantity: T1
+      value_us: 32
+      uncertainty_us: 8
+      stat: mean
+      source: {kind: table, location: SM parameter table}
+    - quantity: T2_star
+      value_us: 22
+      uncertainty_us: 9
+      stat: mean
+      source: {kind: table, location: SM parameter table}
+    notes: average over measure qubits
+  - id: Z3
+    type: transmon
+    frequency_GHz: 5.941
+    source: {kind: table, location: SM parameter table}
+    coherence:
+    - quantity: T1
+      value_us: 11
+      source: {kind: table, location: SM parameter table}
+    - quantity: T2_star
+      value_us: 13
+      source: {kind: table, location: SM parameter table}
+    notes: qubit used for LRU calibration; anharmonicity listed as 306 MHz (magnitude)
+  readout:
+  - qubits:
+    - measure
+    fidelity: 0.986
+    uncertainty: 0.001
+    stat: mean
+    definition: assignment
+    method: dispersive_purcell
+    source: {kind: table, location: SM parameter table}
+    notes: g–e assignment fidelity of measure qubits (memory experiments)
+  - qubits:
+    - Z3
+    fidelity: 0.992
+    definition: assignment
+    method: dispersive_purcell
+    source: {kind: abstract}
+    notes: 2-state readout with LRU-enhanced measurement; 3-state 98.2%

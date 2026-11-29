@@ -1,0 +1,82 @@
+paper:
+  key: bista2025_readout
+  title: Readout-induced leakage of the fluxonium qubit
+  authors:
+  - Aayam Bista
+  - Matthew Thibodeau
+  - Ke Nie
+  - Kaicheung Chow
+  - Bryan K. Clark
+  - Angela Kou
+  year: 2025
+  arxiv: '2501.17807'
+  arxiv_date: 2025-01-29
+  institutions:
+  - University of Illinois Urbana-Champaign
+  purpose:
+  - readout
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Hamiltonian and T1 tables; readout fidelities from text (~95% initial measurement, device A).
+  tags:
+  - fluxonium
+  - readout-induced leakage
+  - QND
+  notes: 'Readout-induced leakage in fluxonium: non-QND transitions to higher states; T1(ge) 70–200 µs at half flux.'
+devices:
+- id: D1
+  description: Fluxonium devices A–C dispersively read out
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A
+    type: fluxonium
+    tunable: true
+    EJ_GHz: 2.68
+    EC_GHz: 1.09
+    EL_GHz: 0.32
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I/II}
+    coherence:
+    - quantity: T1
+      value_us: 70
+      source: {kind: table, location: Table I/II}
+    notes: T1(e→f) = 25 µs; T2E ~100 µs (text)
+  - id: B
+    type: fluxonium
+    tunable: true
+    EJ_GHz: 2.49
+    EC_GHz: 1.06
+    EL_GHz: 0.32
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I/II}
+    coherence:
+    - quantity: T1
+      value_us: 84
+      source: {kind: table, location: Table I/II}
+    notes: T1(e→f) = 14 µs; T2E ~100 µs (text)
+  - id: C
+    type: fluxonium
+    tunable: true
+    EJ_GHz: 2.25
+    EC_GHz: 1.08
+    EL_GHz: 0.32
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I/II}
+    coherence:
+    - quantity: T1
+      value_us: 200
+      source: {kind: table, location: Table I/II}
+    notes: T1(e→f) = 23 µs; T2E ~100 µs (text)
+  readout:
+  - qubits:
+    - A
+    fidelity: 0.95
+    stat: typical
+    definition: other
+    duration_ns: 5000
+    method: dispersive
+    source: {kind: text, location: Results}
+    notes: initial-measurement readout fidelity ≈ 95%

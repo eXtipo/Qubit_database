@@ -1,0 +1,108 @@
+paper:
+  key: sethi2025_native
+  title: Native-oxide-passivated trilayer junctions for superconducting qubits
+  authors:
+  - Pankaj Sethi
+  - Om Prakash
+  - Jukka-Pekka Kaikkonen
+  - Mikael Kervinen
+  - Elsa T. Mannila
+  - Mário Ribeiro
+  - Debopam Datta
+  - Christopher W. Förbom
+  - Jorden Senior
+  - Renan P. Loreto
+  - Joel Hätinen
+  - Klaara Viisanen
+  - Jukka I. Väyrynen
+  - Alberto Ronzani
+  - Antti Kemppinen
+  - Visa Vesterinen
+  - Mika Prunnila
+  - Joonas Govenius
+  year: 2025
+  arxiv: '2504.03481'
+  arxiv_date: 2025-04-04
+  institutions:
+  - VTT Technical Research Centre of Finland
+  purpose:
+  - fabrication
+  - materials
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-29
+    verified: false
+    notes: Single-junction transmon table (App.) + best example from Fig. caption. Double-junction-qubit statistics
+      only plotted.
+  tags:
+  - trilayer junction
+  - native-oxide passivation
+  - NAPA
+  - subtractive fabrication
+  notes: 'Native-oxide-passivated Nb/Al-AlOx/Nb trilayer (NAPA) junctions: time-averaged T1 up to ~30 µs at 5 GHz
+    (Q ~1e6); Al/AlOx/Al reference 140 µs.'
+devices:
+- id: NAPA
+  description: Transmons with native-oxide-passivated Nb trilayer junctions (subtractive patterning)
+  materials:
+    substrate: silicon
+    base_metal: Nb
+    junction_material: Nb/AlOx/Nb
+    junction_style: trilayer
+    junction_detail: Nb/Al-AlOx/Nb trilayer with native-oxide sidewall passivation (no deposited dielectric)
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: D0.8
+    type: transmon
+    frequency_GHz: 4.389
+    anharmonicity_MHz: -176
+    EC_GHz: 0.162
+    source: {kind: table, location: App. single-junction transmon table}
+    coherence:
+    - quantity: T1
+      value_us: 12.6
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: App. single-junction transmon table}
+    notes: nominal junction 0.8 µm, wafer D, C_J = 22 fF
+  - id: E0.612
+    type: transmon
+    frequency_GHz: 4.848
+    anharmonicity_MHz: -208
+    EC_GHz: 0.185
+    source: {kind: table, location: App. single-junction transmon table}
+    coherence:
+    - quantity: T1
+      value_us: 15.2
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: App. single-junction transmon table}
+    notes: nominal junction 0.612 µm, wafer E, C_J = 7 fF
+  - id: best
+    type: transmon
+    frequency_GHz: 5.17
+    source: {kind: figure, location: Fig. 3 caption}
+    coherence:
+    - quantity: T1
+      value_us: 36
+      source: {kind: figure, location: Fig. 3 caption}
+      notes: single decay trace
+- id: AlOx_ref
+  description: Reference transmon with conventional Al/AlOx/Al junction (0.2 µm)
+  materials: {substrate: silicon, base_metal: Nb, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: ref
+    type: transmon
+    frequency_GHz: 4.294
+    anharmonicity_MHz: -220
+    EC_GHz: 0.196
+    source: {kind: table, location: App. single-junction transmon table}
+    coherence:
+    - quantity: T1
+      value_us: 140
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: App. single-junction transmon table}
+    notes: C_J = 1 fF
