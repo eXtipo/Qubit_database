@@ -1,0 +1,50 @@
+paper:
+  key: jin2015_thermal
+  title: Thermal and Residual Excited-State Population in a 3D Transmon Qubit
+  authors:
+  - X. Y. Jin
+  - A. Kamal
+  - A. P. Sears
+  - T. Gudmundsen
+  - D. Hover
+  - J. Miloshi
+  - R. Slattery
+  - F. Yan
+  - J. Yoder
+  - T. P. Orlando
+  - S. Gustavsson
+  - W. D. Oliver
+  year: 2015
+  journal: Physical Review Letters
+  publication_date: 2015-06-15
+  arxiv: '1412.2772'
+  arxiv_date: 2014-12-08
+  doi: 10.1103/physrevlett.114.240501
+  institutions:
+  - MIT RLE
+  - MIT Lincoln Laboratory
+  purpose:
+  - noise_study
+  extraction: {by: claude, date: 2026-11-30, verified: false, notes: Values from text.}
+  tags:
+  - 3D transmon
+  - excited-state population
+  - thermalization
+  notes: 3D transmon (4.7 GHz) thermalized with bath 35–150 mK; residual excited population ~0.1% below 35 mK; T1
+    = 80 µs.
+devices:
+- id: D1
+  description: 3D transmon in Al cavity with Cu/SiC-Stycast-lined IR shield
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al}
+  environment: {architecture: 3d_cavity, ir_shielding: true, magnetic_shielding: true, mxc_temperature_mK: 15}
+  qubits:
+  - id: Q
+    type: transmon
+    subtype: 3D
+    frequency_GHz: 4.7
+    excited_population: 0.001
+    source: {kind: text, location: Introduction / Results}
+    coherence:
+    - quantity: T1
+      value_us: 80
+      source: {kind: text, location: Introduction / Results}

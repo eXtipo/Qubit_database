@@ -95,6 +95,5 @@ devices:
     method: process_tomography
     mechanism: cross_resonance
     coupler: CPW bus resonator
-    duration_ns: 190
     source: {kind: table, location: Table I (QPT)}
     notes: raw QPT incl. SPAM (purified 0.9968); 190 ns is total sequence time incl. tomography pulses

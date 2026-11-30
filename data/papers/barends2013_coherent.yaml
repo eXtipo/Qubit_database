@@ -1,0 +1,74 @@
+paper:
+  key: barends2013_coherent
+  title: Coherent Josephson Qubit Suitable for Scalable Quantum Integrated Circuits
+  authors:
+  - R. Barends
+  - J. Kelly
+  - A. Megrant
+  - D. Sank
+  - E. Jeffrey
+  - Y. Chen
+  - Y. Yin
+  - B. Chiaro
+  - J. Mutus
+  - C. Neill
+  - P. O’Malley
+  - P. Roushan
+  - J. Wenner
+  - T. C. White
+  - A. N. Cleland
+  - John M. Martinis
+  year: 2013
+  journal: Physical Review Letters
+  publication_date: 2013-08-22
+  arxiv: '1304.2322'
+  arxiv_date: 2013-04-08
+  doi: 10.1103/physrevlett.111.080502
+  institutions:
+  - UC Santa Barbara
+  purpose:
+  - coherence
+  - novel_qubit
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: Best values from text; per-qubit T1 vs frequency only plotted. Geometry table gives f_max for six qubits.
+  tags:
+  - Xmon
+  - landmark
+  notes: 'Xmon qubit: planar tunable transmon with T1 up to 44 µs, T2* = 15 µs and T2(echo) = 20 µs at the sweet
+    spot.'
+devices:
+- id: D1
+  description: Xmon qubits (MBE Al on oxygen-cleaned sapphire), cross-shaped capacitors with varying S, W
+  materials:
+    substrate: sapphire
+    substrate_treatment:
+    - anneal
+    base_metal: Al
+    deposition: mbe
+    junction_material: Al/AlOx/Al
+    fab_notes: MBE Al on oxygen-cleaned sapphire (Megrant 2012 process)
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: best
+    type: transmon
+    subtype: xmon
+    tunable: true
+    operating_point: flux-insensitive point
+    source: {kind: text, location: Results}
+    coherence:
+    - quantity: T1
+      value_us: 44
+      stat: best
+      source: {kind: text, location: Results}
+    - quantity: T2_star
+      value_us: 15
+      stat: best
+      source: {kind: text, location: Results}
+    - quantity: T2_echo
+      value_us: 20
+      stat: best
+      source: {kind: text, location: Results}
+    notes: f_max of the six measured Xmons 5.85–6.16 GHz; anharmonicity ~ -220 MHz

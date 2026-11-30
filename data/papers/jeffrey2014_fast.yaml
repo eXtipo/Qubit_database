@@ -1,0 +1,74 @@
+paper:
+  key: jeffrey2014_fast
+  title: Fast Accurate State Measurement with Superconducting Qubits
+  authors:
+  - Evan Jeffrey
+  - Daniel Sank
+  - J. Y. Mutus
+  - T. C. White
+  - J. Kelly
+  - R. Barends
+  - Y. Chen
+  - Z. Chen
+  - B. Chiaro
+  - A. Dunsworth
+  - A. Megrant
+  - P. J. J. O’Malley
+  - C. Neill
+  - P. Roushan
+  - A. Vainsencher
+  - J. Wenner
+  - A. N. Cleland
+  - John M. Martinis
+  year: 2014
+  journal: Physical Review Letters
+  publication_date: 2014-05-15
+  arxiv: '1401.0257'
+  arxiv_date: 2014-01-01
+  doi: 10.1103/physrevlett.112.190504
+  institutions:
+  - UC Santa Barbara
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: Abstract/caption values. '99.8% accuracy' not unambiguously separation vs. state fidelity (figure shows
+      both), recorded with definition 'other'.
+  tags:
+  - bandpass Purcell filter
+  - multiplexed readout
+  - landmark
+  notes: 'Bandpass Purcell filter enables fast multiplexed readout of four Xmons: best 99.8% in 140 ns; three of
+    four reach 99% in 200 ns.'
+devices:
+- id: D1
+  description: Four Xmon qubits with λ/4 readout resonators multiplexed through a common bandpass (Purcell) filter
+  n_qubits_on_chip: 4
+  materials: {substrate: sapphire, base_metal: Al}
+  environment: {architecture: 2d_planar, purcell_filter: true}
+  qubits:
+  - id: all
+    type: transmon
+    subtype: xmon
+    n_qubits: 4
+    source: {kind: abstract}
+  readout:
+  - fidelity: 0.998
+    stat: best
+    definition: other
+    duration_ns: 140
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: abstract}
+    notes: fastest of four qubits
+  - fidelity: 0.99
+    stat: typical
+    n_qubits: 3
+    definition: other
+    duration_ns: 200
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: figure, location: Fig. 5 caption}
+    notes: three of four qubits reach 99% in 200 ns

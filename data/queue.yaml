@@ -3078,11 +3078,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1211.2017'
   kind: experiment
   priority: 7
   landmark: true
+  record: sandberg2013_radiation
 - id: '1606.09262'
   title: Improved superconducting qubit coherence with high-temperature substrate annealing
   year: 2016
@@ -4883,11 +4884,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1412.2772'
   kind: experiment
   priority: 7
   landmark: true
+  record: jin2015_thermal
 - id: 10.1063/1.3637047
   title: Surface loss simulations of superconducting coplanar waveguide resonators
   year: 2011
@@ -8014,11 +8016,12 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: barends2013_coherent
 - id: '2207.06431'
   title: Suppressing quantum errors by scaling a surface code logical qubit
   year: null
@@ -8119,11 +8122,12 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: jeffrey2014_fast
 - id: '1910.11333'
   title: Quantum supremacy using a programmable superconducting processor
   year: null

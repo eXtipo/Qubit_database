@@ -1,0 +1,64 @@
+paper:
+  key: sandberg2013_radiation
+  title: Radiation-suppressed superconducting quantum bit in a planar geometry
+  authors:
+  - Martin Sandberg
+  - Michael R. Vissers
+  - Thomas A. Ohki
+  - Jiansong Gao
+  - José Aumentado
+  - Martin Weides
+  - David P. Pappas
+  year: 2013
+  journal: Applied Physics Letters
+  publication_date: 2013-02-19
+  arxiv: '1211.2017'
+  arxiv_date: 2012-11-09
+  doi: 10.1063/1.4792698
+  institutions:
+  - IBM T.J. Watson Research Center
+  purpose:
+  - coherence
+  extraction: {by: claude, date: 2026-11-30, verified: false, notes: Values from text/caption.}
+  tags:
+  - planar transmon
+  - radiation suppression
+  - ground plane
+  notes: 'Planar transmons with radiation-suppressing design: q1 T1 = 11.7 µs, T2(echo) = 8.7 µs; q2 Purcell-limited
+    T1 = 2.1 µs.'
+devices:
+- id: D1
+  description: Two planar transmons in a radiation-suppressed (sample-box / ground-plane) geometry
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.24
+    EJ_GHz: 15
+    source: {kind: text, location: Results}
+    coherence:
+    - quantity: T1
+      value_us: 11.7
+      uncertainty_us: 0.2
+      source: {kind: text, location: Results}
+    - quantity: T2_echo
+      value_us: 8.7
+      uncertainty_us: 0.3
+      source: {kind: text, location: Results}
+  - id: q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 6.18
+    EJ_GHz: 21
+    source: {kind: text, location: Results}
+    coherence:
+    - quantity: T1
+      value_us: 2.1
+      uncertainty_us: 0.1
+      source: {kind: text, location: Results}
+    - quantity: T2_echo
+      value_us: 4.6
+      uncertainty_us: 0.2
+      source: {kind: text, location: Results}
+    notes: T1 at Purcell limit
