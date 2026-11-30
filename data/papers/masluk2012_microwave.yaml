@@ -1,0 +1,70 @@
+paper:
+  key: masluk2012_microwave
+  title: 'Microwave Characterization of Josephson Junction Arrays: Implementing a Low Loss Superinductance'
+  authors:
+  - Nicholas A. Masluk
+  - Ioan M. Pop
+  - Archana Kamal
+  - Zlatko K. Minev
+  - Michel H. Devoret
+  year: 2012
+  journal: Physical Review Letters
+  publication_date: 2012-09-27
+  arxiv: '1206.2964'
+  arxiv_date: 2012-06-13
+  doi: 10.1103/physrevlett.109.137002
+  institutions:
+  - Yale University
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source. Qi values are reported as lower bounds (loss 'better than' 27/18 ppm); recorded at the
+      stated value. Frequency of the double-array resonator not stated.
+  tags:
+  - superinductor
+  - JJ array
+  notes: 'Headline: JJ-array superinductance (100-300 nH) with internal loss < 20 ppm and self-resonance > 10 GHz.'
+devices:
+- id: JJA_LC
+  description: Lumped LC resonators whose inductance is an 80-junction Al/AlOx/Al array (single or two in parallel),
+    hanger-coupled to a CPW
+  materials:
+    substrate: sapphire
+    substrate_detail: C-plane
+    base_metal: Al
+    deposition: ebeam_evaporation
+    etch: liftoff
+    junction_material: Al/AlOx/Al
+    junction_style: bridge_free
+    junction_oxidation: static
+    junction_detail: 0.14 µm × 5 µm junctions (1:35 aspect); static oxidation 1:3 O2:Ar, 100 Torr, 10 min; Plassys
+      UMS300
+    superinductor: jj_array
+    substrate_treatment:
+    - o2_ash
+    fab_notes: 100 kV EBL (Vistec 5000+) on PMMA/MMA; bridge-free double-angle evaporation
+  environment: {mxc_temperature_mK: 15, packaging: copper box, magnetic_shielding: true, notes: Al-Cryoperm-Al shield
+      with Cryoperm cap; copper powder filters; HEMT}
+  resonators:
+  - id: 80JJ
+    geometry: lumped
+    frequency_GHz: 4.355
+    Qi_low_power: 37000
+    n_photon_low: 1
+    Qc: 5000
+    stat: single
+    temperature_mK: 15
+    source: {kind: text, location: 'main text; Fig. 2(a), Fig. 3(b) caption'}
+    notes: lower bound (Q_int > 37,000); superinductance loss < 27 ppm
+  - id: 2x80JJ
+    geometry: lumped
+    Qi_low_power: 56000
+    Qc: 5000
+    stat: single
+    temperature_mK: 15
+    source: {kind: text, location: main text; Fig. 2(b)}
+    notes: two 80-junction arrays in parallel; loss < 18 ppm (lower bound on Qi)

@@ -155,8 +155,8 @@ def _ascii(s: str) -> str:
 
 
 def make_key(authors: list[str], year: int, title: str) -> str:
-    last = _ascii(authors[0].split(",")[0].split()[-1] if authors else "anon").lower()
-    last = re.sub(r"[^a-z]", "", last)
+    first = next((a for a in authors if a and a.split(",")[0].split()), "")
+    last = re.sub(r"[^a-z]", "", _ascii(first.split(",")[0].split()[-1] if first else "anon").lower()) or "anon"
     words = [w for w in re.findall(r"[a-z0-9]+", _ascii(title).lower()) if w not in _STOP]
     return f"{last}{year}_{words[0] if words else 'paper'}"
 

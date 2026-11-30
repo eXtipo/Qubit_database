@@ -1,0 +1,89 @@
+paper:
+  key: earnest2018_realization
+  title: Realization of a <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline"><mml:mi mathvariant="normal">Λ</mml:mi></mml:math>
+    System with Metastable States of a Capacitively Shunted Fluxonium
+  authors:
+  - N. Earnest
+  - S. Chakram
+  - Y. Lu
+  - N. Irons
+  - R. K. Naik
+  - N. Leung
+  - L. Ocola
+  - D. A. Czaplewski
+  - B. Baker
+  - Jay Lawrence
+  - Jens Koch
+  - D. I. Schuster
+  year: 2018
+  journal: Physical Review Letters
+  publication_date: 2018-04-13
+  arxiv: '1707.00656'
+  arxiv_date: 2017-07-03
+  doi: 10.1103/physrevlett.120.150504
+  institutions:
+  - University of Chicago
+  purpose:
+  - novel_qubit
+  - coherence
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source. The 8 ms lifetime is the abstract's 'up to 8 ms' for the metastable fluxon state; the flux/frequency
+      of that point is only in Fig. 3a, so no frequency is recorded (Q not derivable). T2* range at Φ=0.078Φ0; flux
+      of the 1.3 µs echo not stated explicitly (same Raman-transition context).
+  tags:
+  - heavy fluxonium
+  - Lambda system
+  notes: 'Headline: capacitively shunted (''heavy'') fluxonium with metastable fluxon-state lifetimes up to 8 ms.'
+devices:
+- id: D1
+  description: Heavy fluxonium (43 fF shunt, 100-junction array) capacitively coupled to a readout resonator, 2D
+    cQED
+  n_qubits_on_chip: 1
+  materials:
+    substrate: sapphire
+    substrate_detail: 430 µm C-plane
+    base_metal: Nb
+    base_thickness_nm: 150
+    deposition: ebeam_evaporation
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: bridge_free
+    junction_oxidation: static
+    junction_detail: 30 nm Al, 50 mbar O2 45 min, 60 nm Al (±29°); capping oxide 3 mbar 5 min; overlap pads to Nb
+      after in-situ Ar ion mill
+    superinductor: jj_array
+    surface_treatment:
+    - ion_mill
+    fab_notes: Nb base layer by optical lithography + RIE at wafer scale; MMA-PMMA bridgeless junction mask; NMP
+      liftoff 80 °C
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: g0-g1
+    type: fluxonium
+    subtype: heavy fluxonium
+    tunable: true
+    EJ_GHz: 8.11
+    EC_GHz: 0.46
+    EL_GHz: 0.24
+    operating_point: fluxon transition, 0 ≤ |Φ| < 0.45Φ0
+    source: {kind: text, location: 'main text, circuit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 8000.0
+      stat: best
+      source: {kind: abstract, location: 'abstract: ''lifetimes up to 8 ms'''}
+    - quantity: T2_star
+      range_us:
+      - 0.5
+      - 0.55
+      stat: single
+      source: {kind: text, location: 'Fig. 3c caption, Φ=0.078Φ0 (Raman Ramsey)'}
+    - quantity: T2_echo
+      value_us: 1.3
+      n_pulses: 1
+      stat: single
+      source: {kind: text, location: 'main text, Raman spin echo'}
+    notes: fluxon transition frequency ≤ 4.65 GHz; Raman π-pulse fidelity ~90%

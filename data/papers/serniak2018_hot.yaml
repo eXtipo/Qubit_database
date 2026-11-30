@@ -1,0 +1,84 @@
+paper:
+  key: serniak2018_hot
+  title: Hot Nonequilibrium Quasiparticles in Transmon Qubits
+  authors:
+  - K. Serniak
+  - M. Hays
+  - G. de Lange
+  - S. Diamond
+  - S. Shankar
+  - L. D. Burkhart
+  - L. Frunzio
+  - M. Houzet
+  - M. H. Devoret
+  year: 2018
+  journal: Physical Review Letters
+  publication_date: 2018-10-10
+  arxiv: '1803.00476'
+  arxiv_date: 2018-03-01
+  doi: 10.1103/physrevlett.121.157701
+  institutions:
+  - Yale University
+  purpose:
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source, Table S1 'Summary of device parameters'. Offset-charge-sensitive transmons (EJ/EC = 23
+      for A); frequency is the parity-averaged f01. Readout fidelity 'single-shot ≈ 0.97 in 3.84 µs' — definition
+      not specified, recorded as assignment.
+  tags:
+  - quasiparticles
+  - charge parity
+  notes: 'Headline: QP tunneling causes ~30% of relaxation; QP-limited T1 ≈ 211 µs (A), 278 µs (B).'
+devices:
+- id: OCS
+  description: Offset-charge-sensitive Al transmons (samples A, B) in Al 3D rectangular cavities
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    deposition: ebeam_evaporation
+    etch: liftoff
+    junction_material: Al/AlOx/Al
+    junction_detail: 20 nm + 30 nm Al at ±20°, Plassys UMS300
+    fab_notes: A4 PMMA / EL13 PMMA-MAA bilayer, 100 keV Vistec EBPG 5000+
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 20, packaging: Al 3D rectangular readout cavity}
+  qubits:
+  - id: A
+    type: transmon
+    subtype: offset-charge-sensitive 3D transmon
+    tunable: false
+    frequency_GHz: 4.4
+    source: {kind: supplement, location: Table S1}
+    coherence:
+    - quantity: T1
+      value_us: 95.0
+      uncertainty_us: 5.0
+      stat: mean
+      source: {kind: supplement, location: Table S1}
+    notes: charge-parity switching time T_P = 77±1 µs; QP-limited T1 = 211±3 µs, non-QP limit 177±2 µs
+    effective_temperature_mK: 160
+  - id: B
+    type: transmon
+    subtype: offset-charge-sensitive 3D transmon
+    tunable: false
+    frequency_GHz: 4.255
+    source: {kind: supplement, location: Table S1}
+    coherence:
+    - quantity: T1
+      value_us: 44.0
+      uncertainty_us: 2.0
+      stat: mean
+      source: {kind: supplement, location: Table S1}
+    notes: charge-parity switching time T_P = 96±1 µs; QP-limited T1 = 278±8 µs, non-QP limit 61±1 µs
+  readout:
+  - fidelity: 0.97
+    definition: assignment
+    stat: single
+    duration_ns: 3840
+    method: dispersive
+    amplifier: jpc
+    source: {kind: text, location: 'Supplement, measurement setup'}
+    notes: '''single-shot qubit-readout fidelity of ≈0.97''; χ/2π = 3.8 MHz'

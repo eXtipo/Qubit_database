@@ -1,0 +1,278 @@
+paper:
+  key: wang2015_surface
+  title: Surface participation and dielectric loss in superconducting qubits
+  authors:
+  - C. Wang
+  - C. Axline
+  - Y. Y. Gao
+  - T. Brecht
+  - Y. Chu
+  - L. Frunzio
+  - M. H. Devoret
+  - R. J. Schoelkopf
+  year: 2015
+  journal: Applied Physics Letters
+  publication_date: 2015-10-19
+  arxiv: '1509.01854'
+  arxiv_date: 2015-09-06
+  doi: 10.1063/1.4934486
+  institutions:
+  - Yale University
+  purpose:
+  - materials
+  - coherence
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source, Table S1. One qubit entry per measured qubit (designs with several qubits list several
+      T1s). Frequencies are the paper's blanket 'ω/2π ≈ 6 GHz' for all devices. p_MS* (excluding near-junction leads)
+      in notes, units 1e-4.
+  tags:
+  - surface participation
+  - 3D transmon
+  notes: 'Headline: 1/T1 ∝ surface participation; tanδ_MS + 1.2 tanδ_SA + 0.1 tanδ_MA = 2.6e-3; best T1 95 µs (design
+    A).'
+devices:
+- id: 3D_designs
+  description: Al 3D transmons of four geometric designs (A, B, C_w pad-gap series, D) varying surface participation
+  materials:
+    substrate: sapphire
+    substrate_detail: 430 µm c-plane EFG
+    base_metal: Al
+    base_thickness_nm: 80
+    deposition: ebeam_evaporation
+    etch: liftoff
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_oxidation: static
+    junction_detail: 20 nm + 60 nm Al; Ar/O2 85/15 at 15 Torr 12 min; capping oxide 3 Torr 10 min
+    substrate_treatment:
+    - solvent_clean
+    - o2_ash
+    fab_notes: MMA/PMMA bilayer, Al anti-charging layer, Plassys MEB550S/UMS300; 40 W Ar/O2 plasma clean 30 s before
+      deposition; NMP liftoff 60 °C
+  environment: {architecture: 3d_cavity, notes: cavity ≈ 9 GHz; Purcell negligible; quasiparticle decay monitored/suppressed}
+  qubits:
+  - id: A-1
+    type: transmon
+    subtype: 3D transmon, design A
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 75.0
+      uncertainty_us: 6.0
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 0.99e-4 (excl. leads < 1 µm)
+  - id: A-2
+    type: transmon
+    subtype: 3D transmon, design A
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 66.0
+      uncertainty_us: 7.0
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 0.99e-4 (excl. leads < 1 µm)
+  - id: A-3
+    type: transmon
+    subtype: 3D transmon, design A
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 95.0
+      uncertainty_us: 8.0
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 0.99e-4 (excl. leads < 1 µm)
+  - id: B-1
+    type: transmon
+    subtype: 3D transmon, design B
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 34.0
+      uncertainty_us: 4.0
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 1.64e-4 (excl. leads < 1 µm)
+  - id: B-2
+    type: transmon
+    subtype: 3D transmon, design B
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 45.0
+      uncertainty_us: 5.0
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 1.64e-4 (excl. leads < 1 µm)
+  - id: B-3
+    type: transmon
+    subtype: 3D transmon, design B
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 43.0
+      uncertainty_us: 3.0
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 1.64e-4 (excl. leads < 1 µm)
+  - id: C30
+    type: transmon
+    subtype: 3D transmon, design C30
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 31.0
+      uncertainty_us: 3.0
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 3.41e-4 (excl. leads < 1 µm)
+  - id: C20-1
+    type: transmon
+    subtype: 3D transmon, design C20
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 25.0
+      uncertainty_us: 2.5
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 4.05e-4 (excl. leads < 1 µm)
+  - id: C20-2
+    type: transmon
+    subtype: 3D transmon, design C20
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 26.0
+      uncertainty_us: 2.5
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 4.05e-4 (excl. leads < 1 µm)
+  - id: C15-1
+    type: transmon
+    subtype: 3D transmon, design C15
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 25.0
+      uncertainty_us: 2.0
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 4.59e-4 (excl. leads < 1 µm)
+  - id: C15-2
+    type: transmon
+    subtype: 3D transmon, design C15
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 16.0
+      uncertainty_us: 2.0
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 4.59e-4 (excl. leads < 1 µm)
+  - id: C15-3
+    type: transmon
+    subtype: 3D transmon, design C15
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 18.0
+      uncertainty_us: 2.0
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 4.59e-4 (excl. leads < 1 µm)
+  - id: C10
+    type: transmon
+    subtype: 3D transmon, design C10
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 19.0
+      uncertainty_us: 1.5
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 5.69e-4 (excl. leads < 1 µm)
+  - id: C6
+    type: transmon
+    subtype: 3D transmon, design C6
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 11.0
+      uncertainty_us: 1.0
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 7.67e-4 (excl. leads < 1 µm)
+  - id: C3
+    type: transmon
+    subtype: 3D transmon, design C3
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 7.5
+      uncertainty_us: 0.6
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 12.4e-4 (excl. leads < 1 µm)
+  - id: C1.5
+    type: transmon
+    subtype: 3D transmon, design C1.5
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 5.0
+      uncertainty_us: 1.0
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 21.4e-4 (excl. leads < 1 µm)
+  - id: D
+    type: transmon
+    subtype: 3D transmon, design D
+    tunable: false
+    frequency_GHz: 6.0
+    source: {kind: text, location: 'main text: all devices ω/2π ≈ 6 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 39.0
+      uncertainty_us: 4.0
+      stat: single
+      source: {kind: supplement, location: Table S1}
+    notes: p_MS* = 2.4e-4 (excl. leads < 1 µm)

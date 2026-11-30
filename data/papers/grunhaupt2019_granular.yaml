@@ -1,0 +1,116 @@
+paper:
+  key: grunhaupt2019_granular
+  title: Granular aluminium as a superconducting material for high-impedance quantum circuits
+  authors:
+  - Lukas Grünhaupt
+  - Martin Spiecker
+  - Daria Gusenkova
+  - Nataliya Maleeva
+  - Sebastian T. Skacel
+  - Ivan Takmakov
+  - Francesco Valenti
+  - Patrick Winkel
+  - Hannes Rotzinger
+  - Wolfgang Wernsdorfer
+  - Alexey V. Ustinov
+  - Ioan M. Pop
+  year: 2019
+  journal: Nature Materials
+  publication_date: 2019-04-29
+  arxiv: '1809.10646'
+  arxiv_date: 2018-09-27
+  doi: 10.1038/s41563-019-0350-3
+  institutions:
+  - Karlsruhe Institute of Technology
+  purpose:
+  - novel_qubit
+  - materials
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source. Circuit parameters are given as inductances/capacitance (L_q+L_s = 225.6 nH, C_J = 5.2
+      fF, L_J = 13.2 nH), not converted to energies. Zero-flux T1 is a two-exponential fit (T_r = 13 µs residual,
+      T_q = 3.2 µs quasiparticle) and is only noted.
+  tags:
+  - granular aluminum
+  - fluxonium
+  - superinductor
+  notes: 'Headline: first grAl-superinductor fluxonium; T1 = 23 µs average, T2R up to 30 µs, T2E up to 46 µs at
+    half flux.'
+devices:
+- id: D1
+  description: Fluxonium with granular-aluminium superinductor, coupled via shared inductance to a readout resonator
+    in a 3D waveguide
+  n_qubits_on_chip: 1
+  materials:
+    substrate: sapphire
+    substrate_detail: double-side polished c-plane
+    base_metal: Al
+    deposition: ebeam_evaporation
+    etch: liftoff
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: Niemeyer-Dolan bridge + asymmetric undercut; 20 nm / 30 nm two-angle Al
+    superinductor: granular_al
+    fab_notes: single EBL, three-angle evaporation, lift-off; 40 nm grAl superinductor (zero-angle, no vacuum break),
+      ρ = 0.8e3 µΩcm, R_s ≈ 0.2 kΩ/□, L_kin = 0.1 nH/□, 300 µm long
+  environment:
+    architecture: 3d_cavity
+    packaging: hermetically sealed rectangular waveguide sample holder
+    mxc_temperature_mK: 25
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: Cu-Al shield with IR-absorbing coating, µ-metal shield
+  qubits:
+  - id: grAl_fluxonium_half
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.59437
+    operating_point: Φ=0.5Φ0
+    source: {kind: text, location: Fig. 3 caption}
+    coherence:
+    - quantity: T1
+      value_us: 23.0
+      uncertainty_us: 4.0
+      stat: mean
+      time_averaged: true
+      duration_h: 17
+      source: {kind: text, location: main text; ~6000 measurements over ~17 h}
+    - quantity: T1
+      range_us:
+      - 20.0
+      - 30.0
+      stat: typical
+      source: {kind: text, location: main text}
+    - quantity: T2_star
+      value_us: 28.0
+      stat: single
+      source: {kind: text, location: Fig. 3 caption}
+      notes: Ramsey averaged over 70 min
+    - quantity: T2_star
+      value_us: 30.0
+      stat: best
+      source: {kind: text, location: 'abstract / main text: ''up to 30 µs'''}
+    - quantity: T2_echo
+      value_us: 46.0
+      n_pulses: 1
+      stat: best
+      source: {kind: text, location: 'main text: ''up to 46 µs'''}
+    - quantity: Tphi
+      value_us: 72.0
+      tphi_from: T2_star
+      stat: typical
+      source: {kind: text, location: 'main text, 2T1T2R/(2T1-T2R)'}
+  - id: grAl_fluxonium_zero
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 12.54
+    operating_point: Φ=0
+    source: {kind: supplement, location: zero-flux coherence figure caption}
+    coherence:
+    - quantity: T2_star
+      value_us: 3.8
+      stat: single
+      source: {kind: text, location: 'Supplement, zero-flux sweet spot'}
+    notes: 'T1 at zero flux: two-exponential fit, residual 13 µs plus 3.2 µs quasiparticle channel'

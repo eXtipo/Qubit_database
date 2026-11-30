@@ -213,11 +213,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1707.00656'
   kind: experiment
   priority: 7
   landmark: true
+  record: earnest2018_realization
 - id: 10.1103/physrevlett.105.100504
   title: Improved Superconducting Qubit Readout by Qubit-Induced Nonlinearities
   year: 2010
@@ -409,11 +410,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1803.00476'
   kind: experiment
   priority: 7
   landmark: true
+  record: serniak2018_hot
 - id: 10.1103/zglk-gd95
   title: High-fidelity all-microwave CZ gate with partial erasure-error detection via a transmon coupler
   year: 2026
@@ -2960,11 +2962,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1206.2964'
   kind: experiment
   priority: 4
   landmark: true
+  record: masluk2012_microwave
 - id: 10.1103/physrevb.78.180502
   title: Vacuum Rabi splitting due to strong coupling of a flux qubit and a coplanar-waveguide resonator
   year: 2008
@@ -3958,10 +3961,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
   landmark: true
+  reason: no arXiv/open-access version found (Semantic Scholar, arXiv search); revisit with PDF
 - id: 10.1103/physreva.75.032329
   title: Quantum-information processing with circuit quantum electrodynamics
   year: 2007
@@ -4653,6 +4657,7 @@
   kind: experiment
   priority: 4
   landmark: true
+  arxiv: '1905.01206'
 - id: 10.1038/s41586-020-2587-z
   title: 'The Kerr-Cat Qubit: Stabilization, Readout, and Gates'
   year: 2020
@@ -4662,9 +4667,10 @@
   - Papers
   relevance: likely
   status: todo
-  kind: unknown
+  kind: experiment
   priority: 1
   landmark: true
+  arxiv: '1907.12131'
 - id: 10.1038/s41534-017-0019-1
   title: Engineering the quantum states of light in a Kerr-nonlinear resonator by two-photon driving
   year: 2017
@@ -5655,9 +5661,10 @@
   - Papers
   relevance: likely
   status: todo
-  kind: unknown
+  kind: experiment
   priority: 1
   landmark: true
+  arxiv: '1907.02937'
 - id: 10.1103/prxquantum.2.040204
   title: Superconducting Circuit Companion—an Introduction with Worked Examples
   year: 2021
@@ -5900,11 +5907,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1509.01854'
   kind: experiment
   priority: 7
   landmark: true
+  record: wang2015_surface
 - id: '2503.14798'
   title: 2D transmons with lifetimes and coherence times exceeding 1 millisecond
   year: 2025
@@ -6331,11 +6339,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1509.03859'
   kind: experiment
   priority: 4
   landmark: true
+  reason: values only in figures (Q vs participation); text gives fitted background Q ~3e6 only
 - id: 10.1016/j.nima.2022.167716
   title: First design of a superconducting qubit for the QUB-IT experiment
   year: 2023
@@ -8032,11 +8041,12 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: acharya2023_suppressing
 - id: '1603.04821'
   title: Procedure for systematically tuning up crosstalk in the cross resonance gate
   year: null
@@ -8152,11 +8162,12 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: grunhaupt2019_granular
 - id: 10.1103/prxquantum.2.010339
   title: Experimental realization of a protected superconducting circuit derived from the 0-pi qubit
   year: null
