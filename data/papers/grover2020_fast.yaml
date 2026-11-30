@@ -1,0 +1,80 @@
+paper:
+  key: grover2020_fast
+  title: Fast, Lifetime-Preserving Readout for High-Coherence Quantum Annealers
+  authors:
+  - Jeffrey A. Grover
+  - James I. Basham
+  - Alexander Marakov
+  - Steven M. Disseler
+  - Robert T. Hinkey
+  - Moe Khalil
+  - Zachary A. Stegen
+  - Thomas Chamberlin
+  - Wade DeGottardi
+  - David J. Clarke
+  - James R. Medford
+  - Joel D. Strand
+  - Micah J. A. Stoutimore
+  - Sergey Novikov
+  - David G. Ferguson
+  - Daniel Lidar
+  - Kenneth M. Zick
+  - Anthony J. Przybysz
+  year: 2020
+  journal: PRX Quantum
+  publication_date: 2020-11-19
+  arxiv: '2006.10817'
+  arxiv_date: 2020-06-18
+  doi: 10.1103/prxquantum.1.020314
+  institutions:
+  - MIT Lincoln Laboratory
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source. Readout in the persistent-current basis via QFP latching; F = 1 - [P(L|R)+P(R|L)] ('total'
+      definition, converted to assignment fidelity = 1 - (1-F)/2). T1 is the average far-detuned value (frequency
+      not given).
+  tags:
+  - quantum annealing
+  - QFP readout
+  - CSFQ
+  notes: 'Headline: quantum-flux-parametron readout of a CSFQ isolates it from Purcell loss and reaches 98.6% (80
+    ns) / 99.65% (1 µs) fidelity.'
+devices:
+- id: CSFQ_QFP
+  description: Four-junction CSFQ inductively coupled to a QFP and a tunable readout resonator (MIT LL)
+  materials: {substrate: silicon, substrate_detail: high-resistivity, base_metal: Al, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: CSFQ
+    type: csfq
+    tunable: true
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 1.77
+      stat: mean
+      source: {kind: text, location: main text}
+    notes: persistent current I_p ≈ 170 nA at end of anneal
+  readout:
+  - qubits:
+    - CSFQ
+    fidelity: 0.99315
+    definition: assignment
+    stat: single
+    duration_ns: 80
+    method: latching
+    source: {kind: text, location: main text}
+    notes: total F = 98.63 ± 0.04% (80 ns integration)
+  - qubits:
+    - CSFQ
+    fidelity: 0.99825
+    definition: assignment
+    stat: single
+    duration_ns: 1000
+    method: latching
+    source: {kind: text, location: main text}
+    notes: total F = 99.65 ± 0.02% (1 µs integration)

@@ -739,9 +739,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: grover2020_fast
 - id: 10.1103/prxquantum.4.030310
   title: Single Flux Quantum-Based Digital Control of Superconducting Qubits in a Multichip Module
   year: 2023
@@ -984,10 +985,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: done
   arxiv: '2112.03708'
   kind: experiment
   priority: 7
+  record: krinner2022_realizing
 - id: 10.1038/s41563-026-02718-z
   title: Krypton-sputtered tantalum films for scalable high-performance quantum devices
   year: 2026
@@ -3456,10 +3458,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2203.05896'
   kind: experiment
   priority: 7
+  record: hyyppa2022_unimon
 - id: '2512.23015'
   title: Effects of electron-electron interaction and spin-orbit coupling on Andreev pair qubits in quantum
     dot Josephson junctions
@@ -3898,10 +3901,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2002.10653'
   kind: experiment
   priority: 7
+  record: zhang2021_universal
 - id: 10.1103/physrevlett.130.267001
   title: Millisecond Coherence in a Superconducting Qubit
   year: 2023
@@ -5059,10 +5063,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2011.05230'
   kind: experiment
   priority: 7
+  record: osman2021_simplified
 - id: 10.1016/j.mee.2013.02.036
   title: Anti-charging process for electron beam observation and lithography
   year: 2013
@@ -5109,10 +5114,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2202.10303'
   kind: experiment
   priority: 7
+  record: verjauw2022_path
 - id: 10.1038/s41598-020-59749-y
   title: Resolving the positions of defects in superconducting quantum bits
   year: 2020
@@ -7175,10 +7181,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2112.05391'
   kind: experiment
   priority: 7
+  record: abdurakhimov2022_identification
 - id: 10.1038/s41467-024-48230-3
   title: Mechanically induced correlated errors on superconducting qubits with relaxation times exceeding
     0.4 ms
@@ -7587,10 +7594,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2109.02824'
   kind: experiment
   priority: 7
+  record: antony2021_miniaturizing
 - id: 10.1038/s41586-023-05777-3
   title: Universal logic with encoded spin qubits in silicon
   year: 2023
