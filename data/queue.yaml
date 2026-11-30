@@ -3242,9 +3242,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: wang2024_precision
 - id: 10.1103/physrevlett.113.267601
   title: Fast Electrical Control of Single Electron Spins in Quantum Dots with Vanishing Influence from
     Nuclear Spins
@@ -3476,9 +3477,10 @@
   type: preprint
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: ardati2024_bi
 - id: '2601.04975'
   title: Fast, high-fidelity Transmon readout with intrinsic Purcell protection via nonperturbative cross-Kerr
     coupling
@@ -4182,10 +4184,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2403.16774'
   kind: experiment
   priority: 7
+  record: sagi2024_gate
 - id: 10.1103/physrevlett.134.097001
   title: Eliminating Surface Oxides of Superconducting Circuits with Noble Metal Encapsulation
   year: 2025
@@ -4576,9 +4579,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: feldsteinbofill2025_gatemon
 - id: 10.1038/s41467-021-22030-5
   title: New material platform for superconducting transmon qubits with coherence times exceeding 0.3
     milliseconds
@@ -4988,9 +4992,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  arxiv: '2308.15539'
+  record: ganjam2024_surpassing
 - id: 10.1103/revmodphys.87.1037
   title: Random-matrix theory of Majorana fermions and topological superconductors
   year: 2015

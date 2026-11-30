@@ -1,0 +1,136 @@
+paper:
+  key: ardati2024_bi
+  title: Using bi-fluxon tunneling to protect the Fluxonium qubit
+  authors:
+  - Waël Ardati
+  - Sébastien Léger
+  - Shelender Kumar
+  - Vishnu Narayanan Suresh
+  - Dorian Nicolas
+  - Cyril Mori
+  - Francesca D'Esposito
+  - Tereza Vakhtel
+  - Olivier Buisson
+  - Quentin Ficheux
+  - Nicolas Roch
+  year: 2024
+  arxiv: '2402.04495'
+  arxiv_date: 2024-02-07
+  institutions:
+  - Institut Néel
+  purpose:
+  - novel_qubit
+  - coherence
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source, Table 'Sample parameters and coherence times' + text. Zero-flux f01 given only as 'around
+      3 GHz' (used by the paper in Q_eff = 2π·3 GHz·T1); half-flux f01 = 150 MHz from the Q_eff text. Table T1 (177.3)
+      and text T1 (177 ± 3/4 µs) agree; table values used.
+  tags:
+  - bifluxon tunneling
+  - parity protection
+  - fluxonium
+  notes: 'Headline: zero-flux fluxonium with bifluxon-tunneling parity protection; T1 = 177 µs, Q ≈ 3.4e6, planar
+    Al on Si.'
+devices:
+- id: A
+  description: Planar zero-flux fluxonium, sample A (524-junction chain)
+  n_qubits_on_chip: 1
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Al
+    base_thickness_nm: 150
+    deposition: ebeam_evaporation
+    etch: wet
+    junction_material: Al/AlOx/Al
+    superinductor: jj_array
+    fab_notes: 'resonator/feedline: 150 nm Al, 80 keV EBL, Transene Type A wet etch; fluxonium (small JJ + 524-JJ
+      chain) in a single evaporation with Ti gettering'
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A_zero_flux
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 3.0
+    EJ_GHz: 6.01
+    EC_GHz: 1.59
+    EL_GHz: 0.165
+    operating_point: Φ=0
+    source: {kind: table, location: 'Table: sample parameters and coherence times'}
+    coherence:
+    - quantity: T1
+      value_us: 177.3
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: sample parameters and coherence times'}
+    - quantity: T2_echo
+      value_us: 74.6
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: sample parameters and coherence times'}
+    notes: averaged over 11 h; T1 range 150-220 µs; readout resonator 6.908 GHz, χ01 = 6.8 MHz; Q_cap ~ 6e4
+  - id: A_half_flux
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.15
+    EJ_GHz: 6.01
+    EC_GHz: 1.59
+    EL_GHz: 0.165
+    operating_point: Φ=0.5Φ0
+    source: {kind: text, location: 'Supplement, half-integer flux'}
+    coherence:
+    - quantity: T1
+      value_us: 182.0
+      stat: mean
+      time_averaged: true
+      duration_h: 12
+      source: {kind: text, location: 'Supplement, half-integer flux'}
+    - quantity: T2_echo
+      value_us: 88.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      duration_h: 12
+      source: {kind: text, location: 'Supplement, half-integer flux'}
+- id: B
+  description: Planar zero-flux fluxonium, sample B (524-junction chain)
+  n_qubits_on_chip: 1
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Al
+    base_thickness_nm: 150
+    deposition: ebeam_evaporation
+    etch: wet
+    junction_material: Al/AlOx/Al
+    superinductor: jj_array
+    fab_notes: 'resonator/feedline: 150 nm Al, 80 keV EBL, Transene Type A wet etch; fluxonium (small JJ + 524-JJ
+      chain) in a single evaporation with Ti gettering'
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: B_zero_flux
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 3.0
+    EJ_GHz: 5.76
+    EC_GHz: 1.62
+    EL_GHz: 0.162
+    operating_point: Φ=0
+    source: {kind: table, location: 'Table: sample parameters and coherence times'}
+    coherence:
+    - quantity: T1
+      value_us: 87.6
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: sample parameters and coherence times'}
+    - quantity: T2_echo
+      value_us: 45.7
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: sample parameters and coherence times'}
+    notes: readout resonator 6.89 GHz; Q_cap ~ 4e4

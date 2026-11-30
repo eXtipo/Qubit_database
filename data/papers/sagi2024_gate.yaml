@@ -1,0 +1,94 @@
+paper:
+  key: sagi2024_gate
+  title: A gate tunable transmon qubit in planar Ge
+  authors:
+  - Oliver Sagi
+  - Alessandro Crippa
+  - Marco Valentini
+  - Marian Janik
+  - Levon Baghumyan
+  - Giorgio Fabris
+  - Lucky Kapoor
+  - Farid Hassani
+  - Johannes Fink
+  - Stefano Calcaterra
+  - Daniel Chrastina
+  - Giovanni Isella
+  - Georgios Katsaros
+  year: 2024
+  journal: Nature Communications
+  publication_date: 2024-07-30
+  arxiv: '2403.16774'
+  arxiv_date: 2024-03-25
+  doi: 10.1038/s41467-024-50763-6
+  institutions:
+  - Institute of Science and Technology Austria
+  purpose:
+  - novel_qubit
+  - materials
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: 'arXiv source. Gatemon: best T1 ≈ 73 ns at f ≈ 2.8 GHz and best T2* 71 ns over the gate sweep (T2* frequency
+      not stated). Control Al/AlOx/Al transmon on the same stack: T1 ≈ 109 ns, T2* ≈ 196 ns; its frequency is only
+      in a figure.'
+  tags:
+  - germanium
+  - gatemon
+  - hybrid
+  notes: 'Headline: first gatemon in planar Ge (proximitized 2D hole gas); T1 up to ~75 ns.'
+devices:
+- id: gatemon
+  description: Xmon-style gatemon with Al-proximitized Ge 2DHG junction and Ti/Pd gate
+  n_qubits_on_chip: 1
+  materials:
+    substrate: other:Ge/SiGe heterostructure
+    base_metal: Al
+    deposition: ebeam_evaporation
+    junction_material: Ge_2DHG
+    junction_detail: 80 nm Al on mesa after 15 s BHF dip, oxidized 2 min at 10 mbar; ~15 nm plasma ALD AlOx gate
+      dielectric; Ti/Pd gate
+    surface_treatment:
+    - boe
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Ge_gatemon
+    type: gatemon
+    subtype: planar Ge 2DHG
+    tunable: true
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 0.073
+      stat: best
+      source: {kind: text, location: 'main text: max T1 ≈ 73 ns at f ≈ 2.8 GHz'}
+    - quantity: T1
+      range_us:
+      - 0.02
+      - 0.08
+      stat: typical
+      source: {kind: text, location: 'main text: ~80 ns to ~20 ns vs gate voltage'}
+    - quantity: T2_star
+      value_us: 0.071
+      stat: best
+      source: {kind: text, location: main text}
+    notes: best T1 at qubit frequency ≈ 2.8 GHz
+- id: control_transmon
+  description: Control Al/AlOx/Al (SIS) transmon on the same Ge/SiGe material stack
+  n_qubits_on_chip: 1
+  materials: {substrate: 'other:Ge/SiGe heterostructure', base_metal: Al, deposition: ebeam_evaporation, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: SIS_control
+    type: transmon
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 0.109
+      stat: single
+      source: {kind: text, location: main text}
+    - quantity: T2_star
+      value_us: 0.196
+      stat: single
+      source: {kind: text, location: main text}

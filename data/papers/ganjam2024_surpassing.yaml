@@ -1,0 +1,743 @@
+paper:
+  key: ganjam2024_surpassing
+  title: Surpassing millisecond coherence in on chip superconducting quantum memories by optimizing materials and
+    circuit design
+  authors:
+  - Suhas Ganjam
+  - Yanhao Wang
+  - Yao Lu
+  - Archan Banerjee
+  - Chan U Lei
+  - Lev Krayzman
+  - Kim Kisslinger
+  - Chenyu Zhou
+  - Ruoshui Li
+  - Yichen Jia
+  - Mingzhao Liu
+  - Luigi Frunzio
+  - Robert J. Schoelkopf
+  year: 2024
+  journal: Nature Communications
+  publication_date: 2024-05-01
+  arxiv: '2308.15539'
+  arxiv_date: 2023-08-29
+  doi: 10.1038/s41467-024-47857-6
+  institutions:
+  - Yale University
+  - Brookhaven National Laboratory
+  purpose:
+  - materials
+  - resonators
+  - coherence
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source. Resonator Qint(n=1) from the loss-factor table (×1e6); mode frequencies from the participation
+      table (design values per device family). EC21 (ASL) D-mode stripline was meandered. Transmon T1s are only
+      in figures (90th-percentile stars) and not recorded. Quantum-memory frequency is the parameter-table range
+      3.9-4.0 GHz (no per-device value), so none recorded.
+  tags:
+  - tantalum
+  - sapphire annealing
+  - stripline
+  - quantum memory
+  notes: 'Headline: on-chip hairpin-stripline quantum memories with Fock T1 up to 1.44 ms, T2 up to 2.68 ms; thin-film
+    resonator Qint > 3e7.'
+devices:
+- id: AM22
+  description: Al tripole stripline resonators on HEM sapphire (unannealed)
+  materials:
+    substrate: sapphire
+    substrate_detail: HEM-grown sapphire, unannealed
+    base_metal: Al
+    substrate_treatment:
+    - piranha
+    deposition: ebeam_evaporation
+    etch: liftoff
+    fab_notes: e-beam evaporated Al, liftoff
+  environment: {architecture: coaxial, packaging: 5N5 Al cylindrical coaxial tunnel, notes: conventionally machined
+      high-purity Al package}
+  resonators:
+  - id: AM22_TSL1_D1
+    geometry: stripline
+    Qi_low_power: 550000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 4.52
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: AM22_TSL1_D2
+    geometry: stripline
+    Qi_low_power: 8950000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.34
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: AM22_TSL1_C
+    geometry: stripline
+    Qi_low_power: 9000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.64
+    notes: tripole stripline mode C; frequency is the device-family design value
+  - id: AM22_TSL2_D1
+    geometry: stripline
+    Qi_low_power: 410000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 4.52
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: AM22_TSL2_D2
+    geometry: stripline
+    Qi_low_power: 8790000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.34
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: AM22_TSL2_C
+    geometry: stripline
+    Qi_low_power: 4300000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.64
+    notes: tripole stripline mode C; frequency is the device-family design value
+  - id: AM22_TSL3_D1
+    geometry: stripline
+    Qi_low_power: 390000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 4.52
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: AM22_TSL3_D2
+    geometry: stripline
+    Qi_low_power: 7130000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.34
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: AM22_TSL3_C
+    geometry: stripline
+    Qi_low_power: 6410000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.64
+    notes: tripole stripline mode C; frequency is the device-family design value
+- id: DZ22
+  description: Al tripole stripline resonators on HEM sapphire (annealed)
+  materials:
+    substrate: sapphire
+    substrate_detail: HEM-grown sapphire, annealed 1200 °C in O2
+    base_metal: Al
+    substrate_treatment:
+    - piranha
+    - anneal
+    deposition: ebeam_evaporation
+    etch: liftoff
+    fab_notes: e-beam evaporated Al, liftoff
+  environment: {architecture: coaxial, packaging: 5N5 Al cylindrical coaxial tunnel, notes: conventionally machined
+      high-purity Al package}
+  resonators:
+  - id: DZ22_TSL3_D1
+    geometry: stripline
+    Qi_low_power: 560000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 4.52
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: DZ22_TSL3_D2
+    geometry: stripline
+    Qi_low_power: 9250000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.34
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: DZ22_TSL3_C
+    geometry: stripline
+    Qi_low_power: 3130000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.64
+    notes: tripole stripline mode C; frequency is the device-family design value
+  - id: DZ22_TSL4_D1
+    geometry: stripline
+    Qi_low_power: 820000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 4.52
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: DZ22_TSL4_D2
+    geometry: stripline
+    Qi_low_power: 5410000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.34
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: DZ22_TSL4_C
+    geometry: stripline
+    Qi_low_power: 6810000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.64
+    notes: tripole stripline mode C; frequency is the device-family design value
+- id: A23Al
+  description: Al tripole stripline resonators on HEMEX sapphire (annealed)
+  materials:
+    substrate: sapphire
+    substrate_detail: HEMEX-grown sapphire, annealed 1200 °C in O2
+    base_metal: Al
+    substrate_treatment:
+    - piranha
+    - anneal
+    deposition: ebeam_evaporation
+    etch: liftoff
+    fab_notes: e-beam evaporated Al, liftoff
+  environment: {architecture: coaxial, packaging: 5N5 Al cylindrical coaxial tunnel, notes: conventionally machined
+      high-purity Al package}
+  resonators:
+  - id: A23Al_TSL2_D1
+    geometry: stripline
+    Qi_low_power: 1530000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.24
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: A23Al_TSL2_D2
+    geometry: stripline
+    Qi_low_power: 10330000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.51
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: A23Al_TSL2_C
+    geometry: stripline
+    Qi_low_power: 12210000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.68
+    notes: tripole stripline mode C; frequency is the device-family design value
+  - id: A23Al_TSL3_D1
+    geometry: stripline
+    Qi_low_power: 880000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.24
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: A23Al_TSL3_D2
+    geometry: stripline
+    Qi_low_power: 7560000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.51
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: A23Al_TSL3_C
+    geometry: stripline
+    Qi_low_power: 10170000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.68
+    notes: tripole stripline mode C; frequency is the device-family design value
+- id: EF21
+  description: Ta tripole stripline resonators on EFG sapphire (unannealed)
+  materials:
+    substrate: sapphire
+    substrate_detail: EFG-grown sapphire, unannealed
+    base_metal: Ta
+    substrate_treatment:
+    - piranha
+    deposition: sputtering
+    deposition_temperature_C: 800
+    etch: dry_rie
+    surface_treatment:
+    - piranha
+    - o2_ash
+    fab_notes: DC magnetron sputtered Ta at 800 °C; SF6 RIE (Oxford 80+); post-etch piranha + oxide strip
+  environment: {architecture: coaxial, packaging: 5N5 Al cylindrical coaxial tunnel, notes: conventionally machined
+      high-purity Al package}
+  resonators:
+  - id: EF21_TSL1_D1
+    geometry: stripline
+    Qi_low_power: 2410000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 4.52
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: EF21_TSL1_D2
+    geometry: stripline
+    Qi_low_power: 6240000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.14
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: EF21_TSL1_C
+    geometry: stripline
+    Qi_low_power: 10210000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.45
+    notes: tripole stripline mode C; frequency is the device-family design value
+  - id: EF21_TSL2_D1
+    geometry: stripline
+    Qi_low_power: 1910000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 4.52
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: EF21_TSL2_D2
+    geometry: stripline
+    Qi_low_power: 6220000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.14
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: EF21_TSL2_C
+    geometry: stripline
+    Qi_low_power: 9930000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.45
+    notes: tripole stripline mode C; frequency is the device-family design value
+  - id: EF21_TSL3_D1
+    geometry: stripline
+    Qi_low_power: 1580000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 4.52
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: EF21_TSL3_D2
+    geometry: stripline
+    Qi_low_power: 3660000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.14
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: EF21_TSL3_C
+    geometry: stripline
+    Qi_low_power: 810000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.45
+    notes: tripole stripline mode C; frequency is the device-family design value
+  - id: EF21_TSL4_D1
+    geometry: stripline
+    Qi_low_power: 1630000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 4.52
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: EF21_TSL4_D2
+    geometry: stripline
+    Qi_low_power: 3650000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.14
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: EF21_TSL4_C
+    geometry: stripline
+    Qi_low_power: 480000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.45
+    notes: tripole stripline mode C; frequency is the device-family design value
+- id: EC21
+  description: Ta segmented stripline resonators on EFG sapphire (annealed)
+  materials:
+    substrate: sapphire
+    substrate_detail: EFG-grown sapphire, annealed 1200 °C in O2
+    base_metal: Ta
+    substrate_treatment:
+    - piranha
+    - anneal
+    deposition: sputtering
+    deposition_temperature_C: 800
+    etch: dry_rie
+    surface_treatment:
+    - piranha
+    - o2_ash
+    fab_notes: DC magnetron sputtered Ta at 800 °C; SF6 RIE (Oxford 80+); post-etch piranha + oxide strip
+  environment: {architecture: coaxial, packaging: 5N5 Al cylindrical coaxial tunnel, notes: conventionally machined
+      high-purity Al package}
+  resonators:
+  - id: EC21_ASL1_D
+    geometry: stripline
+    Qi_low_power: 2670000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 3.68
+    notes: segmented/meandered stripline mode D; frequency is the device-family design value
+  - id: EC21_ASL1_C
+    geometry: stripline
+    Qi_low_power: 5040000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.03
+    notes: segmented/meandered stripline mode C; frequency is the device-family design value
+  - id: EC21_ASL2_D
+    geometry: stripline
+    Qi_low_power: 3410000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 3.68
+    notes: segmented/meandered stripline mode D; frequency is the device-family design value
+  - id: EC21_ASL2_C
+    geometry: stripline
+    Qi_low_power: 10990000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.03
+    notes: segmented/meandered stripline mode C; frequency is the device-family design value
+  - id: EC21_ASL3_D
+    geometry: stripline
+    Qi_low_power: 3190000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 3.68
+    notes: segmented/meandered stripline mode D; frequency is the device-family design value
+  - id: EC21_ASL3_C
+    geometry: stripline
+    Qi_low_power: 10160000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.03
+    notes: segmented/meandered stripline mode C; frequency is the device-family design value
+  - id: EC21_ASL4_D
+    geometry: stripline
+    Qi_low_power: 2140000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 3.68
+    notes: segmented/meandered stripline mode D; frequency is the device-family design value
+  - id: EC21_ASL4_C
+    geometry: stripline
+    Qi_low_power: 15380000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.03
+    notes: segmented/meandered stripline mode C; frequency is the device-family design value
+- id: R22
+  description: Ta tripole stripline resonators on HEM sapphire (annealed)
+  materials:
+    substrate: sapphire
+    substrate_detail: HEM-grown sapphire, annealed 1200 °C in O2
+    base_metal: Ta
+    substrate_treatment:
+    - piranha
+    - anneal
+    deposition: sputtering
+    deposition_temperature_C: 800
+    etch: dry_rie
+    surface_treatment:
+    - piranha
+    - o2_ash
+    fab_notes: DC magnetron sputtered Ta at 800 °C; SF6 RIE (Oxford 80+); post-etch piranha + oxide strip
+  environment: {architecture: coaxial, packaging: 5N5 Al cylindrical coaxial tunnel, notes: conventionally machined
+      high-purity Al package}
+  resonators:
+  - id: R22_TSL1_D1
+    geometry: stripline
+    Qi_low_power: 1590000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 4.52
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: R22_TSL1_D2
+    geometry: stripline
+    Qi_low_power: 24040000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 4.97
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: R22_TSL1_C
+    geometry: stripline
+    Qi_low_power: 24200000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.27
+    notes: tripole stripline mode C; frequency is the device-family design value
+  - id: R22_TSL3_D1
+    geometry: stripline
+    Qi_low_power: 2040000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 4.52
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: R22_TSL3_D2
+    geometry: stripline
+    Qi_low_power: 26010000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 4.97
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: R22_TSL3_C
+    geometry: stripline
+    Qi_low_power: 7060000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.27
+    notes: tripole stripline mode C; frequency is the device-family design value
+  - id: R22_TSL4_D1
+    geometry: stripline
+    Qi_low_power: 1780000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 4.52
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: R22_TSL4_D2
+    geometry: stripline
+    Qi_low_power: 19660000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 4.97
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: R22_TSL4_C
+    geometry: stripline
+    Qi_low_power: 13690000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 6.27
+    notes: tripole stripline mode C; frequency is the device-family design value
+- id: BF22
+  description: Ta tripole stripline resonators on HEMEX sapphire (annealed)
+  materials:
+    substrate: sapphire
+    substrate_detail: HEMEX-grown sapphire, annealed 1200 °C in O2
+    base_metal: Ta
+    substrate_treatment:
+    - piranha
+    - anneal
+    deposition: sputtering
+    deposition_temperature_C: 800
+    etch: dry_rie
+    surface_treatment:
+    - piranha
+    - o2_ash
+    fab_notes: DC magnetron sputtered Ta at 800 °C; SF6 RIE (Oxford 80+); post-etch piranha + oxide strip
+  environment: {architecture: coaxial, packaging: 5N5 Al cylindrical coaxial tunnel, notes: conventionally machined
+      high-purity Al package}
+  resonators:
+  - id: BF22_TSL1_D1
+    geometry: stripline
+    Qi_low_power: 1240000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.25
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: BF22_TSL1_D2
+    geometry: stripline
+    Qi_low_power: 19570000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.74
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: BF22_TSL1_C
+    geometry: stripline
+    Qi_low_power: 14250000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 7.13
+    notes: tripole stripline mode C; frequency is the device-family design value
+  - id: BF22_TSL2_D1
+    geometry: stripline
+    Qi_low_power: 2530000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.25
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: BF22_TSL2_D2
+    geometry: stripline
+    Qi_low_power: 27400000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.74
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: BF22_TSL2_C
+    geometry: stripline
+    Qi_low_power: 14960000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 7.13
+    notes: tripole stripline mode C; frequency is the device-family design value
+  - id: BF22_TSL3_D1
+    geometry: stripline
+    Qi_low_power: 2380000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.25
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: BF22_TSL3_D2
+    geometry: stripline
+    Qi_low_power: 41230000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.74
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: BF22_TSL3_C
+    geometry: stripline
+    Qi_low_power: 10800000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 7.13
+    notes: tripole stripline mode C; frequency is the device-family design value
+  - id: BF22_TSL4_D1
+    geometry: stripline
+    Qi_low_power: 2440000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.25
+    notes: tripole stripline mode D1; frequency is the device-family design value
+  - id: BF22_TSL4_D2
+    geometry: stripline
+    Qi_low_power: 29470000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 5.74
+    notes: tripole stripline mode D2; frequency is the device-family design value
+  - id: BF22_TSL4_C
+    geometry: stripline
+    Qi_low_power: 16540000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
+    frequency_GHz: 7.13
+    notes: tripole stripline mode C; frequency is the device-family design value
+- id: hairpin_QM
+  description: Hairpin stripline on-chip quantum memories with staggered-pad ancilla transmon and Purcell-filtered
+    readout mode (Ta on sapphire)
+  materials:
+    substrate: sapphire
+    base_metal: Ta
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    fab_notes: Ta pads/stripline; Al/AlOx/Al Dolan junctions via double-angle evaporation and overlap Ta/Al contact
+  environment:
+    architecture: coaxial
+    packaging: 5N5 Al cylindrical coaxial tunnel
+    notes: conventionally machined high-purity Al package
+    purcell_filter: true
+  qubits:
+  - id: QM1
+    type: bosonic_fock
+    subtype: hairpin stripline memory
+    tunable: false
+    source: {kind: text, location: Fig. 6 caption}
+    coherence:
+    - quantity: T1
+      value_us: 1050.0
+      stat: single
+      source: {kind: text, location: Fig. 6 caption}
+    - quantity: T2_star
+      value_us: 2020.0
+      stat: single
+      source: {kind: text, location: Fig. 6 caption}
+    notes: Fock (|0>,|1>) manifold; memory ω/2π 3.9-4.0 GHz; ancilla transmon 5.7-6.8 GHz; T2 from Ramsey-type displacement
+      interference
+  - id: QM2
+    type: bosonic_fock
+    subtype: hairpin stripline memory
+    tunable: false
+    source: {kind: text, location: Fig. 6 caption}
+    coherence:
+    - quantity: T1
+      value_us: 1090.0
+      stat: single
+      source: {kind: text, location: Fig. 6 caption}
+    - quantity: T2_star
+      value_us: 2000.0
+      stat: single
+      source: {kind: text, location: Fig. 6 caption}
+    notes: Fock (|0>,|1>) manifold; memory ω/2π 3.9-4.0 GHz; ancilla transmon 5.7-6.8 GHz; T2 from Ramsey-type displacement
+      interference
+  - id: QM3
+    type: bosonic_fock
+    subtype: hairpin stripline memory
+    tunable: false
+    source: {kind: text, location: Fig. 6 caption}
+    coherence:
+    - quantity: T1
+      value_us: 1440.0
+      stat: single
+      source: {kind: text, location: Fig. 6 caption}
+    - quantity: T2_star
+      value_us: 2680.0
+      stat: single
+      source: {kind: text, location: Fig. 6 caption}
+    notes: Fock (|0>,|1>) manifold; memory ω/2π 3.9-4.0 GHz; ancilla transmon 5.7-6.8 GHz; T2 from Ramsey-type displacement
+      interference
+  - id: QM4
+    type: bosonic_fock
+    subtype: hairpin stripline memory
+    tunable: false
+    source: {kind: text, location: Fig. 6 caption}
+    coherence:
+    - quantity: T1
+      value_us: 1140.0
+      stat: single
+      source: {kind: text, location: Fig. 6 caption}
+    - quantity: T2_star
+      value_us: 2140.0
+      stat: single
+      source: {kind: text, location: Fig. 6 caption}
+    notes: Fock (|0>,|1>) manifold; memory ω/2π 3.9-4.0 GHz; ancilla transmon 5.7-6.8 GHz; T2 from Ramsey-type displacement
+      interference

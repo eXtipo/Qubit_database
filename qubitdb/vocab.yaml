@@ -81,6 +81,7 @@ junction_material:
   Ta/AlOx/Al: []
   InAs_nanowire: ["inas nanowire", "semiconductor nanowire"]
   InAs_2DEG: ["inas 2deg", "inas/al 2deg"]
+  Ge_2DHG: ["planar ge", "ge/sige", "germanium 2dhg", "ge quantum well"]
   graphene: []
   carbon_nanotube: [cnt, "carbon nanotube", "single-walled carbon nanotube"]
   weak_link: ["constriction", "dayem bridge"]

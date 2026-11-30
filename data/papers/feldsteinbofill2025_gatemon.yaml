@@ -1,0 +1,99 @@
+paper:
+  key: feldsteinbofill2025_gatemon
+  title: Gatemon qubit revisited for improved reliability and stability
+  authors:
+  - David Feldstein-Bofill
+  - Zhenhai Sun
+  - Casper Wied
+  - Shikhar Singh
+  - Brian D. Isakov
+  - Svend Krøjer
+  - Jacob Hastrup
+  - András Gyenis
+  - Morten Kjaergaard
+  year: 2025
+  journal: Physical Review Applied
+  publication_date: 2025-10-30
+  arxiv: '2412.11611'
+  arxiv_date: 2024-12-16
+  doi: 10.1103/d68y-sqzm
+  institutions: []
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: 'arXiv source. Coherence given as approximate ranges/averages in text (per-point values only in figures):
+      T1 ≈ 2.4 µs at ≈5 GHz to ≈8 µs at ≈3 GHz (both designs); T2R ~1.4 µs grounded, ~0.5 µs floating; T2E ~2 µs
+      both.'
+  tags:
+  - InAs nanowire
+  - gatemon
+  notes: 'Headline: grounded InAs/Al nanowire gatemons tune reliably with 1 MHz precision over several GHz; T1 up
+    to ~8 µs.'
+devices:
+- id: chip
+  description: InAs/Al nanowire gatemons with grounded and floating capacitor designs, λ/4 resonators on a common
+    feedline
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: NbTiN
+    base_thickness_nm: 70
+    deposition: sputtering
+    junction_material: InAs_nanowire
+    junction_style: nanowire
+    junction_detail: InAs/Al nanowire
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: grounded
+    type: gatemon
+    subtype: InAs nanowire, grounded capacitor
+    tunable: true
+    EC_GHz: 0.22
+    source: {kind: text, location: parameter table / text}
+    coherence:
+    - quantity: T1
+      value_us: 2.4
+      stat: typical
+      source: {kind: text, location: 'Coherence section: ≈2.4 µs at ≈5 GHz'}
+    - quantity: T1
+      value_us: 8.0
+      stat: best
+      source: {kind: text, location: 'Coherence section: ≈8 µs at ≈3 GHz'}
+    - quantity: T2_star
+      value_us: 1.4
+      stat: mean
+      source: {kind: text, location: 'Coherence section, average Ramsey'}
+    - quantity: T2_echo
+      value_us: 2.0
+      n_pulses: 1
+      stat: typical
+      source: {kind: text, location: Coherence section}
+    notes: T1 ≈ 2.4 µs at f ≈ 5 GHz; ≈ 8 µs at f ≈ 3 GHz; E_C simulated
+  - id: floating
+    type: gatemon
+    subtype: InAs nanowire, floating capacitor
+    tunable: true
+    EC_GHz: 0.261
+    source: {kind: text, location: parameter table / text}
+    coherence:
+    - quantity: T1
+      value_us: 2.4
+      stat: typical
+      source: {kind: text, location: 'Coherence section: ≈2.4 µs at ≈5 GHz'}
+    - quantity: T1
+      value_us: 8.0
+      stat: best
+      source: {kind: text, location: 'Coherence section: ≈8 µs at ≈3 GHz'}
+    - quantity: T2_star
+      value_us: 0.5
+      stat: mean
+      source: {kind: text, location: 'Coherence section, average Ramsey'}
+    - quantity: T2_echo
+      value_us: 2.0
+      n_pulses: 1
+      stat: typical
+      source: {kind: text, location: Coherence section}
+    notes: T1 range stated jointly for both designs; E_C simulated

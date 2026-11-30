@@ -1,0 +1,83 @@
+paper:
+  key: wang2024_precision
+  title: Precision frequency tuning of tunable transmon qubits using alternating-bias assisted annealing
+  authors:
+  - Xiqiao Wang
+  - Joel Howard
+  - Eyob A. Sete
+  - Greg Stiehl
+  - Cameron Kopas
+  - Stefano Poletto
+  - Xian Wu
+  - Mark Field
+  - Nicholas Sharac
+  - Christopher Eckberg
+  - Hilal Cansizoglu
+  - Raja Katta
+  - Josh Mutus
+  - Andrew Bestwick
+  - Kameshwar Yadavalli
+  - David P. Pappas
+  year: 2024
+  arxiv: '2407.06425'
+  arxiv_date: 2024-07-08
+  institutions:
+  - Rigetti Computing
+  purpose:
+  - fabrication
+  - gates
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source. Coherence of tuned vs untuned qubits only in Fig. 4 (median loss tangent 9.8e-7 → 7.4e-7
+      in text, not recorded). Best 99.51% gate attributed to device 1 (Fig. 6c, median 99.00%). iSWAP mechanism
+      'parametric resonance'; materials not described.
+  tags:
+  - ABAA
+  - frequency trimming
+  notes: 'Headline: ABAA trimming of tunable-transmon f01max to 7.7 MHz precision; parametric iSWAP iRB up to 99.51%.'
+devices:
+- id: 9Q_dev1
+  description: ABAA-tuned 9-qubit square-lattice processor (tunable transmons), device 1
+  n_qubits_on_chip: 9
+  environment: {architecture: 2d_planar}
+  gates:
+  - kind: two
+    name: iSWAP
+    fidelity: 0.99
+    stat: median
+    method: irb
+    duration_ns: 68
+    mechanism: parametric_flux
+    source: {kind: text, location: abstract/main text}
+  - kind: two
+    name: iSWAP
+    fidelity: 0.9951
+    uncertainty: 0.002
+    stat: best
+    method: irb
+    mechanism: parametric_flux
+    source: {kind: text, location: 'Fig. 6(c), main text'}
+- id: 9Q_dev2
+  description: ABAA-tuned 9-qubit square-lattice processor (tunable transmons), best-performing device 2
+  n_qubits_on_chip: 9
+  environment: {architecture: 2d_planar}
+  gates:
+  - kind: two
+    name: iSWAP
+    fidelity: 0.9922
+    stat: median
+    method: irb
+    duration_ns: 80
+    mechanism: parametric_flux
+    source: {kind: text, location: abstract/main text}
+  - kind: two
+    name: iSWAP
+    fidelity: 0.9913
+    uncertainty: 0.0012
+    stat: mean
+    method: irb
+    duration_ns: 80
+    mechanism: parametric_flux
+    source: {kind: text, location: abstract/main text}
