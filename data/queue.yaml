@@ -4503,11 +4503,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1810.11006'
   kind: experiment
   priority: 7
   landmark: true
+  record: nguyen2019_coherence
 - id: 10.1063/5.0135297
   title: Spin-relaxation mechanisms in InAs quantum well heterostructures
   year: 2023
@@ -8040,11 +8041,12 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: sheldon2016_procedure
 - id: 10.1103/physrevlett.89.117901
   title: Rabi oscillations in a large Josephson-junction qubit
   year: null

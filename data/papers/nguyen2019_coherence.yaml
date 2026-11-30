@@ -1,0 +1,174 @@
+paper:
+  key: nguyen2019_coherence
+  title: High-Coherence Fluxonium Qubit
+  authors:
+  - Long B. Nguyen
+  - Yen-Hsiang Lin
+  - Aaron Somoroff
+  - Raymond Mencia
+  - Nicholas Grabon
+  - Vladimir E. Manucharyan
+  year: 2019
+  journal: Physical Review X
+  publication_date: 2019-11-25
+  arxiv: '1810.11006'
+  arxiv_date: 2018-10-25
+  doi: 10.1103/physrevx.9.041041
+  institutions:
+  - University of Maryland
+  purpose:
+  - coherence
+  - materials
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: Table I transcribed; T2 is single-π echo (text). Device C EJ marked * in source (estimated).
+  tags:
+  - fluxonium
+  - landmark
+  - loss tangent
+  notes: 'Eight fluxonium devices at half flux: T1 70–270 µs, T2(echo) up to 350 µs; T2 > 100 µs in 7 of 8; capacitive
+    loss tangent ~1e-6.'
+devices:
+- id: D1
+  description: Al fluxonium qubits (JJ-array superinductance) in 3D copper cavities
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al, superinductor: jj_array}
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: A
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.78
+    EJ_GHz: 3
+    EC_GHz: 0.84
+    EL_GHz: 1
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 110
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 160
+      source: {kind: table, location: Table I}
+    notes: array of N = 100 junctions
+  - id: B
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.32
+    EJ_GHz: 4.86
+    EC_GHz: 0.84
+    EL_GHz: 1.14
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 250
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 150
+      source: {kind: table, location: Table I}
+    notes: array of N = 136 junctions
+  - id: C
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.48
+    EJ_GHz: 2.2
+    EC_GHz: 0.55
+    EL_GHz: 0.72
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 260
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 350
+      source: {kind: table, location: Table I}
+    notes: array of N = 102 junctions; EJ estimated (*)
+  - id: D
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.56
+    EJ_GHz: 2.2
+    EC_GHz: 0.83
+    EL_GHz: 0.52
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 70
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 90
+      source: {kind: table, location: Table I}
+    notes: array of N = 196 junctions
+  - id: E
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.83
+    EJ_GHz: 1.6
+    EC_GHz: 0.86
+    EL_GHz: 0.5
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 108
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 140
+      source: {kind: table, location: Table I}
+    notes: array of N = 100 junctions
+  - id: F
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.17
+    EJ_GHz: 3.4
+    EC_GHz: 0.8
+    EL_GHz: 0.41
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 270
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 165
+      source: {kind: table, location: Table I}
+    notes: array of N = 348 junctions
+  - id: G
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.55
+    EJ_GHz: 1.65
+    EC_GHz: 1.14
+    EL_GHz: 0.19
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 110
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 140
+      source: {kind: table, location: Table I}
+    notes: array of N = 400 junctions
+  - id: H
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.32
+    EJ_GHz: 4.43
+    EC_GHz: 1
+    EL_GHz: 0.79
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 230
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 235
+      source: {kind: table, location: Table I}
+    notes: array of N = 100 junctions

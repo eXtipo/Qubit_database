@@ -1,0 +1,75 @@
+paper:
+  key: sheldon2016_procedure
+  title: Procedure for systematically tuning up cross-talk in the cross-resonance gate
+  authors:
+  - Sarah Sheldon
+  - Easwar Magesan
+  - Jerry M. Chow
+  - Jay M. Gambetta
+  year: 2016
+  journal: Physical Review A
+  publication_date: 2016-06-24
+  arxiv: '1603.04821'
+  arxiv_date: 2016-03-15
+  doi: 10.1103/physreva.93.060302
+  institutions:
+  - IBM T.J. Watson Research Center
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-11-30, verified: false, notes: Values from text.}
+  tags:
+  - cross-resonance
+  - echoed CR
+  - active cancellation
+  notes: 'Echoed cross-resonance with target cancellation tone: 160 ns CR gate fidelity 0.991 (IRB); 1q simultaneous
+    RB 0.9991/0.9992.'
+devices:
+- id: D1
+  description: Two fixed-frequency transmons coupled via a 6.31 GHz bus (J/2π = 3.8 MHz)
+  n_qubits_on_chip: 2
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: control
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.114
+    anharmonicity_MHz: -330
+    source: {kind: text, location: Results}
+  - id: target
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.914
+    anharmonicity_MHz: -330
+    source: {kind: text, location: Results}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - target
+    fidelity: 0.9991
+    uncertainty: 0.0002
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: text, location: Results}
+  - kind: single
+    name: clifford
+    qubits:
+    - control
+    fidelity: 0.9992
+    uncertainty: 0.0002
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: text, location: Results}
+  - kind: two
+    name: ECR
+    qubits:
+    - control
+    - target
+    fidelity: 0.991
+    uncertainty: 0.002
+    method: irb
+    duration_ns: 160
+    mechanism: cross_resonance
+    coupler: bus resonator
+    source: {kind: text, location: Results}
+    notes: with active cancellation; 0.948 without
