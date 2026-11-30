@@ -1,0 +1,202 @@
+paper:
+  key: kudra2020_quality
+  title: High quality three-dimensional aluminum microwave cavities
+  authors:
+  - M. Kudra
+  - J. Biznárová
+  - A. Fadavi Roudsari
+  - J. J. Burnett
+  - D. Niepce
+  - S. Gasparinetti
+  - B. Wickman
+  - P. Delsing
+  year: 2020
+  journal: Applied Physics Letters
+  publication_date: 2020-08-17
+  arxiv: '2006.02213'
+  arxiv_date: 2020-06-03
+  doi: 10.1063/5.0016463
+  institutions:
+  - Chalmers University of Technology
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: 'arXiv source, Table I: single-photon Qi after final treatment (etch + anneal for C1-C14, C16; etch only
+      for C15, C17).'
+  tags:
+  - 3D cavity
+  - aluminum
+  - etching
+  - annealing
+  notes: 'Headline: etched + annealed high-purity Al stub cavities reproducibly exceed Qi = 8e7 at one photon; best
+    1.15e8 (4.09 ms).'
+devices:
+- id: Al_5N
+  description: Coaxial stub-geometry 3D cavities machined from 5N aluminum
+  materials:
+    base_metal: Al
+    base_metal_detail: bulk 5N aluminum
+    surface_treatment:
+    - anneal
+    fab_notes: Transene Al etch A, 2×2 h at 50 °C (~100 µm removed); anneal 3 h at 500 °C in N2 (not C15, C17)
+  environment: {architecture: coaxial}
+  resonators:
+  - id: C1
+    geometry: coaxial_stub
+    frequency_GHz: 7.431
+    Qi_low_power: 83000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 35 mm
+  - id: C2
+    geometry: coaxial_stub
+    frequency_GHz: 7.417
+    Qi_low_power: 66000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 40 mm
+  - id: C3
+    geometry: coaxial_stub
+    frequency_GHz: 7.425
+    Qi_low_power: 81000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 45 mm
+  - id: C4
+    geometry: coaxial_stub
+    frequency_GHz: 7.417
+    Qi_low_power: 93000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 50 mm
+  - id: C5
+    geometry: coaxial_stub
+    frequency_GHz: 7.427
+    Qi_low_power: 79000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 50 mm
+  - id: C6
+    geometry: coaxial_stub
+    frequency_GHz: 7.428
+    Qi_low_power: 91000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 50 mm
+  - id: C7
+    geometry: coaxial_stub
+    frequency_GHz: 7.427
+    Qi_low_power: 82000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 50 mm
+  - id: C8
+    geometry: coaxial_stub
+    frequency_GHz: 6.476
+    Qi_low_power: 86000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 50 mm
+  - id: C9
+    geometry: coaxial_stub
+    frequency_GHz: 5.478
+    Qi_low_power: 94000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 50 mm
+  - id: C10
+    geometry: coaxial_stub
+    frequency_GHz: 4.501
+    Qi_low_power: 115000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 50 mm
+- id: Al_4N
+  description: Coaxial stub-geometry 3D cavities machined from 4N aluminum
+  materials:
+    base_metal: Al
+    base_metal_detail: bulk 4N aluminum
+    surface_treatment:
+    - anneal
+    fab_notes: Transene Al etch A, 2×2 h at 50 °C (~100 µm removed); anneal 3 h at 500 °C in N2 (not C15, C17)
+  environment: {architecture: coaxial}
+  resonators:
+  - id: C11
+    geometry: coaxial_stub
+    frequency_GHz: 5.932
+    Qi_low_power: 30000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 35 mm
+  - id: C12
+    geometry: coaxial_stub
+    frequency_GHz: 7.437
+    Qi_low_power: 101000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 50 mm
+  - id: C13
+    geometry: coaxial_stub
+    frequency_GHz: 5.928
+    Qi_low_power: 75000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 50 mm
+  - id: C14
+    geometry: coaxial_stub
+    frequency_GHz: 5.923
+    Qi_low_power: 84000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 50 mm
+- id: Al_6081
+  description: Coaxial stub-geometry 3D cavities machined from 6081 aluminum
+  materials:
+    base_metal: Al
+    base_metal_detail: bulk 6081 aluminum alloy
+    surface_treatment: []
+    fab_notes: Transene Al etch A, 2×2 h at 50 °C (~100 µm removed); anneal 3 h at 500 °C in N2 (not C15, C17)
+  environment: {architecture: coaxial}
+  resonators:
+  - id: C15
+    geometry: coaxial_stub
+    frequency_GHz: 5.976
+    Qi_low_power: 5000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 35 mm; etched only
+  - id: C16
+    geometry: coaxial_stub
+    frequency_GHz: 5.929
+    Qi_low_power: 12000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 50 mm
+  - id: C17
+    geometry: coaxial_stub
+    frequency_GHz: 5.939
+    Qi_low_power: 7000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: stub height 50 mm; etched only

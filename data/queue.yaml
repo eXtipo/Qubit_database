@@ -7678,10 +7678,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1908.01869'
   kind: experiment
   priority: 7
+  reason: multilevel/bosonic logical readout; no standard qubit readout fidelity
 - id: zotero:JL8X3EF6
   title: Quantum measurement and entanglement of spin quantum bits in diamond
   year: 2013
