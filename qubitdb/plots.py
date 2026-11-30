@@ -127,7 +127,7 @@ def _time_axis(ax, min_span=4):
     if hi - lo < min_span:
         mid = (lo + hi) / 2
         ax.set_xlim(mid - min_span / 2, mid + min_span / 2)
-    ax.xaxis.set_major_locator(MaxNLocator(integer=True))
+    ax.xaxis.set_major_locator(MaxNLocator(nbins=7, integer=True, steps=[1, 2, 5, 10]))
 
 
 def _categories(values: Iterable, order: list[str] | None = None) -> dict[str, tuple[str, str]]:
@@ -190,17 +190,36 @@ def _legend(fig_or_ax, styles, labels=None, title=None, extra=None, **kw):
     return leg
 
 
-def _annotate(ax, df, x, y, max_labels=12, best="max", dy=3):
-    """Label one point per paper (its best ``y``), for at most ``max_labels`` papers."""
-    df = df.dropna(subset=[y])
+def _annotate(ax, df, x, y, max_labels=10, best="max", dy=3):
+    """Label one point per paper (its best ``y``), best papers first, skipping overlapping labels.
+
+    Labels are placed greedily in display coordinates; a label whose box would overlap one
+    already placed is dropped, so dense regions stay readable.
+    """
+    df = df.dropna(subset=[y, x])
     if df.empty:
         return
     grp = df.groupby("paper_key")[y]
     pick = df.loc[grp.idxmax() if best == "max" else grp.idxmin()]
-    pick = pick.nlargest(max_labels, y) if best == "max" else pick.nsmallest(max_labels, y)
+    pick = pick.sort_values(y, ascending=(best != "max"))
+    ax.figure.canvas.draw_idle()
+    trans = ax.transData
+    placed: list[tuple[float, float, float, float]] = []
+    n = 0
     for _, r in pick.iterrows():
+        if n >= max_labels:
+            break
+        px, py = trans.transform((r[x], r[y]))
+        k = ax.figure.dpi / 72  # points -> display pixels
+        w, h = (0.58 * 7 * len(str(r["label"])) + 2) * k, 9.5 * k
+        x0, y0 = px + 4 * k, py + dy * k
+        box = (x0, y0, x0 + w, y0 + h)
+        if any(not (box[2] < b[0] or box[0] > b[2] or box[3] < b[1] or box[1] > b[3]) for b in placed):
+            continue
+        placed.append(box)
         ax.annotate(r["label"], (r[x], r[y]), xytext=(4, dy), textcoords="offset points",
                     fontsize=7, color=TEXT_2)
+        n += 1
 
 
 def _summary_mask(df):
