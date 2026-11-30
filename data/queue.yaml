@@ -217,6 +217,7 @@
   arxiv: '1707.00656'
   kind: experiment
   priority: 7
+  landmark: true
 - id: 10.1103/physrevlett.105.100504
   title: Improved Superconducting Qubit Readout by Qubit-Induced Nonlinearities
   year: 2010
@@ -412,6 +413,7 @@
   arxiv: '1803.00476'
   kind: experiment
   priority: 7
+  landmark: true
 - id: 10.1103/zglk-gd95
   title: High-fidelity all-microwave CZ gate with partial erasure-error detection via a transmon coupler
   year: 2026
@@ -1804,6 +1806,7 @@
   arxiv: '1805.00938'
   kind: experiment
   priority: 7
+  landmark: true
 - id: 10.1038/s41467-023-39656-2
   title: A superconducting qubit with noise-insensitive plasmon levels and decay-protected fluxon states
   year: 2023
@@ -2253,6 +2256,7 @@
   arxiv: '2111.13504'
   kind: experiment
   priority: 7
+  landmark: true
 - id: 10.1088/0953-2048/26/1/015004
   title: Non-equilibrium superconductivity in superconducting resonators
   year: 2013
@@ -2959,6 +2963,7 @@
   arxiv: '1206.2964'
   kind: experiment
   priority: 4
+  landmark: true
 - id: 10.1103/physrevb.78.180502
   title: Vacuum Rabi splitting due to strong coupling of a flux qubit and a coplanar-waveguide resonator
   year: 2008
@@ -3077,6 +3082,7 @@
   arxiv: '1211.2017'
   kind: experiment
   priority: 7
+  landmark: true
 - id: '1606.09262'
   title: Improved superconducting qubit coherence with high-temperature substrate annealing
   year: 2016
@@ -3430,6 +3436,7 @@
   arxiv: '1809.01043'
   kind: experiment
   priority: 5
+  landmark: true
 - id: 10.1038/s41467-022-34614-w
   title: Unimon qubit
   year: 2022
@@ -3952,6 +3959,7 @@
   status: todo
   kind: unknown
   priority: 1
+  landmark: true
 - id: 10.1103/physreva.75.032329
   title: Quantum-information processing with circuit quantum electrodynamics
   year: 2007
@@ -4498,6 +4506,7 @@
   arxiv: '1810.11006'
   kind: experiment
   priority: 7
+  landmark: true
 - id: 10.1063/5.0135297
   title: Spin-relaxation mechanisms in InAs quantum well heterostructures
   year: 2023
@@ -4640,6 +4649,7 @@
   status: todo
   kind: experiment
   priority: 4
+  landmark: true
 - id: 10.1038/s41586-020-2587-z
   title: 'The Kerr-Cat Qubit: Stabilization, Readout, and Gates'
   year: 2020
@@ -4651,6 +4661,7 @@
   status: todo
   kind: unknown
   priority: 1
+  landmark: true
 - id: 10.1038/s41534-017-0019-1
   title: Engineering the quantum states of light in a Kerr-nonlinear resonator by two-photon driving
   year: 2017
@@ -4876,6 +4887,7 @@
   arxiv: '1412.2772'
   kind: experiment
   priority: 7
+  landmark: true
 - id: 10.1063/1.3637047
   title: Surface loss simulations of superconducting coplanar waveguide resonators
   year: 2011
@@ -5233,6 +5245,7 @@
   arxiv: '1508.06299'
   kind: experiment
   priority: 7
+  landmark: true
 - id: '2504.13718'
   title: Fast microwave-driven two-qubit gates between fluxonium qubits with a transmon coupler
   year: 2025
@@ -5639,6 +5652,7 @@
   status: todo
   kind: unknown
   priority: 1
+  landmark: true
 - id: 10.1103/prxquantum.2.040204
   title: Superconducting Circuit Companion—an Introduction with Worked Examples
   year: 2021
@@ -5885,6 +5899,7 @@
   arxiv: '1509.01854'
   kind: experiment
   priority: 7
+  landmark: true
 - id: '2503.14798'
   title: 2D transmons with lifetimes and coherence times exceeding 1 millisecond
   year: 2025
@@ -6301,6 +6316,7 @@
   arxiv: cond-mat/0507622
   kind: experiment
   priority: 5
+  landmark: true
 - id: 10.1088/0953-2048/29/4/044001
   title: Bulk and surface loss in superconducting transmon qubits
   year: 2016
@@ -6313,6 +6329,7 @@
   arxiv: '1509.03859'
   kind: experiment
   priority: 4
+  landmark: true
 - id: 10.1016/j.nima.2022.167716
   title: First design of a superconducting qubit for the QUB-IT experiment
   year: 2023
@@ -6336,6 +6353,7 @@
   status: todo
   kind: experiment
   priority: 7
+  landmark: true
 - id: '2207.04619'
   title: Quantifying the effects of dissipation and temperature on dynamics of a superconducting qubit-cavity
     system
@@ -6808,6 +6826,7 @@
   arxiv: '1801.07904'
   kind: experiment
   priority: 7
+  landmark: true
 - id: 10.1038/s41534-019-0185-4
   title: Entanglement stabilization using ancilla-based parity detection and real-time feedback in superconducting
     circuits
@@ -7183,6 +7202,7 @@
   arxiv: '0712.3581'
   kind: experiment
   priority: 4
+  landmark: true
 - id: 10.1103/physrevlett.111.243602
   title: Nonequilibrium and Nonperturbative Dynamics of Ultrastrong Coupling in Open Lines
   year: 2013
@@ -7535,6 +7555,7 @@
   arxiv: '1105.4652'
   kind: experiment
   priority: 7
+  landmark: true
 - id: 10.1103/yljv-b4kj
   title: Offset Charge Dependence of Measurement-Induced Transitions in Transmons
   year: 2025
@@ -7923,3 +7944,234 @@
   status: todo
   kind: thesis
   priority: -2
+- id: cond-mat/9904003
+  title: Coherent control of macroscopic quantum states in a single-Cooper-pair box
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: cond-mat/0205343
+  title: Manipulating the quantum state of an electrical circuit
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: cond-mat/0305461
+  title: Coherent quantum dynamics of a superconducting flux qubit
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: '0803.4490'
+  title: Controlling the spontaneous emission of a superconducting transmon qubit
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: '0906.0831'
+  title: 'Fluxonium: single Cooper pair circuit free of charge offsets'
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: '1304.2322'
+  title: Coherent Josephson qubit suitable for scalable quantum integrated circuits
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: '2207.06431'
+  title: Suppressing quantum errors by scaling a surface code logical qubit
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: '1603.04821'
+  title: Procedure for systematically tuning up crosstalk in the cross resonance gate
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: 10.1103/physrevlett.89.117901
+  title: Rabi oscillations in a large Josephson-junction qubit
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: cond-mat/0407325
+  title: Strong coupling of a single photon to a superconducting qubit using circuit quantum electrodynamics
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: '1202.5533'
+  title: Superconducting qubit in waveguide cavity with coherence time approaching 0.1 ms
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: 10.1038/nphys1994
+  title: Noise spectroscopy through dynamical decoupling with a superconducting flux qubit
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: '1202.5344'
+  title: Universal quantum gate set approaching fault-tolerant thresholds with superconducting qubits
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: '1508.05882'
+  title: Quantum memory with millisecond coherence in circuit QED
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: '1401.0257'
+  title: Fast accurate state measurement with superconducting qubits
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: '1910.11333'
+  title: Quantum supremacy using a programmable superconducting processor
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: '1809.10646'
+  title: Granular aluminium as a superconducting material for high-impedance quantum circuits
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: 10.1103/prxquantum.2.010339
+  title: Experimental realization of a protected superconducting circuit derived from the 0-pi qubit
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: 10.1103/physrevb.67.094510
+  title: Decoherence of a superconducting qubit due to bias noise
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: '2011.07050'
+  title: Demonstration of a high-fidelity CNOT gate for fixed-frequency transmons with engineered ZZ suppression
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)
+- id: 10.1238/physica.topical.076a00165
+  title: Quantum coherence with a single Cooper pair
+  year: null
+  type: journalArticle
+  collections: []
+  relevance: likely
+  status: todo
+  kind: experiment
+  priority: 10
+  landmark: true
+  source: landmark list (not in Zotero)

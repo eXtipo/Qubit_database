@@ -159,8 +159,12 @@ def cmd_queue(args) -> int:
         return 0
     elif args.action == "next":
         entries = [e for e in queue.load_queue() if e.get("status") == "todo"
-                   and (args.kind is None or e.get("kind") == args.kind)]
-        entries.sort(key=lambda e: (-(e.get("priority") or 0), -(e.get("year") or 0)))
+                   and (args.kind is None or e.get("kind") == args.kind)
+                   and (not args.landmark or e.get("landmark"))]
+        if args.landmark:  # historical order
+            entries.sort(key=lambda e: (e.get("year") or 0))
+        else:
+            entries.sort(key=lambda e: (-(e.get("priority") or 0), -(e.get("year") or 0)))
         for e in entries[: args.n]:
             ax = e.get("arxiv") or ("" if not e["id"][:1].isdigit() or e["id"].startswith("10.") else e["id"])
             print(f"{e.get('priority', ''):>3} {e.get('kind', ''):10s} {e['id']:38s} arXiv:{ax or '-':11s} "
@@ -250,6 +254,7 @@ def main(argv=None) -> int:
                         "triage: resolve arXiv ids + rank by abstract; next: highest-priority todo entries")
     q.add_argument("-n", type=int, default=20, help="next: how many")
     q.add_argument("--kind", help="next: only this kind (experiment, theory, review, ...)")
+    q.add_argument("--landmark", action="store_true", help="next: only landmark papers, oldest first")
     q.add_argument("file", nargs="?", help="Zotero export (.bib or CSL .json) for import")
     q.add_argument("--ids", nargs="+", default=[], help="skip: queue ids or arXiv ids")
     q.add_argument("--reason", help="skip: why (no extractable numbers, theory, ...)")
