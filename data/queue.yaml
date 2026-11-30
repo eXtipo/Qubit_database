@@ -1104,10 +1104,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2307.14130'
   kind: experiment
   priority: 7
+  reason: SFQ-induced QP dynamics; baseline qubit T1 only in figures
 - id: '2609.03059'
   title: Flux noise without flux tunability in superconducting qubits
   year: 2026
@@ -2284,10 +2285,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2209.03036'
   kind: experiment
   priority: 7
+  record: rieger2023_fano
 - id: 10.1016/j.nima.2005.12.075
   title: Experimental study of the kinetic inductance fraction of superconducting coplanar waveguide
   year: 2006
@@ -4760,10 +4762,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2106.08406'
   kind: experiment
   priority: 7
+  record: tennant2021_low
 - id: 10.1063/5.0024124
   title: A perspective on semiconductor-based superconducting qubits
   year: 2020
@@ -4889,10 +4892,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2303.04784'
   kind: experiment
   priority: 7
+  reason: QP-injection resonator study; no baseline qubit/resonator metrics
 - id: 10.1103/physrevx.14.041023
   title: Measurement-Induced Transmon Ionization
   year: 2024

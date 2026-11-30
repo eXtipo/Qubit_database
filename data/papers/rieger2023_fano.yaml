@@ -1,0 +1,117 @@
+paper:
+  key: rieger2023_fano
+  title: Fano Interference in Microwave Resonator Measurements
+  authors:
+  - D. Rieger
+  - S. Günzler
+  - M. Spiecker
+  - A. Nambisan
+  - W. Wernsdorfer
+  - I.M. Pop
+  year: 2023
+  journal: Physical Review Applied
+  publication_date: 2023-07-26
+  arxiv: '2209.03036'
+  arxiv_date: 2022-09-07
+  doi: 10.1103/physrevapplied.20.014059
+  institutions:
+  - Karlsruhe Institute of Technology
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source, sample-parameter table at n̄ ≈ 1. Qi_mid from the undercoupled cooldown recorded (min/max
+      uncertainty bounds in notes); the overcoupled cooldown has much wider bounds and is not recorded.
+  tags:
+  - granular aluminum
+  - Fano interference
+  - resonator fitting
+  notes: 'Headline: Fano interference sets Qi uncertainty bounds; grAl stripline resonators Qi ≈ 0.8-1.9e5 at n̄
+    ≈ 1.'
+devices:
+- id: grAl_chip
+  description: Nine granular-aluminium stripline resonators on c-plane sapphire
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: other:granular Al
+    base_thickness_nm: 20
+    deposition: ebeam_evaporation
+    etch: liftoff
+    fab_notes: grAl sheet resistance 1.5 kΩ/□; lift-off e-beam lithography
+  resonators:
+  - id: R1
+    geometry: stripline
+    frequency_GHz: 5.003
+    Qi_low_power: 80000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table: sample parameters (undercoupled cooldown)'}
+    notes: Qi bounds 70e3-80e3
+  - id: R2
+    geometry: stripline
+    frequency_GHz: 5.644
+    Qi_low_power: 110000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table: sample parameters (undercoupled cooldown)'}
+    notes: Qi bounds 100e3-130e3
+  - id: R3
+    geometry: stripline
+    frequency_GHz: 6.247
+    Qi_low_power: 130000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table: sample parameters (undercoupled cooldown)'}
+    notes: Qi bounds 120e3-160e3
+  - id: R4
+    geometry: stripline
+    frequency_GHz: 6.848
+    Qi_low_power: 160000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table: sample parameters (undercoupled cooldown)'}
+    notes: Qi bounds 150e3-170e3
+  - id: R5
+    geometry: stripline
+    frequency_GHz: 7.469
+    Qi_low_power: 170000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table: sample parameters (undercoupled cooldown)'}
+    notes: Qi bounds 140e3-210e3
+  - id: R6
+    geometry: stripline
+    frequency_GHz: 8.273
+    Qi_low_power: 90000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table: sample parameters (undercoupled cooldown)'}
+    notes: Qi bounds 80e3-100e3
+  - id: R7
+    geometry: stripline
+    frequency_GHz: 9.474
+    Qi_low_power: 120000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table: sample parameters (undercoupled cooldown)'}
+    notes: Qi bounds 120e3-130e3
+  - id: R8
+    geometry: stripline
+    frequency_GHz: 10.538
+    Qi_low_power: 120000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table: sample parameters (undercoupled cooldown)'}
+    notes: Qi bounds 110e3-120e3
+  - id: R9
+    geometry: stripline
+    frequency_GHz: 11.31
+    Qi_low_power: 190000
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: 'Table: sample parameters (undercoupled cooldown)'}
+    notes: Qi bounds 170e3-210e3

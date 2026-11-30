@@ -1,0 +1,55 @@
+paper:
+  key: tennant2021_low
+  title: Low frequency correlated charge noise measurements across multiple energy transitions in a tantalum transmon
+  authors:
+  - Daniel M. Tennant
+  - Luis A. Martinez
+  - Kristin M. Beck
+  - Sean R. O'Kelley
+  - Christopher D. Wilen
+  - R. McDermott
+  - Jonathan L DuBois
+  - Yaniv J. Rosen
+  year: 2021
+  arxiv: '2106.08406'
+  arxiv_date: 2021-06-15
+  institutions:
+  - Lawrence Livermore National Laboratory
+  purpose:
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source; T2* 'approximately 30 µs, depending on cooldown' stored as typical. Substrate not stated
+      for this device.
+  tags:
+  - tantalum
+  - charge noise
+  - qudit
+  notes: 'Headline: Ta transmon (T1 ≈ 247 µs) used as a qudit charge sensor; low-frequency charge noise two orders
+    below Al/Nb devices.'
+devices:
+- id: Ta_transmon
+  description: Planar transmon with Ta pads/ground plane and Al junction
+  materials: {base_metal: Ta, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.4578
+    anharmonicity_MHz: -208.3
+    EJ_GHz: 6.3366
+    EC_GHz: 0.2083
+    source: {kind: text, location: Fig. 1 caption / main text}
+    coherence:
+    - quantity: T1
+      value_us: 247.0
+      uncertainty_us: 9.0
+      stat: typical
+      source: {kind: text, location: Fig. 1 caption / main text}
+    - quantity: T2_star
+      value_us: 30.0
+      stat: typical
+      source: {kind: text, location: Fig. 1 caption / main text}
