@@ -7200,11 +7200,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '0712.3581'
   kind: experiment
   priority: 4
   landmark: true
+  record: schreier2008_suppressing
 - id: 10.1103/physrevlett.111.243602
   title: Nonequilibrium and Nonperturbative Dynamics of Ultrastrong Coupling in Open Lines
   year: 2013
@@ -7553,11 +7554,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1105.4652'
   kind: experiment
   priority: 7
   landmark: true
+  record: paik2011_observation
 - id: 10.1103/yljv-b4kj
   title: Offset Charge Dependence of Measurement-Induced Transitions in Transmons
   year: 2025

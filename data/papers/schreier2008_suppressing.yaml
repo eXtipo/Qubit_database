@@ -1,0 +1,58 @@
+paper:
+  key: schreier2008_suppressing
+  title: Suppressing charge noise decoherence in superconducting charge qubits
+  authors:
+  - J. A. Schreier
+  - A. A. Houck
+  - Jens Koch
+  - D. I. Schuster
+  - B. R. Johnson
+  - J. M. Chow
+  - J. M. Gambetta
+  - J. Majer
+  - L. Frunzio
+  - M. H. Devoret
+  - S. M. Girvin
+  - R. J. Schoelkopf
+  year: 2008
+  journal: Physical Review B
+  publication_date: 2008-05-12
+  arxiv: '0712.3581'
+  arxiv_date: 2007-12-20
+  doi: 10.1103/physrevb.77.180502
+  institutions:
+  - Yale University
+  purpose:
+  - novel_qubit
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: Values from Fig. 4 caption (third qubit at flux sweet spot); frequency not stated in caption.
+  tags:
+  - first transmon
+  - charge-noise suppression
+  notes: 'First experimental transmon: exponential suppression of charge dispersion with EJ/EC; T1 = 1.87 µs, T2*
+    = 2.22 µs (near 2T1 limit).'
+devices:
+- id: D1
+  description: Split transmons in a CPW resonator (circuit QED)
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q3
+    type: transmon
+    tunable: true
+    EC_GHz: 0.38
+    EJ_GHz: 19.0
+    operating_point: flux sweet spot
+    source: {kind: figure, location: Fig. 4 caption, note: EJ from EJ/EC ~ 50}
+    coherence:
+    - quantity: T1
+      value_us: 1.87
+      source: {kind: figure, location: Fig. 4 caption}
+    - quantity: T2_star
+      value_us: 2.22
+      source: {kind: figure, location: Fig. 4 caption}
+    notes: Rabi visibility 100.5 ± 2 %
