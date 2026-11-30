@@ -1,0 +1,59 @@
+paper:
+  key: serniak2019_direct
+  title: Direct Dispersive Monitoring of Charge Parity in Offset-Charge-Sensitive Transmons
+  authors:
+  - K. Serniak
+  - S. Diamond
+  - M. Hays
+  - V. Fatemi
+  - S. Shankar
+  - L. Frunzio
+  - R.J. Schoelkopf
+  - M.H. Devoret
+  year: 2019
+  journal: Physical Review Applied
+  publication_date: 2019-07-26
+  arxiv: '1903.00113'
+  arxiv_date: 2019-03-01
+  doi: 10.1103/physrevapplied.12.014052
+  institutions:
+  - Yale University
+  purpose:
+  - noise_study
+  - readout
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: 'arXiv source. Same device as Serniak 2018 sample A after improved rf filtering. Frequency not stated
+      directly: derived as Q/(2πT1) = 5.0e6/(2π·207 µs) = 3.84 GHz (consistent with EJ/h = 6.14 GHz, EC/h = 356
+      MHz).'
+  tags:
+  - charge parity
+  - quasiparticles
+  - offset-charge-sensitive transmon
+  notes: 'Headline: direct dispersive charge-parity monitoring; better filtering extends parity lifetime 100× and
+    T1 to ≈207 µs (Q = 5e6).'
+devices:
+- id: OCS_A
+  description: Offset-charge-sensitive Al transmon (Serniak 2018 sample A) in a 3D cavity (9.202 GHz), improved
+    rf filtering
+  materials: {substrate: sapphire, base_metal: Al, junction_material: Al/AlOx/Al}
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 20}
+  qubits:
+  - id: A
+    type: transmon
+    subtype: offset-charge-sensitive
+    tunable: false
+    frequency_GHz: 3.84
+    EJ_GHz: 6.14
+    EC_GHz: 0.356
+    excited_population: 0.015
+    source: {kind: text, location: main text / Appendix}
+    coherence:
+    - quantity: T1
+      value_us: 207.0
+      stat: mean
+      time_averaged: true
+      source: {kind: text, location: main text / Appendix}
+      notes: std 42 µs over time

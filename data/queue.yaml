@@ -2155,9 +2155,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: yan2020_engineering
 - id: 10.1038/s41534-020-0269-1
   title: Two-dimensional hard-core Bose–Hubbard model with superconducting qubits
   year: 2020
@@ -4122,10 +4123,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1809.03932'
   kind: experiment
   priority: 7
+  reason: resonator Qi vs magnetic field only (≈1e5 in-field); no zero-field baseline number
 - id: 10.1103/physrevlett.117.190503
   title: 'Measurement-induced state transitions in a superconducting qubit: Beyond the rotating wave approximation'
   year: 2016
@@ -5268,10 +5270,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2001.09216'
   kind: experiment
   priority: 7
+  record: lei2020_coherence
 - id: '2305.01872'
   title: Microwave loss characterization using multi-mode superconducting resonators
   year: 2023
@@ -5849,10 +5852,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1911.05924'
   kind: experiment
   priority: 7
+  record: tsioutsios2020_free
 - id: 10.1103/physrevx.8.021005
   title: Coherent oscillations inside a quantum manifold stabilized by dissipation
   year: 2018
@@ -5885,10 +5889,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1903.00113'
   kind: experiment
   priority: 7
+  record: serniak2019_direct
 - id: 10.1103/physrevx.6.031041
   title: Implementing and characterizing precise multi-qubit measurements
   year: 2016
@@ -6920,10 +6925,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2005.08863'
   kind: experiment
   priority: 7
+  record: collodo2020_implementation
 - id: 10.1038/nature06184
   title: Coupling Superconducting Qubits via a Cavity Bus
   year: 2007
@@ -7932,10 +7938,11 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2006.02213'
   kind: experiment
   priority: 7
+  record: kudra2020_quality
 - id: 10.1038/nature05018
   title: Supercurrent reversal in quantum dots
   year: 2006
