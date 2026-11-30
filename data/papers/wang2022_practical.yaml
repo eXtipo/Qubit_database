@@ -1,0 +1,884 @@
+paper:
+  key: wang2022_practical
+  title: 'Towards practical quantum computers: transmon qubit with a lifetime approaching 0.5 milliseconds'
+  authors:
+  - Chenlu Wang
+  - Xuegang Li
+  - Huikai Xu
+  - Zhiyuan Li
+  - Junhua Wang
+  - Zhen Yang
+  - Zhenyu Mi
+  - Xuehui Liang
+  - Tang Su
+  - Chuhong Yang
+  - Guangyue Wang
+  - Wenyan Wang
+  - Yongchao Li
+  - Mo Chen
+  - Chengyao Li
+  - Kehuan Linghu
+  - Jiaxiu Han
+  - Yingshan Zhang
+  - Yulong Feng
+  - Yu Song
+  - Teng Ma
+  - Jingning Zhang
+  - Ruixia Wang
+  - Peng Zhao
+  - Weiyang Liu
+  - Guangming Xue
+  - Yirong Jin
+  - Haifeng Yu
+  year: 2022
+  journal: npj Quantum Information
+  publication_date: 2022-01-13
+  arxiv: '2105.09890'
+  arxiv_date: 2021-05-20
+  doi: 10.1038/s41534-021-00510-2
+  institutions:
+  - Beijing Academy of Quantum Information Sciences
+  purpose:
+  - materials
+  - coherence
+  - fabrication
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv v1 (PDF only, text extracted with pypdf). Table 1 values recorded as stat 'single'; for Ta-4 Q3,
+      Ta-3 Q1, Ta-2 Q1 the text's repeated-measurement average and best T1 are added. Text gives Ta-3 Q1 average
+      356 µs while Table 1 lists 341 µs — both kept as printed. T2* omitted for Ta-3/Ta-4 in the paper (Ramsey beating).
+  tags:
+  - tantalum
+  - material comparison
+  notes: 'Headline: best T1 503 µs (Ta-4 Q3, average 401 µs) with RIE-etched Ta on annealed sapphire; Ta > Al >
+    Nb.'
+devices:
+- id: Nb-1
+  description: Nb pads, five fixed-frequency transmons on one feedline
+  n_qubits_on_chip: 5
+  materials:
+    substrate: sapphire
+    substrate_detail: chemically cleaned and annealed; 200 °C load-lock degas 2 h
+    base_metal: Nb
+    base_thickness_nm: 120
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: PMMA A4/LOR10B EBL; four-chamber e-beam evaporator (AdNaNoTek JEB4); RF ion clean of base-film
+      oxide before Al
+    fab_notes: UV lithography of pads/resonators; ICP or RIE etch of base film; NMP liftoff
+    base_metal_detail: RRR 4.9, Tc 9.1 K
+  environment:
+    architecture: 2d_planar
+    packaging: wire-bonded in copper sample box on Cu cold finger
+    mxc_temperature_mK: 10
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: Eccosorb + Cryoperm; HEMT at 3 K, no parametric amplifier mentioned
+  qubits:
+  - id: Q1
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 5.253
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 26.5
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 4.6
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q2
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 5.203
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 24.9
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 14.1
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q3
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 5.214
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 21.6
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 6.6
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q4
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 5.202
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 26.5
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 13.8
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q5
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 5.515
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 19.2
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 0.8
+      stat: single
+      source: {kind: table, location: Table 1}
+- id: Nb-2
+  description: Nb pads, five fixed-frequency transmons on one feedline (two of five transmons not measured)
+  n_qubits_on_chip: 5
+  materials:
+    substrate: sapphire
+    substrate_detail: chemically cleaned and annealed; 200 °C load-lock degas 2 h
+    base_metal: Nb
+    base_thickness_nm: 120
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: PMMA A4/LOR10B EBL; four-chamber e-beam evaporator (AdNaNoTek JEB4); RF ion clean of base-film
+      oxide before Al
+    fab_notes: UV lithography of pads/resonators; ICP or RIE etch of base film; NMP liftoff
+    base_metal_detail: RRR 4.9, Tc 9.1 K
+  environment:
+    architecture: 2d_planar
+    packaging: wire-bonded in copper sample box on Cu cold finger
+    mxc_temperature_mK: 10
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: Eccosorb + Cryoperm; HEMT at 3 K, no parametric amplifier mentioned
+  qubits:
+  - id: Q1
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 3.91
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 29.8
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 0.8
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q2
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 3.894
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 29.2
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 10.5
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q3
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 3.894
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 33.1
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 9.5
+      stat: single
+      source: {kind: table, location: Table 1}
+- id: Al-1
+  description: Al pads, five fixed-frequency transmons on one feedline
+  n_qubits_on_chip: 5
+  materials:
+    substrate: sapphire
+    substrate_detail: chemically cleaned and annealed; 200 °C load-lock degas 2 h
+    base_metal: Al
+    base_thickness_nm: 120
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: PMMA A4/LOR10B EBL; four-chamber e-beam evaporator (AdNaNoTek JEB4); RF ion clean of base-film
+      oxide before Al
+    fab_notes: UV lithography of pads/resonators; ICP or RIE etch of base film; NMP liftoff
+  environment:
+    architecture: 2d_planar
+    packaging: wire-bonded in copper sample box on Cu cold finger
+    mxc_temperature_mK: 10
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: Eccosorb + Cryoperm; HEMT at 3 K, no parametric amplifier mentioned
+  qubits:
+  - id: Q1
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.562
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 92.6
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 2.2
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q2
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.542
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 78.8
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 1.8
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q3
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.523
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 21.2
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 2.7
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q4
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.546
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 58.3
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 3.0
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q5
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.549
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 43.6
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 4.7
+      stat: single
+      source: {kind: table, location: Table 1}
+- id: Al-2
+  description: Al pads, five fixed-frequency transmons on one feedline (one transmon not measured)
+  n_qubits_on_chip: 5
+  materials:
+    substrate: sapphire
+    substrate_detail: chemically cleaned and annealed; 200 °C load-lock degas 2 h
+    base_metal: Al
+    base_thickness_nm: 120
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: PMMA A4/LOR10B EBL; four-chamber e-beam evaporator (AdNaNoTek JEB4); RF ion clean of base-film
+      oxide before Al
+    fab_notes: UV lithography of pads/resonators; ICP or RIE etch of base film; NMP liftoff
+  environment:
+    architecture: 2d_planar
+    packaging: wire-bonded in copper sample box on Cu cold finger
+    mxc_temperature_mK: 10
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: Eccosorb + Cryoperm; HEMT at 3 K, no parametric amplifier mentioned
+  qubits:
+  - id: Q1
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.364
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 35.3
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 10.8
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q2
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.339
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 25.8
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 12.4
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q3
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.181
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 107.8
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 11.3
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q4
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.299
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 63.6
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 10.9
+      stat: single
+      source: {kind: table, location: Table 1}
+- id: Ta-1
+  description: Ta pads, five fixed-frequency transmons on one feedline
+  n_qubits_on_chip: 5
+  materials:
+    substrate: sapphire
+    substrate_detail: chemically cleaned and annealed; 200 °C load-lock degas 2 h
+    base_metal: Ta
+    base_thickness_nm: 120
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: PMMA A4/LOR10B EBL; four-chamber e-beam evaporator (AdNaNoTek JEB4); RF ion clean of base-film
+      oxide before Al
+    fab_notes: UV lithography; RIE (Samco 200NL, CF4, 15 mTorr, 100 W); NMP liftoff
+    etch: dry_rie
+    base_metal_detail: alpha phase, RRR 4.5, Tc 4.2 K
+  environment:
+    architecture: 2d_planar
+    packaging: wire-bonded in copper sample box on Cu cold finger
+    mxc_temperature_mK: 10
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: Eccosorb + Cryoperm; HEMT at 3 K, no parametric amplifier mentioned
+  qubits:
+  - id: Q1
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.45
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 158.3
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 75.5
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 194.2
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q2
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.559
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 109.2
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 62.3
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 131.3
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q3
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.412
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 136.3
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 42.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 176.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q4
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.418
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 120.9
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 52.1
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 173.8
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q5
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.502
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 131.2
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 65.2
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 168.9
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+- id: Ta-2
+  description: Ta pads, five fixed-frequency transmons on one feedline
+  n_qubits_on_chip: 5
+  materials:
+    substrate: sapphire
+    substrate_detail: chemically cleaned and annealed; 200 °C load-lock degas 2 h
+    base_metal: Ta
+    base_thickness_nm: 120
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: PMMA A4/LOR10B EBL; four-chamber e-beam evaporator (AdNaNoTek JEB4); RF ion clean of base-film
+      oxide before Al
+    fab_notes: UV lithography; RIE (Samco 200NL, CF4, 15 mTorr, 100 W); NMP liftoff; piranha dip before EBL resist
+      (not on Ta-1)
+    etch: dry_rie
+    base_metal_detail: alpha phase, RRR 4.5, Tc 4.2 K
+    substrate_treatment:
+    - piranha
+  environment:
+    architecture: 2d_planar
+    packaging: wire-bonded in copper sample box on Cu cold finger
+    mxc_temperature_mK: 10
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: Eccosorb + Cryoperm; HEMT at 3 K, no parametric amplifier mentioned
+  qubits:
+  - id: Q1
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.688
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 359.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T1
+      value_us: 359.0
+      stat: mean
+      time_averaged: true
+      source: {kind: text, location: 'Results, Fig. 4'}
+    - quantity: T1
+      value_us: 431.0
+      stat: best
+      source: {kind: text, location: 'Results, Fig. 4'}
+    - quantity: T2_star
+      value_us: 45.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 386.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_CPMG
+      value_us: 557.0
+      n_pulses: 2
+      stat: single
+      source: {kind: text, location: 'Results, Fig. 5'}
+  - id: Q2
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.659
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 158.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 117.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 317.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q3
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.608
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 102.7
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 161.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 205.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q4
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.681
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 347.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 305.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 431.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q5
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.735
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 158.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 207.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 316.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+- id: Ta-3
+  description: Ta pads, five fixed-frequency transmons on one feedline (one transmon not measured; numbering follows
+    table order)
+  n_qubits_on_chip: 5
+  materials:
+    substrate: sapphire
+    substrate_detail: chemically cleaned and annealed; 200 °C load-lock degas 2 h
+    base_metal: Ta
+    base_thickness_nm: 120
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: PMMA A4/LOR10B EBL; four-chamber e-beam evaporator (AdNaNoTek JEB4); RF ion clean of base-film
+      oxide before Al
+    fab_notes: UV lithography; RIE (Samco 200NL, CF4, 15 mTorr, 100 W); NMP liftoff; piranha dip before EBL resist
+      (not on Ta-1)
+    etch: dry_rie
+    base_metal_detail: alpha phase, RRR 4.5, Tc 4.2 K
+    substrate_treatment:
+    - piranha
+  environment:
+    architecture: 2d_planar
+    packaging: wire-bonded in copper sample box on Cu cold finger
+    mxc_temperature_mK: 10
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: Eccosorb + Cryoperm; HEMT at 3 K, no parametric amplifier mentioned
+  qubits:
+  - id: Q1
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.294
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 341.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T1
+      value_us: 356.0
+      stat: mean
+      time_averaged: true
+      source: {kind: text, location: 'Results, Fig. 4'}
+    - quantity: T1
+      value_us: 383.0
+      stat: best
+      source: {kind: text, location: 'Results, Fig. 4'}
+    - quantity: T2_echo
+      value_us: 412.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q2
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.304
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 225.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 306.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q3
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.264
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 372.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 336.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q4
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 4.422
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 337.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 182.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+- id: Ta-4
+  description: Ta pads, five fixed-frequency transmons on one feedline
+  n_qubits_on_chip: 5
+  materials:
+    substrate: sapphire
+    substrate_detail: chemically cleaned and annealed; 200 °C load-lock degas 2 h
+    base_metal: Ta
+    base_thickness_nm: 120
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: PMMA A4/LOR10B EBL; four-chamber e-beam evaporator (AdNaNoTek JEB4); RF ion clean of base-film
+      oxide before Al
+    fab_notes: UV lithography; RIE (Samco 200NL, CF4, 15 mTorr, 100 W); NMP liftoff; piranha dip before EBL resist
+      (not on Ta-1)
+    etch: dry_rie
+    base_metal_detail: alpha phase, RRR 4.5, Tc 4.2 K
+    substrate_treatment:
+    - piranha
+  environment:
+    architecture: 2d_planar
+    packaging: wire-bonded in copper sample box on Cu cold finger
+    mxc_temperature_mK: 10
+    ir_shielding: true
+    magnetic_shielding: true
+    notes: Eccosorb + Cryoperm; HEMT at 3 K, no parametric amplifier mentioned
+  qubits:
+  - id: Q1
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 3.894
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 329.1
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 400.3
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q2
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 3.913
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 476.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 462.9
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q3
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 3.918
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 401.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T1
+      value_us: 401.0
+      stat: mean
+      time_averaged: true
+      source: {kind: text, location: 'Results, Fig. 4'}
+    - quantity: T1
+      value_us: 503.0
+      stat: best
+      source: {kind: text, location: 'Results, Fig. 4'}
+    - quantity: T2_echo
+      value_us: 153.7
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q4
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 3.864
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 312.8
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 404.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: Q5
+    type: transmon
+    subtype: single-junction, large pads
+    tunable: false
+    frequency_GHz: 3.89
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 316.8
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_echo
+      value_us: 402.5
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: Table 1}

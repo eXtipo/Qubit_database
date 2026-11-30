@@ -2252,11 +2252,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2111.13504'
   kind: experiment
   priority: 7
   landmark: true
+  record: bao2022_fluxonium
 - id: 10.1088/0953-2048/26/1/015004
   title: Non-equilibrium superconductivity in superconducting resonators
   year: 2013
@@ -6355,11 +6356,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
   landmark: true
   arxiv: '2105.09890'
+  record: wang2022_practical
 - id: '2207.04619'
   title: Quantifying the effects of dissipation and temperature on dynamics of a superconducting qubit-cavity
     system

@@ -1,0 +1,117 @@
+paper:
+  key: bao2022_fluxonium
+  title: 'Fluxonium: An Alternative Qubit Platform for High-Fidelity Operations'
+  authors:
+  - Feng Bao
+  - Hao Deng
+  - Dawei Ding
+  - Ran Gao
+  - Xun Gao
+  - Cupjin Huang
+  - Xun Jiang
+  - Hsiang-Sheng Ku
+  - Zhisheng Li
+  - Xizheng Ma
+  - Xiaotong Ni
+  - Jin Qin
+  - Zhijun Song
+  - Hantao Sun
+  - Chengchun Tang
+  - Tenghui Wang
+  - Feng Wu
+  - Tian Xia
+  - Wenlong Yu
+  - Fang Zhang
+  - Gengyan Zhang
+  - Xiaohang Zhang
+  - Jingwei Zhou
+  - Xing Zhu
+  - Yaoyun Shi
+  - Jianxin Chen
+  - Hui-Hai Zhao
+  - Chunqing Deng
+  year: 2022
+  journal: Physical Review Letters
+  publication_date: 2022-06-28
+  arxiv: '2111.13504'
+  arxiv_date: 2021-11-26
+  doi: 10.1103/physrevlett.129.010502
+  institutions:
+  - Alibaba Quantum Laboratory
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: Parameter table + text. Two-qubit gate type/duration not extracted (check).
+  tags:
+  - fluxonium
+  - two-qubit processor
+  - landmark
+  notes: 'Two-fluxonium processor: average 1q gate fidelity 99.97% (10 ns gates), two-qubit gate up to 99.72%.'
+devices:
+- id: D1
+  description: Two inductively/capacitively coupled fluxoniums (Al on sapphire)
+  n_qubits_on_chip: 2
+  materials:
+    base_metal: Al
+    base_thickness_nm: 150
+    deposition: ebeam_evaporation
+    etch: wet
+    junction_material: Al/AlOx/Al
+    superinductor: jj_array
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 1.09
+    EC_GHz: 1.398
+    EL_GHz: 0.523
+    EJ_GHz: 2.257
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 80
+      source: {kind: text, location: Results}
+    - quantity: T2_echo
+      value_us: 30
+      source: {kind: text, location: Results}
+  - id: B
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 1.33
+    EC_GHz: 1.572
+    EL_GHz: 0.537
+    EJ_GHz: 2.086
+    operating_point: half flux quantum
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 57
+      source: {kind: text, location: Results}
+    - quantity: T2_echo
+      value_us: 17
+      source: {kind: text, location: Results}
+  gates:
+  - kind: single
+    name: average_1q
+    fidelity: 0.9997
+    stat: mean
+    n_gates: 2
+    method: irb
+    duration_ns: 10
+    source: {kind: text, location: Results}
+    notes: average over primary gates; Q_A individual 99.96% at 10 ns, Q_B 99.84%
+  - kind: two
+    name: CZ
+    qubits:
+    - A
+    - B
+    fidelity: 0.9972
+    stat: best
+    method: irb
+    source: {kind: abstract}
+    notes: '''two-qubit gate fidelity of up to 99.72%''; gate type/duration to be checked'
