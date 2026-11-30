@@ -1,0 +1,65 @@
+paper:
+  key: wallraff2004_strong
+  title: Strong coupling of a single photon to a superconducting qubit using circuit quantum electrodynamics
+  authors:
+  - A. Wallraff
+  - D. I. Schuster
+  - A. Blais
+  - L. Frunzio
+  - R.- S. Huang
+  - J. Majer
+  - S. Kumar
+  - S. M. Girvin
+  - R. J. Schoelkopf
+  year: 2004
+  journal: Nature
+  arxiv: cond-mat/0407325
+  arxiv_date: 2004-07-13
+  doi: 10.1038/nature02851
+  institutions:
+  - Yale University
+  purpose:
+  - novel_qubit
+  - readout
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: T2* computed as 1/(2π·γ) from the fitted spectroscopic decoherence rate γ/2π = 0.7 MHz (not a time-domain
+      measurement). Resonator Qint ≈ 1e6 is the paper's stated internal loss (power unspecified).
+  tags:
+  - circuit QED
+  - vacuum Rabi splitting
+  - Cooper-pair box
+  notes: 'First circuit QED: Cooper-pair box strongly coupled to a Nb CPW resonator (g/2π = 5.8 MHz, vacuum Rabi
+    11.6 MHz); qubit decoherence γ/2π = 0.7 MHz.'
+devices:
+- id: D1
+  description: Al Cooper-pair box in a full-wave Nb CPW resonator (6.04 GHz) on oxidized Si
+  materials:
+    substrate: silicon
+    substrate_detail: oxidized
+    base_metal: Nb
+    junction_material: Al/AlOx/Al
+    fab_notes: Nb resonator by optical lithography; Al CPB by e-beam lithography and shadow evaporation
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 100, notes: T < 100 mK}
+  qubits:
+  - id: CPB
+    type: cpb
+    tunable: true
+    frequency_GHz: 6.04
+    operating_point: resonant with resonator (charge degeneracy)
+    source: {kind: text, location: Vacuum Rabi splitting section, note: T2 = 1/γ with γ/2π = 0.7 MHz (spectroscopic)}
+    coherence:
+    - quantity: T2_star
+      value_us: 0.227
+      source: {kind: text, location: Vacuum Rabi splitting section, note: T2 = 1/γ with γ/2π = 0.7 MHz (spectroscopic)}
+  resonators:
+  - id: res
+    geometry: cpw
+    frequency_GHz: 6.04
+    Qi_low_power: 1000000.0
+    stat: typical
+    center_width_um: 10
+    source: {kind: text, location: Resonator description}
+    notes: '''Q_int ≈ 10^6'' stated; loaded Q ~ 1e4'

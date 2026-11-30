@@ -12,7 +12,7 @@ from pathlib import Path
 
 _UNITS = (r"(\\mu|μ|µ)\s*\\?(rm|mathrm)?\{?s\b|\\SI\{|\\si\{|\bms\b|\bns\b|[GMk]Hz|\bmK\b|\bnm\b|"
           r"\\%|percent|10\^\{?-?\d|\\times\s*10")
-_KEYS = (r"T_?\{?\\?(1|2|phi|\\phi)|T_\{?2|fidelit|quality factor|Q_\{?i|Q_\{?\\rm|loss tangent|"
+_KEYS = (r"T_?\{?\\?(1|2|phi|\\phi|\\varphi)|T_\{?2|fidelit|quality factor|Q_\{?i|Q_\{?\\rm|loss tangent|"
          r"anharmonic|E_\{?(J|C|L)|readout|benchmark|leakage|purcell|amplifier|TWPA|JPA|paramp|"
          r"sapphire|silicon|substrate|alumin|niobium|tantalum|titanium nitride|\bTiN\b|\bNbTiN\b|"
          r"sputter|evaporat|anneal|etch|piranha|\bHF\b|BOE|junction|dolan|manhattan|oxidat|"

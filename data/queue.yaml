@@ -6354,6 +6354,7 @@
   kind: experiment
   priority: 7
   landmark: true
+  arxiv: '2105.09890'
 - id: '2207.04619'
   title: Quantifying the effects of dissipation and temperature on dynamics of a superconducting qubit-cavity
     system
@@ -7950,33 +7951,36 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: nakamura1999_coherent
 - id: cond-mat/0205343
   title: Manipulating the quantum state of an electrical circuit
   year: null
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: vion2002_manipulating
 - id: cond-mat/0305461
   title: Coherent quantum dynamics of a superconducting flux qubit
   year: null
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: chiorescu2003_coherent
 - id: '0803.4490'
   title: Controlling the spontaneous emission of a superconducting transmon qubit
   year: null
@@ -8038,22 +8042,24 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  reason: landmark, but no open-access full text (no arXiv version)
 - id: cond-mat/0407325
   title: Strong coupling of a single photon to a superconducting qubit using circuit quantum electrodynamics
   year: null
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: wallraff2004_strong
 - id: '1202.5533'
   title: Superconducting qubit in waveguide cavity with coherence time approaching 0.1 ms
   year: null
@@ -8076,6 +8082,7 @@
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  arxiv: '1101.4707'
 - id: '1202.5344'
   title: Universal quantum gate set approaching fault-tolerant thresholds with superconducting qubits
   year: null
@@ -8142,17 +8149,19 @@
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  arxiv: '1910.07542'
 - id: 10.1103/physrevb.67.094510
   title: Decoherence of a superconducting qubit due to bias noise
   year: null
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  reason: landmark, but no open-access full text (no arXiv version)
 - id: '2011.07050'
   title: Demonstration of a high-fidelity CNOT gate for fixed-frequency transmons with engineered ZZ suppression
   year: null
@@ -8170,8 +8179,9 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  reason: landmark, but no open-access full text (no arXiv version)

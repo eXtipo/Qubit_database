@@ -1,0 +1,53 @@
+paper:
+  key: nakamura1999_coherent
+  title: Coherent control of macroscopic quantum states in a single-Cooper-pair box
+  authors:
+  - Y. Nakamura
+  - Yu. A. Pashkin
+  - J. S. Tsai
+  year: 1999
+  journal: Nature
+  arxiv: cond-mat/9904003
+  arxiv_date: 1999-04-01
+  doi: 10.1038/19718
+  institutions:
+  - NEC Fundamental Research Laboratories
+  purpose:
+  - novel_qubit
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: 'No fitted coherence time: T2* entered as ~2 ns, the span over which oscillations were observed (lower
+      bound; envelope not determined). EJ = 51.8 µeV → 12.5 GHz.'
+  tags:
+  - Cooper-pair box
+  - first superconducting qubit
+  - charge qubit
+  notes: 'First coherent control of a superconducting qubit (single-Cooper-pair box, pulsed gate): oscillations
+    observed up to ~2 ns.'
+devices:
+- id: D1
+  description: Single-Cooper-pair box with probe junction (pulsed gate, dc-current readout)
+  materials:
+    substrate: silicon
+    substrate_detail: oxidised Si with Au ground plane under 400 nm SiNx
+    base_metal: Al
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_detail: e-beam lithography + shadow evaporation; SQUID-split box junction
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: CPB
+    type: cpb
+    tunable: true
+    EJ_GHz: 12.53
+    operating_point: charge degeneracy (Q0 ≈ 0.51e)
+    source: {kind: text, location: Results}
+    coherence:
+    - quantity: T2_star
+      value_us: 0.002
+      stat: typical
+      source: {kind: text, location: Results}
+      notes: oscillations observed up to Δt ~ 2 ns; lower bound, not a fitted decay

@@ -1,0 +1,57 @@
+paper:
+  key: vion2002_manipulating
+  title: Manipulating the Quantum State of an Electrical Circuit
+  authors:
+  - D. Vion
+  - A. Aassime
+  - A. Cottet
+  - P. Joyez
+  - H. Pothier
+  - C. Urbina
+  - D. Esteve
+  - M. H. Devoret
+  year: 2002
+  journal: Science
+  publication_date: 2002-05-03
+  arxiv: cond-mat/0205343
+  arxiv_date: 2002-05-16
+  doi: 10.1126/science.1069372
+  institutions:
+  - CEA-Saclay (Quantronics)
+  purpose:
+  - novel_qubit
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: Values from text. The paper's T_φ is the Ramsey-fringe decay time, recorded as T2*.
+  tags:
+  - quantronium
+  - optimal working point
+  - charge-phase qubit
+  notes: 'Quantronium: Cooper-pair box operated at the charge/flux saddle point (16.5 GHz); T1 = 1.8 µs, Ramsey
+    decay T_φ ≈ 0.50 µs (Q_φ ≈ 25000).'
+devices:
+- id: D1
+  description: Split Cooper-pair box with large readout junction in the loop (switching readout)
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al, deposition: ebeam_evaporation}
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 15}
+  qubits:
+  - id: Q
+    type: cpb
+    subtype: quantronium
+    tunable: true
+    frequency_GHz: 16.5
+    EJ_GHz: 18.02
+    operating_point: saddle point (Ng = 1/2, δ = 0)
+    source: {kind: text, location: Results}
+    coherence:
+    - quantity: T1
+      value_us: 1.8
+      source: {kind: text, location: Results}
+    - quantity: T2_star
+      value_us: 0.5
+      source: {kind: text, location: Results}
+      notes: Ramsey fringe decay ('T_φ' in paper)
+    notes: EJ = 0.865 k_B·K (converted to GHz), EJ/E_CP = 1.27; switching readout efficiency η ≈ 0.95 designed

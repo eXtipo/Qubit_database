@@ -1,0 +1,57 @@
+paper:
+  key: chiorescu2003_coherent
+  title: Coherent Quantum Dynamics of a Superconducting Flux Qubit
+  authors:
+  - I. Chiorescu
+  - Y. Nakamura
+  - C. J. P. M. Harmans
+  - J. E. Mooij
+  year: 2003
+  journal: Science
+  publication_date: 2003-03-21
+  arxiv: cond-mat/0305461
+  arxiv_date: 2003-05-20
+  doi: 10.1126/science.1081045
+  institutions:
+  - TU Delft
+  purpose:
+  - novel_qubit
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: Values from text/captions. T1 measured at 5.71 GHz; Ramsey/echo at 6.6 GHz operating point (assumed same
+      point).
+  tags:
+  - persistent-current flux qubit
+  - three-junction
+  notes: 'First coherent dynamics of a three-junction flux qubit: T1 ≈ 900 ns, Ramsey ≈ 20 ns, echo ≈ 30 ns (Rabi
+    decay ~150 ns).'
+devices:
+- id: D1
+  description: Three-junction Al flux qubit with inductively coupled dc-SQUID switching readout
+  materials: {base_metal: Al, deposition: ebeam_evaporation, junction_material: Al/AlOx/Al, junction_detail: 'shadow
+      evaporation; α = 0.8, EJ/EC = 35, EC = 7.4 GHz'}
+  environment: {architecture: 2d_planar, packaging: Au-plated Cu shielding box, mxc_temperature_mK: 25}
+  qubits:
+  - id: Q
+    type: flux
+    subtype: three-junction persistent current
+    tunable: true
+    frequency_GHz: 6.6
+    EC_GHz: 7.4
+    source: {kind: text, location: Results}
+    coherence:
+    - quantity: T1
+      value_us: 0.9
+      source: {kind: text, location: Results}
+      notes: measured at 5.71 GHz
+    - quantity: T2_star
+      value_us: 0.02
+      source: {kind: text, location: Results}
+    - quantity: T2_echo
+      value_us: 0.03
+      source: {kind: text, location: Results}
+      notes: half-Gaussian fit
+    notes: tunnel splitting Δ ≈ 3.4 GHz
