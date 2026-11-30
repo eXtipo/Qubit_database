@@ -1,0 +1,70 @@
+paper:
+  key: reagor2016_quantum
+  title: Quantum memory with millisecond coherence in circuit QED
+  authors:
+  - Matthew Reagor
+  - Wolfgang Pfaff
+  - Christopher Axline
+  - Reinier W. Heeres
+  - Nissim Ofek
+  - Katrina Sliwa
+  - Eric Holland
+  - Chen Wang
+  - Jacob Blumoff
+  - Kevin Chou
+  - Michael J. Hatridge
+  - Luigi Frunzio
+  - Michel H. Devoret
+  - Liang Jiang
+  - Robert J. Schoelkopf
+  year: 2016
+  journal: Physical Review B
+  publication_date: 2016-07-08
+  arxiv: '1508.05882'
+  arxiv_date: 2015-08-24
+  doi: 10.1103/physrevb.94.014506
+  institutions:
+  - Yale University
+  purpose:
+  - coherence
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: Values from text. Cavity memory recorded as bosonic_fock qubit (Fock 0/1 superpositions); bare-cavity
+      Q as resonator.
+  tags:
+  - coaxial stub cavity
+  - quantum memory
+  - landmark
+  notes: 'Coaxial λ/4 stub cavity (4N Al, 4.25 GHz) as quantum memory: single-photon T1 = 1.22 ms, T2 = 0.72 ms
+    with transmon; bare Q = 7e7.'
+devices:
+- id: D1
+  description: High-purity Al coaxial quarter-wave stub cavity coupled to a transmon ancilla
+  materials: {base_metal: Al, base_metal_detail: '4N aluminium, chemically etched'}
+  environment: {architecture: coaxial, packaging: 4N Al coaxial λ/4 stub cavity}
+  qubits:
+  - id: memory
+    type: bosonic_fock
+    frequency_GHz: 4.25
+    source: {kind: text, location: Results}
+    coherence:
+    - quantity: T1
+      value_us: 1220
+      uncertainty_us: 60
+      source: {kind: text, location: Results}
+    - quantity: T2_star
+      value_us: 720
+      uncertainty_us: 30
+      source: {kind: text, location: Results}
+      notes: Ramsey-type on |0>+|1> Fock superposition
+  resonators:
+  - id: bare
+    geometry: coaxial_stub
+    frequency_GHz: 4.25
+    Qi_low_power: 70000000.0
+    n_photon_low: 1
+    source: {kind: text, location: Results}
+    notes: single-photon Q without qubit (~3 ms lifetime)

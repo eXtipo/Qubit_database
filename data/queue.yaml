@@ -5243,11 +5243,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1508.06299'
   kind: experiment
   priority: 7
   landmark: true
+  record: yan2016_flux
 - id: '2504.13718'
   title: Fast microwave-driven two-qubit gates between fluxonium qubits with a transmon coupler
   year: 2025
@@ -8111,11 +8112,12 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: reagor2016_quantum
 - id: '1401.0257'
   title: Fast accurate state measurement with superconducting qubits
   year: null

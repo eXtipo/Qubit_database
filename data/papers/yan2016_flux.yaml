@@ -1,0 +1,100 @@
+paper:
+  key: yan2016_flux
+  title: The flux qubit revisited to enhance coherence and reproducibility
+  authors:
+  - Fei Yan
+  - Simon Gustavsson
+  - Archana Kamal
+  - Jeffrey Birenbaum
+  - Adam P Sears
+  - David Hover
+  - Ted J. Gudmundsen
+  - Danna Rosenberg
+  - Gabriel Samach
+  - S Weber
+  - Jonilyn L. Yoder
+  - Terry P. Orlando
+  - John Clarke
+  - Andrew J. Kerman
+  - William D. Oliver
+  year: 2016
+  journal: Nature Communications
+  publication_date: 2016-11-03
+  arxiv: '1508.06299'
+  arxiv_date: 2015-08-25
+  doi: 10.1038/ncomms12964
+  institutions:
+  - MIT RLE
+  - MIT Lincoln Laboratory
+  - UC Berkeley
+  purpose:
+  - coherence
+  - novel_qubit
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: From the main-text PDF embedded in the arXiv source (text extraction partly garbled). Hahn echo read
+      as T2E = 40 µs (< 2T1); the T2E and CPMG values are not tied to qubit A or B in the text, so they sit on a
+      separate entry.
+  tags:
+  - C-shunt flux qubit
+  - landmark
+  - photon shot noise
+  notes: 'Capacitively shunted flux qubit (MBE Al on annealed sapphire): T1 = 44/55 µs at sweet spot, anharmonicity
+    ~500 MHz; CPMG T2 ≈ 85 µs ≈ 2T1.'
+devices:
+- id: D1
+  description: C-shunt flux qubits capacitively coupled to CPW resonators (22 qubits, 5 wafers studied)
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane, 50 mm
+    substrate_treatment:
+    - anneal
+    base_metal: Al
+    base_thickness_nm: 250
+    deposition: mbe
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_oxidation: static
+    fab_notes: MBE Al (900 °C in-situ anneal, 150 °C growth); loop and junctions by double-angle evaporation
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A
+    type: csfq
+    tunable: true
+    frequency_GHz: 4.4
+    anharmonicity_MHz: 500
+    operating_point: flux-insensitive point
+    source: {kind: text, location: Main text}
+    coherence:
+    - quantity: T1
+      value_us: 44
+      source: {kind: text, location: Main text}
+  - id: B
+    type: csfq
+    tunable: true
+    frequency_GHz: 4.7
+    anharmonicity_MHz: 500
+    operating_point: flux-insensitive point
+    source: {kind: text, location: Main text}
+    coherence:
+    - quantity: T1
+      value_us: 55
+      source: {kind: text, location: Main text}
+      notes: set-1 histogram centre; fluctuates 20–60 µs
+  - id: best_dephasing
+    type: csfq
+    tunable: true
+    operating_point: flux-insensitive point
+    source: {kind: text, location: Main text}
+    coherence:
+    - quantity: T2_echo
+      value_us: 40
+      source: {kind: text, location: Main text}
+      notes: highest-coherence devices; garbled extraction, see notes
+    - quantity: T2_CPMG
+      value_us: 85
+      source: {kind: abstract}
+      notes: ≈ 2T1 limit with dynamical decoupling
