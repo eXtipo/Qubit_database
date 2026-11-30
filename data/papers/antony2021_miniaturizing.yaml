@@ -1,0 +1,84 @@
+paper:
+  key: antony2021_miniaturizing
+  title: Miniaturizing Transmon Qubits Using van der Waals Materials
+  authors:
+  - Abhinandan Antony
+  - Martin V. Gustafsson
+  - Guilhem J. Ribeill
+  - Matthew Ware
+  - Anjaly Rajendran
+  - Luke C. G. Govia
+  - Thomas A. Ohki
+  - Takashi Taniguchi
+  - Kenji Watanabe
+  - James Hone
+  - Kin Chung Fong
+  year: 2021
+  journal: Nano Letters
+  publication_date: 2021-11-18
+  arxiv: '2109.02824'
+  arxiv_date: 2021-09-07
+  doi: 10.1021/acs.nanolett.1c04160
+  institutions:
+  - Columbia University
+  - Raytheon BBN Technologies
+  purpose:
+  - novel_qubit
+  - materials
+  extraction: {by: claude, date: '2026-11-30', verified: false, notes: arXiv source; qubit frequencies not stated
+      in text.}
+  tags:
+  - van der Waals
+  - hBN
+  - NbSe2
+  - parallel-plate capacitor
+  notes: 'Headline: transmon with NbSe2/hBN/NbSe2 parallel-plate capacitor (vdW), T1 = 1.06 µs; loss tangent ≤ 2.8e-5.'
+devices:
+- id: vdW
+  description: Transmon shunted by a compact NbSe2/hBN van der Waals parallel-plate capacitor
+  materials: {fab_notes: 'vdW parallel-plate capacitor: superconducting NbSe2 electrodes with hBN dielectric'}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: vdW_transmon
+    type: transmon
+    subtype: vdW parallel-plate capacitor
+    tunable: true
+    operating_point: sweet spot
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 1.06
+      stat: mean
+      time_averaged: true
+      duration_h: 8
+      source: {kind: text, location: main text}
+      notes: ± 0.09 µs std
+    - quantity: T2_star
+      value_us: 1.67
+      uncertainty_us: 0.2
+      stat: single
+      source: {kind: text, location: main text}
+    - quantity: T2_echo
+      value_us: 1.72
+      uncertainty_us: 0.27
+      n_pulses: 1
+      stat: single
+      source: {kind: text, location: main text}
+- id: control
+  description: Conventional coplanar transmon used for comparison
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: conventional
+    type: transmon
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 11.5
+      uncertainty_us: 0.4
+      stat: single
+      source: {kind: text, location: main text}
+    - quantity: T2_star
+      value_us: 10.5
+      uncertainty_us: 0.6
+      stat: single
+      source: {kind: text, location: main text}

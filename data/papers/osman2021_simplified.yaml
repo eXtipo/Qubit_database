@@ -1,0 +1,172 @@
+paper:
+  key: osman2021_simplified
+  title: Simplified Josephson-junction fabrication process for reproducibly high-performance superconducting qubits
+  authors:
+  - A. Osman
+  - J. Simon
+  - A. Bengtsson
+  - S. Kosen
+  - P. Krantz
+  - D. P. Lozano
+  - M. Scigliuzzo
+  - P. Delsing
+  - Jonas Bylander
+  - A. Fadavi Roudsari
+  year: 2021
+  journal: Applied Physics Letters
+  publication_date: 2021-02-10
+  arxiv: '2011.05230'
+  arxiv_date: 2020-11-10
+  doi: 10.1063/5.0037093
+  institutions:
+  - Chalmers University of Technology
+  purpose:
+  - fabrication
+  - coherence
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: 'arXiv source, Table I: mean of >250 measurements over ~15 h; ''±x%'' is the relative standard deviation
+      (in notes). S = standard (patch) process, P = PICT single-lithography process.'
+  tags:
+  - junction fabrication
+  - Xmon
+  - reproducibility
+  notes: 'Headline: patch-integrated cross-type (PICT) junctions in one lithography step; Xmon T1 ≈ 50-70 µs, Q
+    ≈ 1.6e6; R_N spread 3.7% wafer-scale.'
+devices:
+- id: Standard
+  description: Xmons with cross-type junctions and separate patch (bandage) lithography
+  materials:
+    base_metal: Al
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_detail: cross-type junction + separately patterned Al patch
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: S-X1
+    type: transmon
+    subtype: Xmon
+    frequency_GHz: 4.219
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 54.0
+      stat: mean
+      time_averaged: true
+      duration_h: 15
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 73.0
+      stat: mean
+      time_averaged: true
+      duration_h: 15
+      source: {kind: table, location: Table I}
+    notes: 'relative std: T1 23%, T2* 22%'
+  - id: S-X2
+    type: transmon
+    subtype: Xmon
+    frequency_GHz: 4.268
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 55.0
+      stat: mean
+      time_averaged: true
+      duration_h: 15
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 53.0
+      stat: mean
+      time_averaged: true
+      duration_h: 15
+      source: {kind: table, location: Table I}
+    notes: 'relative std: T1 23%, T2* 36%'
+  - id: S-X3
+    type: transmon
+    subtype: Xmon
+    frequency_GHz: 3.956
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 48.0
+      stat: mean
+      time_averaged: true
+      duration_h: 15
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 41.0
+      stat: mean
+      time_averaged: true
+      duration_h: 15
+      source: {kind: table, location: Table I}
+    notes: 'relative std: T1 35%, T2* 37%'
+- id: PICT
+  description: Xmons with patch-integrated cross-type (PICT) junctions
+  materials:
+    base_metal: Al
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_detail: junction and patch from one EBL step, three-angle evaporation
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: P-X1
+    type: transmon
+    subtype: Xmon
+    frequency_GHz: 4.19
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 59.0
+      stat: mean
+      time_averaged: true
+      duration_h: 15
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 65.0
+      stat: mean
+      time_averaged: true
+      duration_h: 15
+      source: {kind: table, location: Table I}
+    notes: 'relative std: T1 12%, T2* 26%'
+  - id: P-X2
+    type: transmon
+    subtype: Xmon
+    frequency_GHz: 4.15
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 56.0
+      stat: mean
+      time_averaged: true
+      duration_h: 15
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 57.0
+      stat: mean
+      time_averaged: true
+      duration_h: 15
+      source: {kind: table, location: Table I}
+    notes: 'relative std: T1 23%, T2* 29%'
+  - id: P-X3
+    type: transmon
+    subtype: Xmon
+    frequency_GHz: 3.933
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 69.0
+      stat: mean
+      time_averaged: true
+      duration_h: 15
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 43.0
+      stat: mean
+      time_averaged: true
+      duration_h: 15
+      source: {kind: table, location: Table I}
+    notes: 'relative std: T1 20%, T2* 28%'
