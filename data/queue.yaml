@@ -8138,11 +8138,12 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: arute2019_quantum
 - id: '1809.10646'
   title: Granular aluminium as a superconducting material for high-impedance quantum circuits
   year: null

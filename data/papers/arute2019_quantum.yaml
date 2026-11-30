@@ -1,0 +1,189 @@
+paper:
+  key: arute2019_quantum
+  title: Quantum supremacy using a programmable superconducting processor
+  authors:
+  - Frank Arute
+  - Kunal Arya
+  - Ryan Babbush
+  - Dave Bacon
+  - Joseph C. Bardin
+  - Rami Barends
+  - Rupak Biswas
+  - Sergio Boixo
+  - Fernando G. S. L. Brandao
+  - David A. Buell
+  - Brian Burkett
+  - Yu Chen
+  - Zijun Chen
+  - Ben Chiaro
+  - Roberto Collins
+  - William Courtney
+  - Andrew Dunsworth
+  - Edward Farhi
+  - Brooks Foxen
+  - Austin Fowler
+  - Craig Gidney
+  - Marissa Giustina
+  - Rob Graff
+  - Keith Guerin
+  - Steve Habegger
+  - Matthew P. Harrigan
+  - Michael J. Hartmann
+  - Alan Ho
+  - Markus Hoffmann
+  - Trent Huang
+  - Travis S. Humble
+  - Sergei V. Isakov
+  - Evan Jeffrey
+  - Zhang Jiang
+  - Dvir Kafri
+  - Kostyantyn Kechedzhi
+  - Julian Kelly
+  - Paul V. Klimov
+  - Sergey Knysh
+  - Alexander Korotkov
+  - Fedor Kostritsa
+  - David Landhuis
+  - Mike Lindmark
+  - Erik Lucero
+  - Dmitry Lyakh
+  - Salvatore Mandrà
+  - Jarrod R. McClean
+  - Matthew McEwen
+  - Anthony Megrant
+  - Xiao Mi
+  - Kristel Michielsen
+  - Masoud Mohseni
+  - Josh Mutus
+  - Ofer Naaman
+  - Matthew Neeley
+  - Charles Neill
+  - Murphy Yuezhen Niu
+  - Eric Ostby
+  - Andre Petukhov
+  - John C. Platt
+  - Chris Quintana
+  - Eleanor G. Rieffel
+  - Pedram Roushan
+  - Nicholas C. Rubin
+  - Daniel Sank
+  - Kevin J. Satzinger
+  - Vadim Smelyanskiy
+  - Kevin J. Sung
+  - Matthew D. Trevithick
+  - Amit Vainsencher
+  - Benjamin Villalonga
+  - Theodore White
+  - Z. Jamie Yao
+  - Ping Yeh
+  - Adam Zalcman
+  - Hartmut Neven
+  - John M. Martinis
+  year: 2019
+  journal: Nature
+  publication_date: 2019-10-23
+  arxiv: '1910.11333'
+  arxiv_date: 2019-10-23
+  doi: 10.1038/s41586-019-1666-5
+  institutions:
+  - Google AI Quantum
+  purpose:
+  - processor
+  - gates
+  - readout
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: 'Supplementary parameter table (median/mean/std over qubits). Pauli errors e_P converted to average gate
+      fidelity F = 1 - e_P·d/(d+1) (1q: 2/3, 2q: 4/5). Readout assignment error = mean of |0>, |1> identification
+      errors.'
+  tags:
+  - Sycamore
+  - quantum supremacy
+  - XEB
+  - landmark
+  notes: '53-qubit Sycamore: median T1 15.5 µs; XEB Pauli errors 1q 0.14%, 2q 0.60%, readout ~3.5% (simultaneous).'
+devices:
+- id: Sycamore
+  description: '53-qubit Sycamore processor: tunable transmons with tunable couplers (flip-chip bump-bonded)'
+  n_qubits_on_chip: 53
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al}
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: all
+    type: transmon
+    tunable: true
+    n_qubits: 53
+    frequency_GHz: 6.661
+    anharmonicity_MHz: -208.0
+    operating_point: idle frequency (median)
+    source: {kind: table, location: Supp. Table (calibration summary)}
+    coherence:
+    - quantity: T1
+      value_us: 15.54
+      stat: median
+      source: {kind: table, location: Supp. Table (calibration summary)}
+    - quantity: T1
+      value_us: 16.04
+      uncertainty_us: 4.0
+      stat: mean
+      source: {kind: table, location: Supp. Table (calibration summary)}
+  gates:
+  - kind: single
+    name: average_1q
+    fidelity: 0.99913
+    stat: median
+    n_gates: 53
+    method: xeb
+    simultaneous: false
+    source: {kind: table, location: Supp. Table (calibration summary)}
+    notes: XEB Pauli error e_P = 0.13% (isolated)
+  - kind: single
+    name: average_1q
+    fidelity: 0.99907
+    stat: median
+    n_gates: 53
+    method: xeb
+    simultaneous: true
+    source: {kind: table, location: Supp. Table (calibration summary)}
+    notes: XEB Pauli error e_P = 0.14% (simultaneous)
+  - kind: two
+    name: fSim
+    fidelity: 0.9976
+    stat: median
+    n_gates: 86
+    method: xeb
+    simultaneous: false
+    source: {kind: table, location: Supp. Table (calibration summary)}
+    mechanism: tunable_coupler
+    coupler: flux-tunable transmon coupler
+    notes: XEB Pauli error e_P = 0.3% (isolated)
+  - kind: two
+    name: fSim
+    fidelity: 0.9952
+    stat: median
+    n_gates: 86
+    method: xeb
+    simultaneous: true
+    source: {kind: table, location: Supp. Table (calibration summary)}
+    mechanism: tunable_coupler
+    coupler: flux-tunable transmon coupler
+    notes: XEB Pauli error e_P = 0.6% (simultaneous)
+  readout:
+  - fidelity: 0.97265
+    stat: median
+    n_qubits: 53
+    definition: assignment
+    multiplexed: false
+    method: dispersive
+    source: {kind: table, location: Supp. Table (calibration summary)}
+    notes: 'isolated: |0> 0.97%, |1> 4.5% median errors'
+  - fidelity: 0.9655
+    stat: median
+    n_qubits: 53
+    definition: assignment
+    multiplexed: true
+    method: dispersive
+    source: {kind: table, location: Supp. Table (calibration summary)}
+    notes: 'simultaneous: |0> 1.8%, |1> 5.1% median errors'
