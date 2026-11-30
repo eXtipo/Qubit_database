@@ -1,0 +1,147 @@
+paper:
+  key: kono2024_mechanically
+  title: Mechanically induced correlated errors on superconducting qubits with relaxation times exceeding 0.4 ms
+  authors:
+  - Shingo Kono
+  - Jiahe Pan
+  - Mahdi Chegnizadeh
+  - Xuxin Wang
+  - Amir Youssefi
+  - Marco Scigliuzzo
+  - Tobias J. Kippenberg
+  year: 2024
+  journal: Nature Communications
+  publication_date: 2024-05-10
+  arxiv: '2305.02591'
+  arxiv_date: 2023-05-04
+  doi: 10.1038/s41467-024-48230-3
+  institutions:
+  - EPFL
+  purpose:
+  - coherence
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source, device-parameter table (ms converted to µs; '±' = spread). Best single T1 = 0.45 ± 0.04
+      ms for Q0 from text. Anharmonicity stored negative (table gives magnitude).
+  tags:
+  - niobium
+  - pulse-tube vibrations
+  - correlated errors
+  notes: 'Headline: Nb-electrode transmons with T1 up to 0.45 ms; pulse-tube mechanical shocks cause correlated
+    qubit excitations.'
+devices:
+- id: 4Q_Nb
+  description: Four fixed-frequency transmons with Nb capacitor electrodes and Al/AlOx/Al junctions on Si
+  n_qubits_on_chip: 4
+  materials:
+    substrate: silicon
+    base_metal: Nb
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    fab_notes: minimized Al lift-off electrode and bandage areas (Osman 2021 style)
+  environment:
+    architecture: 2d_planar
+    mxc_temperature_mK: 10
+    magnetic_shielding: true
+    notes: dry dilution refrigerator; Cu radiation shields, Al + Cryoperm magnetic shields
+  qubits:
+  - id: Q0
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.794064
+    anharmonicity_MHz: -272.0
+    source: {kind: table, location: 'Table: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 210.0
+      stat: mean
+      source: {kind: table, location: 'Table: device parameters'}
+      notes: ± 60 µs
+    - quantity: T2_star
+      value_us: 100.0
+      stat: mean
+      source: {kind: table, location: 'Table: device parameters'}
+      notes: ± 50 µs
+    - quantity: T2_echo
+      value_us: 290.0
+      n_pulses: 1
+      stat: mean
+      source: {kind: table, location: 'Table: device parameters'}
+      notes: ± 90 µs
+    - quantity: T1
+      value_us: 450.0
+      uncertainty_us: 40.0
+      stat: best
+      source: {kind: text, location: Results}
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.20603
+    anharmonicity_MHz: -266.0
+    source: {kind: table, location: 'Table: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 180.0
+      stat: mean
+      source: {kind: table, location: 'Table: device parameters'}
+      notes: ± 50 µs
+    - quantity: T2_star
+      value_us: 60.0
+      stat: mean
+      source: {kind: table, location: 'Table: device parameters'}
+      notes: ± 30 µs
+    - quantity: T2_echo
+      value_us: 220.0
+      n_pulses: 1
+      stat: mean
+      source: {kind: table, location: 'Table: device parameters'}
+      notes: ± 70 µs
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.721
+    anharmonicity_MHz: -263.0
+    source: {kind: table, location: 'Table: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 40.0
+      stat: mean
+      source: {kind: table, location: 'Table: device parameters'}
+      notes: ± 5 µs
+    - quantity: T2_star
+      value_us: 20.0
+      stat: mean
+      source: {kind: table, location: 'Table: device parameters'}
+      notes: ± 10 µs
+    - quantity: T2_echo
+      value_us: 80.0
+      n_pulses: 1
+      stat: mean
+      source: {kind: table, location: 'Table: device parameters'}
+      notes: ± 10 µs
+  - id: Q3
+    type: transmon
+    tunable: false
+    frequency_GHz: 6.23127
+    anharmonicity_MHz: -250.0
+    source: {kind: table, location: 'Table: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 80.0
+      stat: mean
+      source: {kind: table, location: 'Table: device parameters'}
+      notes: ± 20 µs
+    - quantity: T2_star
+      value_us: 60.0
+      stat: mean
+      source: {kind: table, location: 'Table: device parameters'}
+      notes: ± 30 µs
+    - quantity: T2_echo
+      value_us: 80.0
+      n_pulses: 1
+      stat: mean
+      source: {kind: table, location: 'Table: device parameters'}
+      notes: ± 30 µs

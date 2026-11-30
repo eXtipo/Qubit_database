@@ -5379,9 +5379,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  arxiv: '1911.10010'
+  reason: nanowire transmon charge dispersion; coherence only in figures
 - id: '2509.05126'
   title: Suppression of measurement-induced state transitions in cosφ-coupling transmon readout
   year: 2025
@@ -6332,10 +6334,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1901.04417'
   kind: experiment
   priority: 7
+  record: burnett2019_decoherence
 - id: 10.1088/1361-6633/ab3a7e
   title: Towards understanding two-level-systems in amorphous solids -- Insights from quantum circuits
   year: 2019
@@ -6641,9 +6644,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: no arXiv version found; publisher PDF not reachable
 - id: 10.1063/5.0165137
   title: Microwave characterization of tantalum superconducting resonators on silicon substrate with niobium
     buffer layer
@@ -6914,9 +6918,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: no arXiv version found; publisher PDF not reachable
 - id: 10.1103/physrevlett.125.240502
   title: Implementation of Conditional-Phase Gates based on tunable ZZ-Interactions
   year: 2020
@@ -7210,9 +7215,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  arxiv: '2305.02591'
+  record: kono2024_mechanically
 - id: 10.1038/s41534-020-00359-x
   title: Quantum sensors for microscopic tunneling systems
   year: 2021
