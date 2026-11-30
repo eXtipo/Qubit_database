@@ -6068,10 +6068,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2211.14159'
   kind: experiment
   priority: 7
+  reason: simulation only (participation-ratio shape optimization), no measurements
 - id: 10.1103/physrevlett.55.1543
   title: Energy-Level Quantization in the Zero-Voltage State of a Current-Biased Josephson Junction
   year: 1985

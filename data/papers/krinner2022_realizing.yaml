@@ -1,0 +1,777 @@
+paper:
+  key: krinner2022_realizing
+  title: Realizing repeated quantum error correction in a distance-three surface code
+  authors:
+  - Sebastian Krinner
+  - Nathan Lacroix
+  - Ants Remm
+  - Agustin Di Paolo
+  - Elie Genois
+  - Catherine Leroux
+  - Christoph Hellings
+  - Stefania Lazar
+  - Francois Swiadek
+  - Johannes Herrmann
+  - Graham J. Norris
+  - Christian Kraglund Andersen
+  - Markus Müller
+  - Alexandre Blais
+  - Christopher Eichler
+  - Andreas Wallraff
+  year: 2022
+  journal: Nature
+  publication_date: 2022-05-25
+  arxiv: '2112.03708'
+  arxiv_date: 2021-12-07
+  doi: 10.1038/s41586-022-04566-8
+  institutions:
+  - ETH Zurich
+  purpose:
+  - error_correction
+  - processor
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: 'arXiv source, qubit-parameter table (17 qubits). Single-qubit RB error and some readout parameters were
+      measured in a different cooldown (table footnote); RB error stored as average physical-gate error (text: ''single-qubit
+      gates displaying a mean error of 0.0009(4)''). Two-state readout error stored as assignment error. CZ: device
+      mean iRB error 1.5(1.0)% and median 1.2% from text.'
+  tags:
+  - surface code
+  - 17 qubits
+  notes: 'Headline: repeated distance-3 surface-code QEC on 17 transmons; logical error per cycle ≈ 3%.'
+devices:
+- id: S17
+  description: 17-qubit distance-3 surface-code device (9 data, 8 auxiliary flux-tunable transmons)
+  n_qubits_on_chip: 17
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Nb
+    base_thickness_nm: 150
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    airbridges: true
+    fab_notes: photolithography + RIE of Nb; EBL shadow-evaporated Al junctions with Al bandages; Al airbridges
+  environment: {architecture: 2d_planar, purcell_filter: true}
+  qubits:
+  - id: D1
+    type: transmon
+    subtype: data qubit
+    tunable: true
+    frequency_GHz: 3.885
+    anharmonicity_MHz: -184.0
+    excited_population: 0.021
+    operating_point: idle (lower sweet spot)
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 29.1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 35.0
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 46.2
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: D2
+    type: transmon
+    subtype: data qubit
+    tunable: true
+    frequency_GHz: 3.994
+    anharmonicity_MHz: -184.0
+    excited_population: 0.006999999999999999
+    operating_point: idle (lower sweet spot)
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 33.0
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 13.5
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 52.2
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: D3
+    type: transmon
+    subtype: data qubit
+    tunable: true
+    frequency_GHz: 3.952
+    anharmonicity_MHz: -183.0
+    excited_population: 0.015
+    operating_point: idle (lower sweet spot)
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 65.5
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 33.9
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 49.3
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: D4
+    type: transmon
+    subtype: data qubit
+    tunable: true
+    frequency_GHz: 3.878
+    anharmonicity_MHz: -184.0
+    excited_population: 0.038
+    operating_point: idle (lower sweet spot)
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 59.3
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 74.3
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 75.5
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: D5
+    type: transmon
+    subtype: data qubit
+    tunable: true
+    frequency_GHz: 3.895
+    anharmonicity_MHz: -186.0
+    excited_population: 0.027000000000000003
+    operating_point: idle (lower sweet spot)
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 32.2
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 46.1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 56.1
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: D6
+    type: transmon
+    subtype: data qubit
+    tunable: true
+    frequency_GHz: 3.74
+    anharmonicity_MHz: -184.0
+    excited_population: 0.022000000000000002
+    operating_point: idle (lower sweet spot)
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 60.2
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 78.1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 89.3
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: D7
+    type: transmon
+    subtype: data qubit
+    tunable: true
+    frequency_GHz: 4.056
+    anharmonicity_MHz: -181.0
+    excited_population: 0.0
+    operating_point: idle (lower sweet spot)
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 36.0
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 74.8
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 72.5
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: D8
+    type: transmon
+    subtype: data qubit
+    tunable: true
+    frequency_GHz: 3.993
+    anharmonicity_MHz: -183.0
+    excited_population: 0.008
+    operating_point: idle (lower sweet spot)
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 33.1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 41.4
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 59.1
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: D9
+    type: transmon
+    subtype: data qubit
+    tunable: true
+    frequency_GHz: 4.143
+    anharmonicity_MHz: -181.0
+    excited_population: 0.016
+    operating_point: idle (lower sweet spot)
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 25.9
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 31.7
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 36.3
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: X1
+    type: transmon
+    subtype: auxiliary qubit
+    tunable: true
+    frequency_GHz: 6.097
+    anharmonicity_MHz: -170.0
+    excited_population: 0.002
+    operating_point: idle
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 12.4
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 5.6
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 15.8
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: X2
+    type: transmon
+    subtype: auxiliary qubit
+    tunable: true
+    frequency_GHz: 5.885
+    anharmonicity_MHz: -174.0
+    excited_population: 0.002
+    operating_point: idle
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 17.4
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 14.3
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 33.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: X3
+    type: transmon
+    subtype: auxiliary qubit
+    tunable: true
+    frequency_GHz: 6.022
+    anharmonicity_MHz: -170.0
+    excited_population: 0.005
+    operating_point: idle
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 18.5
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 20.7
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 16.1
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: X4
+    type: transmon
+    subtype: auxiliary qubit
+    tunable: true
+    frequency_GHz: 6.049
+    anharmonicity_MHz: -170.0
+    excited_population: 0.003
+    operating_point: idle
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 12.6
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 28.9
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 33.1
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: Z1
+    type: transmon
+    subtype: auxiliary qubit
+    tunable: true
+    frequency_GHz: 6.328
+    anharmonicity_MHz: -163.0
+    excited_population: 0.006
+    operating_point: idle
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 17.0
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 29.3
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 31.5
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: Z2
+    type: transmon
+    subtype: auxiliary qubit
+    tunable: true
+    frequency_GHz: 6.192
+    anharmonicity_MHz: -168.0
+    excited_population: 0.005
+    operating_point: idle
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 42.7
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 33.1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 26.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: Z3
+    type: transmon
+    subtype: auxiliary qubit
+    tunable: true
+    frequency_GHz: 5.956
+    anharmonicity_MHz: -171.0
+    excited_population: 0.002
+    operating_point: idle
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 29.7
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 48.0
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 53.6
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  - id: Z4
+    type: transmon
+    subtype: auxiliary qubit
+    tunable: true
+    frequency_GHz: 6.037
+    anharmonicity_MHz: -170.0
+    excited_population: 0.009000000000000001
+    operating_point: idle
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 27.5
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_star
+      value_us: 28.9
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+    - quantity: T2_echo
+      value_us: 53.6
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - D1
+    fidelity: 0.9994
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - D2
+    fidelity: 0.9993
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - D3
+    fidelity: 0.9996
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - D4
+    fidelity: 0.9996
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - D5
+    fidelity: 0.9994
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - D6
+    fidelity: 0.9994
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - D7
+    fidelity: 0.9996
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - D8
+    fidelity: 0.9992
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - D9
+    fidelity: 0.9994
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - X1
+    fidelity: 0.9984
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - X2
+    fidelity: 0.9987
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - X3
+    fidelity: 0.9983
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - X4
+    fidelity: 0.9986
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - Z1
+    fidelity: 0.999
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - Z2
+    fidelity: 0.9991
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - Z3
+    fidelity: 0.9993
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: single
+    name: average_1q
+    qubits:
+    - Z4
+    fidelity: 0.9984
+    stat: single
+    method: rb
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: measured in a different cooldown
+  - kind: two
+    name: CZ
+    fidelity: 0.985
+    uncertainty: 0.01
+    stat: mean
+    method: irb
+    duration_ns: 98
+    mechanism: flux_tuned_direct
+    simultaneous: true
+    source: {kind: text, location: 'main text / Fig. caption: average two-qubit gate error 1.5(1.0)%'}
+    notes: net-zero flux pulses (68 ns) + 15 ns buffers; 24 pairs; uncertainty is the spread
+  - kind: two
+    name: CZ
+    fidelity: 0.988
+    stat: median
+    method: irb
+    duration_ns: 98
+    mechanism: flux_tuned_direct
+    source: {kind: text, location: 'Supplement: median iRB error 1.2%'}
+  readout:
+  - qubits:
+    - D1
+    fidelity: 0.993
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error; data qubits read out at flux-tuned ~5 GHz
+  - qubits:
+    - D2
+    fidelity: 0.995
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error; data qubits read out at flux-tuned ~5 GHz
+  - qubits:
+    - D3
+    fidelity: 0.995
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error; data qubits read out at flux-tuned ~5 GHz
+  - qubits:
+    - D4
+    fidelity: 0.994
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error; data qubits read out at flux-tuned ~5 GHz
+  - qubits:
+    - D5
+    fidelity: 0.992
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error; data qubits read out at flux-tuned ~5 GHz
+  - qubits:
+    - D6
+    fidelity: 0.995
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error; data qubits read out at flux-tuned ~5 GHz
+  - qubits:
+    - D7
+    fidelity: 0.977
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error; data qubits read out at flux-tuned ~5 GHz
+  - qubits:
+    - D8
+    fidelity: 0.987
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error; data qubits read out at flux-tuned ~5 GHz
+  - qubits:
+    - D9
+    fidelity: 0.995
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error; data qubits read out at flux-tuned ~5 GHz
+  - qubits:
+    - X1
+    fidelity: 0.973
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error
+  - qubits:
+    - X2
+    fidelity: 0.993
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error
+  - qubits:
+    - X3
+    fidelity: 0.992
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error
+  - qubits:
+    - X4
+    fidelity: 0.992
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error
+  - qubits:
+    - Z1
+    fidelity: 0.987
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error
+  - qubits:
+    - Z2
+    fidelity: 0.996
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error
+  - qubits:
+    - Z3
+    fidelity: 0.996
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error
+  - qubits:
+    - Z4
+    fidelity: 0.995
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    multiplexed: true
+    source: {kind: table, location: 'Table: qubit parameters'}
+    notes: two-state readout error
