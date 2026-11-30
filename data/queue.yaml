@@ -5078,10 +5078,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2409.16097'
   kind: experiment
   priority: 7
+  record: chudakova2024_effect
 - id: 10.1103/physrevapplied.20.044054
   title: 'Compact vacuum-gap transmon qubits: Selective and sensitive probes for superconductor surface
     losses'
@@ -5139,10 +5140,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2311.16794'
   kind: experiment
   priority: 7
+  record: smirnov2024_wiring
 - id: 10.3390/app14041478
   title: Characterization of a Transmon Qubit in a 3D Cavity for Quantum Machine Learning and Photon Counting
   year: 2024
@@ -5232,10 +5234,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2402.09504'
   kind: experiment
   priority: 7
+  record: krayzman2024_quantum
 - id: 10.1063/5.0003907
   title: High coherence superconducting microwave cavities with indium bump bonding
   year: 2020
@@ -6508,10 +6511,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2210.12337'
   kind: experiment
   priority: 7
+  reason: electron-on-neon charge qubit (not a superconducting qubit)
 - id: 10.1063/1.2906373
   title: Experimental evidence for a surface distribution of two-level systems in superconducting lithographed
     microwave resonators

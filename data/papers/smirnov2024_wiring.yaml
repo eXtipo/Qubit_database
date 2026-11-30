@@ -1,0 +1,139 @@
+paper:
+  key: smirnov2024_wiring
+  title: Wiring surface loss of a superconducting transmon qubit
+  authors:
+  - Nikita S. Smirnov
+  - Elizaveta A. Krivko
+  - Anastasiya A. Solovyova
+  - Anton I. Ivanov
+  - Ilya A. Rodionov
+  year: 2024
+  journal: Scientific Reports
+  publication_date: 2024-03-27
+  arxiv: '2311.16794'
+  arxiv_date: 2023-11-28
+  doi: 10.1038/s41598-024-57248-y
+  institutions: [Bauman Moscow State Technical University]
+  purpose:
+  - materials
+  - fabrication
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: Published PDF text (pypdf). The paper reports median qubit Q over a ≥300 MHz T1-spectroscopy sweep below
+      the sweet spot; T1 here is DERIVED as Q_median/(2π f_q,max) (sweet-spot frequency, Table 1), so it slightly
+      underestimates the T1 at the actual sweep frequencies. Anharmonicity stored negative (table gives |η|). Lift-off
+      vs wet-etched leads on the same chip.
+  tags:
+  - junction leads
+  - surface loss
+  - participation
+  notes: 'Headline: lift-off junction leads carry tanδ = 9.2e-4 vs 7.9e-4 for etched leads; median qubit Q up to
+    3.3e6.'
+devices:
+- id: chip
+  description: Six SQUID transmons with three lead designs, leads made by lift-off or wet etch on one chip; λ/4
+    readout resonators 6-6.45 GHz
+  n_qubits_on_chip: 6
+  materials:
+    substrate: silicon
+    substrate_detail: 525 µm high-resistivity
+    base_metal: Al
+    base_thickness_nm: 120
+    deposition: ebeam_evaporation
+    etch: wet
+    junction_material: Al/AlOx/Al
+    substrate_treatment:
+    - piranha
+    - hf_dip
+    airbridges: true
+    fab_notes: laser-written ground plane/pads wet-etched (commercial Al etchant); shadow-evaporated junctions;
+      Al bandages; superconducting airbridges
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    subtype: Xmon, long leads (lift-off)
+    tunable: true
+    frequency_GHz: 4.825
+    anharmonicity_MHz: -179.0
+    operating_point: sweet spot (frequency); Q measured over a sweep below it
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 58.7
+      stat: median
+      source: {kind: text, location: Fig. 3 caption (median Q-factors)}
+      notes: derived from median Q = 1.78e+06 as Q/(2π f_q,max)
+  - id: Q6
+    type: transmon
+    subtype: Xmon, long leads (etched)
+    tunable: true
+    frequency_GHz: 4.739
+    anharmonicity_MHz: -179.0
+    operating_point: sweet spot (frequency); Q measured over a sweep below it
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 66.5
+      stat: median
+      source: {kind: text, location: Fig. 3 caption (median Q-factors)}
+      notes: derived from median Q = 1.98e+06 as Q/(2π f_q,max)
+  - id: Q3
+    type: transmon
+    subtype: Xmon, regular leads (lift-off)
+    tunable: true
+    frequency_GHz: 4.999
+    anharmonicity_MHz: -215.0
+    operating_point: sweet spot (frequency); Q measured over a sweep below it
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 100.9
+      stat: median
+      source: {kind: text, location: Fig. 3 caption (median Q-factors)}
+      notes: derived from median Q = 3.17e+06 as Q/(2π f_q,max)
+  - id: Q4
+    type: transmon
+    subtype: Xmon, regular leads (etched)
+    tunable: true
+    frequency_GHz: 5.164
+    anharmonicity_MHz: -215.0
+    operating_point: sweet spot (frequency); Q measured over a sweep below it
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 85.1
+      stat: median
+      source: {kind: text, location: Fig. 3 caption (median Q-factors)}
+      notes: derived from median Q = 2.76e+06 as Q/(2π f_q,max)
+  - id: Q5
+    type: transmon
+    subtype: Xmon, wide leads (lift-off)
+    tunable: true
+    frequency_GHz: 4.824
+    anharmonicity_MHz: -182.0
+    operating_point: sweet spot (frequency); Q measured over a sweep below it
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 98.6
+      stat: median
+      source: {kind: text, location: Fig. 3 caption (median Q-factors)}
+      notes: derived from median Q = 2.99e+06 as Q/(2π f_q,max)
+  - id: Q2
+    type: transmon
+    subtype: Xmon, wide leads (etched)
+    tunable: true
+    frequency_GHz: 5.152
+    anharmonicity_MHz: -182.0
+    operating_point: sweet spot (frequency); Q measured over a sweep below it
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 101.9
+      stat: median
+      source: {kind: text, location: Fig. 3 caption (median Q-factors)}
+      notes: derived from median Q = 3.3e+06 as Q/(2π f_q,max)

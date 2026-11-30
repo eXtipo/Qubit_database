@@ -1,0 +1,208 @@
+paper:
+  key: chudakova2024_effect
+  title: Effect of Etching Methods on Dielectric Losses in Transmons
+  authors:
+  - T. A. Chudakova
+  - G. S. Mazhorin
+  - I. V. Trofimov
+  - N. Yu. Rudenko
+  - A. M. Mumlyakov
+  - A. S. Kazmina
+  - E. Yu. Egorova
+  - P. A. Gladilovich
+  - M. V. Chichkov
+  - N. A. Maleeva
+  - M. A. Tarkhov
+  - V. I. Chichkov
+  year: 2024
+  journal: JETP Letters
+  publication_date: 2024-10-02
+  arxiv: '2409.16097'
+  arxiv_date: 2024-09-24
+  doi: 10.1134/s0021364024602410
+  institutions:
+  - NUST MISIS
+  - Moscow Institute of Physics and Technology
+  purpose:
+  - fabrication
+  - materials
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source, Table 'Relaxation and coherence times'. T2 measured with Ramsey (recorded as T2*). Qubit
+      frequencies not stated; SQUID-tunable Xmons. Resonator Qi histogram peaks (3.9e5, 7.2e5) are jump states of
+      one sample-A resonator; frequency not stated so not recorded.
+  tags:
+  - etching
+  - aluminum
+  notes: 'Headline: dry (ICP-RIE, BCl3/HBr/Cl2) etched Al transmons have ~3× longer T1 than wet-etched ones (≈60
+    vs ≈20 µs).'
+devices:
+- id: sample_A
+  description: Five cross-shaped (Xmon) SQUID transmons with individual readout resonators, Al etched by ICP-RIE
+    with BCl3:HBr:Cl2 = 1:2:2 (102 nm/min)
+  n_qubits_on_chip: 5
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (>10 MΩ·cm)
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    substrate_treatment:
+    - solvent_clean
+    - boe
+    etch: dry_icp
+    fab_notes: Al etched by ICP-RIE with BCl3:HBr:Cl2 = 1:2:2 (102 nm/min)
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A1
+    type: transmon
+    tunable: true
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 56.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 45.0
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: A2
+    type: transmon
+    tunable: true
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 50.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 37.0
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: A3
+    type: transmon
+    tunable: true
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 54.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 37.0
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: A4
+    type: transmon
+    tunable: true
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 64.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 17.0
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: A5
+    type: transmon
+    tunable: true
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 75.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 32.0
+      stat: single
+      source: {kind: table, location: Table 1}
+- id: sample_B
+  description: Five cross-shaped (Xmon) SQUID transmons with individual readout resonators, Al wet-etched in a weak-acid
+    solution
+  n_qubits_on_chip: 5
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (>10 MΩ·cm)
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    substrate_treatment:
+    - solvent_clean
+    - boe
+    etch: wet
+    fab_notes: Al wet-etched in a weak-acid solution
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: B1
+    type: transmon
+    tunable: true
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 20.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 14.0
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: B2
+    type: transmon
+    tunable: true
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 15.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 11.0
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: B3
+    type: transmon
+    tunable: true
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 21.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 20.0
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: B4
+    type: transmon
+    tunable: true
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 22.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 6.0
+      stat: single
+      source: {kind: table, location: Table 1}
+  - id: B5
+    type: transmon
+    tunable: true
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 20.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 18.0
+      stat: single
+      source: {kind: table, location: Table 1}

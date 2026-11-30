@@ -1,0 +1,343 @@
+paper:
+  key: krayzman2024_quantum
+  title: Superconducting quantum memory with a suspended coaxial resonator
+  authors:
+  - Lev Krayzman
+  - Chan U Lei
+  - Suhas Ganjam
+  - James Teoh
+  - Luigi Frunzio
+  - Robert J. Schoelkopf
+  year: 2024
+  journal: Applied Physics Letters
+  publication_date: 2024-05-15
+  arxiv: '2402.09504'
+  arxiv_date: 2024-02-14
+  doi: 10.1063/5.0203906
+  institutions:
+  - Yale University
+  purpose:
+  - coherence
+  - resonators
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source, results table. Ranges are multiple measurements of the same sample (stored as range_us;
+      headline uses the geometric mean). Memory T1 = Fock-state T1^F (coherent-state T1^C in notes); memory T2 from
+      SNAP + displacement Ramsey, recorded as T2*. Frequencies are the caption's 'around 5.4 GHz' (memory) and '6.3
+      GHz' (transmon). Two rows share 'sapphire/6061' (separate cooldowns/samples).
+  tags:
+  - suspended stripline
+  - quantum memory
+  - coaxial
+  notes: 'Headline: thin-film Al on lasercut sapphire suspended in a 6061 Al tunnel gives storage T1 up to 1.5 ms,
+    T2 up to 2.4 ms.'
+devices:
+- id: si2_6061
+  description: 'Suspended λ/2 stripline memory: evaporated Al center conductor on #2: 1800 nm Al on 500 µm Si, 6061
+    Al tunnel outer conductor; 3D transmon ancilla on 100 µm sapphire'
+  materials:
+    substrate: silicon
+    substrate_detail: '#2: 1800 nm Al on 500 µm Si'
+    base_metal: Al
+    deposition: ebeam_evaporation
+    fab_notes: 'center conductor: Al evaporated on all sides (45° rotating rig) on lasercut chip; outer conductor
+      machined 6061 Al'
+  environment: {architecture: coaxial, packaging: 6061 aluminum tunnel}
+  qubits:
+  - id: si2_6061_memory
+    type: bosonic_fock
+    subtype: suspended stripline storage mode
+    tunable: false
+    frequency_GHz: 5.4
+    source: {kind: table, location: 'Table: suspended stripline results'}
+    coherence:
+    - quantity: T1
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      value_us: 600.0
+    notes: ''
+  - id: si2_6061_ancilla
+    type: transmon
+    subtype: 3D transmon ancilla
+    frequency_GHz: 6.3
+    excited_population: 0.05
+    source: {kind: table, location: 'Table: suspended stripline results'}
+    coherence:
+    - quantity: T1
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      value_us: 42
+    - quantity: T2_echo
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      n_pulses: 1
+      value_us: 52
+    - quantity: T2_star
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      value_us: 14
+- id: si1_6061
+  description: 'Suspended λ/2 stripline memory: evaporated Al center conductor on #1: 600 nm Al on 500 µm Si, 6061
+    Al tunnel outer conductor; 3D transmon ancilla on 100 µm sapphire'
+  materials:
+    substrate: silicon
+    substrate_detail: '#1: 600 nm Al on 500 µm Si'
+    base_metal: Al
+    deposition: ebeam_evaporation
+    fab_notes: 'center conductor: Al evaporated on all sides (45° rotating rig) on lasercut chip; outer conductor
+      machined 6061 Al'
+  environment: {architecture: coaxial, packaging: 6061 aluminum tunnel}
+  qubits:
+  - id: si1_6061_memory
+    type: bosonic_fock
+    subtype: suspended stripline storage mode
+    tunable: false
+    frequency_GHz: 5.4
+    source: {kind: table, location: 'Table: suspended stripline results'}
+    coherence:
+    - quantity: T1
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      range_us:
+      - 600.0
+      - 800.0
+    - quantity: T2_star
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      range_us:
+      - 900.0
+      - 1200.0
+    notes: coherent-state T1^C = (500.0, 800.0) µs; thermal occupation n̄ = 0.08
+  - id: si1_6061_ancilla
+    type: transmon
+    subtype: 3D transmon ancilla
+    frequency_GHz: 6.3
+    excited_population: 0.003
+    source: {kind: table, location: 'Table: suspended stripline results'}
+    coherence:
+    - quantity: T1
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      range_us:
+      - 15.0
+      - 31.0
+    - quantity: T2_echo
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      n_pulses: 1
+      range_us:
+      - 15.0
+      - 45.0
+- id: si1_5N
+  description: 'Suspended λ/2 stripline memory: evaporated Al center conductor on #1: 600 nm Al on 500 µm Si, 5N
+    Al tunnel outer conductor; 3D transmon ancilla on 100 µm sapphire'
+  materials:
+    substrate: silicon
+    substrate_detail: '#1: 600 nm Al on 500 µm Si'
+    base_metal: Al
+    deposition: ebeam_evaporation
+    fab_notes: 'center conductor: Al evaporated on all sides (45° rotating rig) on lasercut chip; outer conductor
+      machined 5N Al; 5N package etched in Transene A at 50 °C'
+  environment: {architecture: coaxial, packaging: 5N aluminum tunnel}
+  qubits:
+  - id: si1_5N_memory
+    type: bosonic_fock
+    subtype: suspended stripline storage mode
+    tunable: false
+    frequency_GHz: 5.4
+    source: {kind: table, location: 'Table: suspended stripline results'}
+    coherence:
+    - quantity: T1
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      range_us:
+      - 600.0
+      - 700.0
+    - quantity: T2_star
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      range_us:
+      - 700.0
+      - 900.0
+    notes: coherent-state T1^C = (600.0, 700.0) µs; thermal occupation n̄ = 0.03
+  - id: si1_5N_ancilla
+    type: transmon
+    subtype: 3D transmon ancilla
+    frequency_GHz: 6.3
+    excited_population: 0.01
+    source: {kind: table, location: 'Table: suspended stripline results'}
+    coherence:
+    - quantity: T1
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      range_us:
+      - 34.0
+      - 51.0
+    - quantity: T2_echo
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      n_pulses: 1
+      range_us:
+      - 34.0
+      - 68.0
+- id: sap_6061_a
+  description: 'Suspended λ/2 stripline memory: evaporated Al center conductor on 100 µm lasercut sapphire, 6061
+    Al tunnel outer conductor; 3D transmon ancilla on 100 µm sapphire'
+  materials:
+    substrate: sapphire
+    substrate_detail: 100 µm lasercut sapphire
+    base_metal: Al
+    deposition: ebeam_evaporation
+    fab_notes: 'center conductor: Al evaporated on all sides (45° rotating rig) on lasercut chip; outer conductor
+      machined 6061 Al'
+  environment: {architecture: coaxial, packaging: 6061 aluminum tunnel}
+  qubits:
+  - id: sap_6061_a_memory
+    type: bosonic_fock
+    subtype: suspended stripline storage mode
+    tunable: false
+    frequency_GHz: 5.4
+    source: {kind: table, location: 'Table: suspended stripline results'}
+    coherence:
+    - quantity: T1
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      range_us:
+      - 1300.0
+      - 1500.0
+    - quantity: T2_star
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      range_us:
+      - 2100.0
+      - 2400.0
+    notes: coherent-state T1^C = (1500.0, 1600.0) µs; thermal occupation n̄ = 0.05
+  - id: sap_6061_a_ancilla
+    type: transmon
+    subtype: 3D transmon ancilla
+    frequency_GHz: 6.3
+    excited_population: 0.005
+    source: {kind: table, location: 'Table: suspended stripline results'}
+    coherence:
+    - quantity: T1
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      range_us:
+      - 23.0
+      - 51.0
+    - quantity: T2_echo
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      n_pulses: 1
+      range_us:
+      - 24.0
+      - 58.0
+    - quantity: T2_star
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      range_us:
+      - 12.0
+      - 41.0
+- id: sap_5N
+  description: 'Suspended λ/2 stripline memory: evaporated Al center conductor on 100 µm lasercut sapphire, 5N Al
+    tunnel outer conductor; 3D transmon ancilla on 100 µm sapphire'
+  materials:
+    substrate: sapphire
+    substrate_detail: 100 µm lasercut sapphire
+    base_metal: Al
+    deposition: ebeam_evaporation
+    fab_notes: 'center conductor: Al evaporated on all sides (45° rotating rig) on lasercut chip; outer conductor
+      machined 5N Al; 5N package etched in Transene A at 50 °C'
+  environment: {architecture: coaxial, packaging: 5N aluminum tunnel}
+  qubits:
+  - id: sap_5N_memory
+    type: bosonic_fock
+    subtype: suspended stripline storage mode
+    tunable: false
+    frequency_GHz: 5.4
+    source: {kind: table, location: 'Table: suspended stripline results'}
+    coherence:
+    - quantity: T1
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      value_us: 700.0
+    - quantity: T2_star
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      value_us: 900.0
+    notes: coherent-state T1^C = (600.0, 800.0) µs; thermal occupation n̄ = 0.08
+  - id: sap_5N_ancilla
+    type: transmon
+    subtype: 3D transmon ancilla
+    frequency_GHz: 6.3
+    excited_population: 0.016
+    source: {kind: table, location: 'Table: suspended stripline results'}
+    coherence:
+    - quantity: T1
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      range_us:
+      - 38.0
+      - 40.0
+    - quantity: T2_echo
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      n_pulses: 1
+      value_us: 48.0
+- id: sap_6061_b
+  description: 'Suspended λ/2 stripline memory: evaporated Al center conductor on 100 µm lasercut sapphire, 6061
+    Al tunnel outer conductor; 3D transmon ancilla on 100 µm sapphire'
+  materials:
+    substrate: sapphire
+    substrate_detail: 100 µm lasercut sapphire
+    base_metal: Al
+    deposition: ebeam_evaporation
+    fab_notes: 'center conductor: Al evaporated on all sides (45° rotating rig) on lasercut chip; outer conductor
+      machined 6061 Al'
+  environment: {architecture: coaxial, packaging: 6061 aluminum tunnel}
+  qubits:
+  - id: sap_6061_b_memory
+    type: bosonic_fock
+    subtype: suspended stripline storage mode
+    tunable: false
+    frequency_GHz: 5.4
+    source: {kind: table, location: 'Table: suspended stripline results'}
+    coherence:
+    - quantity: T1
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      range_us:
+      - 1000.0
+      - 1400.0
+    - quantity: T2_star
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      value_us: 200.0
+    notes: coherent-state T1^C = (1300.0, 1600.0) µs; thermal occupation n̄ = 0.11; T2 limited by anomalously high
+      transmon excited population
+  - id: sap_6061_b_ancilla
+    type: transmon
+    subtype: 3D transmon ancilla
+    frequency_GHz: 6.3
+    excited_population: 0.04
+    source: {kind: table, location: 'Table: suspended stripline results'}
+    coherence:
+    - quantity: T1
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      range_us:
+      - 22.0
+      - 31.0
+    - quantity: T2_echo
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      n_pulses: 1
+      range_us:
+      - 10.0
+      - 13.0
+    - quantity: T2_star
+      stat: single
+      source: {kind: table, location: 'Table: suspended stripline results'}
+      value_us: 5.0
