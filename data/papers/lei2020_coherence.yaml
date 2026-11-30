@@ -1,0 +1,51 @@
+paper:
+  key: lei2020_coherence
+  title: High coherence superconducting microwave cavities with indium bump bonding
+  authors:
+  - Chan U Lei
+  - Lev Krayzman
+  - Suhas Ganjam
+  - Luigi Frunzio
+  - Robert J. Schoelkopf
+  year: 2020
+  journal: Applied Physics Letters
+  publication_date: 2020-04-15
+  arxiv: '2001.09216'
+  arxiv_date: 2020-01-24
+  doi: 10.1063/5.0003907
+  institutions:
+  - Yale University
+  purpose:
+  - resonators
+  - fabrication
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source. Only the best micromachined-cavity Qint is given numerically (3.4e8, depth 1.5 mm, TE110);
+      mode frequency not stated in text. Stripline-resonator Qi values are figure-only.
+  tags:
+  - indium bump bonding
+  - micromachined cavity
+  - MMIQC
+  notes: 'Headline: indium-bump-bonded Si micromachined cavities with single-photon Qint up to 3.4e8 (lifetimes
+    approaching 5 ms).'
+devices:
+- id: MM_cavity
+  description: 'Micromachined cavity: KOH-etched Si recess and lid chip, both coated with 1.2 µm evaporated In,
+    flip-chip bonded'
+  materials:
+    substrate: silicon
+    base_metal: In
+    base_thickness_nm: 1200
+    deposition: thermal_evaporation
+    fab_notes: KOH anisotropic Si etch (SiN mask); In bump bonding at 2 kN
+  environment: {architecture: multilayer, packaging: OFHC copper sample holder}
+  resonators:
+  - id: d1.5mm_TE110
+    geometry: 3d_cavity
+    Qi_low_power: 340000000
+    n_photon_low: 1
+    stat: best
+    source: {kind: text, location: main text}
+    notes: cavity depth 1.5 mm; Qint weakly power dependent

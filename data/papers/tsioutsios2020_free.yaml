@@ -1,0 +1,177 @@
+paper:
+  key: tsioutsios2020_free
+  title: Free-standing silicon shadow masks for transmon qubit fabrication
+  authors:
+  - I. Tsioutsios
+  - K. Serniak
+  - S. Diamond
+  - V. V. Sivak
+  - Z. Wang
+  - S. Shankar
+  - L. Frunzio
+  - R. J. Schoelkopf
+  - M. H. Devoret
+  year: 2020
+  journal: AIP Advances
+  publication_date: 2020-06-15
+  arxiv: '1911.05924'
+  arxiv_date: 2019-11-14
+  doi: 10.1063/1.5138953
+  institutions:
+  - Yale University
+  purpose:
+  - fabrication
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source, Table I (time-averaged values; transmon D given as ranges). Anharmonicity stored negative
+      (table gives |α|).
+  tags:
+  - stencil lithography
+  - shadow mask
+  - 3D transmon
+  notes: 'Headline: Al 3D transmons evaporated through free-standing Si shadow masks (resist-free); T1 up to ~100-240
+    µs.'
+devices:
+- id: stencil_3D
+  description: Al 3D transmons deposited through free-standing Si (SOI) shadow masks, one per (8×3) mm² sapphire
+    chip
+  materials:
+    substrate: sapphire
+    substrate_detail: 200 µm c-plane, NMP-cleaned
+    base_metal: Al
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    junction_oxidation: static
+    fab_notes: stencil (resist-free) evaporation through DRIE-patterned 5 µm Si membranes; oxidation O2/Ar 3:17
+      at 50 Torr 5 min
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: A
+    type: transmon
+    tunable: false
+    frequency_GHz: 6.01
+    anharmonicity_MHz: -230.0
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      stat: mean
+      source: {kind: table, location: Table I}
+      value_us: 95.0
+    - quantity: T2_star
+      stat: mean
+      source: {kind: table, location: Table I}
+      value_us: 45.0
+    - quantity: T2_echo
+      stat: mean
+      source: {kind: table, location: Table I}
+      n_pulses: 1
+      value_us: 85.0
+  - id: B
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.87
+    anharmonicity_MHz: -250.0
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      stat: mean
+      source: {kind: table, location: Table I}
+      value_us: 16.0
+    - quantity: T2_star
+      stat: mean
+      source: {kind: table, location: Table I}
+      value_us: 10.0
+    - quantity: T2_echo
+      stat: mean
+      source: {kind: table, location: Table I}
+      n_pulses: 1
+      value_us: 14.0
+  - id: C
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.16
+    anharmonicity_MHz: -260.0
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      stat: mean
+      source: {kind: table, location: Table I}
+      value_us: 29.0
+    - quantity: T2_star
+      stat: mean
+      source: {kind: table, location: Table I}
+      value_us: 5.0
+    - quantity: T2_echo
+      stat: mean
+      source: {kind: table, location: Table I}
+      n_pulses: 1
+      value_us: 19.0
+  - id: D
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.29
+    anharmonicity_MHz: -250.0
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      stat: typical
+      source: {kind: table, location: Table I}
+      range_us:
+      - 105.0
+      - 240.0
+    - quantity: T2_star
+      stat: typical
+      source: {kind: table, location: Table I}
+      range_us:
+      - 7.0
+      - 15.0
+    - quantity: T2_echo
+      stat: typical
+      source: {kind: table, location: Table I}
+      n_pulses: 1
+      range_us:
+      - 24.0
+      - 26.0
+  - id: E
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.31
+    anharmonicity_MHz: -260.0
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      stat: mean
+      source: {kind: table, location: Table I}
+      value_us: 61.0
+    - quantity: T2_star
+      stat: mean
+      source: {kind: table, location: Table I}
+      value_us: 28.0
+    - quantity: T2_echo
+      stat: mean
+      source: {kind: table, location: Table I}
+      n_pulses: 1
+      value_us: 29.0
+  - id: F
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.5
+    anharmonicity_MHz: -240.0
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      stat: mean
+      source: {kind: table, location: Table I}
+      value_us: 21.0
+    - quantity: T2_star
+      stat: mean
+      source: {kind: table, location: Table I}
+      value_us: 0.3
+    - quantity: T2_echo
+      stat: mean
+      source: {kind: table, location: Table I}
+      n_pulses: 1
+      value_us: 5.0
