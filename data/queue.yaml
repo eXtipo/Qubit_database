@@ -1457,10 +1457,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2006.04718'
   kind: experiment
   priority: 7
+  reason: review of resonator loss measurements
 - id: '2601.11086'
   title: Converting qubit relaxation into erasures with a single fluxonium
   year: 2026
@@ -3200,10 +3201,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1902.07911'
   kind: experiment
   priority: 7
+  reason: architecture proposal; resonator Qi only in figures
 - id: '2405.07388'
   title: Growth and Structure of alpha-Ta films for Quantum Circuit Integration
   year: 2025
@@ -4299,9 +4301,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: Andreev spin (trapped superconducting spin); out of scope
 - id: 10.1021/acs.nanolett.4c02055
   title: Shadowed versus Etched Superconductor–Semiconductor Junctions in Al/InAs Nanowires
   year: 2024
@@ -5030,10 +5033,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1909.09165'
   kind: experiment
   priority: 7
+  reason: junction resistance variation only; no coherence
 - id: 10.1103/physrevlett.106.077002
   title: Quasiparticle Relaxation of Superconducting Qubits in the Presence of Flux
   year: 2011
