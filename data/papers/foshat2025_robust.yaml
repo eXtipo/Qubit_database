@@ -1,0 +1,74 @@
+paper:
+  key: foshat2025_robust
+  title: Robust NbN on Si-SiGe hybrid superconducting-semiconducting microwave quantum circuit
+  authors:
+  - Paniz Foshat
+  - Samane Kalhor
+  - Shima Poorgholam-khanjari
+  - Douglas Paul
+  - Martin Weides
+  - Kaveh Delfanazari
+  year: 2025
+  arxiv: '2509.26363'
+  arxiv_date: 2025-09-30
+  institutions: []
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source. Table 1 single-photon Qi per resonator; high-power (<n>≈100) Qi and Ql for S1 from the
+      comparison table.
+  tags:
+  - NbN
+  - SiGe
+  - hybrid
+  notes: 'Headline: NbN CPW resonators on n-doped Si/SiGe quantum wells, single-photon Qi ≈ 600-900, stable over
+    two years.'
+devices:
+- id: NbN_SiGe
+  description: 100 nm NbN CPW resonators notch-coupled to a common feedline on n-doped Si/Si0.7Ge0.3 heterostructure
+    (chips S1, S2)
+  materials:
+    substrate: other:Si/SiGe heterostructure
+    substrate_detail: Si/Si0.7Ge0.3 quantum well (CVD) on Si(001), 77 nm spacer, n-doped
+    base_metal: NbN
+    base_thickness_nm: 100
+    deposition: sputtering
+    fab_notes: reactive DC sputtering of Nb (Plassys MP 600 S); ZEP resist e-beam lithography
+  resonators:
+  - id: S1_5.57
+    geometry: cpw
+    frequency_GHz: 5.57
+    Qi_low_power: 813
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table 1}
+    Qi_high_power: 851
+    notes: Qi at <n>≈100 from Table 2
+  - id: S1_5.04
+    geometry: cpw
+    frequency_GHz: 5.04
+    Qi_low_power: 776
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table 1}
+    Qi_high_power: 899
+    notes: Qi at <n>≈100 from Table 2
+  - id: S2_5.6
+    geometry: cpw
+    frequency_GHz: 5.6
+    Qi_low_power: 568
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table 1}
+    notes: Qi listed as ≈568
+  - id: S2_5.08
+    geometry: cpw
+    frequency_GHz: 5.08
+    Qi_low_power: 599
+    n_photon_low: 1
+    stat: single
+    source: {kind: table, location: Table 1}

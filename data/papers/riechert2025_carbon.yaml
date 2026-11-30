@@ -1,0 +1,112 @@
+paper:
+  key: riechert2025_carbon
+  title: The carbon nanotube gatemon qubit
+  authors:
+  - H. Riechert
+  - S. Annabi
+  - A. Peugeot
+  - H. Duprez
+  - M. Hantute
+  - K. Watanabe
+  - T. Taniguchi
+  - E. Arrighi
+  - J. Griesmar
+  - J.-D. Pillet
+  - L. Bretheau
+  year: 2025
+  journal: Nature Communications
+  publication_date: 2025-08-05
+  arxiv: '2503.01978'
+  arxiv_date: 2025-03-03
+  doi: 10.1038/s41467-025-62283-y
+  institutions: []
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source. Qubit frequencies at the quoted gate voltages not stated in text (only in figures). Best
+      T1 942 ns and best T2* 233 ns are maxima over a gate-voltage sweep (device B).
+  tags:
+  - carbon nanotube
+  - gatemon
+  - hybrid
+  notes: 'Headline: first coherent control of a carbon-nanotube gatemon; T2* up to ~230 ns.'
+devices:
+- id: device_A
+  description: Carbon-nanotube gatemon, device A
+  n_qubits_on_chip: 1
+  materials:
+    substrate: silicon
+    substrate_detail: intrinsic Si with 150 nm thermal oxide
+    base_metal: Nb
+    base_thickness_nm: 155
+    deposition: sputtering
+    junction_material: carbon_nanotube
+    junction_detail: ultraclean SWCNT on hBN, transferred onto Nb (35 nm)/Au (10 nm) electrodes (e-beam evaporated);
+      100 nm Al top gate
+    encapsulation: hBN
+    fab_notes: Nb gate line with 5th-order lumped LC filter (1.8-12 GHz stopband); Al reconnection patches after
+      Ar ion mill
+  environment: {architecture: 2d_planar, notes: λ/2 CPW readout cavity (device A cavity 5.056 GHz)}
+  qubits:
+  - id: A
+    type: gatemon
+    subtype: carbon nanotube
+    tunable: true
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 0.06
+      uncertainty_us: 0.018
+      stat: single
+      source: {kind: text, location: 'Supplement, device A, Vg = -5.2460 V'}
+    - quantity: T2_star
+      value_us: 0.036
+      uncertainty_us: 0.003
+      stat: single
+      source: {kind: text, location: 'Supplement, device A'}
+    notes: quantum-dot regime with parity transitions
+- id: device_B
+  description: Carbon-nanotube gatemon, device B
+  n_qubits_on_chip: 1
+  materials:
+    substrate: silicon
+    substrate_detail: intrinsic Si with 150 nm thermal oxide
+    base_metal: Nb
+    base_thickness_nm: 155
+    deposition: sputtering
+    junction_material: carbon_nanotube
+    junction_detail: ultraclean SWCNT on hBN, transferred onto Nb (35 nm)/Au (10 nm) electrodes (e-beam evaporated);
+      100 nm Al top gate
+    encapsulation: hBN
+    fab_notes: Nb gate line with 5th-order lumped LC filter (1.8-12 GHz stopband); Al reconnection patches after
+      Ar ion mill
+  environment: {architecture: 2d_planar, notes: λ/2 CPW readout cavity (device A cavity 5.056 GHz)}
+  qubits:
+  - id: B
+    type: gatemon
+    subtype: carbon nanotube
+    tunable: true
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 0.191
+      uncertainty_us: 0.002
+      stat: single
+      source: {kind: text, location: 'Fig. 3 caption, Vg = -4.2376 V'}
+    - quantity: T2_star
+      value_us: 0.228
+      uncertainty_us: 0.012
+      stat: single
+      source: {kind: text, location: 'Fig. 3 caption, Vg = -4.2376 V'}
+    - quantity: T1
+      value_us: 0.942
+      stat: best
+      source: {kind: text, location: 'main text, gate-voltage sweep'}
+    - quantity: T2_star
+      value_us: 0.233
+      stat: best
+      source: {kind: text, location: 'main text, gate-voltage sweep'}
+    notes: T2* ∝ exp(h f_q/E_C), charge-noise limited

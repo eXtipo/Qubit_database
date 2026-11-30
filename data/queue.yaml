@@ -2244,9 +2244,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: no arXiv; publisher PDF host not reachable from this environment
 - id: 10.1103/physrevlett.129.010502
   title: 'Fluxonium: An Alternative Qubit Platform for High-Fidelity Operations'
   year: 2022
@@ -2714,10 +2715,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2301.06364'
   kind: experiment
   priority: 7
+  reason: methods paper (tomography / circle-fit)
 - id: '2603.21003'
   title: Proposal for erasure conversion in integer fluxonium qubits
   year: 2026
@@ -4274,9 +4276,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: Andreev spin qubit (out of scope)
 - id: 10.1038/s41567-020-0952-3
   title: Continuous monitoring of a trapped superconducting spin
   year: 2020
@@ -4488,9 +4491,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: riechert2025_carbon
 - id: 10.1038/s41586-024-08445-2
   title: Interferometric single-shot parity measurement in InAs–Al hybrid devices
   year: 2025
@@ -4499,9 +4503,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: topological parity measurement, no qubit coherence
 - id: 10.1103/physrevx.9.041041
   title: High-Coherence Fluxonium Qubit
   year: 2019
@@ -4536,9 +4541,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: dai2026_characterization
 - id: '2508.04007'
   title: Transmon qubit using Sn as a junction superconductor
   year: 2025
@@ -5280,10 +5286,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2312.04211'
   kind: experiment
   priority: 7
+  reason: methods paper (tomography / circle-fit)
 - id: 10.1103/prxquantum.3.037001
   title: Blueprint for a High-Performance Fluxonium Quantum Processor
   year: 2022
@@ -5410,9 +5417,10 @@
   collections:
   - Papers
   relevance: unlikely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: photonic cluster-state generation
 - id: 10.1103/physrevb.97.060508
   title: Anharmonicity of a superconducting qubit with a few-mode Josephson junction
   year: 2018
@@ -6165,9 +6173,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: resonators used as neon-film sensors
 - id: '2510.10064'
   title: Broad nonlocal spectrum in the Pb-InSb hybrid three terminals for potential realization of Kitaev
     chains
@@ -6199,9 +6208,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: foshat2025_robust
 - id: '2510.05851'
   title: Hybrid Sequential Quantum Computing
   year: 2025
@@ -6421,9 +6431,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 7
+  reason: T1 distributions only in figures
 - id: 10.1103/physrevb.92.054501
   title: Breakdown of the escape dynamics in Josephson junctions
   year: 2015
@@ -7040,10 +7051,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2407.18746'
   kind: experiment
   priority: 7
+  record: zanuz2025_mitigating
 - id: 10.1103/physrevlett.134.120601
   title: Fast Flux-Activated Leakage Reduction for Superconducting Quantum Circuits
   year: 2025

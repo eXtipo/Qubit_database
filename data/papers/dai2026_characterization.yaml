@@ -1,0 +1,56 @@
+paper:
+  key: dai2026_characterization
+  title: Characterization of Drive-Induced Unwanted State Transitions in Superconducting Circuits
+  authors:
+  - W. Dai
+  - S. Hazra
+  - D. K. Weiss
+  - P. D. Kurilovich
+  - T. Connolly
+  - H. K. Babla
+  - S. Singh
+  - V. R. Joshi
+  - A. Z. Ding
+  - P. D. Parakh
+  - J. Venkatraman
+  - X. Xiao
+  - L. Frunzio
+  - M. H. Devoret
+  year: 2026
+  journal: Physical Review X
+  publication_date: 2026-01-15
+  arxiv: '2506.24070'
+  arxiv_date: 2025-06-30
+  doi: 10.1103/zdpg-mhpc
+  institutions: []
+  purpose:
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source. Frequency from measured level table (E1/h = 4528.52 MHz); anharmonicity computed from the
+      measured E2 - 2E1. Coherence values are '~' averages during the experiment. Materials not described.
+  notes: 'Headline: catalogue of drive-induced unwanted state transitions (TLS, multi-photon, spurious-mode scattering)
+    over a 9 GHz drive range.'
+devices:
+- id: D1
+  description: Fixed-frequency 3D transmon with readout resonator
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.52852
+    anharmonicity_MHz: -184.3
+    source: {kind: table, location: 'Table: measured energy levels'}
+    coherence:
+    - quantity: T1
+      value_us: 85.0
+      stat: mean
+      source: {kind: text, location: Appendix (TLS switching)}
+    - quantity: T2_echo
+      value_us: 135.0
+      n_pulses: 1
+      stat: mean
+      source: {kind: text, location: Appendix (TLS switching)}
