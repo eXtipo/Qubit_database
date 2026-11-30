@@ -1,0 +1,77 @@
+paper:
+  key: bylander2011_noise
+  title: Noise spectroscopy through dynamical decoupling with a superconducting flux qubit
+  authors:
+  - Jonas Bylander
+  - Simon Gustavsson
+  - Fei Yan
+  - Fumiki Yoshihara
+  - Khalil Harrabi
+  - George Fitch
+  - David G. Cory
+  - Yasunobu Nakamura
+  - Jaw-Shen Tsai
+  - William D. Oliver
+  year: 2011
+  journal: Nature Physics
+  publication_date: 2011-05-08
+  arxiv: '1101.4707'
+  arxiv_date: 2011-01-25
+  doi: 10.1038/nphys1994
+  institutions:
+  - MIT
+  - MIT Lincoln Laboratory
+  - NEC / RIKEN
+  purpose:
+  - noise_study
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: Coherence table (Table I). Qubit frequency (Δ/2π) not extracted. N=1 CPMG recorded as Hahn echo.
+  tags:
+  - flux qubit
+  - dynamical decoupling
+  - CPMG
+  - noise spectroscopy
+  notes: 'Al flux qubit with CPMG dynamical decoupling: T1 = 12 µs; at degeneracy T2* = 2.5 µs, echo 23 µs ≈ 2T1;
+    off-degeneracy CPMG (N=200) 13 µs vs T2* 0.27 µs.'
+devices:
+- id: D1
+  description: Persistent-current flux qubit (Al loop, three/four junctions) with dc-SQUID readout
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: deg
+    type: flux
+    tunable: true
+    operating_point: flux degeneracy (Φb = 0)
+    source: {kind: table, location: Table I (coherence times)}
+    coherence:
+    - quantity: T1
+      value_us: 12
+      source: {kind: table, location: Table I (coherence times)}
+    - quantity: T2_star
+      value_us: 2.5
+      source: {kind: table, location: Table I (coherence times)}
+    - quantity: T2_echo
+      value_us: 23
+      source: {kind: table, location: Table I (coherence times)}
+      notes: CPMG N = 1 (Hahn echo); ≈ 2T1
+  - id: 'off'
+    type: flux
+    tunable: true
+    operating_point: Φb = 0.4 mΦ0 (off degeneracy)
+    source: {kind: table, location: Table I (coherence times)}
+    coherence:
+    - quantity: T1
+      value_us: 12
+      source: {kind: table, location: Table I (coherence times)}
+    - quantity: T2_star
+      value_us: 0.27
+      source: {kind: table, location: Table I (coherence times)}
+    - quantity: T2_CPMG
+      value_us: 13
+      n_pulses: 200
+      source: {kind: table, location: Table I (coherence times)}

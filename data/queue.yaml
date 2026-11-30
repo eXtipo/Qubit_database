@@ -8071,34 +8071,37 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: rigetti2012_waveguide
 - id: 10.1038/nphys1994
   title: Noise spectroscopy through dynamical decoupling with a superconducting flux qubit
   year: null
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
   arxiv: '1101.4707'
+  record: bylander2011_noise
 - id: '1202.5344'
   title: Universal quantum gate set approaching fault-tolerant thresholds with superconducting qubits
   year: null
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: chow2012_universal
 - id: '1508.05882'
   title: Quantum memory with millisecond coherence in circuit QED
   year: null

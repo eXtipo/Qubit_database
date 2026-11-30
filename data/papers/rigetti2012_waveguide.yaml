@@ -1,0 +1,53 @@
+paper:
+  key: rigetti2012_waveguide
+  title: Superconducting qubit in a waveguide cavity with a coherence time approaching 0.1 ms
+  authors:
+  - Chad Rigetti
+  - Jay M. Gambetta
+  - Stefano Poletto
+  - B. L. T. Plourde
+  - Jerry M. Chow
+  - A. D. Córcoles
+  - John A. Smolin
+  - Seth T. Merkel
+  - J. R. Rozen
+  - George A. Keefe
+  - Mary B. Rothwell
+  - Mark B. Ketchen
+  - M. Steffen
+  year: 2012
+  journal: Physical Review B
+  publication_date: 2012-09-24
+  arxiv: '1202.5533'
+  arxiv_date: 2012-02-24
+  doi: 10.1103/physrevb.86.100506
+  institutions:
+  - IBM T.J. Watson Research Center
+  purpose:
+  - coherence
+  extraction: {by: claude, date: 2026-11-30, verified: false, notes: Values from text.}
+  tags:
+  - 3D transmon
+  - copper cavity
+  notes: 'Transmon in a 3D copper waveguide cavity: T1 = 70 µs, T2* = 95 µs at 4.2 GHz.'
+devices:
+- id: D1
+  description: Single-junction transmon on sapphire in a symmetric 3D copper waveguide cavity (TE101 at 12.1 GHz)
+  materials: {substrate: sapphire, substrate_detail: 'c-plane, 330 µm, 3-inch wafer process', base_metal: Al, junction_material: Al/AlOx/Al}
+  environment: {architecture: 3d_cavity, packaging: Cu waveguide cavity, magnetic_shielding: true, notes: HEMT-only
+      readout}
+  qubits:
+  - id: Q
+    type: transmon
+    subtype: 3D
+    tunable: false
+    frequency_GHz: 4.2
+    EJ_GHz: 10.3946
+    source: {kind: text, location: Results}
+    coherence:
+    - quantity: T1
+      value_us: 70
+      source: {kind: text, location: Results}
+    - quantity: T2_star
+      value_us: 95
+      source: {kind: text, location: Results}
