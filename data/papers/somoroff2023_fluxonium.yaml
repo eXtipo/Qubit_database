@@ -1,0 +1,213 @@
+paper:
+  key: somoroff2023_fluxonium
+  title: Fluxonium Qubits in a Flip-Chip Package
+  authors:
+  - Aaron Somoroff
+  - Patrick Truitt
+  - Adam Weis
+  - Jacob Bernhardt
+  - Daniel Yohannes
+  - Jason Walter
+  - Konstantin Kalashnikov
+  - Mario Renzullo
+  - Raymond A. Mencia
+  - Maxim G. Vavilov
+  - Vladimir E. Manucharyan
+  - Igor V. Vernik
+  - Oleg Mukhanov
+  year: 2023
+  arxiv: '2303.01481'
+  arxiv_date: 2023-03-02
+  institutions:
+  - SEEQC
+  purpose:
+  - gates
+  - coherence
+  - processor
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source, Table I (Φext = 0.5Φ0) and gate table (fluxonium 3, interleaved RB). Clifford RB r = (9.2
+      ± 0.6)e-4 → average physical gate fidelity 1 - r/1.833 (paper's convention). T2* max 29.5 ± 1.1 µs (fluxonium
+      3) from text. Per-gate iRB errors have ~10% relative error.
+  tags:
+  - flip-chip
+  - fluxonium
+  - multi-chip module
+  notes: 'Headline: fluxoniums in a bump-bonded flip-chip MCM, T1 up to 77 µs, 6 ns single-qubit gates with F >
+    0.999.'
+devices:
+- id: MCM
+  description: 5×5 mm² quantum chip with four uncoupled fluxoniums bump-bonded (In/Al bumps, 5 µm gap) to a SEEQC
+    Nb carrier chip
+  n_qubits_on_chip: 4
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Al
+    deposition: ebeam_evaporation
+    etch: liftoff
+    junction_material: Al/AlOx/Al
+    junction_oxidation: static
+    superinductor: jj_array
+    substrate_treatment:
+    - solvent_clean
+    surface_treatment:
+    - ion_mill
+    junction_detail: Ar etch at each angle (±23.83°), Ti gettering, 20 nm Al, 10 min oxidation at 100 mbar, 40 nm
+      Al
+    fab_notes: 'MMA/PMMA bilayer, 100 kV Elionix EBL; carrier chip: SEEQC two-layer Nb process (200 nm DC-sputtered
+      Nb, PECVD SiO2/SiNx, CMP)'
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: F3
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 1.252
+    EJ_GHz: 2.5
+    EL_GHz: 1.14
+    EC_GHz: 0.89
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 55.1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+    - quantity: T1
+      value_us: 77.0
+      stat: best
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 27.5
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 38.0
+      n_pulses: 1
+      stat: best
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 36.6
+      tphi_from: T2_echo
+      stat: mean
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 29.5
+      uncertainty_us: 1.1
+      stat: best
+      source: {kind: text, location: Qubit Performance section}
+    notes: ω12/ω01 = 2.14
+  - id: F4
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 1.33
+    EJ_GHz: 2.36
+    EL_GHz: 1.14
+    EC_GHz: 0.89
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 33.6
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+    - quantity: T1
+      value_us: 58.0
+      stat: best
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 23.2
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 33.0
+      n_pulses: 1
+      stat: best
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 35.4
+      tphi_from: T2_echo
+      stat: mean
+      source: {kind: table, location: Table I}
+    notes: ω12/ω01 = 1.99
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - F3
+    fidelity: 0.99908
+    uncertainty: 6.0e-05
+    stat: single
+    method: rb
+    per_clifford: true
+    source: {kind: text, location: Fig. RB caption}
+    notes: Clifford error 9.2e-4; average physical-gate fidelity 1 - r/1.833 = 0.9995; average Clifford 13 ns, 6
+      ns pulses, no DRAG
+  - kind: single
+    name: X180
+    qubits:
+    - F3
+    fidelity: 0.99919
+    stat: single
+    method: irb
+    duration_ns: 6
+    source: {kind: table, location: 'Table: iRB gate errors (fluxonium 3)'}
+    notes: ~10% relative error on the error rate
+  - kind: single
+    name: X90
+    qubits:
+    - F3
+    fidelity: 0.99969
+    stat: single
+    method: irb
+    duration_ns: 6
+    source: {kind: table, location: 'Table: iRB gate errors (fluxonium 3)'}
+    notes: ~10% relative error on the error rate
+  - kind: single
+    name: other:-X90
+    qubits:
+    - F3
+    fidelity: 0.99974
+    stat: single
+    method: irb
+    duration_ns: 6
+    source: {kind: table, location: 'Table: iRB gate errors (fluxonium 3)'}
+    notes: ~10% relative error on the error rate
+  - kind: single
+    name: Y180
+    qubits:
+    - F3
+    fidelity: 0.99939
+    stat: single
+    method: irb
+    duration_ns: 6
+    source: {kind: table, location: 'Table: iRB gate errors (fluxonium 3)'}
+    notes: ~10% relative error on the error rate
+  - kind: single
+    name: Y90
+    qubits:
+    - F3
+    fidelity: 0.99979
+    stat: single
+    method: irb
+    duration_ns: 6
+    source: {kind: table, location: 'Table: iRB gate errors (fluxonium 3)'}
+    notes: ~10% relative error on the error rate
+  - kind: single
+    name: other:-Y90
+    qubits:
+    - F3
+    fidelity: 0.99941
+    stat: single
+    method: irb
+    duration_ns: 6
+    source: {kind: table, location: 'Table: iRB gate errors (fluxonium 3)'}
+    notes: ~10% relative error on the error rate

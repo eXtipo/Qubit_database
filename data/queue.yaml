@@ -3874,10 +3874,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2301.07848'
   kind: experiment
   priority: 7
+  record: crowley2023_disentangling
 - id: '2503.16381'
   title: Non-Markovian Relaxation Spectroscopy of Fluxonium Qubits
   year: 2025
@@ -5095,10 +5096,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2206.14104'
   kind: experiment
   priority: 7
+  record: zemlicka2023_compact
 - id: 10.1038/s41534-022-00600-9
   title: Path toward manufacturable superconducting qubits with relaxation times exceeding 0.1 ms
   year: 2022
@@ -5192,10 +5194,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2302.06442'
   kind: experiment
   priority: 7
+  record: milul2023_cavity
 - id: 10.1038/s41534-022-00530-6
   title: Surface loss calculations and design of a superconducting transmon qubit with tapered wiring
   year: 2022
@@ -5618,9 +5621,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: somoroff2023_fluxonium
 - id: '2505.02416'
   title: Flux-Trapping Fluxonium Qubit
   year: 2025
@@ -5783,9 +5787,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: chapman2022_off
 - id: 10.1088/1361-6668/ac636d
   title: Ac losses in field-cooled type I superconducting cavities
   year: 2022

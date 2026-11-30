@@ -1,0 +1,133 @@
+paper:
+  key: chapman2022_off
+  title: A high on-off ratio beamsplitter interaction for gates on bosonically encoded qubits
+  authors:
+  - Benjamin J. Chapman
+  - Stijn J. de Graaf
+  - Sophia H. Xue
+  - Yaxing Zhang
+  - James Teoh
+  - Jacob C. Curtis
+  - Takahiro Tsunoda
+  - Alec Eickbusch
+  - Alexander P. Read
+  - Akshay Koottandavida
+  - Shantanu O. Mundhada
+  - Luigi Frunzio
+  - M. H. Devoret
+  - S. M. Girvin
+  - R. J. Schoelkopf
+  year: 2022
+  arxiv: '2212.11929'
+  arxiv_date: 2022-12-22
+  institutions:
+  - Yale University
+  purpose:
+  - gates
+  - coherence
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: 'arXiv source, coherence-time and thermal-population tables. Oscillator frequencies 2.976/6.915 GHz assigned
+      to Alice/Bob from the text''s argument that the frequency ratio (2.32) explains part of Alice''s longer T1
+      (assignment inferred). Transmon ''T2'' type not specified, recorded as T2*. Anharmonicity: table gives K_q/4π;
+      stored value is 2× that. Bell-state fidelity 95.5% (measurement-corrected) not a gate metric; not recorded.'
+  tags:
+  - beamsplitter
+  - SNAIL
+  - bosonic
+  notes: 'Headline: SNAIL-mediated beamsplitter between 3 and 7 GHz cavity modes with on/off ratio enabling cSWAP;
+    Bell state 95.5% (measurement-corrected).'
+devices:
+- id: Alice_Bob
+  description: Two 3D cavity oscillators (Alice, Bob) with transmon ancillas, coupled by a flux-biased SNAIL three-wave-mixing
+    element
+  environment: {architecture: 3d_cavity, notes: bare-cavity Q 43e6 (Alice) and 20e6 (Bob) before chips were inserted}
+  qubits:
+  - id: Alice_oscillator
+    type: bosonic_fock
+    subtype: 3D cavity mode
+    tunable: false
+    frequency_GHz: 2.976
+    excited_population: 0.0096
+    source: {kind: table, location: 'Table: coherence time scales'}
+    coherence:
+    - quantity: T1
+      value_us: 482.0
+      uncertainty_us: 16.0
+      stat: single
+      source: {kind: table, location: 'Table: coherence time scales'}
+    - quantity: Tphi
+      value_us: 2010.0
+      uncertainty_us: 220.0
+      tphi_from: other
+      stat: single
+      source: {kind: table, location: 'Table: coherence time scales'}
+  - id: Bob_oscillator
+    type: bosonic_fock
+    subtype: 3D cavity mode
+    tunable: false
+    frequency_GHz: 6.915
+    excited_population: 0.0011
+    source: {kind: table, location: 'Table: coherence time scales'}
+    coherence:
+    - quantity: T1
+      value_us: 91.0
+      uncertainty_us: 4.0
+      stat: single
+      source: {kind: table, location: 'Table: coherence time scales'}
+    - quantity: Tphi
+      value_us: 840.0
+      uncertainty_us: 200.0
+      tphi_from: other
+      stat: single
+      source: {kind: table, location: 'Table: coherence time scales'}
+  - id: Alice_transmon
+    type: transmon
+    subtype: ancilla
+    tunable: false
+    anharmonicity_MHz: -362.507
+    excited_population: 0.007
+    source: {kind: table, location: 'Table: coherence time scales'}
+    coherence:
+    - quantity: T1
+      value_us: 127.2
+      uncertainty_us: 1.9
+      stat: single
+      source: {kind: table, location: 'Table: coherence time scales'}
+    - quantity: T2_star
+      value_us: 114.4
+      uncertainty_us: 2.9
+      stat: single
+      source: {kind: table, location: 'Table: coherence time scales'}
+    - quantity: Tphi
+      value_us: 208.0
+      uncertainty_us: 10.0
+      tphi_from: T2_star
+      stat: single
+      source: {kind: table, location: 'Table: coherence time scales'}
+  - id: Bob_transmon
+    type: transmon
+    subtype: ancilla
+    tunable: false
+    anharmonicity_MHz: -368.572
+    excited_population: 0.0102
+    source: {kind: table, location: 'Table: coherence time scales'}
+    coherence:
+    - quantity: T1
+      value_us: 57.1
+      uncertainty_us: 0.6
+      stat: single
+      source: {kind: table, location: 'Table: coherence time scales'}
+    - quantity: T2_star
+      value_us: 56.8
+      uncertainty_us: 1.5
+      stat: single
+      source: {kind: table, location: 'Table: coherence time scales'}
+    - quantity: Tphi
+      value_us: 113.0
+      uncertainty_us: 6.0
+      tphi_from: T2_star
+      stat: single
+      source: {kind: table, location: 'Table: coherence time scales'}
