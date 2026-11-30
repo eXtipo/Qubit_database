@@ -1,0 +1,54 @@
+paper:
+  key: houck2008_controlling
+  title: Controlling the Spontaneous Emission of a Superconducting Transmon Qubit
+  authors:
+  - A. A. Houck
+  - J. A. Schreier
+  - B. R. Johnson
+  - J. M. Chow
+  - Jens Koch
+  - J. M. Gambetta
+  - D. I. Schuster
+  - L. Frunzio
+  - M. H. Devoret
+  - S. M. Girvin
+  - R. J. Schoelkopf
+  year: 2008
+  journal: Physical Review Letters
+  publication_date: 2008-08-21
+  arxiv: '0803.4490'
+  arxiv_date: 2008-03-31
+  doi: 10.1103/physrevlett.101.080502
+  institutions:
+  - Yale University
+  purpose:
+  - coherence
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: 'Per-qubit T1/T2* only plotted. Text maxima recorded; the 4 µs T1 is not attributed to a specific sample,
+      so it sits in a separate device without materials. Cavity table: Al-on-Si (1, 2L/R) and Nb-on-sapphire (3L/R,
+      4L/R).'
+  tags:
+  - transmon
+  - Purcell effect
+  - circuit model
+  notes: 'Seven transmons in CPW cavities: relaxation explained by multimode Purcell emission; T1 up to 4 µs at
+    negative detuning; Q up to 7e4 on sapphire.'
+devices:
+- id: unspecified
+  description: Best relaxation time among the seven transmons (sample not specified)
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: best
+    type: transmon
+    source: {kind: text, location: Results}
+    coherence:
+    - quantity: T1
+      value_us: 4
+      stat: best
+      source: {kind: text, location: Results}
+      notes: at negative qubit–cavity detuning
+    notes: Q up to 70,000 for qubits on sapphire; T1 and T2* > 1 µs reproducibly

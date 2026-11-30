@@ -1,0 +1,77 @@
+paper:
+  key: martinis2005_decoherence
+  title: Decoherence in Josephson Qubits from Dielectric Loss
+  authors:
+  - John M. Martinis
+  - K. B. Cooper
+  - R. McDermott
+  - Matthias Steffen
+  - Markus Ansmann
+  - K. D. Osborn
+  - K. Cicak
+  - Seongshik Oh
+  - D. P. Pappas
+  - R. W. Simmonds
+  - Clare C. Yu
+  year: 2005
+  journal: Physical Review Letters
+  publication_date: 2005-11-16
+  arxiv: cond-mat/0507622
+  arxiv_date: 2005-07-26
+  doi: 10.1103/physrevlett.95.210503
+  institutions:
+  - UC Santa Barbara
+  - NIST Boulder
+  purpose:
+  - materials
+  - noise_study
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: Fig. 4 caption and text. SiO2-crossover T1 not stated numerically (only '20 times' worse); large-area-junction
+      qubits T1 10–20 ns.
+  tags:
+  - phase qubit
+  - dielectric loss
+  - two-level systems
+  - SiN crossover
+  notes: 'TLS dielectric loss identified as dominant decoherence in phase qubits: SiN crossover dielectric gives
+    T1 = 0.5 µs (20× SiO2), Ramsey T2 = 150 ns.'
+devices:
+- id: SiN_crossover
+  description: Redesigned phase qubit with CVD SiNx crossover dielectric and small-area junction
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al, fab_notes: CVD SiNx wiring-crossover dielectric (loss
+      tangent ~30× lower than CVD SiO2)}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: phase
+    tunable: true
+    source: {kind: figure, location: Fig. 4 caption}
+    coherence:
+    - quantity: T1
+      value_us: 0.5
+      source: {kind: figure, location: Fig. 4 caption}
+    - quantity: T2_star
+      value_us: 0.15
+      source: {kind: figure, location: Fig. 4 caption}
+      notes: Ramsey (data not shown in paper)
+- id: large_junction
+  description: Phase qubits with large-area (186 µm²) junctions
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al, junction_detail: 186 µm² junction area, fab_notes: CVD
+      SiO2 dielectric}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: phase
+    tunable: true
+    source: {kind: text, location: Junction-resonance section}
+    coherence:
+    - quantity: T1
+      range_us:
+      - 0.01
+      - 0.02
+      source: {kind: text, location: Junction-resonance section}
+      notes: measured 10–20 ns (prediction 8 ns from junction TLS)

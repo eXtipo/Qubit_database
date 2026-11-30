@@ -6312,11 +6312,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: cond-mat/0507622
   kind: experiment
   priority: 5
   landmark: true
+  record: martinis2005_decoherence
 - id: 10.1088/0953-2048/29/4/044001
   title: Bulk and surface loss in superconducting transmon qubits
   year: 2016
@@ -7987,22 +7988,24 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: houck2008_controlling
 - id: '0906.0831'
   title: 'Fluxonium: single Cooper pair circuit free of charge offsets'
   year: null
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: manucharyan2009_fluxonium
 - id: '1304.2322'
   title: Coherent Josephson qubit suitable for scalable quantum integrated circuits
   year: null

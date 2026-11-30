@@ -1,0 +1,44 @@
+paper:
+  key: manucharyan2009_fluxonium
+  title: 'Fluxonium: Single Cooper-Pair Circuit Free of Charge Offsets'
+  authors:
+  - Vladimir E. Manucharyan
+  - Jens Koch
+  - Leonid I. Glazman
+  - Michel H. Devoret
+  year: 2009
+  journal: Science
+  publication_date: 2009-10-02
+  arxiv: '0906.0831'
+  arxiv_date: 2009-06-04
+  doi: 10.1126/science.1175552
+  institutions:
+  - Yale University
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: No coherence times in the arXiv source (spectroscopic characterisation). Circuit energies from the fit
+      table (two models).
+  tags:
+  - fluxonium
+  - superinductance
+  - first fluxonium
+  notes: 'First fluxonium: small junction shunted by a large-junction array superinductance, offset-charge insensitive.
+    Spectroscopy only.'
+devices:
+- id: D1
+  description: Al fluxonium (small JJ + JJ-array superinductance) capacitively coupled to a quarter-wave resonator
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al, superinductor: jj_array}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: fluxonium
+    tunable: true
+    EC_GHz: 2.39
+    EJ_GHz: 8.93
+    EL_GHz: 0.52
+    source: {kind: table, location: Parameter table (inductively shunted junction model)}
+    notes: 'extended model fit: EC 2.47, EJ 8.97, EL 0.52 GHz'
