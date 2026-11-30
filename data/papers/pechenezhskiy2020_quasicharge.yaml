@@ -1,0 +1,64 @@
+paper:
+  key: pechenezhskiy2020_quasicharge
+  title: The superconducting quasicharge qubit
+  authors:
+  - Ivan V. Pechenezhskiy
+  - Raymond A. Mencia
+  - Long B. Nguyen
+  - Yen-Hsiang Lin
+  - Vladimir E. Manucharyan
+  year: 2020
+  journal: Nature
+  publication_date: 2020-09-16
+  arxiv: '1907.02937'
+  arxiv_date: 2019-07-05
+  doi: 10.1038/s41586-020-2687-9
+  institutions:
+  - University of Maryland
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source (main text only; supplementary information not in the source). Coherence values are the
+      approximate 'initial' numbers from the main text; operating point/frequency not stated there.
+  tags:
+  - blochnium
+  - hyperinductance
+  - suspended junction array
+  notes: 'Headline: quasicharge (blochnium) qubit with ~2.5 µH suspended JJ-chain hyperinductance; E_J/E_C = 0.66.'
+devices:
+- id: D1
+  description: 'Blochnium: small junction shunted by a suspended (substrate-released) chain of up to 460 Al/AlOx/Al
+    junctions'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (>10 kΩ·cm), native oxide; circuit released from substrate
+    base_metal: Al
+    deposition: ebeam_evaporation
+    etch: liftoff
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    superinductor: jj_array
+    fab_notes: MMA/PMMA bilayer, 20 nm + 40 nm Al, liftoff in 60 °C acetone; XeF2 isotropic Si etch (2 min, 2 mTorr)
+      releases and curls the chain off the substrate
+  qubits:
+  - id: blochnium
+    type: blochnium
+    tunable: true
+    EJ_GHz: 4.7
+    EC_GHz: 7.07
+    EL_GHz: 0.0665
+    source: {kind: text, location: 'main text, fit of lowest five transitions'}
+    coherence:
+    - quantity: T1
+      value_us: 10.0
+      stat: typical
+      source: {kind: text, location: 'main text: T1 ≈ 10 µs'}
+    - quantity: T2_echo
+      value_us: 20.0
+      n_pulses: 1
+      stat: typical
+      source: {kind: text, location: 'main text: echo T2 ≈ 20 µs'}
+    notes: hyperinductance L ≈ 2.5 µH, C ≈ 2.7 fF

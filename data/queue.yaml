@@ -1804,11 +1804,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1805.00938'
   kind: experiment
   priority: 7
   landmark: true
+  record: hazard2019_nanowire
 - id: 10.1038/s41467-023-39656-2
   title: A superconducting qubit with noise-insensitive plasmon levels and decay-protected fluxon states
   year: 2023
@@ -3437,11 +3438,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1809.01043'
   kind: experiment
   priority: 5
   landmark: true
+  reason: T1 values only in figures/heatmaps; text gives fluctuation statistics and TLS parameters only
 - id: 10.1038/s41467-022-34614-w
   title: Unimon qubit
   year: 2022
@@ -4653,11 +4655,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
   landmark: true
   arxiv: '1905.01206'
+  reason: 'theory/design proposal: only predicted T1/Tphi'
 - id: 10.1038/s41586-020-2587-z
   title: 'The Kerr-Cat Qubit: Stabilization, Readout, and Gates'
   year: 2020
@@ -4666,11 +4669,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 1
   landmark: true
   arxiv: '1907.12131'
+  record: grimm2020_stabilization
 - id: 10.1038/s41534-017-0019-1
   title: Engineering the quantum states of light in a Kerr-nonlinear resonator by two-photon driving
   year: 2017
@@ -5660,11 +5664,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 1
   landmark: true
   arxiv: '1907.02937'
+  record: pechenezhskiy2020_quasicharge
 - id: 10.1103/prxquantum.2.040204
   title: Superconducting Circuit Companion—an Introduction with Worked Examples
   year: 2021
@@ -6839,11 +6844,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1801.07904'
   kind: experiment
   priority: 7
   landmark: true
+  record: heinsoo2018_rapid
 - id: 10.1038/s41534-019-0185-4
   title: Entanglement stabilization using ancilla-based parity detection and real-time feedback in superconducting
     circuits

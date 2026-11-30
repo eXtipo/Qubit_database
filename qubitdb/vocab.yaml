@@ -15,6 +15,7 @@ qubit_type:
   phase: ["phase qubit"]
   zero_pi: ["0-pi", "0-π", "zero-pi"]
   bifluxon: []
+  blochnium: ["quasicharge qubit", "quasicharge"]
   unimon: []
   gatemon: []
   kite: ["kinetic interference cotunneling element"]
