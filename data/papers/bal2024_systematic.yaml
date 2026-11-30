@@ -1,0 +1,587 @@
+paper:
+  key: bal2024_systematic
+  title: Systematic improvements in transmon qubit coherence enabled by niobium surface encapsulation
+  authors:
+  - Mustafa Bal
+  - Akshay A. Murthy
+  - Shaojiang Zhu
+  - Francesco Crisa
+  - Xinyuan You
+  - Ziwen Huang
+  - Tanay Roy
+  - Jaeyel Lee
+  - David van Zanten
+  - Roman Pilipenko
+  - Ivan Nekrashevich
+  - Andrei Lunin
+  - Daniel Bafia
+  - Yulia Krasnikova
+  - Cameron J. Kopas
+  - Ella O. Lachman
+  - Duncan Miller
+  - Josh Y. Mutus
+  - Matthew J. Reagor
+  - Hilal Cansizoglu
+  - Jayss Marshall
+  - David P. Pappas
+  - Kim Vu
+  - Kameshwar Yadavalli
+  - Jin-Su Oh
+  - Lin Zhou
+  - Matthew J. Kramer
+  - Florent Lecocq
+  - Dominic P. Goronzy
+  - Carlos G. Torres-Castanedo
+  - P. Graham Pritchard
+  - Vinayak P. Dravid
+  - James M. Rondinelli
+  - Michael J. Bedzyk
+  - Mark C. Hersam
+  - John Zasadzinski
+  - Jens Koch
+  - James A. Sauls
+  - Alexander Romanenko
+  - Anna Grassellino
+  year: 2024
+  journal: npj Quantum Information
+  publication_date: 2024-04-26
+  arxiv: '2304.13257'
+  arxiv_date: 2023-04-26
+  doi: 10.1038/s41534-024-00840-x
+  institutions:
+  - Fermilab
+  - Rigetti Computing
+  purpose:
+  - materials
+  - coherence
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: 'arXiv source: Table ''qubits with different capping layers'' (sapphire, geometry A) and Table ''Nb/Ta
+      qubits with different geometries'' (sapphire, A/B/C, separate chip). T1 values are 10-h averages. Silicon
+      (Rigetti foundry) results are median-only (~120 µs Nb, ~200 µs Ta-capped, max single 451 µs). The abstract''s
+      ''maximum up to 600 µs'' is not tied to a specific device in the text and is not recorded.'
+  tags:
+  - niobium
+  - encapsulation
+  - tantalum capping
+  notes: 'Headline: capping Nb (Ta, Au, Al, TiN) suppresses Nb2O5 loss; Ta-capped Nb on sapphire reaches average
+    T1 = 324 µs (Q = 8e6).'
+devices:
+- id: sapphire_A_Nb
+  description: Nb transmons, geometry A (rectangular paddles), sapphire, Fermilab-measured
+  materials:
+    substrate: sapphire
+    base_metal: Nb
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    substrate_detail: cleaned in DI:NH4OH:H2O2 5:1:1; 200 °C vacuum dehydration
+    fab_notes: 'RT DC-magnetron Nb (AJA ATC 2200, PNF); surface oxide: none (native Nb2O5, 3-5 nm); substrate overetch
+      20 nm; Dolan JJ double-angle evaporation + liftoff'
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Nb_1
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.986
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 54.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+  - id: Nb_2
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.796
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 21.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+- id: sapphire_A_Nb_TiN
+  description: Nb/TiN transmons, geometry A (rectangular paddles), sapphire, Fermilab-measured
+  materials:
+    substrate: sapphire
+    base_metal: Nb
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    encapsulation: TiN (PE-ALD)
+    junction_style: dolan
+    substrate_detail: cleaned in DI:NH4OH:H2O2 5:1:1; 200 °C vacuum dehydration
+    fab_notes: 'RT DC-magnetron Nb (AJA ATC 2200, PNF); surface oxide: 1-2 nm TiOx; substrate overetch 20 nm; Dolan
+      JJ double-angle evaporation + liftoff'
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Nb/TiN_1
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.99
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 60.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+  - id: Nb/TiN_2
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.721
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 105.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+  - id: Nb/TiN_3
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.645
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 55.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+- id: sapphire_A_Nb_Al
+  description: Nb/Al transmons, geometry A (rectangular paddles), sapphire, Fermilab-measured
+  materials:
+    substrate: sapphire
+    base_metal: Nb
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    encapsulation: Al (DC sputter)
+    junction_style: dolan
+    substrate_detail: cleaned in DI:NH4OH:H2O2 5:1:1; 200 °C vacuum dehydration
+    fab_notes: 'RT DC-magnetron Nb (AJA ATC 2200, PNF); surface oxide: 2-4 nm AlOx; substrate overetch 20 nm; Dolan
+      JJ double-angle evaporation + liftoff'
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Nb/Al_1
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.894
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 77.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+  - id: Nb/Al_2
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.968
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 69.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+  - id: Nb/Al_3
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.586
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 86.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+  - id: Nb/Al_4
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.512
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 78.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+- id: sapphire_A_Nb_Au
+  description: Nb/Au transmons, geometry A (rectangular paddles), sapphire, Fermilab-measured
+  materials:
+    substrate: sapphire
+    base_metal: Nb
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    encapsulation: Au (e-beam)
+    junction_style: dolan
+    substrate_detail: cleaned in DI:NH4OH:H2O2 5:1:1; 200 °C vacuum dehydration
+    fab_notes: 'RT DC-magnetron Nb (AJA ATC 2200, PNF); surface oxide: no oxide observed; substrate overetch 20
+      nm; Dolan JJ double-angle evaporation + liftoff'
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Nb/Au_1
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.637
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 80.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+  - id: Nb/Au_2
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.077
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 134.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+  - id: Nb/Au_3
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.185
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 100.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+  - id: Nb/Au_4
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.193
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 120.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+  - id: Nb/Au_5
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.657
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 109.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+  - id: Nb/Au_6
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.749
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 137.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+  - id: Nb/Au_7
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.782
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 27.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+- id: sapphire_A_Nb_Ta
+  description: Nb/Ta transmons, geometry A (rectangular paddles), sapphire, Fermilab-measured
+  materials:
+    substrate: sapphire
+    base_metal: Nb
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    encapsulation: Ta (RF sputter)
+    junction_style: dolan
+    substrate_detail: cleaned in DI:NH4OH:H2O2 5:1:1; 200 °C vacuum dehydration
+    fab_notes: 'RT DC-magnetron Nb (AJA ATC 2200, PNF); surface oxide: 3-5 nm Ta2O5; substrate overetch 20 nm; Dolan
+      JJ double-angle evaporation + liftoff'
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Nb/Ta_1
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.005
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 102.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+  - id: Nb/Ta_2
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.746
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 118.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+  - id: Nb/Ta_3
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.707
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 103.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+  - id: Nb/Ta_4
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.488
+    source: {kind: table, location: 'Table: qubits with different capping layers'}
+    coherence:
+    - quantity: T1
+      value_us: 161.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: qubits with different capping layers'}
+- id: sapphire_NbTa_geometries
+  description: Ta-capped Nb transmons of geometries A, B, C (larger footprints) on one 8-qubit sapphire chip
+  n_qubits_on_chip: 8
+  materials:
+    substrate: sapphire
+    base_metal: Nb
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    encapsulation: Ta (RF sputter)
+    junction_style: dolan
+    substrate_detail: cleaned in DI:NH4OH:H2O2 5:1:1; 200 °C vacuum dehydration
+    fab_notes: 'RT DC-magnetron Nb (AJA ATC 2200, PNF); surface oxide: 3-5 nm Ta2O5; substrate overetch 20 nm; Dolan
+      JJ double-angle evaporation + liftoff'
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A1
+    type: transmon
+    subtype: geometry A
+    tunable: false
+    frequency_GHz: 3.476
+    source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+    coherence:
+    - quantity: T1
+      value_us: 131.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+  - id: A2
+    type: transmon
+    subtype: geometry A
+    tunable: false
+    frequency_GHz: 3.485
+    source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+    coherence:
+    - quantity: T1
+      value_us: 136.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+  - id: A3
+    type: transmon
+    subtype: geometry A
+    tunable: false
+    frequency_GHz: 3.477
+    source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+    coherence:
+    - quantity: T1
+      value_us: 186.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+  - id: A4
+    type: transmon
+    subtype: geometry A
+    tunable: false
+    frequency_GHz: 3.53
+    source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+    coherence:
+    - quantity: T1
+      value_us: 120.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+  - id: B5
+    type: transmon
+    subtype: geometry B
+    tunable: false
+    frequency_GHz: 3.945
+    source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+    coherence:
+    - quantity: T1
+      value_us: 280.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+  - id: B6
+    type: transmon
+    subtype: geometry B
+    tunable: false
+    frequency_GHz: 3.952
+    source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+    coherence:
+    - quantity: T1
+      value_us: 324.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+  - id: B7
+    type: transmon
+    subtype: geometry B
+    tunable: false
+    frequency_GHz: 3.814
+    source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+    coherence:
+    - quantity: T1
+      value_us: 262.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+  - id: B8
+    type: transmon
+    subtype: geometry B
+    tunable: false
+    frequency_GHz: 3.93
+    source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+    coherence:
+    - quantity: T1
+      value_us: 214.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+  - id: C9
+    type: transmon
+    subtype: geometry C
+    tunable: false
+    frequency_GHz: 3.737
+    source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+    coherence:
+    - quantity: T1
+      value_us: 193.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+  - id: C10
+    type: transmon
+    subtype: geometry C
+    tunable: false
+    frequency_GHz: 3.634
+    source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+    coherence:
+    - quantity: T1
+      value_us: 199.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+  - id: C11
+    type: transmon
+    subtype: geometry C
+    tunable: false
+    frequency_GHz: 3.904
+    source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+    coherence:
+    - quantity: T1
+      value_us: 109.0
+      stat: mean
+      time_averaged: true
+      duration_h: 10
+      source: {kind: table, location: 'Table: Nb/Ta qubits with different geometries'}
+- id: silicon_Nb
+  description: Nb test transmons on silicon (Rigetti foundry)
+  materials:
+    substrate: silicon
+    base_metal: Nb
+    deposition: hipims
+    junction_material: Al/AlOx/Al
+    substrate_detail: high-resistivity Si(100), RCA + BOE
+    substrate_treatment:
+    - rca
+    - boe
+    fab_notes: 'Rigetti foundry; HiPIMS Nb; surface oxide: none (native Nb2O5, 3-5 nm); substrate overetch 70 nm'
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Si_Nb
+    type: transmon
+    source: {kind: text, location: 'main text, silicon results'}
+    coherence:
+    - quantity: T1
+      value_us: 120.0
+      stat: median
+      source: {kind: text, location: 'main text, silicon results'}
+- id: silicon_Nb_Ta
+  description: Nb/Ta test transmons on silicon (Rigetti foundry)
+  materials:
+    substrate: silicon
+    base_metal: Nb
+    deposition: hipims
+    junction_material: Al/AlOx/Al
+    encapsulation: Ta (RF sputter)
+    substrate_detail: high-resistivity Si(100), RCA + BOE
+    substrate_treatment:
+    - rca
+    - boe
+    fab_notes: 'Rigetti foundry; HiPIMS Nb; surface oxide: 3-5 nm Ta2O5; substrate overetch 70 nm'
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Si_Nb/Ta
+    type: transmon
+    source: {kind: text, location: 'main text, silicon results'}
+    coherence:
+    - quantity: T1
+      value_us: 200.0
+      stat: median
+      source: {kind: text, location: 'main text, silicon results'}
+    - quantity: T1
+      value_us: 451.0
+      stat: best
+      source: {kind: text, location: 'main text: maximum measured T1'}

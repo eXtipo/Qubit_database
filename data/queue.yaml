@@ -5590,9 +5590,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: strickland2023_characterizing
 - id: '2403.16780'
   title: Integer Fluxonium Qubit
   year: 2024
@@ -5601,9 +5602,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: mencia2024_integer
 - id: '2303.01481'
   title: Fluxonium Qubits in a Flip-Chip Package
   year: 2023
@@ -6476,10 +6478,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2403.01312'
   kind: experiment
   priority: 7
+  record: damme2024_advanced
 - id: '1503.04364'
   title: Traveling wave parametric amplifier with Josephson junctions using minimal resonator phase matching
   year: 2015
@@ -6781,10 +6784,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2304.13257'
   kind: experiment
   priority: 7
+  record: bal2024_systematic
 - id: 10.1063/5.0284028
   title: Terahertz near-field imaging of sidewall-induced losses in superconducting qubits
   year: 2025

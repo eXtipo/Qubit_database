@@ -1,0 +1,235 @@
+paper:
+  key: strickland2023_characterizing
+  title: Characterizing losses in InAs two-dimensional electron gas-based gatemon qubits
+  authors:
+  - William M. Strickland
+  - Lukas J. Baker
+  - Jaewoo Lee
+  - Krishna Dindial
+  - Bassel Heiba Elfeky
+  - Patrick J. Strohbeen
+  - Mehdi Hatefipour
+  - Peng Yu
+  - Ido Levy
+  - Jacob Issokson
+  - Vladimir E. Manucharyan
+  - Javad Shabani
+  year: 2023
+  arxiv: '2309.17273'
+  arxiv_date: 2023-09-29
+  institutions: []
+  purpose:
+  - novel_qubit
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: 'arXiv source. Gatemon: max T1 = 102 ± 18 ns (frequency of that point only in a figure); T2Rabi = 97
+      ns is a Rabi decay, not recorded as T2. Resonators (resonator table): for 30/60 nm Al the Q0 column is the
+      power-averaged Qint (no power dependence) -> stored as low-power Qi; for 130/230 nm Q0 is the power-independent
+      TLS-fit term -> stored as Qi_high_power, Q_TLS in notes. Unlabelled 30 nm 8.304 GHz entry included.'
+  tags:
+  - InAs 2DEG
+  - gatemon
+  - epitaxial Al
+  notes: 'Headline: InAs-2DEG gatemons with T1 ≈ 100 ns over 1.5 GHz; CPW Qint rises from 3.5e3 (30 nm Al) to ~4e4
+    (130 nm).'
+devices:
+- id: Al30nm
+  description: InAs 2DEG gatemon (100 nm × 5 µm planar junction, AlOx gate dielectric, Al top gate) and CPW resonators,
+    30 nm epitaxial Al
+  materials:
+    substrate: inp
+    base_metal: Al
+    deposition: mbe
+    base_thickness_nm: 30
+    fab_notes: 30 nm epitaxial (MBE) Al on InAs/InGaAs 2DEG heterostructure
+    junction_material: InAs_2DEG
+    junction_detail: 100 nm long, 5 µm wide Al-etched gap; 40 nm AlOx blanket gate dielectric; 50 nm Al gate
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: 30nm_x
+    geometry: cpw
+    frequency_GHz: 8.304
+    Qi_low_power: 3480
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: power-averaged Qint (no power dependence observed)
+  - id: 30nm_R1
+    geometry: cpw
+    frequency_GHz: 5.835
+    Qi_low_power: 7450
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: power-averaged Qint (no power dependence observed)
+  - id: 30nm_R2
+    geometry: cpw
+    frequency_GHz: 6.107
+    Qi_low_power: 1700
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: power-averaged Qint (no power dependence observed)
+  - id: 30nm_R3
+    geometry: cpw
+    frequency_GHz: 6.306
+    Qi_low_power: 1550
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: power-averaged Qint (no power dependence observed)
+  - id: 30nm_R4
+    geometry: cpw
+    frequency_GHz: 6.737
+    Qi_low_power: 5870
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: power-averaged Qint (no power dependence observed)
+  - id: 30nm_R6
+    geometry: cpw
+    frequency_GHz: 7.412
+    Qi_low_power: 2360
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: power-averaged Qint (no power dependence observed)
+  qubits:
+  - id: gatemon
+    type: gatemon
+    subtype: InAs 2DEG planar junction
+    tunable: true
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 0.102
+      uncertainty_us: 0.018
+      stat: best
+      source: {kind: text, location: 'main text, Fig. 5(a) inset'}
+    - quantity: T1
+      value_us: 0.1
+      stat: typical
+      source: {kind: text, location: 'abstract: T1 = 100 ns over a 1.5 GHz band'}
+    notes: g/2π = 95 MHz to readout resonator
+- id: Al60nm
+  description: CPW resonators on InAs 2DEG / InP, 60 nm total Al
+  materials:
+    substrate: inp
+    base_metal: Al
+    deposition: mbe
+    base_thickness_nm: 60
+    fab_notes: 30 nm epitaxial (MBE) Al + 30 nm dc-magnetron sputtered Al after Ar ion mill on InAs/InGaAs 2DEG
+      heterostructure
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: 60nm_R1
+    geometry: cpw
+    frequency_GHz: 6.14
+    Qi_low_power: 7520
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: power-averaged Qint (no power dependence observed)
+  - id: 60nm_R2
+    geometry: cpw
+    frequency_GHz: 6.396
+    Qi_low_power: 8370
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: power-averaged Qint (no power dependence observed)
+  - id: 60nm_R4
+    geometry: cpw
+    frequency_GHz: 7.061
+    Qi_low_power: 8390
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: power-averaged Qint (no power dependence observed)
+  - id: 60nm_R5
+    geometry: cpw
+    frequency_GHz: 7.413
+    Qi_low_power: 9390
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: power-averaged Qint (no power dependence observed)
+  - id: 60nm_R6
+    geometry: cpw
+    frequency_GHz: 7.808
+    Qi_low_power: 8300
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: power-averaged Qint (no power dependence observed)
+- id: Al130nm
+  description: CPW resonators on InAs 2DEG / InP, 130 nm total Al
+  materials:
+    substrate: inp
+    base_metal: Al
+    deposition: mbe
+    base_thickness_nm: 130
+    fab_notes: 30 nm epitaxial (MBE) Al + 100 nm dc-magnetron sputtered Al after Ar ion mill on InAs/InGaAs 2DEG
+      heterostructure
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: 130nm_R4
+    geometry: cpw
+    frequency_GHz: 7.244
+    Qi_high_power: 43600
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: 'TLS-model fit: Q0 = 43.6e3, Q_TLS = 2.43e3'
+  - id: 130nm_R5
+    geometry: cpw
+    frequency_GHz: 7.605
+    Qi_high_power: 39900
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: 'TLS-model fit: Q0 = 39.9e3, Q_TLS = 1.4e3'
+  - id: 130nm_R6
+    geometry: cpw
+    frequency_GHz: 8.017
+    Qi_high_power: 36100
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: 'TLS-model fit: Q0 = 36.1e3, Q_TLS = 1.7e3'
+- id: Al230nm
+  description: CPW resonators on InAs 2DEG / InP, 230 nm total Al
+  materials:
+    substrate: inp
+    base_metal: Al
+    deposition: mbe
+    base_thickness_nm: 230
+    fab_notes: 30 nm epitaxial (MBE) Al + 200 nm dc-magnetron sputtered Al after Ar ion mill on InAs/InGaAs 2DEG
+      heterostructure
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: 230nm_R1
+    geometry: cpw
+    frequency_GHz: 6.278
+    Qi_high_power: 31500
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: 'TLS-model fit: Q0 = 31.5e3, Q_TLS = 0.547e3'
+  - id: 230nm_R2
+    geometry: cpw
+    frequency_GHz: 6.551
+    Qi_high_power: 34800
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: 'TLS-model fit: Q0 = 34.8e3, Q_TLS = 0.606e3'
+  - id: 230nm_R4
+    geometry: cpw
+    frequency_GHz: 7.215
+    Qi_high_power: 27100
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: 'TLS-model fit: Q0 = 27.1e3, Q_TLS = 0.404e3'
+  - id: 230nm_R5
+    geometry: cpw
+    frequency_GHz: 7.587
+    Qi_high_power: 40000
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: 'TLS-model fit: Q0 = 40.0e3, Q_TLS = 0.421e3'
+  - id: 230nm_R6
+    geometry: cpw
+    frequency_GHz: 7.972
+    Qi_high_power: 35600
+    stat: single
+    source: {kind: table, location: 'Table: CPW resonators vs Al thickness'}
+    notes: 'TLS-model fit: Q0 = 35.6e3, Q_TLS = 0.438e3'

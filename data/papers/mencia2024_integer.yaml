@@ -1,0 +1,173 @@
+paper:
+  key: mencia2024_integer
+  title: Integer Fluxonium Qubit
+  authors:
+  - Raymond A. Mencia
+  - Wei-Ju Lin
+  - Hyunheung Cho
+  - Maxim G. Vavilov
+  - Vladimir E. Manucharyan
+  year: 2024
+  arxiv: '2403.16780'
+  arxiv_date: 2024-03-25
+  institutions:
+  - University of Maryland
+  purpose:
+  - novel_qubit
+  - coherence
+  - gates
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source, Table 2 (all measured parameters at φext = 0). Fluxonium-model E_J/E_C/E_L used. The device
+      used for randomized benchmarking (F = 0.9993) is not named; stored as a separate 'RB' device entry. Average
+      physical gate fidelity = 1 - (1 - F_Cliff)/1.833 per the paper.
+  tags:
+  - integer fluxonium
+  - zero field
+  notes: 'Headline: fluxonium operated at zero flux (~3-4 GHz) with Q1 ≈ 7e6 despite Q_diel ~1e5; T2* up to 118
+    µs; 1q gate fidelity 0.9993.'
+devices:
+- id: A
+  description: Integer fluxonium device A in a 3D readout cavity
+  n_qubits_on_chip: 1
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: A
+    type: fluxonium
+    subtype: integer fluxonium
+    tunable: true
+    frequency_GHz: 3.2
+    EJ_GHz: 4.12
+    EC_GHz: 1.64
+    EL_GHz: 0.18
+    operating_point: Φ=0
+    source: {kind: table, location: Table 2}
+    coherence:
+    - quantity: T1
+      value_us: 109.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table 2}
+    - quantity: T2_echo
+      value_us: 175.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table 2}
+    - quantity: T2_star
+      value_us: 38.0
+      stat: mean
+      source: {kind: table, location: Table 2}
+    notes: ω12/2π = 103 MHz; inferred Q_diel = 3.5e5
+- id: B
+  description: Integer fluxonium device B in a 3D readout cavity
+  n_qubits_on_chip: 1
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: B
+    type: fluxonium
+    subtype: integer fluxonium
+    tunable: true
+    frequency_GHz: 2.51
+    EJ_GHz: 3.84
+    EC_GHz: 1.75
+    EL_GHz: 0.14
+    operating_point: Φ=0
+    source: {kind: table, location: Table 2}
+    coherence:
+    - quantity: T1
+      value_us: 101.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table 2}
+    - quantity: T2_echo
+      value_us: 201.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table 2}
+    - quantity: T2_star
+      value_us: 61.0
+      stat: mean
+      source: {kind: table, location: Table 2}
+    notes: ω12/2π = 106 MHz; inferred Q_diel = 3.6e5
+- id: C
+  description: Integer fluxonium device C, inductively coupled to an on-chip resonator read out wirelessly via a
+    3D waveguide
+  n_qubits_on_chip: 1
+  environment: {architecture: 3d_cavity, notes: on-chip readout resonator inside a 3D waveguide}
+  qubits:
+  - id: C
+    type: fluxonium
+    subtype: integer fluxonium
+    tunable: true
+    frequency_GHz: 3.45
+    EJ_GHz: 7.2
+    EC_GHz: 2.04
+    EL_GHz: 0.18
+    operating_point: Φ=0
+    source: {kind: table, location: Table 2}
+    coherence:
+    - quantity: T1
+      value_us: 328.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table 2}
+    - quantity: T2_echo
+      value_us: 81.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table 2}
+    - quantity: T2_star
+      value_us: 57.0
+      stat: mean
+      source: {kind: table, location: Table 2}
+    notes: ω12/2π = 24 MHz; inferred Q_diel = 2.6e5
+- id: D
+  description: Integer fluxonium device D in a 3D readout cavity
+  n_qubits_on_chip: 1
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: D
+    type: fluxonium
+    subtype: integer fluxonium
+    tunable: true
+    frequency_GHz: 4.14
+    EJ_GHz: 6.78
+    EC_GHz: 1.47
+    EL_GHz: 0.22
+    operating_point: Φ=0
+    source: {kind: table, location: Table 2}
+    coherence:
+    - quantity: T1
+      value_us: 255.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table 2}
+    - quantity: T2_echo
+      value_us: 185.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: Table 2}
+    - quantity: T2_star
+      value_us: 118.0
+      stat: mean
+      source: {kind: table, location: Table 2}
+    notes: ω12/2π = 11 MHz; inferred Q_diel = 1.0e5
+- id: RB
+  description: Integer fluxonium used for randomized benchmarking (device not specified in text)
+  environment: {}
+  gates:
+  - kind: single
+    name: average_1q
+    fidelity: 0.9993
+    uncertainty: 0.0001
+    stat: best
+    method: rb
+    duration_ns: 88
+    source: {kind: text, location: 'Gate section, Fig. 5a'}
+    notes: total π-pulse time 88 ns; physical-gate fidelity from Clifford RB / 1.833

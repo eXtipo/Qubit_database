@@ -40,6 +40,7 @@ substrate:
   sapphire: [al2o3, "c-plane sapphire", "annealed sapphire"]
   quartz: [sio2_crystal, "fused silica"]
   gaas: []
+  inp: ["indium phosphide"]
   sic: ["silicon carbide"]
   soi: ["silicon on insulator"]
 

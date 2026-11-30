@@ -1,0 +1,111 @@
+paper:
+  key: damme2024_advanced
+  title: Advanced CMOS manufacturing of superconducting qubits on 300 mm wafers
+  authors:
+  - J. Van Damme
+  - S. Massar
+  - R. Acharya
+  - Ts. Ivanov
+  - D. Perez Lozano
+  - Y. Canvel
+  - M. Demarets
+  - D. Vangoidsenhoven
+  - Y. Hermans
+  - J. G. Lai
+  - A. M. Vadiraj
+  - M. Mongillo
+  - D. Wan
+  - J. De Boeck
+  - A. Potočnik
+  - K. De Greve
+  year: 2024
+  journal: Nature
+  publication_date: 2024-09-18
+  arxiv: '2403.01312'
+  arxiv_date: 2024-03-02
+  doi: 10.1038/s41586-024-07941-9
+  institutions:
+  - imec
+  purpose:
+  - fabrication
+  - coherence
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: 'Published-version PDF text (pypdf). Statistics are over the best-performing qubit of each D1 sub-die
+      across the 300 mm wafer (time-averaged T1, ~20 h per qubit): max 113, min 42, median 75 µs. The 161/245 µs
+      values are the upper ends of the temporal T1/T2e distributions of the best qubit on die (1,0), stored as ''best''
+      non-averaged. Which design/frequency the best qubit is not stated (D1 designs span ~2.9-5.2 GHz), so no frequency
+      recorded.'
+  tags:
+  - 300 mm
+  - CMOS fab
+  - overlap junction
+  notes: 'Headline: all-optical-lithography, all-RIE transmons on 300 mm Si with 98.5% yield and median time-averaged
+    T1 = 75 µs.'
+devices:
+- id: D1_subdies
+  description: Sub-die D1 (five fixed-frequency transmons, four capacitor geometries) replicated across a 300 mm
+    wafer
+  materials:
+    substrate: silicon
+    substrate_detail: 300 mm high-resistivity (≥3 kΩcm), HF-cleaned
+    base_metal: Al
+    base_thickness_nm: 70
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: overlap
+    junction_oxidation: dynamic
+    junction_detail: 'overlap JJ: Ar mill removes native Al and Si oxide, dynamic oxidation, in-situ 50 nm RT-sputtered
+      Al top electrode'
+    substrate_treatment:
+    - hf_dip
+    surface_treatment:
+    - piranha
+    - solvent_clean
+    - o2_ash
+    fab_notes: 193 nm optical immersion lithography; Cl-based subtractive dry etch + dilute sulfuric-peroxide clean;
+      post-etch EKC residue removal; 98.5% yield (394/400 qubits)
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10, packaging: wire-bonded Al package}
+  qubits:
+  - id: best_per_die
+    type: transmon
+    tunable: false
+    source: {kind: text, location: 'Section III, Fig. 2a'}
+    coherence:
+    - quantity: T1
+      value_us: 75.0
+      stat: median
+      time_averaged: true
+      duration_h: 20
+      source: {kind: text, location: 'Section III: wafer median'}
+    - quantity: T1
+      value_us: 113.0
+      stat: best
+      time_averaged: true
+      source: {kind: text, location: 'Section III: center of wafer'}
+    - quantity: T1
+      value_us: 42.0
+      stat: worst
+      time_averaged: true
+      source: {kind: text, location: 'Section III: wafer edge'}
+    notes: best-performing qubit of each D1 sub-die
+  - id: die_1_0_best
+    type: transmon
+    tunable: false
+    source: {kind: text, location: 'Section III, Fig. 2b'}
+    coherence:
+    - quantity: T1
+      value_us: 161.0
+      stat: best
+      duration_h: 60
+      source: {kind: text, location: 'Section III, Fig. 2b inset'}
+    - quantity: T2_echo
+      value_us: 245.0
+      n_pulses: 1
+      stat: best
+      duration_h: 60
+      source: {kind: text, location: 'Section III, Fig. 2b inset'}
+    notes: upper end of 60 h temporal distributions (not time-averaged)
