@@ -3014,10 +3014,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2301.02653'
   kind: experiment
   priority: 7
+  reason: electron spin resonance detection with photon counter
 - id: '2512.05096'
   title: Pump Free Microwave-Optical Quantum Transduction
   year: 2025
@@ -4605,10 +4606,11 @@
   collections:
   - Papers
   relevance: unlikely
-  status: todo
+  status: skip
   arxiv: '2101.06701'
   kind: experiment
   priority: 7
+  reason: Andreev spin qubit (out of scope)
 - id: 10.1103/prxquantum.5.030357
   title: Direct Microwave Spectroscopy of Andreev Bound States in Planar Ge Josephson Junctions
   year: 2024
@@ -4932,10 +4934,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2106.05919'
   kind: experiment
   priority: 7
+  reason: review
 - id: 10.1116/1.1524971
   title: Low stress development of poly(methylmethacrylate) for high aspect ratio structures
   year: 2002
@@ -5165,10 +5168,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2305.10957'
   kind: experiment
   priority: 7
+  reason: film growth only (Tc, RRR, XRD); no qubit or resonator data
 - id: zotero:43CM3X2J
   title: Improving Transmon Qubit Performance with Fluorine-based Surface Treatments
   year: 2025
@@ -7090,10 +7094,11 @@
   collections:
   - Papers
   relevance: unlikely
-  status: todo
+  status: skip
   arxiv: '2312.14629'
   kind: experiment
   priority: 7
+  reason: graphene quantum dot coupled to resonator (not an SC qubit)
 - id: 10.1103/prxquantum.5.040326
   title: 'Enhancing Dispersive Readout of Superconducting Qubits through Dynamic Control of the Dispersive
     Shift: Experiment and Theory'

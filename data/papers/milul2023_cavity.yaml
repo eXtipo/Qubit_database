@@ -1,0 +1,91 @@
+paper:
+  key: milul2023_cavity
+  title: Superconducting Cavity Qubit with Tens of Milliseconds Single-Photon Coherence Time
+  authors:
+  - Ofir Milul
+  - Barkay Guttel
+  - Uri Goldblatt
+  - Sergey Hazanov
+  - Lalit M. Joshi
+  - Daniel Chausovsky
+  - Nitzan Kahn
+  - Engin Çiftyürek
+  - Fabien Lafont
+  - Serge Rosenblum
+  year: 2023
+  journal: PRX Quantum
+  publication_date: 2023-09-14
+  arxiv: '2302.06442'
+  arxiv_date: 2023-02-13
+  doi: 10.1103/prxquantum.4.030336
+  institutions:
+  - Technion
+  purpose:
+  - coherence
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source, system-parameter table. Cavity single-photon (Fock) qubit and Al transmon ancilla; transmon
+      anharmonicity stored negative (table gives K_q = 146 MHz). Cavity T2 from (|0>+|1>)/√2 survival, recorded
+      as T2*.
+  tags:
+  - niobium cavity
+  - quantum memory
+  - bosonic
+  notes: 'Headline: single-photon qubit in an e-beam-welded, polished Nb cavity with T1 = 25.6 ms and T2 = 34 ms.'
+devices:
+- id: Nb_cavity
+  description: Electron-beam-welded high-purity Nb cavity (flat + half-elliptical sections) with sapphire-chip Al
+    transmon ancilla and readout resonator
+  materials:
+    base_metal: Nb
+    base_metal_detail: bulk high-purity Nb, RRR ≳ 300
+    substrate: sapphire
+    substrate_detail: 'transmon chip: 430 µm c-plane EFG'
+    junction_material: Al/AlOx/Al
+    fab_notes: cavity CNC-machined, e-beam welded to eliminate seam loss, polished/chemically etched; no vacuum
+      anneal
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: cavity
+    type: bosonic_fock
+    subtype: single-photon cavity qubit
+    tunable: false
+    frequency_GHz: 4.301
+    source: {kind: table, location: 'Table I: system parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 25600.0
+      uncertainty_us: 200.0
+      stat: single
+      source: {kind: table, location: 'Table I: system parameters'}
+    - quantity: T2_star
+      value_us: 34000.0
+      uncertainty_us: 1000.0
+      stat: single
+      source: {kind: table, location: 'Table I: system parameters'}
+    notes: thermal population < 0.5%; self-Kerr 3.6 Hz (simulated)
+  - id: ancilla
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.099
+    anharmonicity_MHz: -146.0
+    excited_population: 0.0012
+    source: {kind: table, location: 'Table I: system parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 110.0
+      stat: single
+      source: {kind: table, location: 'Table I: system parameters'}
+    - quantity: T2_star
+      value_us: 16.0
+      stat: single
+      source: {kind: table, location: 'Table I: system parameters'}
+    - quantity: T2_echo
+      value_us: 80.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table I: system parameters'}
+    notes: '|f> lifetime 50 µs; g-f coherence 45 µs'

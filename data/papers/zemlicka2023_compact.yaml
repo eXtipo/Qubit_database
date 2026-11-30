@@ -1,0 +1,111 @@
+paper:
+  key: zemlicka2023_compact
+  title: 'Compact vacuum-gap transmon qubits: Selective and sensitive probes for superconductor surface losses'
+  authors:
+  - M. Zemlicka
+  - E. Redchenko
+  - M. Peruzzo
+  - F. Hassani
+  - A. Trioni
+  - S. Barzanjeh
+  - J.M. Fink
+  year: 2023
+  journal: Physical Review Applied
+  publication_date: 2023-10-20
+  arxiv: '2206.14104'
+  arxiv_date: 2022-06-28
+  doi: 10.1103/physrevapplied.20.044054
+  institutions:
+  - Institute of Science and Technology Austria
+  purpose:
+  - novel_qubit
+  - materials
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: 'arXiv source, qubit-parameter table. Relaxation is double-exponential (Pop 2014 model): T1 recorded
+      = initial decay T1,in (TLS-limited, the paper''s Q metric); residual T1,res in notes. Readout without a quantum-limited
+      amplifier.'
+  tags:
+  - vacuum-gap capacitor
+  - SOI
+  - compact transmon
+  notes: 'Headline: vacuum-gap transmons as small as 36×39 µm² with 99.6% vacuum participation; Q/area ≈ 20 µm⁻².'
+devices:
+- id: VG_qubits
+  description: Transmons with suspended vacuum-gap finger capacitors micromachined from SOI, LC readout resonator
+    on membrane
+  materials:
+    substrate: soi
+    substrate_detail: 220 nm HR-Si device layer on 3 µm SiO2 on 725 µm Si; membrane released by HF vapour
+    base_metal: Al
+    base_thickness_nm: 80
+    deposition: ebeam_evaporation
+    etch: dry_icp
+    junction_material: Al/AlOx/Al
+    junction_detail: 60 nm + 120 nm Al at ±25°, liftoff in 80 °C NMP
+    fab_notes: Si device layer ICP-RIE (SF6/C4F8); 80 nm Al angle-evaporated on beam tops/sidewalls; Al patterned
+      by Cl2/BCl3 ICP; dry HF vapour release
+  environment: {architecture: 2d_planar, notes: lumped readout resonator ≈ 9 GHz; no quantum-limited amplifier}
+  qubits:
+  - id: gap100nm
+    type: transmon
+    subtype: vacuum-gap capacitor, 100 nm gap, 39×36 µm²
+    tunable: false
+    frequency_GHz: 5.94
+    EC_GHz: 0.461
+    EJ_GHz: 11.11
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 0.71
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+      notes: initial decay T1,in of double-exponential fit
+    notes: residual decay T1,res = 7.23 µs
+  - id: gap200nm
+    type: transmon
+    subtype: vacuum-gap capacitor, 200 nm gap, 39×62 µm²
+    tunable: false
+    frequency_GHz: 5.33
+    EC_GHz: 0.389
+    EJ_GHz: 10.51
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 0.9
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+      notes: initial decay T1,in of double-exponential fit
+    notes: residual decay T1,res = 5.14 µs
+  - id: gap500nm
+    type: transmon
+    subtype: vacuum-gap capacitor, 500 nm gap, 39×125 µm²
+    tunable: false
+    frequency_GHz: 5.41
+    EC_GHz: 0.362
+    EJ_GHz: 11.51
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 1.57
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+      notes: initial decay T1,in of double-exponential fit
+    notes: residual decay T1,res = 3.75 µs
+  - id: gap1000nm
+    type: transmon
+    subtype: vacuum-gap capacitor, 1000 nm gap, 39×239 µm²
+    tunable: false
+    frequency_GHz: 4.96
+    EC_GHz: 0.342
+    EJ_GHz: 10.28
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 3.07
+      stat: single
+      source: {kind: table, location: 'Table: qubit parameters'}
+      notes: initial decay T1,in of double-exponential fit
+    notes: residual decay T1,res = 3.22 µs

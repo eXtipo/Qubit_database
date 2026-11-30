@@ -1,0 +1,82 @@
+paper:
+  key: crowley2023_disentangling
+  title: Disentangling Losses in Tantalum Superconducting Circuits
+  authors:
+  - Kevin D. Crowley
+  - Russell A. McLellan
+  - Aveek Dutta
+  - Nana Shumiya
+  - Alexander P. M. Place
+  - Xuan Hoang Le
+  - Youqi Gang
+  - Trisha Madhavan
+  - Matthew P. Bland
+  - Ray Chang
+  - Nishaad Khedkar
+  - Yiming Cady Feng
+  - Esha A. Umbarkar
+  - Xin Gui
+  - Lila V. H. Rodgers
+  - Yichen Jia
+  - Mayer M. Feldman
+  - Stephen A. Lyon
+  - Mingzhao Liu
+  - Robert J. Cava
+  - Andrew A. Houck
+  - Nathalie P. de Leon
+  year: 2023
+  journal: Physical Review X
+  publication_date: 2023-10-06
+  arxiv: '2301.07848'
+  arxiv_date: 2023-01-19
+  doi: 10.1103/physrevx.13.041005
+  institutions:
+  - Princeton University
+  purpose:
+  - materials
+  - resonators
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source. Per-resonator Qint only in figures; the text gives the single-photon range 'Qint from 5
+      to 15 × 10^6' for the chemically processed resonators, stored as worst/best entries without frequency. Fitted
+      Q_TLS,0 and Q_other values are in figures only.
+  tags:
+  - tantalum
+  - TLS
+  - surface treatment
+  notes: 'Headline: Ta resonators on sapphire with single-photon Qint 5-15e6; BOE/triacid surface treatments reduce
+    MA-interface TLS loss.'
+devices:
+- id: Ta_resonators
+  description: α-Ta CPW and lumped-element resonators on sapphire with native, triacid, BOE and long-BOE surfaces
+  materials:
+    substrate: sapphire
+    substrate_detail: piranha + 146 °C H2SO4 clean; some wafers annealed 1100 °C in air
+    base_metal: Ta
+    base_metal_detail: α-phase, <111>
+    deposition: sputtering
+    deposition_temperature_C: 850
+    surface_treatment:
+    - boe
+    - piranha
+    fab_notes: 'AJA Orion 8 DC sputtering; etches compared: wet (Transene Ta etchant 111), fluorine and chlorine
+      dry etches; surface treatments: native, triacid, 20 min BOE, long BOE'
+  environment: {packaging: 'Cu puck-and-penny, QDevil QCage.24, or Al-flashed QCage.24'}
+  resonators:
+  - id: Ta_low
+    geometry: cpw
+    Qi_low_power: 5000000
+    n_photon_low: 1
+    stat: worst
+    source: {kind: text, location: abstract / main text}
+    notes: lower end of stated 5-15e6 single-photon range (CPW and LE devices)
+  - id: Ta_high
+    geometry: cpw
+    Qi_low_power: 15000000
+    n_photon_low: 1
+    stat: best
+    source: {kind: text, location: abstract / main text}
+    notes: upper end of stated 5-15e6 single-photon range (CPW and LE devices)
