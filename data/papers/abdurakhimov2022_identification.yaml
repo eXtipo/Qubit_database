@@ -1,0 +1,53 @@
+paper:
+  key: abdurakhimov2022_identification
+  title: Identification of Different Types of High-Frequency Defects in Superconducting Qubits
+  authors:
+  - Leonid V. Abdurakhimov
+  - Imran Mahboob
+  - Hiraku Toida
+  - Kosuke Kakuyanagi
+  - Yuichiro Matsuzaki
+  - Shiro Saito
+  year: 2022
+  journal: PRX Quantum
+  publication_date: 2022-12-21
+  arxiv: '2112.05391'
+  arxiv_date: 2021-12-10
+  doi: 10.1103/prxquantum.3.040332
+  institutions:
+  - NTT Basic Research Laboratories
+  purpose:
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source. Approximate ('≈') system parameters at Φ = 0.5Φ0 from main text.
+  tags:
+  - TLS
+  - c-shunt flux qubit
+  notes: 'Headline: drive-assisted spectroscopy of high-frequency TLS defects; identifies critical-current (nonlinear)
+    and charge (linear) coupled defects.'
+devices:
+- id: CSFQ_3D
+  description: Capacitively shunted flux qubit in a 3D cavity (8.192 GHz)
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: Q
+    type: csfq
+    tunable: true
+    frequency_GHz: 3.825
+    anharmonicity_MHz: 1000.0
+    operating_point: Φ=0.5Φ0
+    source: {kind: text, location: 'main text, system parameters at Φ = 0.5Φ0'}
+    coherence:
+    - quantity: T1
+      value_us: 53.0
+      stat: typical
+      source: {kind: text, location: 'main text, system parameters at Φ = 0.5Φ0'}
+    - quantity: T2_echo
+      value_us: 34.0
+      n_pulses: 1
+      stat: typical
+      source: {kind: text, location: 'main text, system parameters at Φ = 0.5Φ0'}
+    notes: anharmonicity ≈ 1 GHz (sign not given)
