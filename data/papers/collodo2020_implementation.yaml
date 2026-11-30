@@ -1,0 +1,110 @@
+paper:
+  key: collodo2020_implementation
+  title: Implementation of Conditional Phase Gates Based on Tunable <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"
+    display="inline"> <mml:mrow> <mml:mi>Z</mml:mi> <mml:mi>Z</mml:mi> </mml:mrow> </mml:math> Interactions
+  authors:
+  - Michele C. Collodo
+  - Johannes Herrmann
+  - Nathan Lacroix
+  - Christian Kraglund Andersen
+  - Ants Remm
+  - Stefania Lazar
+  - Jean-Claude Besse
+  - Theo Walter
+  - Andreas Wallraff
+  - Christopher Eichler
+  year: 2020
+  journal: Physical Review Letters
+  publication_date: 2020-12-09
+  arxiv: '2005.08863'
+  arxiv_date: 2020-05-18
+  doi: 10.1103/physrevlett.125.240502
+  institutions:
+  - ETH Zurich
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source, Table S (qubit parameters). Coupler transmon (7.612 GHz; T1 7.3, T2* 0.8, T2e 4.0 µs) not
+      stored as a qubit. CZ iRB fidelity 97.9 ± 0.7% with leakage 0.14%; QPT average 98.4%, best 98.9% at 38 ns.
+  tags:
+  - tunable coupler
+  - ZZ interaction
+  - CZ
+  notes: 'Headline: CZ gate from coupler-tuned ZZ interaction (no non-computational resonance), 38 ns, iRB fidelity
+    97.9%.'
+devices:
+- id: 2Q_coupler
+  description: Two fixed-frequency transmons coupled via a flux-tunable transmon coupler
+  n_qubits_on_chip: 3
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.038
+    excited_population: 0.017
+    source: {kind: supplement, location: 'Table: measured qubit and readout parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 13.9
+      stat: single
+      source: {kind: supplement, location: 'Table: measured qubit and readout parameters'}
+    - quantity: T2_star
+      value_us: 4.2
+      stat: single
+      source: {kind: supplement, location: 'Table: measured qubit and readout parameters'}
+    - quantity: T2_echo
+      value_us: 10.9
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Table: measured qubit and readout parameters'}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.4
+    excited_population: 0.019
+    source: {kind: supplement, location: 'Table: measured qubit and readout parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 9.5
+      stat: single
+      source: {kind: supplement, location: 'Table: measured qubit and readout parameters'}
+    - quantity: T2_star
+      value_us: 5.9
+      stat: single
+      source: {kind: supplement, location: 'Table: measured qubit and readout parameters'}
+    - quantity: T2_echo
+      value_us: 12.5
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Table: measured qubit and readout parameters'}
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.979
+    uncertainty: 0.007
+    stat: single
+    method: irb
+    duration_ns: 38
+    mechanism: tunable_coupler
+    coupler: flux-tunable transmon coupler
+    leakage: 0.0014
+    source: {kind: text, location: 'main text, Fig. 4'}
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.989
+    stat: best
+    method: process_tomography
+    duration_ns: 38
+    mechanism: tunable_coupler
+    source: {kind: text, location: main text}
+    notes: QPT; average over conditional phases 98.4%

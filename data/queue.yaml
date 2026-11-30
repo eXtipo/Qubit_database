@@ -6266,10 +6266,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2007.07338'
   kind: experiment
   priority: 7
+  reason: reports extracted loss tangents only; resonator Q values in figures/supplement
 - id: 10.1109/tasc.2019.2891883
   title: Using Surface Engineering to Modulate Superconducting Coplanar Microwave Resonator Performance
   year: 2019
