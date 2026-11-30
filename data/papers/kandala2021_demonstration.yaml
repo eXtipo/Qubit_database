@@ -1,0 +1,91 @@
+paper:
+  key: kandala2021_demonstration
+  title: Demonstration of a High-Fidelity cnot Gate for Fixed-Frequency Transmons with Engineered <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"
+    display="inline"><mml:mrow><mml:mi>Z</mml:mi><mml:mi>Z</mml:mi></mml:mrow></mml:math> Suppression
+  authors:
+  - A. Kandala
+  - K. X. Wei
+  - S. Srinivasan
+  - E. Magesan
+  - S. Carnevale
+  - G. A. Keefe
+  - D. Klaus
+  - O. Dial
+  - D. C. McKay
+  year: 2021
+  journal: Physical Review Letters
+  publication_date: 2021-09-22
+  arxiv: '2011.07050'
+  arxiv_date: 2020-11-13
+  doi: 10.1103/physrevlett.127.130501
+  institutions:
+  - IBM T.J. Watson Research Center
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-11-30, verified: false, notes: Device A values from text.}
+  tags:
+  - cross-resonance
+  - CNOT
+  - ZZ suppression
+  - multi-path coupler
+  notes: 'Fixed-frequency transmons with direct + bus coupling (ZZ 26 kHz at J = 3.5 MHz): single-pulse CR CNOT
+    99.77% in 180 ns; T1, T2 > 100 µs.'
+devices:
+- id: A
+  description: Two fixed-frequency transmons with direct capacitive coupler + λ/4 bus (multi-path ZZ cancellation)
+  n_qubits_on_chip: 2
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q0
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.1518
+    anharmonicity_MHz: -302
+    source: {kind: text, location: Device / Results}
+    coherence:
+    - quantity: T1
+      value_us: 115
+      uncertainty_us: 11
+      stat: mean
+      time_averaged: true
+      source: {kind: text, location: Device / Results}
+    - quantity: T2_echo
+      value_us: 129
+      uncertainty_us: 14
+      stat: mean
+      time_averaged: true
+      source: {kind: text, location: Device / Results}
+      notes: T2 type not specified in paper; recorded as echo per IBM convention (verify)
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.0892
+    anharmonicity_MHz: -302
+    source: {kind: text, location: Device / Results}
+    coherence:
+    - quantity: T1
+      value_us: 117
+      uncertainty_us: 17
+      stat: mean
+      time_averaged: true
+      source: {kind: text, location: Device / Results}
+    - quantity: T2_echo
+      value_us: 139
+      uncertainty_us: 32
+      stat: mean
+      time_averaged: true
+      source: {kind: text, location: Device / Results}
+      notes: T2 type not specified in paper; recorded as echo per IBM convention (verify)
+  gates:
+  - kind: two
+    name: CNOT
+    qubits:
+    - Q0
+    - Q1
+    fidelity: 0.9977
+    uncertainty: 0.0002
+    method: irb
+    duration_ns: 180
+    mechanism: cross_resonance
+    coupler: direct capacitive + bus resonator
+    source: {kind: abstract}

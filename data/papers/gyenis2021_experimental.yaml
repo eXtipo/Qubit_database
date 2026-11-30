@@ -1,0 +1,64 @@
+paper:
+  key: gyenis2021_experimental
+  title: Experimental Realization of a Protected Superconducting Circuit Derived from the <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"
+    display="inline" overflow="scroll"> <mml:mn>0</mml:mn> </mml:math> – <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"
+    display="inline" overflow="scroll"> <mml:mi>π</mml:mi> </mml:math> Qubit
+  authors:
+  - András Gyenis
+  - Pranav S. Mundada
+  - Agustin Di Paolo
+  - Thomas M. Hazard
+  - Xinyuan You
+  - David I. Schuster
+  - Jens Koch
+  - Alexandre Blais
+  - Andrew A. Houck
+  year: 2021
+  journal: PRX Quantum
+  publication_date: 2021-03-05
+  arxiv: '1910.07542'
+  arxiv_date: 2019-10-16
+  doi: 10.1103/prxquantum.2.010339
+  institutions:
+  - Princeton University
+  purpose:
+  - novel_qubit
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-11-30
+    verified: false
+    notes: Coherence values from text; qubit transition frequency not extracted. Circuit energies from text (EJ
+      = 6.0, EL = 0.38, EC^φ ≈ 1.1 GHz).
+  tags:
+  - 0-pi qubit
+  - protected qubit
+  - soft 0-π
+  notes: 'Soft 0-π qubit: protected states with T1 = 1.56 ms; T2R = 8.5 µs, T2E = 25.8 µs at Φext = 0.'
+devices:
+- id: D1
+  description: Soft 0-π circuit (two junctions, two superinductors, large shunting capacitors)
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al, superinductor: jj_array}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: zero_pi
+    subtype: soft 0-π
+    tunable: true
+    EJ_GHz: 6.0
+    EL_GHz: 0.38
+    operating_point: Φext = 0
+    source: {kind: text, location: Coherence section}
+    coherence:
+    - quantity: T1
+      value_us: 1560
+      uncertainty_us: 100
+      source: {kind: text, location: Coherence section}
+    - quantity: T2_star
+      value_us: 8.5
+      uncertainty_us: 0.6
+      source: {kind: text, location: Coherence section}
+    - quantity: T2_echo
+      value_us: 25.8
+      uncertainty_us: 1.4
+      source: {kind: text, location: Coherence section}

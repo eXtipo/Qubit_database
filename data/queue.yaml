@@ -8161,12 +8161,13 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
   arxiv: '1910.07542'
+  record: gyenis2021_experimental
 - id: 10.1103/physrevb.67.094510
   title: Decoherence of a superconducting qubit due to bias noise
   year: null
@@ -8185,11 +8186,12 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 10
   landmark: true
   source: landmark list (not in Zotero)
+  record: kandala2021_demonstration
 - id: 10.1238/physica.topical.076a00165
   title: Quantum coherence with a single Cooper pair
   year: null
