@@ -1,0 +1,66 @@
+paper:
+  key: berlitz2025_gradiometric
+  title: Gradiometric, Fully Tunable C-Shunted Flux Qubits
+  authors:
+  - Benedikt Berlitz
+  - Alexander Konstantin Händel
+  - Etienne Daum
+  - Alexey V. Ustinov
+  - Jürgen Lisenfeld
+  year: 2025
+  arxiv: '2509.26024'
+  arxiv_date: 2025-09-30
+  institutions:
+  - Karlsruhe Institute of Technology
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Device table (draft table also present in source) gives T1 = 25 µs (A) and 12 µs (B); abstract
+      confirms T1 up to 25 µs. Frequency for these T1 values not stated.
+  tags:
+  - gap-tunable flux qubit
+  - gradiometric
+  notes: 'Headline: gradiometric fully tunable C-shunted flux qubits with T1 up to 25 µs and ~20 GHz tunability
+    at the sweet spot.'
+devices:
+- id: CSFQ_gradio
+  description: Gradiometric, gap-tunable capacitively shunted flux qubits (samples A, B)
+  materials:
+    substrate: sapphire
+    substrate_detail: 300 µm
+    base_metal: Al
+    base_thickness_nm: 100
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    fab_notes: optical lithography + dry etch; in-situ bandage layer to avoid stray junctions
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A
+    type: csfq
+    subtype: gradiometric, fully tunable
+    tunable: true
+    EJ_GHz: 164.0
+    EC_GHz: 0.5
+    source: {kind: table, location: 'Table: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 25.0
+      stat: best
+      source: {kind: table, location: 'Table: device parameters'}
+    notes: α_max = 0.85
+  - id: B
+    type: csfq
+    subtype: gradiometric, fully tunable
+    tunable: true
+    EJ_GHz: 61.0
+    EC_GHz: 0.57
+    source: {kind: table, location: 'Table: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 12.0
+      stat: best
+      source: {kind: table, location: 'Table: device parameters'}
+    notes: α_max = 0.55

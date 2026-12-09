@@ -800,9 +800,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 5
+  record: minguzzi2026_sub
 - id: 10.1126/science.aeh7535
   title: Quantum jumps of sound
   year: 2026
@@ -811,10 +812,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2610.10714'
   kind: experiment
   priority: 5
+  record: makihara2026_quantum
 - id: '2610.11477'
   title: Quantitative Rules for Parallel Calibration and Drift-Resilient Maintenance of Large-Scale Superconducting
     Quantum Processors
@@ -3297,9 +3299,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 5
+  record: berlitz2025_gradiometric
 - id: 10.1063/1.2932341
   title: Gradiometric micro-SQUID susceptometer for scanning measurements of mesoscopic samples
   year: 2008
@@ -3906,9 +3909,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 5
+  record: zhuang2025_non
 - id: 10.1103/physrevx.11.011010
   title: Universal Fast-Flux Control of a Coherent, Low-Frequency Qubit
   year: 2021
@@ -4122,9 +4126,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 5
+  reason: literature meta-analysis
 - id: 10.1103/physrevapplied.11.064053
   title: Magnetic-Field-Resilient Superconducting Coplanar-Waveguide Resonators for Hybrid Circuit Quantum
     Electrodynamics Experiments

@@ -1,0 +1,58 @@
+paper:
+  key: zhuang2025_non
+  title: Non-Markovian Relaxation Spectroscopy of Fluxonium Qubits
+  authors:
+  - Ze-Tong Zhuang
+  - Dario Rosenstock
+  - Bao-Jie Liu
+  - Aaron Somoroff
+  - Vladimir E. Manucharyan
+  - Chen Wang
+  year: 2025
+  arxiv: '2503.16381'
+  arxiv_date: 2025-03-20
+  institutions:
+  - University of Maryland
+  purpose:
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source, device table at half flux. 'T2' column is Ramsey (stored T2*). Cavity frequency printed
+      as 7519 (GHz column) — read as 7.519 GHz, not recorded.
+  tags:
+  - fluxonium
+  - non-Markovian
+  - TLS
+  notes: 'Headline: millisecond fluxonium (T1 = 1.2 ms at 198 MHz) shows non-Markovian relaxation from long-lived
+    TLSs.'
+devices:
+- id: D1
+  description: Fluxonium in a 3D cavity
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: Q
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.198
+    EJ_GHz: 4.88
+    EC_GHz: 1.09
+    EL_GHz: 0.56
+    effective_temperature_mK: 27
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: 'Table: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 1200.0
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+    - quantity: T2_star
+      value_us: 320.0
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+    - quantity: T2_echo
+      value_us: 670.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}

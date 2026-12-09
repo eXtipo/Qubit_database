@@ -1,0 +1,72 @@
+paper:
+  key: makihara2026_quantum
+  title: Quantum jumps of sound
+  authors:
+  - Takuma Makihara
+  - Erik Szakiel
+  - Matthew P. Maksymowych
+  - Oliver A. Hitchcock
+  - Kaveh Pezeshki
+  - Rachel G. Gruenke-Freudenstein
+  - Mihir Pendharkar
+  - Shannon P. Harvey
+  - David I. Schuster
+  - Amir H. Safavi-Naeini
+  year: 2026
+  journal: Science
+  publication_date: 2026-09-17
+  arxiv: '2610.10714'
+  arxiv_date: 2026-10-07
+  doi: 10.1126/science.aeh7535
+  institutions:
+  - Stanford University
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: 'arXiv source, device-parameter table (at the operating flux bias). Mechanical (piezoelectric) resonator:
+      3.277 GHz, T1 = 2.1 ms — not a superconducting mode, kept in notes. Readout fidelity 0.912 with a 1792 ns
+      pulse (definition not stated; recorded as assignment). Anharmonicity stored negative.'
+  tags:
+  - quantum acoustics
+  - phonon
+  - tantalum
+  notes: 'Headline: quantum jumps of a GHz mechanical resonator (T1 = 2.1 ms) observed with a Ta-on-Si transmon
+    via QND parity measurement.'
+devices:
+- id: transmon_mech
+  description: Ta-on-Si transmon flip/transfer-printed onto a piezoelectric mechanical resonator (3.277 GHz, T1
+    = 2.1 ms)
+  materials:
+    substrate: silicon
+    base_metal: Ta
+    etch: dry_rie
+    fab_notes: Ta base layer RIE (CF4); aligned transfer print of mechanical resonator chip
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: true
+    frequency_GHz: 3.389
+    anharmonicity_MHz: -133.0
+    source: {kind: table, location: 'Table: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 31.0
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+    - quantity: T2_star
+      value_us: 3.2
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.912
+    definition: assignment
+    stat: single
+    duration_ns: 1792
+    method: dispersive
+    source: {kind: text, location: 'Supplement, readout figure caption'}
