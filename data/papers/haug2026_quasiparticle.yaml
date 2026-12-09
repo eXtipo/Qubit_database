@@ -1,0 +1,103 @@
+paper:
+  key: haug2026_quasiparticle
+  title: A quasiparticle-protected superconducting qubit
+  authors:
+  - Trond Hjerpekjøn Haug
+  - Johan Kolvik
+  - Joey Frey
+  - Paul Burger
+  - Fabian Resare
+  - Witlef Wieczorek
+  - Simone Gasparinetti
+  - Per Delsing
+  - Raphaël Van Laer
+  year: 2026
+  arxiv: '2610.12227'
+  arxiv_date: 2026-10-08
+  institutions: []
+  purpose:
+  - materials
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source, device table (no laser light). T1 and T2* given as ranges (range_us). Al resonator Q =
+      2.1e6 at zero optical power from a figure caption (frequency, photon number not stated).
+  tags:
+  - quasiparticles
+  - gap engineering
+  - optical illumination
+  - niobium
+  notes: 'Headline: Nb transmon with gap-engineered thin-lead junction stays at T1 ≈ 40-50 µs under nW optical illumination
+    that degrades Al devices.'
+devices:
+- id: Nb_transmon
+  description: Light-resilient transmon with 150 nm sputtered Nb ground plane/island on Si
+  materials:
+    substrate: silicon
+    base_metal: Nb
+    base_thickness_nm: 150
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    junction_detail: 'gap-engineered junction: 18 nm thin lead / 100 nm thick lead, 300 nm bandages'
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Nb
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.404
+    anharmonicity_MHz: -224.0
+    operating_point: max frequency
+    source: {kind: supplement, location: 'Table: device parameters without laser light'}
+    coherence:
+    - quantity: T1
+      range_us:
+      - 40.0
+      - 50.0
+      stat: typical
+      source: {kind: supplement, location: 'Table: device parameters without laser light'}
+    - quantity: T2_star
+      range_us:
+      - 20.0
+      - 30.0
+      stat: typical
+      source: {kind: supplement, location: 'Table: device parameters without laser light'}
+- id: Al_transmon
+  description: Reference transmon with 300 nm evaporated Al ground plane/island on high-resistivity Si
+  materials:
+    substrate: silicon
+    base_metal: Al
+    base_thickness_nm: 300
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_detail: 'gap-engineered junction: 18 nm thin lead / 100 nm thick lead, 300 nm bandages'
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Al
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.389
+    anharmonicity_MHz: -216.0
+    operating_point: max frequency
+    source: {kind: supplement, location: 'Table: device parameters without laser light'}
+    coherence:
+    - quantity: T1
+      range_us:
+      - 40.0
+      - 50.0
+      stat: typical
+      source: {kind: supplement, location: 'Table: device parameters without laser light'}
+    - quantity: T2_star
+      range_us:
+      - 5.0
+      - 6.0
+      stat: typical
+      source: {kind: supplement, location: 'Table: device parameters without laser light'}
+  resonators:
+  - id: Al_res
+    geometry: cpw
+    Qi_low_power: 2100000
+    stat: single
+    source: {kind: supplement, location: QP density figure caption}
+    notes: zero optical power; photon number not stated

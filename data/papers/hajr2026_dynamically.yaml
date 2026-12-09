@@ -1,0 +1,100 @@
+paper:
+  key: hajr2026_dynamically
+  title: Dynamically protected erasure qubit via low-frequency charge driving
+  authors:
+  - Ahmed Hajr
+  - Ke Wang
+  - Bingcheng Qing
+  - Akel Hashim
+  - Bibek Bhandari
+  - Dominic Briseño-Colunga
+  - Justin Dressel
+  - Andrew N. Jordan
+  - Irfan Siddiqi
+  year: 2026
+  arxiv: '2610.10432'
+  arxiv_date: 2026-10-07
+  institutions:
+  - Lawrence Berkeley National Laboratory
+  - UC Berkeley
+  purpose:
+  - novel_qubit
+  - gates
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: 'arXiv source, parameter table (KO0, KO1: SNAIL-based Kerr oscillators in the transmon regime). Dual-rail
+      logical error per Clifford 5.6e-4 (1.5e-4 after erasure post-selection), 25 ns gates, from abstract.'
+  tags:
+  - Kerr oscillator
+  - dual-rail
+  - erasure
+  - charge driving
+  notes: 'Headline: sub-GHz charge driving dynamically protects a dual-rail qubit of two Kerr oscillators; error
+    per Clifford 5.6e-4 (1.5e-4 post-selected).'
+devices:
+- id: dual_rail
+  description: Two SNAIL-based Kerr oscillators forming a dual-rail qubit, each with readout and Purcell resonators
+  environment: {architecture: 2d_planar, purcell_filter: true}
+  qubits:
+  - id: KO0
+    type: other:SNAIL Kerr oscillator
+    tunable: true
+    frequency_GHz: 6.333
+    EC_GHz: 0.121
+    source: {kind: table, location: 'Table: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 27.0
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+    - quantity: T2_star
+      value_us: 3.4
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+    - quantity: T2_echo
+      value_us: 13.5
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+    notes: table lists '-α/2π' = -4.4 MHz (Kerr ~ few MHz; sign convention ambiguous)
+  - id: KO1
+    type: other:SNAIL Kerr oscillator
+    tunable: true
+    frequency_GHz: 5.703
+    EC_GHz: 0.121
+    source: {kind: table, location: 'Table: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 31.0
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+    - quantity: T2_star
+      value_us: 7.8
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+    - quantity: T2_echo
+      value_us: 18.5
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+    notes: table lists '-α/2π' = -7.0 MHz (Kerr ~ few MHz; sign convention ambiguous)
+  - id: DR
+    type: dual_rail
+    tunable: true
+    source: {kind: abstract, location: abstract}
+    coherence: []
+    notes: dual-rail logical qubit in KO0/KO1
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - DR
+    fidelity: 0.99944
+    stat: single
+    method: rb
+    per_clifford: true
+    duration_ns: 25
+    source: {kind: abstract, location: abstract}
+    notes: single end-of-circuit erasure check; 1.5e-4 after post-selection

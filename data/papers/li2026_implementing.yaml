@@ -1,0 +1,50 @@
+paper:
+  key: li2026_implementing
+  title: Implementing rapid reset of superconducting qubits with on-chip dissipation
+  authors:
+  - Feiyu Li
+  - Yang Liu
+  - Zhen Yang
+  - Zhenxing Liu
+  - Jiayu Ding
+  - Yang Gao
+  - Xuehui Liang
+  - Weijie Sun
+  - Yanjun Ma
+  - Chuhong Yang
+  - Guangming Xue
+  - He Wang
+  - Fei Yan
+  year: 2026
+  arxiv: '2611.14391'
+  arxiv_date: 2026-11-10
+  institutions: []
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Only the median off-resonance T1 (24.6 µs) of the Ta transmons is given numerically; qubit
+      frequencies not extracted.
+  tags:
+  - qubit reset
+  - on-chip dissipation
+  - tantalum
+  notes: 'Headline: on-chip PdAu-terminated resonators reset Ta transmons with T1 dropping from 24.6 µs to 48 ns
+    during reset.'
+devices:
+- id: D1
+  description: Ta transmons with dedicated λ/4 Ta resonators terminated by on-chip PdAu resistors for reset
+  materials: {base_metal: Ta, fab_notes: '45 nm PdAu (1:1) thermally evaporated after ion mill'}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: true
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 24.6
+      stat: median
+      source: {kind: text, location: 'main text: T1^off'}

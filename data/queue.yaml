@@ -6,9 +6,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: review
 - id: '2611.03141'
   title: Exact fermionic matrix elements from the Bethe-ansatz solution of the Richardson-Gaudin model
   year: 2026
@@ -17,9 +18,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: theory
 - id: '2611.17988'
   title: A Concise Introduction to Quantum Electromagnetics
   year: 2026
@@ -64,9 +66,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: junction transport, no qubit metrics
 - id: '2611.17562'
   title: DRAG-Inspired Single Flux Quantum Control of Superconducting Qubits
   year: 2026
@@ -110,9 +113,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: T1 vs frequency only in figures
 - id: '2609.32826'
   title: Digital Etching of Single-Crystalline Silicon Fin Barriers Down to Sub-10 nm
   year: 2026
@@ -132,9 +136,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: haug2026_quasiparticle
 - id: '2610.36365'
   title: Suppressing microwave crosstalk in superconducting quantum processors by designing parasitic
     drive capacitances
@@ -144,9 +149,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: drive crosstalk study; no coherence/gate metrics
 - id: 10.1103/physrevx.13.031035
   title: High-Fidelity, Frequency-Flexible Two-Qubit Fluxonium Gates with a Transmon Coupler
   year: 2023
@@ -179,9 +185,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: li2026_implementing
 - id: 10.1103/physrevx.14.011007
   title: High-Sensitivity ac-Charge Detection with a MHz-Frequency Fluxonium Qubit
   year: 2024
@@ -286,9 +293,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: amplifier noise characterization
 - id: '2610.11071'
   title: Analog quantum simulation of $φ^4$ field theory with a superconducting transmission line
   year: 2026
@@ -449,9 +457,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: hajr2026_dynamically
 - id: zotero:4VYLMGFJ
   title: Design and modelling of long-coherence qubits using energy participation ratios
   year: 2023
@@ -3459,9 +3468,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 5
+  reason: no arXiv version found; publisher PDF not reachable
 - id: 10.1103/physrevlett.121.090502
   title: Fluctuations of Energy-Relaxation Times in Superconducting Qubits
   year: 2018
@@ -6324,9 +6334,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 5
+  reason: no arXiv version found; publisher PDF not reachable
 - id: 10.1063/1.4893297
   title: Characterization and reduction of microfabrication-induced decoherence in superconducting quantum
     circuits
@@ -7089,10 +7100,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: cond-mat/0408367
   kind: experiment
   priority: 5
+  reason: spectroscopic AC-Stark/dephasing study; no T1/T2 metrics
 - id: 10.1103/physreva.74.042318
   title: 'Qubit-photon interactions in a cavity: Measurement induced dephasing and number splitting'
   year: 2006
