@@ -1,0 +1,53 @@
+paper:
+  key: liu2025_strongly
+  title: Strongly anharmonic flux-tunable transmon based on InAs-Al 2D heterostructure
+  authors:
+  - Shukai Liu
+  - Arunav Bordoloi
+  - Jacob Issokson
+  - Ido Levy
+  - Maxim G. Vavilov
+  - Javad Shabani
+  - Vladimir E. Manucharyan
+  year: 2025
+  journal: Nature Communications
+  publication_date: 2025-12-15
+  arxiv: '2503.12288'
+  arxiv_date: 2025-03-15
+  doi: 10.1038/s41467-025-67420-1
+  institutions:
+  - New York University
+  - University of Maryland
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. T1 ~ 230 ns for device I at half flux (text). Fit-table 'T1/T2' columns are channel transparencies,
+      not coherence times.
+  tags:
+  - gatemon
+  - InAs 2DEG
+  - high anharmonicity
+  notes: 'Headline: flux-frustrated split-junction InAs/Al gatemons reach >100% anharmonicity at half flux without
+    gating; T1 ~ 230 ns.'
+devices:
+- id: devI
+  description: Split-junction (SQUID) gatemon on InAs quantum well with epitaxial Al, device I
+  materials: {base_metal: Al, deposition: mbe, junction_material: InAs_2DEG}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: I
+    type: gatemon
+    subtype: flux-frustrated split junction
+    tunable: true
+    EC_GHz: 0.197
+    operating_point: Φ=0.5Φ0
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 0.23
+      stat: typical
+      source: {kind: text, location: 'main text: T1 ~ 230 ns'}
+    notes: anharmonicity η = |f12-f01|/f01 = 0.96

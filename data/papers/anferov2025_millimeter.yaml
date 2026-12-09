@@ -1,0 +1,66 @@
+paper:
+  key: anferov2025_millimeter
+  title: Millimeter-Wave Superconducting Qubit
+  authors:
+  - Alexander Anferov
+  - Fanghui Wan
+  - Shannon P. Harvey
+  - Jonathan Simon
+  - David I. Schuster
+  year: 2025
+  journal: PRX Quantum
+  publication_date: 2025-05-23
+  arxiv: '2411.11170'
+  arxiv_date: 2024-11-17
+  doi: 10.1103/prxquantum.6.020336
+  institutions:
+  - University of Chicago
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source, device table and text (T1 = 15.849 ns, T2* = 17.466 ns, Tphi = 38.90 ns). Operated at 0.87
+      K with He-4 only.
+  tags:
+  - millimeter-wave
+  - niobium trilayer junction
+  - high temperature
+  notes: 'Headline: 72 GHz transmon with Nb/Al/AlOx/Al/Nb trilayer junction operated at 0.87 K; T1 = 16 ns (Q1 =
+    7.2e3).'
+devices:
+- id: D1
+  description: Millimeter-wave transmon (72.137 GHz) with 91.151 GHz readout resonator
+  materials:
+    substrate: sapphire
+    substrate_detail: 100 µm
+    base_metal: Nb
+    junction_material: Nb/AlOx/Nb
+    junction_style: trilayer
+    junction_detail: Nb/Al/AlOx/Al/Nb trilayer, Jc = 1.43 kA/cm², area 0.56 µm²; self-aligned SiO2 sacrificial spacer;
+      Nb wiring layer
+    etch: dry_rie
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 870}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 72.137
+    EJ_GHz: 2871.0
+    EC_GHz: 0.228
+    source: {kind: table, location: 'Table: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 0.015849
+      stat: single
+      source: {kind: text, location: main text}
+    - quantity: T2_star
+      value_us: 0.017466
+      stat: single
+      source: {kind: text, location: main text}
+    - quantity: Tphi
+      value_us: 0.0389
+      tphi_from: T2_star
+      stat: single
+      source: {kind: text, location: main text}

@@ -4311,10 +4311,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2405.02013'
   kind: experiment
   priority: 4
+  reason: germanium quantum dot / charge-photon coupling (not SC qubit)
 - id: 10.1103/physreva.76.042319
   title: Charge insensitive qubit design derived from the Cooper pair box
   year: 2007
@@ -4453,10 +4454,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2407.03079'
   kind: experiment
   priority: 4
+  reason: germanium quantum dot / charge-photon coupling (not SC qubit)
 - id: 10.1103/physrevapplied.19.034021
   title: Superconducting Resonators with Voltage-Controlled Frequency and Nonlinearity
   year: 2023
@@ -4501,9 +4503,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: theory
 - id: 10.1038/s41467-025-61126-0
   title: Methods to achieve near-millisecond energy relaxation and dephasing times for a superconducting
     transmon qubit
@@ -4563,9 +4566,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: liu2025_strongly
 - id: '2507.06160'
   title: How the Kerr-Cat Qubit Dies-And How to Rescue It
   year: 2025
@@ -4574,9 +4578,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: theory
 - id: 10.1103/physrevb.107.245423
   title: InAs-Al hybrid devices passing the topological gap protocol
   year: 2023
@@ -4883,9 +4888,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: hybrid junction transport/spectroscopy, no qubit benchmarks
 - id: 10.1103/physrevapplied.19.054026
   title: Flip-Chip-Based Microwave Spectroscopy of Andreev Bound States in a Planar Josephson Junction
   year: 2023
@@ -4918,9 +4924,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: graphene JJ spectrum; no coherence numbers in text
 - id: '2412.16116'
   title: Kramers-protected hardware-efficient error correction with Andreev spin qubits
   year: 2025
@@ -5324,10 +5331,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2411.11170'
   kind: experiment
   priority: 4
+  record: anferov2025_millimeter
 - id: '1509.01119'
   title: Demonstration of superconducting micromachined cavities
   year: 2015
@@ -5686,10 +5694,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2407.15450'
   kind: experiment
   priority: 4
+  reason: analogy verification, no benchmarks
 - id: 10.1103/physrevapplied.20.064005
   title: Longitudinal coupling between a Si/SiGe quantum dot and an off-chip TiN resonator
   year: 2023
@@ -6107,9 +6116,10 @@
   collections:
   - Papers
   relevance: unlikely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: hybrid junction transport/spectroscopy, no qubit benchmarks
 - id: 10.1038/s42005-025-02237-4
   title: Josephson diode effect in nanowire-based Andreev molecules
   year: 2025
@@ -6327,9 +6337,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: hybrid junction transport/spectroscopy, no qubit benchmarks
 - id: '2510.14121'
   title: Symmetry-protected states of interacting qubits in superconducting quantum circuits
   year: 2025
@@ -6362,9 +6373,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: algorithmic
 - id: 10.1063/5.0021950
   title: Comparison of Dielectric Loss in Titanium Nitride and Aluminum Superconducting Resonators
   year: 2020
