@@ -2948,9 +2948,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 5
+  reason: review of hybrid qubits
 - id: '2602.23888'
   title: Characterization of Josephson Junction Aging and Annealing Under Different Environments
   year: 2026
@@ -5434,9 +5435,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 5
+  record: smirnov2025_fidelity
 - id: 10.1103/physrevb.95.115421
   title: Robustness of Majorana bound states in the short-junction limit
   year: 2017
@@ -5575,9 +5577,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 5
+  reason: theory proposal (harmonium)
 - id: 10.1103/physrevlett.130.220602
   title: Evolution of $1/f$ Flux Noise in Superconducting Qubits with Weak Magnetic Fields
   year: 2023
@@ -6006,9 +6009,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 5
+  record: daum2026_parasitic
 - id: '2509.20480'
   title: Revisiting dissipation-driven phase transition in a Josephson junction
   year: 2025

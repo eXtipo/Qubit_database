@@ -1,0 +1,186 @@
+paper:
+  key: daum2026_parasitic
+  title: Parasitic two-level systems in merged-element transmon qubits
+  authors:
+  - Etienne Daum
+  - Benedikt Berlitz
+  - Steffen Deck
+  - Alexey V. Ustinov
+  - Jürgen Lisenfeld
+  year: 2026
+  journal: Physical Review Applied
+  publication_date: 2026-11-03
+  arxiv: '2509.22593'
+  arxiv_date: 2025-09-26
+  doi: 10.1103/g3nf-fp61
+  institutions:
+  - Karlsruhe Institute of Technology
+  purpose:
+  - novel_qubit
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source, mergemon parameter table. f_q is the zero-flux frequency; T1 is time-averaged at a (generally
+      different) frequency f_q,T1 given in an appendix table — the zero-flux frequency is recorded, so derived Q
+      may differ slightly from the paper's Q_q.
+  tags:
+  - merged-element transmon
+  - mergemon
+  - TLS
+  notes: 'Headline: flux-tunable mergemon qubits (junction is the capacitor) with mean T1 up to 130 µs (Q ≈ 3.3e6);
+    surface TLS still matter.'
+devices:
+- id: mergemons
+  description: Flux-tunable merged-element transmons (designs A*, BF, BG) on sapphire
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: in-situ bandaged Niemeyer-Dolan technique with an additional Al deposition + oxidation; large-area
+      junction acts as the shunt capacitor
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: AA
+    type: transmon
+    subtype: merged-element transmon (mergemon)
+    tunable: true
+    frequency_GHz: 4.785
+    EC_GHz: 0.318
+    source: {kind: table, location: 'Table: mergemon parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 13.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: mergemon parameters'}
+      notes: ± 5 µs; measured at f_q,T1 (appendix), not necessarily f_q
+  - id: AB1
+    type: transmon
+    subtype: merged-element transmon (mergemon)
+    tunable: true
+    frequency_GHz: 5.004
+    EC_GHz: 0.342
+    source: {kind: table, location: 'Table: mergemon parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 19.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: mergemon parameters'}
+      notes: ± 4 µs; measured at f_q,T1 (appendix), not necessarily f_q
+  - id: AB2
+    type: transmon
+    subtype: merged-element transmon (mergemon)
+    tunable: true
+    frequency_GHz: 4.926
+    EC_GHz: 0.302
+    source: {kind: table, location: 'Table: mergemon parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 22.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: mergemon parameters'}
+      notes: ± 3 µs; measured at f_q,T1 (appendix), not necessarily f_q
+  - id: AC
+    type: transmon
+    subtype: merged-element transmon (mergemon)
+    tunable: true
+    frequency_GHz: 5.033
+    EC_GHz: 0.321
+    source: {kind: table, location: 'Table: mergemon parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 25.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: mergemon parameters'}
+      notes: ± 8 µs; measured at f_q,T1 (appendix), not necessarily f_q
+  - id: BF1
+    type: transmon
+    subtype: merged-element transmon (mergemon)
+    tunable: true
+    frequency_GHz: 7.567
+    EC_GHz: 0.258
+    source: {kind: table, location: 'Table: mergemon parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 39.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: mergemon parameters'}
+      notes: ± 6 µs; measured at f_q,T1 (appendix), not necessarily f_q
+  - id: BF2
+    type: transmon
+    subtype: merged-element transmon (mergemon)
+    tunable: true
+    frequency_GHz: 7.502
+    EC_GHz: 0.246
+    source: {kind: table, location: 'Table: mergemon parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 49.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: mergemon parameters'}
+      notes: ± 8 µs; measured at f_q,T1 (appendix), not necessarily f_q
+  - id: BF3
+    type: transmon
+    subtype: merged-element transmon (mergemon)
+    tunable: true
+    frequency_GHz: 7.688
+    EC_GHz: 0.251
+    source: {kind: table, location: 'Table: mergemon parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 52.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: mergemon parameters'}
+      notes: ± 8 µs; measured at f_q,T1 (appendix), not necessarily f_q
+  - id: BF4
+    type: transmon
+    subtype: merged-element transmon (mergemon)
+    tunable: true
+    frequency_GHz: 7.511
+    EC_GHz: 0.258
+    source: {kind: table, location: 'Table: mergemon parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 78.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: mergemon parameters'}
+      notes: ± 9 µs; measured at f_q,T1 (appendix), not necessarily f_q
+  - id: BGA
+    type: transmon
+    subtype: merged-element transmon (mergemon)
+    tunable: true
+    frequency_GHz: 7.096
+    EC_GHz: 0.22
+    source: {kind: table, location: 'Table: mergemon parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 131.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: mergemon parameters'}
+      notes: ± 20 µs; measured at f_q,T1 (appendix), not necessarily f_q
+  - id: BGB
+    type: transmon
+    subtype: merged-element transmon (mergemon)
+    tunable: true
+    frequency_GHz: 7.001
+    EC_GHz: 0.174
+    source: {kind: table, location: 'Table: mergemon parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 93.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: mergemon parameters'}
+      notes: ± 12 µs; measured at f_q,T1 (appendix), not necessarily f_q

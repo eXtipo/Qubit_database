@@ -1,0 +1,171 @@
+paper:
+  key: smirnov2025_fidelity
+  title: High-fidelity two-qubit gates with transmon qubits using bipolar flux pulses and tunable couplers
+  authors:
+  - Nikita S. Smirnov
+  - Aleksei R. Matanin
+  - Anton I. Ivanov
+  - Vladimir V. Echeistov
+  - Nikita D. Korshakov
+  - Elizaveta I. Malevannaya
+  - Viktor I. Polozov
+  - Bogdan K. Getmanov
+  - Anastasia A. Solovieva
+  - Daria A. Moskaleva
+  - Elizaveta A. Krivko
+  - Dmitry O. Moskalev
+  - Dmitry A. Mikhalin
+  - Igor S. Korobenko
+  - Denis E. Shirokov
+  - Ilya A. Ryzhikov
+  - Alexander V. Andriyash
+  - Ilya A. Rodionov
+  year: 2025
+  arxiv: '2509.04965'
+  arxiv_date: 2025-09-05
+  institutions:
+  - Bauman Moscow State Technical University
+  purpose:
+  - gates
+  - processor
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. 2-qubit device table (idle and gate-point coherence; idle values recorded). Peak CPhase
+      (CZ) fidelity 99.5% from abstract via interleaved XEB; 4Q and 8Q processor results from text. 8Q 'two-state
+      readout fidelity' 97.75% recorded as assignment.
+  tags:
+  - tunable coupler
+  - bipolar flux pulses
+  - CPhase
+  notes: 'Headline: bipolar amplitude-tuned flux pulses give CZ up to 99.5% (2Q), 99.34% (4Q), 99.49% (8Q).'
+devices:
+- id: 2Q
+  description: Two flux-tunable transmons with a tunable transmon coupler (10.234 GHz)
+  n_qubits_on_chip: 3
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.65
+    anharmonicity_MHz: -211.0
+    operating_point: idle
+    source: {kind: table, location: 'Table: two-qubit device parameters (idle)'}
+    coherence:
+    - quantity: T1
+      value_us: 55.5
+      stat: single
+      source: {kind: table, location: 'Table: two-qubit device parameters (idle)'}
+    - quantity: T2_star
+      value_us: 29.7
+      stat: single
+      source: {kind: table, location: 'Table: two-qubit device parameters (idle)'}
+    - quantity: T2_echo
+      value_us: 100.9
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: two-qubit device parameters (idle)'}
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.662
+    anharmonicity_MHz: -212.0
+    operating_point: idle
+    source: {kind: table, location: 'Table: two-qubit device parameters (idle)'}
+    coherence:
+    - quantity: T1
+      value_us: 111.3
+      stat: single
+      source: {kind: table, location: 'Table: two-qubit device parameters (idle)'}
+    - quantity: T2_star
+      value_us: 31.0
+      stat: single
+      source: {kind: table, location: 'Table: two-qubit device parameters (idle)'}
+    - quantity: T2_echo
+      value_us: 110.8
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: two-qubit device parameters (idle)'}
+  gates:
+  - kind: two
+    name: CZ
+    fidelity: 0.995
+    stat: best
+    method: xeb
+    mechanism: tunable_coupler
+    coupler: flux-tunable transmon coupler
+    source: {kind: text, location: abstract}
+    qubits:
+    - Q1
+    - Q2
+    notes: interleaved XEB; 100 ns CPhase incl. delays
+- id: 4Q
+  description: Four-qubit processor with tunable couplers
+  n_qubits_on_chip: 4
+  environment: {architecture: 2d_planar}
+  gates:
+  - kind: two
+    name: CZ
+    fidelity: 0.9926
+    stat: mean
+    method: xeb
+    mechanism: tunable_coupler
+    coupler: flux-tunable transmon coupler
+    source: {kind: text, location: Scalability section / conclusion}
+  - kind: two
+    name: CZ
+    fidelity: 0.9934
+    stat: best
+    method: xeb
+    mechanism: tunable_coupler
+    coupler: flux-tunable transmon coupler
+    source: {kind: text, location: Scalability section}
+    uncertainty: 0.0008
+- id: 8Q
+  description: Eight-qubit processor with tunable couplers
+  n_qubits_on_chip: 8
+  environment: {architecture: 2d_planar}
+  gates:
+  - kind: two
+    name: CZ
+    fidelity: 0.9921
+    stat: mean
+    method: xeb
+    mechanism: tunable_coupler
+    coupler: flux-tunable transmon coupler
+    source: {kind: text, location: 'Scalability section, 8-qubit'}
+    uncertainty: 0.0016
+  - kind: two
+    name: CZ
+    fidelity: 0.9949
+    stat: best
+    method: xeb
+    mechanism: tunable_coupler
+    coupler: flux-tunable transmon coupler
+    source: {kind: text, location: 'Scalability section, 8-qubit'}
+  - kind: single
+    name: average_1q
+    fidelity: 0.9993
+    uncertainty: 0.0002
+    stat: mean
+    method: rb
+    simultaneous: true
+    source: {kind: text, location: 'Scalability section, 8-qubit'}
+  - kind: single
+    name: average_1q
+    fidelity: 0.9994
+    uncertainty: 0.0001
+    stat: mean
+    method: rb
+    simultaneous: false
+    source: {kind: text, location: 'Scalability section, 8-qubit'}
+  readout:
+  - fidelity: 0.9775
+    definition: assignment
+    stat: mean
+    n_qubits: 8
+    method: dispersive
+    source: {kind: text, location: 'Scalability section, 8-qubit'}
+    notes: '''two-state readout fidelity'' 97.75(0.45)%'
