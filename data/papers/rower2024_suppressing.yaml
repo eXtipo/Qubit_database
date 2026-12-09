@@ -1,0 +1,62 @@
+paper:
+  key: rower2024_suppressing
+  title: Suppressing Counter-Rotating Errors for Fast Single-Qubit Gates with Fluxonium
+  authors:
+  - David A. Rower
+  - Leon Ding
+  - Helin Zhang
+  - Max Hays
+  - Junyoung An
+  - Patrick M. Harrington
+  - Ilan T. Rosen
+  - Jeffrey M. Gertler
+  - Thomas M. Hazard
+  - Bethany M. Niedzielski
+  - Mollie E. Schwartz
+  - Simon Gustavsson
+  - Kyle Serniak
+  - Jeffrey A. Grover
+  - William D. Oliver
+  year: 2024
+  arxiv: '2406.08295'
+  arxiv_date: 2024-06-12
+  institutions:
+  - MIT
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: 'arXiv source. Coherence stated only as a range (''generally between 200 µs ≲ T1, T2E ≲ 5xx µs''), recorded
+      as typical lower bound only via notes; gate: commensurate single-qubit gates ''reliably exceeding 99.997%''
+      (Clifford RB), recorded as 0.99997 typical.'
+  tags:
+  - fluxonium
+  - counter-rotating errors
+  - fast gates
+  notes: 'Headline: commensurate pulses suppress counter-rotating errors so 243 MHz fluxonium gates of ~one Larmor
+    period (4 ns) exceed 99.997% fidelity.'
+devices:
+- id: D1
+  description: Fluxonium with charge and flux drive lines
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.243
+    operating_point: Φ=0.5Φ0
+    source: {kind: text, location: main text}
+    coherence: []
+    notes: T1, T2E generally between ~200 µs and ~500 µs (range quoted in text)
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q
+    fidelity: 0.99997
+    stat: typical
+    method: rb
+    source: {kind: text, location: abstract}
+    notes: commensurate linearly polarized flux/charge gates; durations down to τ_L ≈ 4.1 ns

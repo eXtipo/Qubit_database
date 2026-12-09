@@ -1,0 +1,62 @@
+paper:
+  key: urade2024_microwave
+  title: Microwave characterization of tantalum superconducting resonators on silicon substrate with niobium buffer
+    layer
+  authors:
+  - Yoshiro Urade
+  - Kay Yakushiji
+  - Manabu Tsujimoto
+  - Takahiro Yamada
+  - Kazumasa Makise
+  - Wataru Mizubayashi
+  - Kunihiro Inomata
+  year: 2024
+  journal: APL Materials
+  publication_date: 2024-02-29
+  arxiv: '2306.15258'
+  arxiv_date: 2023-06-27
+  doi: 10.1063/5.0165137
+  institutions:
+  - AIST
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: 'arXiv source, comparison table (''This work'' row): Q_LP 0.16-1.2e6 and Q_HP 13-17e6 at 10-11 GHz across
+      resonators; stored as worst/best entries with frequency 10.5 GHz (midpoint of stated band).'
+  tags:
+  - tantalum
+  - Nb buffer
+  - alpha-Ta
+  notes: 'Headline: α-Ta grown on unheated Si via a Nb buffer; CPW Qi up to ~2e7 at high power, 1.2e6 at low power.'
+devices:
+- id: Ta_Nb_buffer
+  description: α-Ta CPW resonators sputtered at room temperature on Si(001) with a Nb seed/buffer layer
+  materials:
+    substrate: silicon
+    substrate_detail: Si(001), unheated
+    base_metal: Ta
+    base_metal_detail: α-Ta on Nb buffer, RRR 4.11
+    deposition: sputtering
+  resonators:
+  - id: low
+    geometry: cpw
+    frequency_GHz: 10.5
+    Qi_low_power: 160000
+    Qi_high_power: 13000000
+    stat: worst
+    temperature_mK: 10
+    source: {kind: table, location: 'Table: comparison of Ta resonators (this work)'}
+    notes: band 10-11 GHz
+  - id: high
+    geometry: cpw
+    frequency_GHz: 10.5
+    Qi_low_power: 1200000
+    Qi_high_power: 17000000
+    stat: best
+    temperature_mK: 10
+    source: {kind: table, location: 'Table: comparison of Ta resonators (this work)'}
+    notes: band 10-11 GHz

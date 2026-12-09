@@ -1,0 +1,732 @@
+paper:
+  key: biznarova2024_mitigation
+  title: Mitigation of interfacial dielectric loss in aluminum-on-silicon superconducting qubits
+  authors:
+  - Janka Biznárová
+  - Amr Osman
+  - Emil Rehnman
+  - Lert Chayanun
+  - Christian Križan
+  - Per Malmberg
+  - Marcus Rommel
+  - Christopher Warren
+  - Per Delsing
+  - August Yurgens
+  - Jonas Bylander
+  - Anita Fadavi Roudsari
+  year: 2024
+  journal: npj Quantum Information
+  publication_date: 2024-08-14
+  arxiv: '2310.06797'
+  arxiv_date: 2023-10-10
+  doi: 10.1038/s41534-024-00868-z
+  institutions:
+  - Chalmers University of Technology
+  purpose:
+  - materials
+  - coherence
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source, qubit table (38 qubits; time-averaged T1, T2echo ± s.d. in notes). Q27 is the best qubit
+      (avg 270 µs over 48 h; single best fit 501 µs). Grouped by Al thickness.
+  tags:
+  - aluminum
+  - film thickness
+  - interface loss
+  notes: 'Headline: thicker (≥300 nm) Al films on Si cut MS-interface loss; Al-on-Si transmons reach time-averaged
+    T1 = 270 µs (Q = 5e6), max 501 µs.'
+devices:
+- id: Al_150nm
+  description: Al-on-Si planar transmons, 150 nm Al wiring layer
+  materials: {substrate: silicon, base_metal: Al, base_thickness_nm: 150, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.711
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 51.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 9 µs
+    - quantity: T2_echo
+      value_us: 79.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 17 µs
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.662
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 58.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 14 µs
+    - quantity: T2_echo
+      value_us: 100.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 25 µs
+  - id: Q3
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.923
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 39.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 6 µs
+    - quantity: T2_echo
+      value_us: 66.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 11 µs
+  - id: Q4
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.721
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 70.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 11 µs
+    - quantity: T2_echo
+      value_us: 110.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 30 µs
+  - id: Q5
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.634
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 62.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 18 µs
+    - quantity: T2_echo
+      value_us: 101.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 37 µs
+  - id: Q6
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.449
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 98.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 27 µs
+    - quantity: T2_echo
+      value_us: 135.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 46 µs
+  - id: Q7
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.65
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 124.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 33 µs
+  - id: Q8
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.689
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 62.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 13 µs
+  - id: Q9
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.388
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 82.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 17 µs
+  - id: Q10
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.251
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 92.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 28 µs
+  - id: Q11
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.126
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 89.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 25 µs
+  - id: Q12
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.939
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 99.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 28 µs
+  - id: Q13
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.742
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 81.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 30 µs
+- id: Al_300nm
+  description: Al-on-Si planar transmons, 300 nm Al wiring layer
+  materials: {substrate: silicon, base_metal: Al, base_thickness_nm: 300, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q14
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.51
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 92.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 28 µs
+    - quantity: T2_echo
+      value_us: 106.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 26 µs
+  - id: Q15
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.221
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 113.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 23 µs
+    - quantity: T2_echo
+      value_us: 135.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 22 µs
+  - id: Q16
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.883
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 160.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 39 µs
+    - quantity: T2_echo
+      value_us: 175.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 30 µs
+  - id: Q17
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.027
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 133.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 18 µs
+    - quantity: T2_echo
+      value_us: 101.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 14 µs
+  - id: Q18
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.692
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 157.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 40 µs
+    - quantity: T2_echo
+      value_us: 228.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 71 µs
+  - id: Q19
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.899
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 67.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 15 µs
+    - quantity: T2_echo
+      value_us: 61.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 15 µs
+  - id: Q20
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.49
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 133.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 25 µs
+    - quantity: T2_echo
+      value_us: 116.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 21 µs
+  - id: Q21
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.283
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 106.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 17 µs
+    - quantity: T2_echo
+      value_us: 146.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 24 µs
+- id: Al_500nm
+  description: Al-on-Si planar transmons, 500 nm Al wiring layer
+  materials: {substrate: silicon, base_metal: Al, base_thickness_nm: 500, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q22
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.729
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 64.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 18 µs
+    - quantity: T2_echo
+      value_us: 158.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 58 µs
+  - id: Q23
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.421
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 135.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 33 µs
+    - quantity: T2_echo
+      value_us: 159.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 56 µs
+  - id: Q24
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.176
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 156.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 43 µs
+    - quantity: T2_echo
+      value_us: 165.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 54 µs
+  - id: Q25
+    type: transmon
+    tunable: false
+    frequency_GHz: 2.873
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 248.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 109 µs
+    - quantity: T2_echo
+      value_us: 216.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 90 µs
+  - id: Q26
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.164
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 159.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 44 µs
+    - quantity: T2_echo
+      value_us: 9.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 1 µs
+  - id: Q27
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.016
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 270.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 83 µs
+    - quantity: T2_echo
+      value_us: 307.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 114 µs
+    - quantity: T1
+      value_us: 501.0
+      stat: best
+      source: {kind: text, location: 'main text, Fig. 3(e)'}
+  - id: Q28
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.206
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 152.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 31 µs
+    - quantity: T2_echo
+      value_us: 196.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 33 µs
+  - id: Q29
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.49
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 168.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 31 µs
+    - quantity: T2_echo
+      value_us: 248.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 48 µs
+  - id: Q30
+    type: transmon
+    tunable: false
+    frequency_GHz: 2.776
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 196.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 39 µs
+    - quantity: T2_echo
+      value_us: 177.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 39 µs
+  - id: Q31
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.895
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 155.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 52 µs
+    - quantity: T2_echo
+      value_us: 252.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 80 µs
+  - id: Q32
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.641
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 60.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 19 µs
+    - quantity: T2_echo
+      value_us: 90.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 30 µs
+  - id: Q33
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.81
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 79.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 14 µs
+    - quantity: T2_echo
+      value_us: 99.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 19 µs
+  - id: Q34
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.672
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 84.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 22 µs
+    - quantity: T2_echo
+      value_us: 143.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 50 µs
+  - id: Q35
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.798
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 83.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 21 µs
+    - quantity: T2_echo
+      value_us: 110.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 27 µs
+  - id: Q36
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.75
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 46.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 13 µs
+    - quantity: T2_echo
+      value_us: 75.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 23 µs
+  - id: Q37
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.83
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 112.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 30 µs
+    - quantity: T2_echo
+      value_us: 151.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 39 µs
+  - id: Q38
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.025
+    source: {kind: table, location: 'Supplementary table: qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 77.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 13 µs
+    - quantity: T2_echo
+      value_us: 122.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Supplementary table: qubit parameters'}
+      notes: ± 26 µs

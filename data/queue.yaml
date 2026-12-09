@@ -3676,10 +3676,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2112.08863'
   kind: experiment
   priority: 5
+  reason: review (spin qubits)
 - id: 10.1038/s41467-024-51902-9
   title: A singlet-triplet hole-spin qubit in MOS silicon
   year: 2024
@@ -5557,9 +5558,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 5
+  record: rower2024_suppressing
 - id: '2407.02722'
   title: Pulse Design of Baseband Flux Control for Adiabatic Controlled-Phase Gates in Superconducting
     Circuits
@@ -6687,10 +6689,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2306.15258'
   kind: experiment
   priority: 5
+  record: urade2024_microwave
 - id: '2509.04917'
   title: Investigation of tantalum films growth for coplanar resonators with internal quality factors
     above ten million
@@ -6824,10 +6827,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2310.06797'
   kind: experiment
   priority: 5
+  record: biznarova2024_mitigation
 - id: 10.1103/x4ny-17lk
   title: Disentangling the impact of quasiparticles and two-level systems on the statistics of superconducting-qubit
     lifetime
@@ -7199,10 +7203,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2206.08319'
   kind: experiment
   priority: 5
+  reason: software/theory (circuit analysis package)
 - id: 10.1103/physrevlett.110.040502
   title: Improving Quantum Gate Fidelities by Using a Qubit to Measure Microwave Pulse Distortions
   year: 2013
