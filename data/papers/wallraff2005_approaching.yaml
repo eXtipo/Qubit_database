@@ -1,0 +1,57 @@
+paper:
+  key: wallraff2005_approaching
+  title: Approaching Unit Visibility for Control of a Superconducting Qubit with Dispersive Readout
+  authors:
+  - A. Wallraff
+  - D. I. Schuster
+  - A. Blais
+  - L. Frunzio
+  - J. Majer
+  - M. H. Devoret
+  - S. M. Girvin
+  - R. J. Schoelkopf
+  year: 2005
+  journal: Physical Review Letters
+  publication_date: 2005-08-01
+  arxiv: cond-mat/0502645
+  arxiv_date: 2005-02-27
+  doi: 10.1103/physrevlett.95.060501
+  institutions:
+  - Yale University
+  purpose:
+  - readout
+  - coherence
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Approximate ('~') values; T2 from Ramsey. Single-shot fidelity ~30% quoted from another
+      work, not recorded. >90% is Rabi visibility (averaged), not single-shot fidelity.
+  tags:
+  - Cooper pair box
+  - dispersive readout
+  - circuit QED
+  notes: 'Headline: >90% Rabi visibility with dispersive cQED readout of a charge qubit at the sweet spot; T1 ≈
+    7.3 µs, T2 ≈ 500 ns.'
+devices:
+- id: CPB_cQED
+  description: Cooper pair box at charge degeneracy in a CPW resonator (5.4 GHz)
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: CPB
+    type: cpb
+    tunable: true
+    frequency_GHz: 4.3
+    EJ_GHz: 4.3
+    operating_point: charge degeneracy
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 7.3
+      stat: single
+      source: {kind: text, location: main text}
+    - quantity: T2_star
+      value_us: 0.5
+      stat: single
+      source: {kind: text, location: 'main text, Ramsey'}

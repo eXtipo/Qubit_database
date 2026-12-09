@@ -86,9 +86,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 5
+  reason: simulation-only SFQ control proposal
 - id: 10.1038/s41598-018-23468-2
   title: Landau-Zener-Stückelberg interference in coherent charge oscillations of a one-electron double
     quantum dot
@@ -2678,9 +2679,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 5
+  record: azar2026_characterization
 - id: '2402.17395'
   title: Electron-beam annealing of Josephson junctions for frequency tuning of quantum processors
   year: 2024
@@ -7005,10 +7007,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: cond-mat/0502645
   kind: experiment
   priority: 7
+  record: wallraff2005_approaching
 - id: 10.1038/nature07112
   title: Climbing the Jaynes-Cummings Ladder and Observing its Sqrt(n) Nonlinearity in a Cavity QED System
   year: 2008
@@ -7017,10 +7020,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '0902.1827'
   kind: experiment
   priority: 7
+  reason: spectroscopy of JC ladder; no coherence metrics
 - id: 10.1063/1.3010859
   title: Coplanar waveguide resonators for circuit quantum electrodynamics
   year: 2008

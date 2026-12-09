@@ -1,0 +1,279 @@
+paper:
+  key: azar2026_characterization
+  title: Characterization and Comparison of Energy Relaxation in Fluxonium Qubits
+  authors:
+  - Kate Azar
+  - Lamia Ateshian
+  - Mallika T. Randeria
+  - Renée DePencier Piñero
+  - Jeffrey M. Gertler
+  - Junyoung An
+  - Felipe Contipelli
+  - Leon Ding
+  - Michael Gingras
+  - Kevin Grossklaus
+  - Max Hays
+  - Thomas M. Hazard
+  - Junghyun Kim
+  - Bethany M. Niedzielski
+  - Hannah Stickler
+  - Kunal L. Tiwari
+  - Helin Zhang
+  - Jeffrey A. Grover
+  - Jonilyn L. Yoder
+  - Mollie E. Schwartz
+  - William D. Oliver
+  - Kyle Serniak
+  year: 2026
+  arxiv: '2603.23636'
+  arxiv_date: 2026-03-24
+  institutions:
+  - MIT
+  - MIT Lincoln Laboratory
+  purpose:
+  - coherence
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: 'arXiv source, device-summary table at Φ = 0.5Φ0: mean of five repeated measurements (max/min in notes).
+      Processes A and B differ in fabrication details not captured here.'
+  tags:
+  - fluxonium
+  - dielectric loss
+  notes: 'Headline: T1 of eight planar Al-on-Si fluxoniums follows capacitive loss with effective Q_C ≈ 2e5; T1
+    up to ~400 µs at 115 MHz.'
+devices:
+- id: process_A
+  description: Planar Al-on-Si fluxoniums, fabrication process A
+  materials:
+    substrate: silicon
+    substrate_detail: 50 mm intrinsic
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    superinductor: jj_array
+    fab_notes: Ge-based Dolan-bridge mask for shadow-evaporated junctions
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A1
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.362
+    EJ_GHz: 3.54
+    EC_GHz: 1.05
+    EL_GHz: 0.53
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: 'Table: fluxonium device summary'}
+    coherence:
+    - quantity: T1
+      value_us: 124.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 150, min 95 µs (5 repeats)
+    - quantity: T2_star
+      value_us: 46.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 55, min 33 µs (5 repeats)
+    - quantity: T2_echo
+      value_us: 112.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 133, min 87 µs (5 repeats)
+      n_pulses: 1
+  - id: A2
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.279
+    EJ_GHz: 3.94
+    EC_GHz: 1.04
+    EL_GHz: 0.53
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: 'Table: fluxonium device summary'}
+    coherence:
+    - quantity: T1
+      value_us: 157.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 226, min 117 µs (5 repeats)
+    - quantity: T2_star
+      value_us: 77.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 91, min 65 µs (5 repeats)
+    - quantity: T2_echo
+      value_us: 144.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 149, min 129 µs (5 repeats)
+      n_pulses: 1
+  - id: A3
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.214
+    EJ_GHz: 4.38
+    EC_GHz: 1.02
+    EL_GHz: 0.53
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: 'Table: fluxonium device summary'}
+    coherence:
+    - quantity: T1
+      value_us: 138.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 188, min 92 µs (5 repeats)
+    - quantity: T2_star
+      value_us: 76.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 86, min 69 µs (5 repeats)
+    - quantity: T2_echo
+      value_us: 97.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 117, min 87 µs (5 repeats)
+      n_pulses: 1
+  - id: A4
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.115
+    EJ_GHz: 5.41
+    EC_GHz: 1.0
+    EL_GHz: 0.53
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: 'Table: fluxonium device summary'}
+    coherence:
+    - quantity: T1
+      value_us: 404.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 446, min 343 µs (5 repeats)
+    - quantity: T2_star
+      value_us: 107.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 153, min 83 µs (5 repeats)
+    - quantity: T2_echo
+      value_us: 154.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 197, min 136 µs (5 repeats)
+      n_pulses: 1
+  - id: A5
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.042
+    EJ_GHz: 7.11
+    EC_GHz: 0.95
+    EL_GHz: 0.53
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: 'Table: fluxonium device summary'}
+    coherence:
+    - quantity: T1
+      value_us: 129.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 152, min 113 µs (5 repeats)
+    - quantity: T2_star
+      value_us: 43.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 62, min 18 µs (5 repeats)
+    - quantity: T2_echo
+      value_us: 66.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 86, min 39 µs (5 repeats)
+      n_pulses: 1
+- id: process_B
+  description: Planar Al-on-Si fluxoniums, fabrication process B
+  materials:
+    substrate: silicon
+    substrate_detail: 50 mm intrinsic
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    superinductor: jj_array
+    fab_notes: Ge-based Dolan-bridge mask for shadow-evaporated junctions
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: B1
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.427
+    EJ_GHz: 3.15
+    EC_GHz: 1.04
+    EL_GHz: 0.5
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: 'Table: fluxonium device summary'}
+    coherence:
+    - quantity: T1
+      value_us: 85.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 309, min 24 µs (5 repeats)
+    - quantity: T2_star
+      value_us: 54.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 92, min 40 µs (5 repeats)
+    - quantity: T2_echo
+      value_us: 86.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 154, min 63 µs (5 repeats)
+      n_pulses: 1
+  - id: B2
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.343
+    EJ_GHz: 3.52
+    EC_GHz: 1.04
+    EL_GHz: 0.51
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: 'Table: fluxonium device summary'}
+    coherence:
+    - quantity: T1
+      value_us: 101.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 118, min 87 µs (5 repeats)
+    - quantity: T2_star
+      value_us: 98.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 111, min 75 µs (5 repeats)
+    - quantity: T2_echo
+      value_us: 103.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 124, min 89 µs (5 repeats)
+      n_pulses: 1
+  - id: B3
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.284
+    EJ_GHz: 3.81
+    EC_GHz: 1.03
+    EL_GHz: 0.5
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: 'Table: fluxonium device summary'}
+    coherence:
+    - quantity: T1
+      value_us: 325.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 370, min 295 µs (5 repeats)
+    - quantity: T2_star
+      value_us: 120.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 133, min 95 µs (5 repeats)
+    - quantity: T2_echo
+      value_us: 137.0
+      stat: mean
+      source: {kind: table, location: 'Table: fluxonium device summary'}
+      notes: max 142, min 128 µs (5 repeats)
+      n_pulses: 1
