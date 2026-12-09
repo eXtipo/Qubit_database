@@ -1498,9 +1498,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: liu2026_converting
 - id: '2511.02115'
   title: ZZ-Free Two-Transmon CZ Gate Mediated by a Fluxonium Coupler
   year: 2025
@@ -1535,9 +1536,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: an2026_hardware
 - id: '2608.00990'
   title: Revisiting Thermal Scalability for Large-Scale Superconducting Quantum Systems
   year: 2026
@@ -1579,9 +1581,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: QP transition-rate study; no standard coherence numbers in text
 - id: 10.1103/physrevlett.115.127002
   title: Realization of Microwave Quantum Circuits Using Hybrid Superconducting-Semiconducting Nanowire
     Josephson Elements

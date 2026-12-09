@@ -1,0 +1,71 @@
+paper:
+  key: an2026_hardware
+  title: Hardware-efficient erasure-error detection with an integer fluxonium
+  authors:
+  - Junyoung An
+  - Helin Zhang
+  - Jeffrey M. Gertler
+  - Kate Azar
+  - Renée DePencier Piñero
+  - Michael Gingras
+  - Junghyun Kim
+  - Bethany M. Niedzielski
+  - Ilan T. Rosen
+  - Mollie E. Schwartz
+  - Joel Î-j. Wang
+  - Terry P. Orlando
+  - Jeffrey A. Grover
+  - Max Hays
+  - Kyle Serniak
+  - William D. Oliver
+  year: 2026
+  arxiv: '2607.27123'
+  arxiv_date: 2026-07-29
+  institutions:
+  - MIT
+  - MIT Lincoln Laboratory
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Integer fluxonium (zero flux). Fitted e→g T1 ≈ 200-300 µs and f→e 400-600 µs (ranges);
+      computational-subspace Hahn echo 450 ± 10 µs baseline, up to 620 ± 14 µs after erasure removal. EC/EJ from
+      cycle-1 parameters.
+  tags:
+  - integer fluxonium
+  - erasure detection
+  notes: 'Headline: mid-circuit erasure detection in an integer fluxonium raises Hahn-echo T2 by 38% (to 620 µs).'
+devices:
+- id: D1
+  description: Integer fluxonium with readout resonator (7.39 GHz)
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: F
+    type: fluxonium
+    subtype: integer fluxonium
+    tunable: true
+    EC_GHz: 1.392
+    EJ_GHz: 5.056
+    operating_point: Φ=0
+    source: {kind: table, location: 'Table: readout and qubit parameters (cycle 1)'}
+    coherence:
+    - quantity: T1
+      range_us:
+      - 200.0
+      - 300.0
+      stat: typical
+      source: {kind: text, location: 'main text: T1 e→g from fit'}
+    - quantity: T2_echo
+      value_us: 450.0
+      uncertainty_us: 10.0
+      n_pulses: 1
+      stat: single
+      source: {kind: text, location: 'main text, baseline without erasure checks'}
+    - quantity: T2_echo
+      value_us: 620.0
+      uncertainty_us: 14.0
+      n_pulses: 1
+      stat: best
+      source: {kind: text, location: 'main text, with erasure removal (26 µs cadence)'}

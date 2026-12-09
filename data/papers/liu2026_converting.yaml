@@ -1,0 +1,52 @@
+paper:
+  key: liu2026_converting
+  title: Converting qubit relaxation into erasures with a single fluxonium
+  authors:
+  - Chenlu Liu
+  - Yulong Li
+  - Jiahui Wang
+  - Quan Guan
+  - Lijing Jin
+  - Lu Ma
+  - Ruizi Hu
+  - Tenghui Wang
+  - Xing Zhu
+  - Hai-Feng Yu
+  - Chunqing Deng
+  - Xizheng Ma
+  year: 2026
+  arxiv: '2601.11086'
+  arxiv_date: 2026-01-16
+  institutions:
+  - Beijing Academy of Quantum Information Sciences
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Effective T1 of the encoded qubit 218 µs, 780 µs after post-selection on non-erasure outcomes
+      (abstract). Circuit energies from text (E/ħ = 2π × value). Frequency of the encoded transition not extracted.
+  tags:
+  - erasure qubit
+  - fluxonium
+  notes: 'Headline: a single fluxonium converts relaxation into heralded erasures; post-selected effective T1 rises
+    from 218 to 780 µs.'
+devices:
+- id: D1
+  description: Single fluxonium with dispersive erasure checks
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: F
+    type: fluxonium
+    tunable: true
+    EC_GHz: 1.72
+    EJ_GHz: 7.07
+    EL_GHz: 0.32
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 218.0
+      stat: single
+      source: {kind: abstract, location: abstract}
+      notes: effective T1 without post-selection; 780 µs with erasure post-selection
