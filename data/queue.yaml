@@ -5407,9 +5407,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: singh2026_fast
 - id: 10.1038/s42005-024-01790-8
   title: Readout error mitigated quantum state tomography tested on superconducting qubits
   year: 2024
@@ -5491,9 +5492,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: MIST suppression study; readout fidelity quoted from prior work
 - id: 10.1103/qmds-z7gb
   title: Transmon-assisted high-fidelity controlled-Z gates for integer fluxonium qubits
   year: 2025
@@ -6044,9 +6046,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: wang2026_demonstration
 - id: 10.1038/s41534-022-00542-2
   title: Quasiparticle tunneling as a probe of Josephson junction barrier and capacitor material in superconducting
     qubits

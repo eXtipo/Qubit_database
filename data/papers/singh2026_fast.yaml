@@ -1,0 +1,100 @@
+paper:
+  key: singh2026_fast
+  title: Fast microwave-driven two-qubit gates between fluxonium qubits with a transmon coupler
+  authors:
+  - Siddharth Singh
+  - Eugene Y. Huang
+  - Jinlun Hu
+  - Figen Yilmaz
+  - Martijn F. S. Zwanenburg
+  - Piranavan Kumaravadivel
+  - Siyu Wang
+  - Taryn V. Stefanski
+  - Christian Kraglund Andersen
+  year: 2026
+  journal: Physical Review Applied
+  publication_date: 2026-02-05
+  arxiv: '2504.13718'
+  arxiv_date: 2025-04-18
+  doi: 10.1103/yxf3-jtx5
+  institutions:
+  - QuTech, Delft University of Technology
+  - TNO
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source, device table (fluxoniums at half flux; coupler lifetimes depend on fluxonium states, not
+      recorded). CZ fidelity 99% at gate times down to 60 ns (iRB).
+  tags:
+  - fluxonium
+  - transmon coupler
+  - microwave-activated CZ
+  notes: 'Headline: microwave-driven CZ between fluxoniums through a transmon coupler, 99% at 60 ns.'
+devices:
+- id: FTF
+  description: Two fluxoniums coupled through a flux-tunable transmon coupler (4.58 GHz)
+  n_qubits_on_chip: 3
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: F1
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.09895
+    EJ_GHz: 4.9928
+    EL_GHz: 0.5008
+    EC_GHz: 0.8805
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: 'Table: measured device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 72.3
+      stat: single
+      source: {kind: table, location: 'Table: measured device parameters'}
+    - quantity: T2_star
+      value_us: 17.86
+      stat: single
+      source: {kind: table, location: 'Table: measured device parameters'}
+    - quantity: T2_echo
+      value_us: 21.34
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: measured device parameters'}
+  - id: F2
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.144
+    EJ_GHz: 4.335
+    EL_GHz: 0.4921
+    EC_GHz: 0.8829
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: 'Table: measured device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 89.6
+      stat: single
+      source: {kind: table, location: 'Table: measured device parameters'}
+    - quantity: T2_star
+      value_us: 18.11
+      stat: single
+      source: {kind: table, location: 'Table: measured device parameters'}
+    - quantity: T2_echo
+      value_us: 25.5
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: measured device parameters'}
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - F1
+    - F2
+    fidelity: 0.99
+    stat: best
+    method: irb
+    duration_ns: 60
+    mechanism: microwave_activated
+    coupler: transmon coupler
+    source: {kind: text, location: main text}

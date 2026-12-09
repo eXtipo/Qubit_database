@@ -1,0 +1,102 @@
+paper:
+  key: wang2026_demonstration
+  title: Demonstration of low-overhead quantum error correction codes
+  authors:
+  - Ke Wang
+  - Zhide Lu
+  - Chuanyu Zhang
+  - Gongyu Liu
+  - Jiachen Chen
+  - Yanzhe Wang
+  - Yaozu Wu
+  - Shibo Xu
+  - Xuhao Zhu
+  - Feitong Jin
+  - Yu Gao
+  - Ziqi Tan
+  - Zhengyi Cui
+  - Ning Wang
+  - Yiren Zou
+  - Aosai Zhang
+  - Tingting Li
+  - Fanhao Shen
+  - Jiarun Zhong
+  - Zehang Bao
+  - Zitian Zhu
+  - Yihang Han
+  - Yiyang He
+  - Jiayuan Shen
+  - Han Wang
+  - Jia-Nan Yang
+  - Zixuan Song
+  - Jinfeng Deng
+  - Hang Dong
+  - Zheng-Zhi Sun
+  - Weikang Li
+  - Qi Ye
+  - Si Jiang
+  - Yixuan Ma
+  - Pei-Xin Shen
+  - Pengfei Zhang
+  - Hekang Li
+  - Qiujiang Guo
+  - Zhen Wang
+  - Chao Song
+  - H. Wang
+  - Dong-Ling Deng
+  year: 2026
+  journal: Nature Physics
+  publication_date: 2026-01-22
+  arxiv: '2505.09684'
+  arxiv_date: 2025-05-14
+  doi: 10.1038/s41567-025-03157-4
+  institutions:
+  - Tsinghua University
+  purpose:
+  - error_correction
+  - processor
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: 'arXiv source. Averages over the Kunlun processor (32 long-range-coupled transmons): T1 41.8 µs; simultaneous
+      XEB 1q 99.95% (30 ns) and CZ 99.22% (105 ns, 84 pairs).'
+  tags:
+  - qLDPC
+  - bivariate bicycle code
+  - long-range coupling
+  notes: 'Headline: distance-4 bivariate-bicycle and distance-3 qLDPC codes on a 32-qubit long-range-coupled transmon
+    processor (Kunlun).'
+devices:
+- id: Kunlun
+  description: 'Kunlun processor: 32 transmon qubits with long-range couplers in a 2D architecture'
+  n_qubits_on_chip: 32
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: avg
+    type: transmon
+    n_qubits: 32
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 41.8
+      stat: mean
+      source: {kind: text, location: main text}
+  gates:
+  - kind: single
+    name: average_1q
+    fidelity: 0.9995
+    stat: mean
+    method: xeb
+    duration_ns: 30
+    simultaneous: true
+    source: {kind: text, location: main text}
+  - kind: two
+    name: CZ
+    fidelity: 0.9922
+    stat: mean
+    n_gates: 84
+    method: xeb
+    duration_ns: 105
+    simultaneous: true
+    source: {kind: text, location: main text}
