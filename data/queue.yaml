@@ -6144,9 +6144,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: JJ-embedded resonator loss study; no standard Qi/coherence numbers
 - id: '2508.11768'
   title: Andreev crystals in hybrid Josephson junction arrays
   year: 2025
@@ -6189,9 +6190,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: parasitic wirebond SQUIDs; no coherence benchmarks
 - id: 10.1088/1361-6463/acf7cf
   title: Shape optimization of superconducting transmon qubit for low surface dielectric loss
   year: 2023
@@ -6271,9 +6273,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: theory
 - id: '2510.19983'
   title: A transmon qubit realized by exploiting the superconductor-insulator transition
   year: 2025
@@ -6282,9 +6285,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: bttcher2025_transmon
 - id: '2510.19794'
   title: Passive quantum error correction of photon loss at breakeven
   year: 2025
@@ -6293,9 +6297,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: shirol2026_passive
 - id: '2509.26247'
   title: 'Suppressing leakage and maintaining robustness in transmon qubits: Signatures of a trade-off
     relation'

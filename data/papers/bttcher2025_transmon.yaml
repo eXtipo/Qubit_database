@@ -1,0 +1,49 @@
+paper:
+  key: bttcher2025_transmon
+  title: A transmon qubit realized by exploiting the superconductor-insulator transition
+  authors:
+  - C. G. L. Bøttcher
+  - E. Önder
+  - T. Connolly
+  - J. Zhao
+  - C. Kvande
+  - D. Q. Wang
+  - P. D. Kurilovich
+  - S. Vaitiekėnas
+  - L. I. Glazman
+  - H. X. Tang
+  - M. H. Devoret
+  year: 2025
+  arxiv: '2510.19983'
+  arxiv_date: 2025-10-22
+  institutions:
+  - Stanford University
+  - Niels Bohr Institute
+  purpose:
+  - novel_qubit
+  - materials
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Only resonator Qi is quantified in text ('exceed 1e6' at single photon, ~23 mK); qubit
+      coherence not given numerically. Recorded as a lower-bound resonator entry.
+  tags:
+  - NbN
+  - superconductor-insulator transition
+  - weak link
+  notes: 'Headline: transmon whose nonlinearity comes from a thinned NbN weak link near the superconductor-insulator
+    transition; NbN CPW Qi > 1e6.'
+devices:
+- id: NbN
+  description: NbN films thinned by atomic-layer etching toward the SIT; CPW resonators and SIT-weak-link transmon
+  materials: {base_metal: NbN, junction_material: weak_link, fab_notes: thickness-controlled SIT via ALE thinning}
+  resonators:
+  - id: NbN_CPW
+    geometry: cpw
+    Qi_low_power: 1000000
+    n_photon_low: 1
+    stat: typical
+    temperature_mK: 23
+    source: {kind: text, location: main text}
+    notes: '''exceed 1e6'' (lower bound), independent of sheet resistance'

@@ -1,0 +1,73 @@
+paper:
+  key: shirol2026_passive
+  title: Passive Quantum Error Correction of Photon Loss at Breakeven
+  authors:
+  - Shruti Shirol
+  - Sean van Geldern
+  - Hanzhe Xi
+  - Chen Wang
+  year: 2026
+  journal: Physical Review X
+  publication_date: 2026-05-22
+  arxiv: '2510.19794'
+  arxiv_date: 2025-10-22
+  doi: 10.1103/nvbm-97vs
+  institutions: []
+  purpose:
+  - error_correction
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source, system-parameter table. Transmon anharmonicity stored negative. Logical (passive AQEC)
+      coherence 196 ± 1 µs vs photon T1-limited 186 ± 1 µs (text) in notes; the cavity T1 of 136 µs is the table
+      value.
+  tags:
+  - autonomous QEC
+  - photon loss
+  - bosonic
+  notes: 'Headline: passive (autonomous) correction of photon loss reaches break-even: logical coherence 196 µs
+    vs 186 µs single-photon limit.'
+devices:
+- id: D1
+  description: 3D storage cavity (4.6579 GHz) with transmon ancilla (3.4829 GHz) and readout (8.725 GHz)
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: transmon
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.4829
+    anharmonicity_MHz: -134.28
+    excited_population: 0.017
+    source: {kind: table, location: 'Table: system parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 50.0
+      stat: single
+      source: {kind: table, location: 'Table: system parameters'}
+    - quantity: T2_star
+      value_us: 53.0
+      stat: single
+      source: {kind: table, location: 'Table: system parameters'}
+    - quantity: T2_echo
+      value_us: 70.0
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: system parameters'}
+  - id: storage
+    type: bosonic_fock
+    subtype: 3D storage cavity
+    tunable: false
+    frequency_GHz: 4.6579
+    excited_population: 0.006
+    source: {kind: table, location: 'Table: system parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 136.0
+      stat: single
+      source: {kind: table, location: 'Table: system parameters'}
+    - quantity: T2_star
+      value_us: 235.0
+      stat: single
+      source: {kind: table, location: 'Table: system parameters'}
+    notes: AQEC logical coherence 196 ± 1 µs vs T1-limited photon coherence 186 ± 1 µs
