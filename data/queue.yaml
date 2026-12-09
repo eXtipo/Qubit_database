@@ -588,10 +588,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2410.00431'
   kind: experiment
   priority: 5
+  reason: theory/simulation proposal
 - id: 10.1103/physrevlett.132.230601
   title: Efficient Initialization of Fluxonium Qubits based on Auxiliary Energy Levels
   year: 2024
@@ -3635,9 +3636,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 5
+  reason: theory (reset protocol)
 - id: '2602.04831'
   title: Review of Superconducting Qubit Devices and Their Large-Scale Integration
   year: 2026

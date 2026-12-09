@@ -1,0 +1,43 @@
+paper:
+  key: minguzzi2026_sub
+  title: Sub-MHz SWAP spectroscopy of two-level systems in superconducting qubits
+  authors:
+  - Joaquin Minguzzi
+  - John Clai Owens
+  - Oskar Painter
+  - Matthew H. Matheny
+  - Loren J. Swenson
+  year: 2026
+  arxiv: '2610.11125'
+  arxiv_date: 2026-10-08
+  institutions: [AWS Center for Quantum Computing, Caltech]
+  purpose:
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: 'arXiv source. Only one qubit-coherence number is given: local T1 up to ≈380 µs on the main device-1
+      qubit (planar ALE/ALD process, cf. Mahuli 2025); frequency not stated. TLS parameters not recorded.'
+  tags:
+  - TLS
+  - SWAP spectroscopy
+  notes: 'Headline: sub-MHz SWAP spectroscopy resolves 118 coherent TLSs across 16 I-mon transmons on Al-on-Si chips.'
+devices:
+- id: device1
+  description: Flux-tunable I-mon transmons, planar Al-on-Si, ALE/ALD-processed (device 1 of 4)
+  n_qubits_on_chip: 3
+  materials: {substrate: silicon, base_metal: Al, junction_material: Al/AlOx/Al, fab_notes: atomic-layer etch/deposition
+      surface process (Mahuli 2025)}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: main
+    type: transmon
+    subtype: I-mon
+    tunable: true
+    source: {kind: supplement, location: 'Supplement: local T1 per chevron'}
+    coherence:
+    - quantity: T1
+      value_us: 380.0
+      stat: best
+      source: {kind: supplement, location: 'Supplement: local T1 per chevron'}
