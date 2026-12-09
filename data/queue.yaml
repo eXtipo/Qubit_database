@@ -794,9 +794,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: simulation/theory
 - id: '2610.04820'
   title: Sidewall spacer passivated epitaxial NbN/AlN/NbN Josephson junctions for superconducting qubit
     applications
@@ -938,10 +939,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2505.22276'
   kind: experiment
   priority: 4
+  record: alghadeer2026_low
 - id: 10.1103/physrevlett.100.113601
   title: Controllable coherent population transfers in superconducting qubits for quantum computing
   year: 2008
@@ -1104,9 +1106,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: simulation/theory
 - id: '2607.24946'
   title: Numerical Modeling of Quasiparticle-Induced Dissipation in Fluxonium Qubits
   year: 2026

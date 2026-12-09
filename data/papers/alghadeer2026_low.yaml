@@ -1,0 +1,74 @@
+paper:
+  key: alghadeer2026_low
+  title: Low crosstalk in a scalable superconducting quantum lattice
+  authors:
+  - Mohammed Alghadeer
+  - Shuxiang Cao
+  - Simone D. Fasciati
+  - Michele Piscitelli
+  - Paul C. Gow
+  - James C. Gates
+  - Mustafa Bakr
+  - Peter J. Leek
+  year: 2026
+  journal: EPJ Quantum Technology
+  publication_date: 2026-01-26
+  arxiv: '2505.22276'
+  arxiv_date: 2025-05-28
+  doi: 10.1140/epjqt/s40507-026-00465-3
+  institutions: []
+  purpose:
+  - processor
+  - fabrication
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Per-qubit coherence only in figures; lattice-averaged values (400 measurements over 12
+      h per qubit) from text. Qubit frequencies ~4.79-4.86 GHz (pair tables).
+  tags:
+  - qubit lattice
+  - crosstalk
+  - double-sided fabrication
+  notes: 'Headline: 16-qubit lattice with low frequency spread and low crosstalk; mean T1 = 71 µs, T2E = 78 µs.'
+devices:
+- id: 16Q_lattice
+  description: 16 fixed-frequency transmons in a scalable lattice; double-sided process on high-resistivity Si
+  n_qubits_on_chip: 16
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity, double-sided processing
+    base_metal: Al
+    base_thickness_nm: 100
+    junction_material: Al/AlOx/Al
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: lattice_avg
+    type: transmon
+    tunable: false
+    n_qubits: 16
+    source: {kind: text, location: Results}
+    coherence:
+    - quantity: T1
+      value_us: 71.0
+      uncertainty_us: 5.0
+      stat: mean
+      time_averaged: true
+      duration_h: 12
+      source: {kind: text, location: Results}
+    - quantity: T2_star
+      value_us: 51.0
+      uncertainty_us: 4.0
+      stat: mean
+      time_averaged: true
+      duration_h: 12
+      source: {kind: text, location: Results}
+    - quantity: T2_echo
+      value_us: 78.0
+      uncertainty_us: 5.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      duration_h: 12
+      source: {kind: text, location: Results}
+    notes: frequencies ~4.79-4.86 GHz
