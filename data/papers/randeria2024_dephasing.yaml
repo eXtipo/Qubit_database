@@ -1,0 +1,214 @@
+paper:
+  key: randeria2024_dephasing
+  title: Dephasing in Fluxonium Qubits from Coherent Quantum Phase Slips
+  authors:
+  - Mallika T. Randeria
+  - Thomas M. Hazard
+  - Agustin Di Paolo
+  - Kate Azar
+  - Max Hays
+  - Leon Ding
+  - Junyoung An
+  - Michael Gingras
+  - Bethany M. Niedzielski
+  - Hannah Stickler
+  - Jeffrey A. Grover
+  - Jonilyn L. Yoder
+  - Mollie E. Schwartz
+  - William D. Oliver
+  - Kyle Serniak
+  year: 2024
+  journal: PRX Quantum
+  publication_date: 2024-08-27
+  arxiv: '2404.02989'
+  arxiv_date: 2024-04-03
+  doi: 10.1103/prxquantum.5.030341
+  institutions: []
+  purpose:
+  - noise_study
+  - coherence
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source, device table at half flux. Pure-dephasing times (Ramsey and echo) reported directly as
+      Tphi; recorded as Tphi with tphi_from T2_star / T2_echo.
+  tags:
+  - fluxonium
+  - coherent quantum phase slips
+  - JJ array
+  notes: 'Headline: CQPS in the junction-array superinductor limits fluxonium Ramsey dephasing; T1 up to 886 µs.'
+devices:
+- id: fluxoniums
+  description: Six fluxoniums with JJ-array superinductors of varying junction number N and length
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al, superinductor: jj_array}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.412
+    EJ_GHz: 3.22
+    EC_GHz: 1.41
+    EL_GHz: 0.25
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 56.5
+      uncertainty_us: 6.0
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 0.21
+      uncertainty_us: 0.01
+      tphi_from: T2_star
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 23.5
+      uncertainty_us: 0.5
+      tphi_from: T2_echo
+      stat: single
+      source: {kind: table, location: Table I}
+    notes: N = 85 array junctions
+  - id: Q2
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.417
+    EJ_GHz: 3.165
+    EC_GHz: 1.38
+    EL_GHz: 0.26
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 885.9
+      uncertainty_us: 79.8
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 0.31
+      uncertainty_us: 0.01
+      tphi_from: T2_star
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 62.0
+      uncertainty_us: 1.1
+      tphi_from: T2_echo
+      stat: single
+      source: {kind: table, location: Table I}
+    notes: N = 89 array junctions
+  - id: Q3
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.467
+    EJ_GHz: 3.1
+    EC_GHz: 1.45
+    EL_GHz: 0.26
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 579.1
+      uncertainty_us: 45.6
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 0.76
+      uncertainty_us: 0.01
+      tphi_from: T2_star
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 132.6
+      uncertainty_us: 3.4
+      tphi_from: T2_echo
+      stat: single
+      source: {kind: table, location: Table I}
+    notes: N = 95 array junctions
+  - id: Q4
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.423
+    EJ_GHz: 3.315
+    EC_GHz: 1.43
+    EL_GHz: 0.27
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 165.0
+      uncertainty_us: 41.4
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 2.16
+      uncertainty_us: 0.06
+      tphi_from: T2_star
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 85.6
+      uncertainty_us: 3.2
+      tphi_from: T2_echo
+      stat: single
+      source: {kind: table, location: Table I}
+    notes: N = 99 array junctions
+  - id: Q5
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.435
+    EJ_GHz: 3.13
+    EC_GHz: 1.37
+    EL_GHz: 0.28
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 126.4
+      uncertainty_us: 14.1
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 3.93
+      uncertainty_us: 0.06
+      tphi_from: T2_star
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 140.1
+      uncertainty_us: 5.9
+      tphi_from: T2_echo
+      stat: single
+      source: {kind: table, location: Table I}
+    notes: N = 103 array junctions
+  - id: Q6
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.454
+    EJ_GHz: 3.2
+    EC_GHz: 1.39
+    EL_GHz: 0.3
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 235.6
+      uncertainty_us: 19.6
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 121.1
+      uncertainty_us: 4.8
+      tphi_from: T2_star
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 142.0
+      uncertainty_us: 5.4
+      tphi_from: T2_echo
+      stat: single
+      source: {kind: table, location: Table I}
+    notes: N = 139 array junctions

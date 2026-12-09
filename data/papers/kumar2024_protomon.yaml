@@ -1,0 +1,142 @@
+paper:
+  key: kumar2024_protomon
+  title: 'Protomon: A Multimode Qubit in the Fluxonium Molecule'
+  authors:
+  - Shashwat Kumar
+  - Xinyuan You
+  - Xanthe Croot
+  - Tianpu Zhao
+  - Danyang Chen
+  - Sara Sussman
+  - Anjali Premkumar
+  - Jacob Bryon
+  - Jens Koch
+  - Andrew A. Houck
+  year: 2024
+  arxiv: '2411.16648'
+  arxiv_date: 2024-11-25
+  institutions:
+  - Princeton University
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source, device table. Subspace I values recorded (subspace II T1/T2R in notes). Qubit frequencies
+      not stated in the table.
+  tags:
+  - protomon
+  - fluxonium molecule
+  - protected qubit
+  notes: 'Headline: protomon — a multimode protected qubit in the fluxonium molecule; subspace T1 up to 87 µs.'
+devices:
+- id: device1
+  description: Protomon device 1 (fluxonium molecule); all-Al qubit
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    superinductor: jj_array
+    fab_notes: readout circuitry in thin-film Ta (photolithography)
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: D1
+    type: other:protomon
+    tunable: true
+    EJ_GHz: 5.9
+    EL_GHz: 0.15
+    EC_GHz: 4.5
+    source: {kind: table, location: 'Table: device parameters and coherence'}
+    coherence:
+    - quantity: T1
+      value_us: 64.0
+      stat: single
+      source: {kind: table, location: 'Table: device parameters and coherence'}
+    - quantity: T2_star
+      value_us: 0.47
+      stat: single
+      source: {kind: table, location: 'Table: device parameters and coherence'}
+    notes: 'subspace II: T1 = 73 µs, T2R = 0.21 µs'
+- id: device2
+  description: Protomon device 2 (fluxonium molecule); all-Al qubit
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    superinductor: jj_array
+    fab_notes: readout circuitry in thin-film Ta (photolithography)
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: D2
+    type: other:protomon
+    tunable: true
+    EJ_GHz: 7.0
+    EL_GHz: 0.3
+    EC_GHz: 7.8
+    source: {kind: table, location: 'Table: device parameters and coherence'}
+    coherence:
+    - quantity: T1
+      value_us: 38.0
+      stat: single
+      source: {kind: table, location: 'Table: device parameters and coherence'}
+    - quantity: T2_star
+      value_us: 0.25
+      stat: single
+      source: {kind: table, location: 'Table: device parameters and coherence'}
+    notes: 'subspace II: T1 = 44 µs, T2R = 0.18 µs'
+- id: device3
+  description: Protomon device 3 (fluxonium molecule); all-Al qubit
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    superinductor: jj_array
+    fab_notes: readout circuitry in thin-film Ta (photolithography)
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: D3
+    type: other:protomon
+    tunable: true
+    EJ_GHz: 11.0
+    EL_GHz: 0.36
+    EC_GHz: 3.8
+    source: {kind: table, location: 'Table: device parameters and coherence'}
+    coherence:
+    - quantity: T1
+      value_us: 87.0
+      stat: single
+      source: {kind: table, location: 'Table: device parameters and coherence'}
+    - quantity: T2_star
+      value_us: 3.9
+      stat: single
+      source: {kind: table, location: 'Table: device parameters and coherence'}
+    notes: subspace II not measured
+- id: device4
+  description: Protomon device 4 (fluxonium molecule); small Ta area in the capacitor
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    superinductor: jj_array
+    fab_notes: readout circuitry in thin-film Ta (photolithography); device 4 integrates a small Ta area into the
+      capacitor
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: D4
+    type: other:protomon
+    tunable: true
+    EJ_GHz: 8.5
+    EL_GHz: 0.48
+    EC_GHz: 5.0
+    source: {kind: table, location: 'Table: device parameters and coherence'}
+    coherence:
+    - quantity: T1
+      value_us: 15.0
+      stat: single
+      source: {kind: table, location: 'Table: device parameters and coherence'}
+    - quantity: T2_star
+      value_us: 1.4
+      stat: single
+      source: {kind: table, location: 'Table: device parameters and coherence'}
+    notes: 'subspace II: T1 = 8 µs, T2R = 0.35 µs'

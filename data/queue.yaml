@@ -2126,10 +2126,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2404.02989'
   kind: experiment
   priority: 5
+  record: randeria2024_dephasing
 - id: '2511.01220'
   title: Open-Source Highly Parallel Electromagnetic Simulations for Superconducting Circuits
   year: 2025
@@ -2670,10 +2671,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2309.17286'
   kind: experiment
   priority: 5
+  reason: simulation/proposal of flux-pulse readout
 - id: '2603.23636'
   title: Characterization and Comparison of Energy Relaxation in Fluxonium Qubits
   year: 2026
@@ -3830,9 +3832,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 5
+  record: kumar2024_protomon
 - id: '2601.11714'
   title: Experimental observation of dynamical blockade between transmon qubits via ZZ interaction engineering
   year: 2026
@@ -6809,9 +6812,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 5
+  record: cai2025_multiplexed
 - id: 10.1038/s41534-024-00868-z
   title: Mitigation of interfacial dielectric loss in aluminum-on-silicon superconducting qubits
   year: 2024
