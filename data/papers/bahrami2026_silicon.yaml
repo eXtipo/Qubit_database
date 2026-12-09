@@ -1,0 +1,563 @@
+paper:
+  key: bahrami2026_silicon
+  title: Silicon dioxide-based Josephson junctions in superconducting qubits
+  authors:
+  - Faranak Bahrami
+  - Q. Rumman Rahman
+  - Apoorv Jindal
+  - Arjan Singh
+  - Matthew S. Ai
+  - Elizabeth Hedrick
+  - Alexander M. Young
+  - Matthew P. Bland
+  - Ambrose Yang
+  - Ciro Salcedo
+  - Jocelyn Liu
+  - Jui-Lin Niu
+  - Alexander C. Pakpour-Tabrizi
+  - Guangming Cheng
+  - Nan Yao
+  - Robert J. Cava
+  - Andrew A. Houck
+  - Nathalie P. de Leon
+  year: 2026
+  arxiv: '2612.10230'
+  arxiv_date: 2026-12-07
+  institutions:
+  - Princeton University
+  purpose:
+  - materials
+  - coherence
+  - fabrication
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv v1 source, Extended Data table (12 fixed-frequency qubits on four chips; per-qubit chip not given).
+      'avg' = time average (± s.d. over time, in notes); 'max' = best fit (± fit s.d.). Flux-tunable TLS-spectroscopy
+      qubits (Al2O3 vs SiO2) have no coherence numbers and are not recorded.
+  tags:
+  - SiO2 junction
+  - tantalum
+  - TLS
+  notes: 'Headline: Al/SiO2/Al junctions in Ta-on-Si transmons; average Q = 1.5e7, T1 up to 3.4 ms, T2E up to 1.6
+    ms; ~3× lower strongly coupled TLS density than AlOx junctions.'
+devices:
+- id: SiO2_JJ_12Q
+  description: 12 fixed-frequency Ta-on-Si transmons with Al/SiO2/Al junctions (EC/h = 90 or 175 MHz) on four chips
+  materials:
+    substrate: silicon
+    substrate_detail: high-purity Si
+    base_metal: Ta
+    deposition: sputtering
+    junction_material: Al/SiO2/Al
+    junction_detail: angled Al evaporation followed by SiO2 e-beam evaporation at the same angle without breaking
+      vacuum (UHV Plassys); SiO2 also covers the junction electrodes
+    fab_notes: Ta capacitors/resonators as in Bland 2025 / Bahrami 2026; evaporated SiO2 tanδ = 4.1e-3 (14 nm, UHV)
+      vs 1.4e-2 for PECVD
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 1.31
+    EC_GHz: 0.09
+    source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    coherence:
+    - quantity: T1
+      value_us: 2520.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 320 µs
+    - quantity: T1
+      value_us: 3420.0
+      uncertainty_us: 120.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_star
+      value_us: 200.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 80 µs
+    - quantity: T2_star
+      value_us: 460.0
+      uncertainty_us: 20.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_echo
+      value_us: 820.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 240 µs
+      n_pulses: 1
+    - quantity: T2_echo
+      value_us: 1560.0
+      uncertainty_us: 60.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      n_pulses: 1
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 1.33
+    EC_GHz: 0.09
+    source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    coherence:
+    - quantity: T1
+      value_us: 1930.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 210 µs
+    - quantity: T1
+      value_us: 2740.0
+      uncertainty_us: 140.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_star
+      value_us: 210.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 80 µs
+    - quantity: T2_star
+      value_us: 420.0
+      uncertainty_us: 10.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_echo
+      value_us: 660.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 180 µs
+      n_pulses: 1
+    - quantity: T2_echo
+      value_us: 1150.0
+      uncertainty_us: 80.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      n_pulses: 1
+  - id: Q3
+    type: transmon
+    tunable: false
+    frequency_GHz: 1.68
+    EC_GHz: 0.09
+    source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    coherence:
+    - quantity: T1
+      value_us: 1460.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 240 µs
+    - quantity: T1
+      value_us: 1840.0
+      uncertainty_us: 50.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_star
+      value_us: 370.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 100 µs
+    - quantity: T2_star
+      value_us: 660.0
+      uncertainty_us: 20.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_echo
+      value_us: 700.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 200 µs
+      n_pulses: 1
+    - quantity: T2_echo
+      value_us: 1200.0
+      uncertainty_us: 40.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      n_pulses: 1
+  - id: Q4
+    type: transmon
+    tunable: false
+    frequency_GHz: 2.04
+    EC_GHz: 0.09
+    source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    coherence:
+    - quantity: T1
+      value_us: 370.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 20 µs
+    - quantity: T1
+      value_us: 400.0
+      uncertainty_us: 10.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_star
+      value_us: 310.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 20 µs
+    - quantity: T2_star
+      value_us: 350.0
+      uncertainty_us: 10.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_echo
+      value_us: 370.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 30 µs
+      n_pulses: 1
+    - quantity: T2_echo
+      value_us: 440.0
+      uncertainty_us: 20.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      n_pulses: 1
+  - id: Q5
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.13
+    EC_GHz: 0.175
+    source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    coherence:
+    - quantity: T1
+      value_us: 1030.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 240 µs
+    - quantity: T1
+      value_us: 1830.0
+      uncertainty_us: 70.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_star
+      value_us: 250.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 90 µs
+    - quantity: T2_star
+      value_us: 530.0
+      uncertainty_us: 20.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_echo
+      value_us: 640.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 150 µs
+      n_pulses: 1
+    - quantity: T2_echo
+      value_us: 1160.0
+      uncertainty_us: 90.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      n_pulses: 1
+  - id: Q6
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.21
+    EC_GHz: 0.175
+    source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    coherence:
+    - quantity: T1
+      value_us: 920.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 180 µs
+    - quantity: T1
+      value_us: 1410.0
+      uncertainty_us: 30.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_star
+      value_us: 280.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 80 µs
+    - quantity: T2_star
+      value_us: 480.0
+      uncertainty_us: 20.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_echo
+      value_us: 460.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 140 µs
+      n_pulses: 1
+    - quantity: T2_echo
+      value_us: 770.0
+      uncertainty_us: 40.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      n_pulses: 1
+  - id: Q7
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.23
+    EC_GHz: 0.175
+    source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    coherence:
+    - quantity: T1
+      value_us: 940.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 220 µs
+    - quantity: T1
+      value_us: 1590.0
+      uncertainty_us: 60.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_star
+      value_us: 150.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 30 µs
+    - quantity: T2_star
+      value_us: 270.0
+      uncertainty_us: 30.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_echo
+      value_us: 250.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 40 µs
+      n_pulses: 1
+    - quantity: T2_echo
+      value_us: 420.0
+      uncertainty_us: 20.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      n_pulses: 1
+  - id: Q8
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.09
+    EC_GHz: 0.175
+    source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    coherence:
+    - quantity: T1
+      value_us: 580.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 110 µs
+    - quantity: T1
+      value_us: 990.0
+      uncertainty_us: 40.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_star
+      value_us: 280.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 70 µs
+    - quantity: T2_star
+      value_us: 460.0
+      uncertainty_us: 30.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_echo
+      value_us: 580.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 90 µs
+      n_pulses: 1
+    - quantity: T2_echo
+      value_us: 840.0
+      uncertainty_us: 50.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      n_pulses: 1
+  - id: Q9
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.86
+    EC_GHz: 0.175
+    source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    coherence:
+    - quantity: T1
+      value_us: 780.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 230 µs
+    - quantity: T1
+      value_us: 1590.0
+      uncertainty_us: 60.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_star
+      value_us: 170.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 60 µs
+    - quantity: T2_star
+      value_us: 430.0
+      uncertainty_us: 30.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_echo
+      value_us: 90.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 30 µs
+      n_pulses: 1
+    - quantity: T2_echo
+      value_us: 280.0
+      uncertainty_us: 20.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      n_pulses: 1
+  - id: Q10
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.53
+    EC_GHz: 0.175
+    source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    coherence:
+    - quantity: T1
+      value_us: 830.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 160 µs
+    - quantity: T1
+      value_us: 1330.0
+      uncertainty_us: 30.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_star
+      value_us: 280.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 80 µs
+    - quantity: T2_star
+      value_us: 520.0
+      uncertainty_us: 90.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_echo
+      value_us: 800.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 130 µs
+      n_pulses: 1
+    - quantity: T2_echo
+      value_us: 1200.0
+      uncertainty_us: 50.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      n_pulses: 1
+  - id: Q11
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.58
+    EC_GHz: 0.175
+    source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    coherence:
+    - quantity: T1
+      value_us: 530.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 90 µs
+    - quantity: T1
+      value_us: 750.0
+      uncertainty_us: 10.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_star
+      value_us: 130.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 30 µs
+    - quantity: T2_star
+      value_us: 270.0
+      uncertainty_us: 50.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_echo
+      value_us: 520.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 130 µs
+      n_pulses: 1
+    - quantity: T2_echo
+      value_us: 870.0
+      uncertainty_us: 30.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      n_pulses: 1
+  - id: Q12
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.54
+    EC_GHz: 0.175
+    source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    coherence:
+    - quantity: T1
+      value_us: 500.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 100 µs
+    - quantity: T1
+      value_us: 720.0
+      uncertainty_us: 10.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_star
+      value_us: 150.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 40 µs
+    - quantity: T2_star
+      value_us: 240.0
+      uncertainty_us: 10.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+    - quantity: T2_echo
+      value_us: 440.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      notes: s.d. over time 160 µs
+      n_pulses: 1
+    - quantity: T2_echo
+      value_us: 750.0
+      uncertainty_us: 40.0
+      stat: best
+      source: {kind: table, location: 'Extended Data Table: 12 qubits'}
+      n_pulses: 1

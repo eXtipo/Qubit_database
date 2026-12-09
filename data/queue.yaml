@@ -8295,3 +8295,22 @@
   landmark: true
   source: landmark list (not in Zotero)
   reason: landmark, but no open-access full text (no arXiv version)
+- id: '2612.10217'
+  title: High-fidelity single qubit gates enabled by high-coherence transmons in the charge sensitive
+    regime
+  year: 2026
+  status: done
+  kind: experiment
+  priority: 10
+  arxiv: '2612.10217'
+  note: added by hand (user tip)
+  record: bahrami2026_fidelity
+- id: '2612.10230'
+  title: Silicon dioxide-based Josephson junctions in superconducting qubits
+  year: 2026
+  status: done
+  kind: experiment
+  priority: 10
+  arxiv: '2612.10230'
+  note: added by hand (user tip)
+  record: bahrami2026_silicon
