@@ -1,0 +1,59 @@
+paper:
+  key: fechant2026_circuits
+  title: Superconducting circuits host two-level systems with lifetimes exceeding one second
+  authors:
+  - Mathieu Féchant
+  - Phillip Lenhard
+  - Nicolas Gosling
+  - Ritika Dhundhwal
+  - Denis Bénâtre
+  - Wolfgang Wernsdorfer
+  - Thomas Reisinger
+  - Ioan M. Pop
+  year: 2026
+  arxiv: '2610.21853'
+  arxiv_date: 2026-10-15
+  institutions: []
+  purpose:
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: 'arXiv source, supplementary table of coherence across 11 cooldowns of one transmon (ranges). Recorded
+      the overall cooldown range and the best range (cooldown 8: 120-150 µs).'
+  tags:
+  - TLS
+  - long-lived defects
+  notes: 'Headline: TLSs coupled to a transmon with lifetimes exceeding one second, probed by quantum-jump correlation
+    spectroscopy.'
+devices:
+- id: D1
+  description: Flux-tunable transmon with LC readout (sample used across 11 cooldowns)
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: true
+    source: {kind: supplement, location: 'Table: coherence times across cooldowns'}
+    coherence:
+    - quantity: T1
+      range_us:
+      - 120.0
+      - 150.0
+      stat: best
+      source: {kind: supplement, location: 'Table: coherence times across cooldowns'}
+      notes: cooldown 8 (Mar 2026)
+    - quantity: T1
+      range_us:
+      - 20.0
+      - 150.0
+      stat: typical
+      source: {kind: supplement, location: 'Table: coherence times across cooldowns'}
+      notes: range over 11 cooldowns
+    - quantity: T2_star
+      range_us:
+      - 10.0
+      - 80.0
+      stat: typical
+      source: {kind: supplement, location: 'Table: coherence times across cooldowns'}

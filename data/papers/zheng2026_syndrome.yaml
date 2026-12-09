@@ -1,0 +1,101 @@
+paper:
+  key: zheng2026_syndrome
+  title: Syndrome-Resolved Decoding of Qubit Readout Errors
+  authors:
+  - Han Zheng
+  - Vladimir Pešić
+  - Nikolay Gusarov
+  - Andrea Lizzit
+  - Taketo Imaizumi
+  - Chulwoo Ahn
+  - Marco Nicolas Mueller
+  - Raymond Mencia
+  - Edoardo Charbon
+  - Vladimir E. Manucharyan
+  year: 2026
+  arxiv: '2610.20810'
+  arxiv_date: 2026-10-14
+  institutions: []
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source, device-parameter appendix table (two fluxoniums at half flux, one transmon).
+  tags:
+  - readout errors
+  - leakage
+  - fluxonium
+  notes: 'Headline: syndrome-resolved decoding separates readout bit-flip, assignment and leakage errors; fluxonium
+    T1 = 2.13 ms.'
+devices:
+- id: fluxonium1
+  description: Fluxonium 1
+  qubits:
+  - id: F1
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.1042
+    EJ_GHz: 8.392
+    EC_GHz: 1.316
+    source: {kind: supplement, location: 'Appendix: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 2130.0
+      uncertainty_us: 360.0
+      stat: mean
+      source: {kind: supplement, location: 'Appendix: device parameters'}
+    - quantity: T2_echo
+      value_us: 356.0
+      uncertainty_us: 99.0
+      n_pulses: 1
+      stat: mean
+      source: {kind: supplement, location: 'Appendix: device parameters'}
+    EL_GHz: 0.789
+    operating_point: Φ=0.5Φ0
+- id: fluxonium2
+  description: Fluxonium 2
+  qubits:
+  - id: F2
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.0923
+    EJ_GHz: 7.59
+    EC_GHz: 1.35
+    source: {kind: supplement, location: 'Appendix: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 1140.0
+      uncertainty_us: 140.0
+      stat: mean
+      source: {kind: supplement, location: 'Appendix: device parameters'}
+    - quantity: T2_echo
+      value_us: 309.0
+      uncertainty_us: 103.0
+      n_pulses: 1
+      stat: mean
+      source: {kind: supplement, location: 'Appendix: device parameters'}
+    EL_GHz: 0.465
+    operating_point: Φ=0.5Φ0
+- id: transmon
+  description: Transmon with 21.31 GHz readout resonator
+  qubits:
+  - id: T
+    type: transmon
+    frequency_GHz: 4.65
+    EJ_GHz: 17.2
+    EC_GHz: 0.169
+    source: {kind: supplement, location: 'Appendix: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 274.0
+      uncertainty_us: 30.0
+      stat: mean
+      source: {kind: supplement, location: 'Appendix: device parameters'}
+    - quantity: T2_echo
+      value_us: 500.0
+      uncertainty_us: 60.0
+      n_pulses: 1
+      stat: mean
+      source: {kind: supplement, location: 'Appendix: device parameters'}

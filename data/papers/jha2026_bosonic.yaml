@@ -1,0 +1,113 @@
+paper:
+  key: jha2026_bosonic
+  title: Bosonic Error Correction with Fluxonium
+  authors:
+  - Shantanu R. Jha
+  - Shoumik D. Chowdhury
+  - Gabriele Rolleri
+  - Anaida Ali
+  - Lev-Arcady Sellem
+  - Réouven Assouly
+  - David Pahl
+  - Lukas Pahl
+  - Junyoung An
+  - Farid Hassani
+  - Hung-Yu Tsao
+  - Chia-Chin Tsai
+  - Aranya Goswami
+  - Gabriel D. Cutter
+  - Jeremie Boudreault
+  - Jeffrey M. Gertler
+  - Michael A. Gingras
+  - Bethany M. Niedzielski
+  - Jeffrey M. Knecht
+  - Mollie E. Schwartz
+  - Kyle Serniak
+  - Jeffrey A. Grover
+  - Baptiste Royer
+  - Max Hays
+  - William D. Oliver
+  year: 2026
+  arxiv: '2609.26880'
+  arxiv_date: 2026-09-22
+  institutions:
+  - MIT
+  purpose:
+  - error_correction
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source, system-parameter table. Fluxonium time-averaged half-flux values; storage = on-chip Archimedean
+      spiral resonator (Fock single-photon T1 103 ± 2 µs, Tphi 1.08 ms, Q = 2.65e6).
+  tags:
+  - bosonic QEC
+  - fluxonium
+  - spiral resonator
+  - planar
+  notes: 'Headline: planar bosonic QEC with a heavy fluxonium (T1 = 451 µs) controlling an on-chip spiral resonator
+    storage mode.'
+devices:
+- id: D1
+  description: Heavy fluxonium coupled to an on-chip Archimedean spiral storage resonator (4.138 GHz) and readout
+    resonator (6.170 GHz)
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: fluxonium
+    type: fluxonium
+    subtype: heavy fluxonium
+    tunable: true
+    frequency_GHz: 0.233
+    EC_GHz: 0.789
+    EJ_GHz: 2.782
+    EL_GHz: 0.372
+    operating_point: Φ=0.5Φ0
+    source: {kind: table, location: 'Table: system parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 451.0
+      uncertainty_us: 70.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: system parameters'}
+    - quantity: T2_star
+      value_us: 85.0
+      uncertainty_us: 11.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: system parameters'}
+    - quantity: T2_echo
+      value_us: 91.0
+      uncertainty_us: 10.0
+      n_pulses: 1
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Table: system parameters'}
+  - id: storage
+    type: bosonic_fock
+    subtype: on-chip spiral resonator
+    tunable: false
+    frequency_GHz: 4.138
+    source: {kind: table, location: 'Table: system parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 103.0
+      uncertainty_us: 2.0
+      stat: single
+      source: {kind: table, location: 'Table: system parameters'}
+    - quantity: Tphi
+      value_us: 1080.0
+      uncertainty_us: 160.0
+      tphi_from: other
+      stat: single
+      source: {kind: table, location: 'Table: system parameters'}
+  resonators:
+  - id: ASR
+    geometry: spiral
+    frequency_GHz: 4.138
+    Qi_low_power: 2650000
+    n_photon_low: 1
+    stat: single
+    source: {kind: text, location: main text}
+    notes: overall single-photon Q from T1 = 103 µs

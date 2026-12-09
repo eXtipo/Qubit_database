@@ -503,9 +503,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: jha2026_bosonic
 - id: 10.1103/physrevb.106.214505
   title: 'The scattering coefficients of superconducting microwave resonators: I. Transfer-matrix approach'
   year: 2022
@@ -526,9 +527,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: parametric amplifier (no qubit/resonator coherence metrics)
 - id: '2505.04902'
   title: The spatial correlation of radiation-induced errors in superconducting devices decays over a
     millimeter
@@ -561,9 +563,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: numerical optimal control
 - id: 10.1038/s43246-026-01352-1
   title: Tantalum as a base material for superconducting integrated circuits
   year: 2026
@@ -670,9 +673,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: parametric amplifier (no qubit/resonator coherence metrics)
 - id: zotero:PNF69PLW
   title: Quantum error correction well below the color code threshold
   year: null
@@ -716,9 +720,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: fechant2026_circuits
 - id: '2610.20810'
   title: Syndrome-Resolved Decoding of Qubit Readout Errors
   year: 2026
@@ -727,9 +732,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: zheng2026_syndrome
 - id: '2610.21435'
   title: Accurate gap control of 3D-integrated superconducting quantum circuits using asymmetric indium
     architecture and multi-angle flip-chip bonding
@@ -776,9 +782,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: design automation
 - id: '2603.09870'
   title: Crosstalk in Multi-Qubit Fluxonium Architectures with Transmon Couplers
   year: 2026
