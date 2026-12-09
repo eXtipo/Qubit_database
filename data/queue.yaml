@@ -3772,9 +3772,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: shagalov2026_higher
 - id: '2512.21189'
   title: Interaction-Resilient Scalable Fluxonium Architecture with All-Microwave Gates
   year: 2025
@@ -3807,10 +3808,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2405.10107'
   kind: experiment
   priority: 4
+  reason: Purcell-suppression demonstration; coherence values only in figures
 - id: '2601.16416'
   title: Low-Loss, High-Coherence Airbridge Interconnects Fabricated by Single-Step Lithography
   year: 2026
@@ -4296,10 +4298,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2408.13051'
   kind: experiment
   priority: 4
+  reason: resonator Qi only in figures (high-power ~1e7 qualitative)
 - id: 10.1038/s41563-024-02095-5
   title: A quantum dot in germanium proximitized by a superconductor
   year: 2025

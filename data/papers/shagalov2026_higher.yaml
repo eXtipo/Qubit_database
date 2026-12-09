@@ -1,0 +1,69 @@
+paper:
+  key: shagalov2026_higher
+  title: Higher Josephson Harmonics in a Tunable Double-Junction Transmon Qubit
+  authors:
+  - Ksenia Shagalov
+  - David Feldstein-Bofill
+  - Leo Uhre Jakobsen
+  - Zhenhai Sun
+  - Casper Wied
+  - Amalie T. J. Paulsen
+  - Johann Bock Severin
+  - Malthe A. Marciniak
+  - Clinton A. Potts
+  - Anders Kringhøj
+  - Jacob Hastrup
+  - Karsten Flensberg
+  - Svend Krøjer
+  - Morten Kjaergaard
+  year: 2026
+  journal: Physical Review Letters
+  publication_date: 2026-07-28
+  arxiv: '2512.08470'
+  arxiv_date: 2025-12-09
+  doi: 10.1103/fr7x-555s
+  institutions: []
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Coherence at Φe = 0 in cooldown 1 (supplementary figure caption); T1 between 4 and 13 µs
+      across flux points. Qubit frequency at Φe = 0 not extracted.
+  tags:
+  - Josephson harmonics
+  - double-junction transmon
+  notes: 'Headline: junction-in-series-with-SQUID element gives flux-tunable higher Josephson harmonics in a transmon.'
+devices:
+- id: D1
+  description: Transmon whose Josephson element is a tunnel junction in series with a SQUID
+  materials:
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    junction_oxidation: static
+    junction_detail: double-angle shadow evaporation; in-situ oxidation at 120 mbar for 6 min (thick barrier, large-area
+      junctions)
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 8}
+  qubits:
+  - id: Q
+    type: transmon
+    subtype: junction + SQUID series element
+    tunable: true
+    operating_point: Φe=0
+    source: {kind: supplement, location: coherence figure caption (CD1)}
+    coherence:
+    - quantity: T1
+      value_us: 6.9
+      stat: single
+      source: {kind: supplement, location: coherence figure caption}
+    - quantity: T2_star
+      value_us: 1.8
+      stat: single
+      source: {kind: supplement, location: coherence figure caption}
+    - quantity: T1
+      range_us:
+      - 4.0
+      - 13.0
+      stat: typical
+      source: {kind: text, location: main text}
