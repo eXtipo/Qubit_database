@@ -399,10 +399,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '0812.2678'
   kind: experiment
   priority: 5
+  reason: Bell-state fidelity only; no qubit coherence numbers
 - id: 10.1103/physrevlett.121.157701
   title: Hot Nonequilibrium Quasiparticles in Transmon Qubits
   year: 2018
@@ -7063,10 +7064,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '0807.4094'
   kind: experiment
   priority: 5
+  record: goppl2008_coplanar
 - id: 10.1126/science.1244324
   title: Photon-mediated interactions between distant artificial atoms
   year: 2013
@@ -7123,10 +7125,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1108.3966'
   kind: experiment
   priority: 5
+  record: fedorov2011_implementation
 - id: 10.1103/1qhb-r4fb
   title: Calibrating magnetic flux control in superconducting circuits by compensating distortions on
     timescales from nanoseconds up to tens of microseconds

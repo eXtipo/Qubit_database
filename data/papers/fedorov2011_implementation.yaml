@@ -1,0 +1,83 @@
+paper:
+  key: fedorov2011_implementation
+  title: Implementation of a Toffoli gate with superconducting circuits
+  authors:
+  - A. Fedorov
+  - L. Steffen
+  - M. Baur
+  - M. P. da Silva
+  - A. Wallraff
+  year: 2011
+  journal: Nature
+  publication_date: 2011-12-14
+  arxiv: '1108.3966'
+  arxiv_date: 2011-08-19
+  doi: 10.1038/nature10713
+  institutions:
+  - ETH Zurich
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Coherence at maximum frequencies. Toffoli process fidelity 68.5 ± 0.5% (Monte Carlo certification)
+      / 70 ± 3% (tomography) is a three-qubit gate, kept in notes (no 3q gate category).
+  tags:
+  - Toffoli
+  - three-qubit gate
+  notes: 'Headline: Toffoli gate on three transmons using the |2> level; process fidelity 68.5%.'
+devices:
+- id: 3Q
+  description: Three flux-tunable transmons coupled to a CPW resonator (8.625 GHz)
+  n_qubits_on_chip: 3
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A
+    type: transmon
+    tunable: true
+    frequency_GHz: 6.714
+    EC_GHz: 0.264
+    operating_point: max frequency
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 0.55
+      stat: single
+      source: {kind: text, location: main text}
+    - quantity: T2_star
+      value_us: 0.45
+      stat: single
+      source: {kind: text, location: main text}
+  - id: B
+    type: transmon
+    tunable: true
+    frequency_GHz: 6.05
+    EC_GHz: 0.296
+    operating_point: max frequency
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 0.7
+      stat: single
+      source: {kind: text, location: main text}
+    - quantity: T2_star
+      value_us: 0.6
+      stat: single
+      source: {kind: text, location: main text}
+  - id: C
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.999
+    EC_GHz: 0.307
+    operating_point: max frequency
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 1.1
+      stat: single
+      source: {kind: text, location: main text}
+    - quantity: T2_star
+      value_us: 0.65
+      stat: single
+      source: {kind: text, location: main text}

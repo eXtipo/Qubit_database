@@ -1,0 +1,52 @@
+paper:
+  key: goppl2008_coplanar
+  title: Coplanar waveguide resonators for circuit quantum electrodynamics
+  authors:
+  - M. Göppl
+  - A. Fragner
+  - M. Baur
+  - R. Bianchetti
+  - S. Filipp
+  - J. M. Fink
+  - P. J. Leek
+  - G. Puebla
+  - L. Steffen
+  - A. Wallraff
+  year: 2008
+  journal: Journal of Applied Physics
+  publication_date: 2008-12-01
+  arxiv: '0807.4094'
+  arxiv_date: 2008-07-25
+  doi: 10.1063/1.3010859
+  institutions:
+  - ETH Zurich
+  purpose:
+  - resonators
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Internal Q ≈ 2.3e5 from saturation of loaded Q in the undercoupled limit (~2.3 GHz resonators);
+      drive power not stated as single-photon, so stored as Qi_high_power.
+  tags:
+  - CPW resonator
+  - circuit QED
+  notes: 'Headline: design and characterization of Al CPW resonators for cQED (2-9 GHz); internal Q ≈ 2.3e5.'
+devices:
+- id: Al_CPW
+  description: Al CPW resonators with finger/gap coupling capacitors on thermally oxidized Si
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (100), thermally oxidized
+    base_metal: Al
+    base_thickness_nm: 200
+    deposition: ebeam_evaporation
+    etch: liftoff
+  resonators:
+  - id: undercoupled
+    geometry: cpw
+    frequency_GHz: 2.33
+    Qi_high_power: 230000
+    stat: single
+    source: {kind: text, location: 'main text, Q_L saturation'}
+    notes: fundamental ≈ 2.3 GHz design series; frequency approximate
