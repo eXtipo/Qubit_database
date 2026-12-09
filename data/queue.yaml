@@ -1781,9 +1781,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: flux-charge interaction spectroscopy; no coherence numbers
 - id: 10.1103/2l7h-zn9s
   title: Broadband high-precision measurement of two-level-system loss using multiwavelength superconducting
     resonators
@@ -1793,10 +1794,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2506.08130'
   kind: experiment
   priority: 4
+  reason: TLS loss statistics (ξ), no Qi values
 - id: 10.1103/physrevlett.94.127002
   title: Low- and High-Frequency Noise from Coherent Two-Level Systems
   year: 2005
@@ -2251,9 +2253,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: silicon spin qubits (out of scope)
 - id: '2604.13176'
   title: Measuring quasiparticle dynamics for particle impact reconstruction in a superconducting qubit
     chip
@@ -2263,9 +2266,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: correlated-error / particle-impact statistics, no coherence benchmarks
 - id: '2604.21565'
   title: Pulse Shaping for Superconducting Qubits
   year: 2026
@@ -2443,9 +2447,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: correlated-error / particle-impact statistics, no coherence benchmarks
 - id: '2603.17194'
   title: $\textit{Ab initio}$ Identification of Hydrogen Tunneling as Two-Level Systems in Nb$_2$O$_5$
     and Ta$_2$O$_5$
@@ -2491,9 +2496,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: quantum simulation / application, no device benchmarks
 - id: '2603.19438'
   title: Ultrastrong Coupling and Coherent Dynamics in a Gate-Tunable Transmon Qubit
   year: 2026
@@ -2527,9 +2533,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: characterization methods; no standard coherence/gate benchmarks
 - id: 10.1063/1.4863835
   title: Electrodynamics of a ring-shaped spiral resonator
   year: 2014
@@ -2851,9 +2858,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: correlated-error / particle-impact statistics, no coherence benchmarks
 - id: 10.1140/epjqt/s40507-019-0072-0
   title: Engineering cryogenic setups for 100-qubit scale superconducting circuit systems
   year: 2019
@@ -2873,9 +2881,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: quantum simulation / application, no device benchmarks
 - id: '2603.05583'
   title: In-situ Characterization of Light-Matter Coupling in Multimode Circuit-QED Systems
   year: 2026
@@ -2884,9 +2893,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: characterization methods; no standard coherence/gate benchmarks
 - id: '2405.20911'
   title: Josephson junctions, superconducting circuits, and qubit for quantum technologies
   year: 2024
@@ -3187,9 +3197,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: molecular spin ensemble coupling
 - id: '2602.18345'
   title: Mitigation of Magnetic Flux Trapping in Superconducting Electronics Using Moats
   year: 2026
@@ -3391,9 +3402,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: film properties only
 - id: '2602.11127'
   title: Two-Level System Spectroscopy from Correlated Multilevel Relaxation in Superconducting Qubits
   year: 2026
@@ -3523,9 +3535,10 @@
   type: preprint
   collections: []
   relevance: unlikely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: Andreev pair physics
 - id: '2402.04495'
   title: Using bi-fluxon tunneling to protect the Fluxonium qubit
   year: 2024
@@ -3629,9 +3642,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: simulation/design study
 - id: 10.1103/v1b6-r6jm
   title: Singlet-Triplet and Exchange-Only Flopping-Mode Spin Qubits
   year: 2025
@@ -3663,9 +3677,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: review
 - id: '2602.03765'
   title: Accelerating qubit reset through the Mpemba effect
   year: 2026
@@ -3697,9 +3712,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: characterization methods; no standard coherence/gate benchmarks
 - id: 10.1103/revmodphys.95.025003
   title: Semiconductor spin qubits
   year: 2023
