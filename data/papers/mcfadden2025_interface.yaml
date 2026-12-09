@@ -1,0 +1,243 @@
+paper:
+  key: mcfadden2025_interface
+  title: Interface-sensitive microwave loss in superconducting tantalum films sputtered on c-plane sapphire
+  authors:
+  - Anthony P. McFadden
+  - Trevyn F. Q. Larson
+  - Stephen Gill
+  - Akash V. Dixit
+  - Raymond Simmonds
+  - Florent Lecocq
+  - Jinsu Oh
+  - Lin Zhou
+  year: 2025
+  journal: Physical Review Materials
+  publication_date: 2025-09-25
+  arxiv: '2412.16730'
+  arxiv_date: 2024-12-21
+  doi: 10.1103/lwn1-fznb
+  institutions:
+  - Ames National Laboratory
+  - Iowa State University
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: 'arXiv source, film tables: resonator mean low-power Qi per growth condition (frequencies/photon numbers
+      not in tables). Additional-samples table rows recorded except the ''<20k'' bound.'
+  tags:
+  - tantalum
+  - niobium
+  - epitaxial films
+  - Ta/sapphire interface
+  notes: 'Headline: epitaxial α-Ta(111) directly on sapphire shows anomalous loss (Qi ~ 8e3); a 5 nm Nb(111) seed
+    restores Qi to 5e5-1.3e6.'
+devices:
+- id: Nb_20C
+  description: Nb resonators grown at 20 °C
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Nb
+    deposition: sputtering
+    deposition_temperature_C: 20
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 340000
+    stat: mean
+    source: {kind: table, location: 'Table: Nb films vs growth temperature'}
+- id: Nb_380C
+  description: Nb resonators grown at 380 °C
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Nb
+    deposition: sputtering
+    deposition_temperature_C: 380
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 270000
+    stat: mean
+    source: {kind: table, location: 'Table: Nb films vs growth temperature'}
+- id: Nb_520C
+  description: Nb resonators grown at 520 °C
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Nb
+    deposition: sputtering
+    deposition_temperature_C: 520
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 520000
+    stat: mean
+    source: {kind: table, location: 'Table: Nb films vs growth temperature'}
+- id: Nb_630C
+  description: Nb resonators grown at 630 °C
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Nb
+    deposition: sputtering
+    deposition_temperature_C: 630
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 440000
+    stat: mean
+    source: {kind: table, location: 'Table: Nb films vs growth temperature'}
+- id: Nb_730C
+  description: Nb resonators grown at 730 °C
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Nb
+    deposition: sputtering
+    deposition_temperature_C: 730
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 140000
+    stat: mean
+    source: {kind: table, location: 'Table: Nb films vs growth temperature'}
+- id: Ta_20C
+  description: Ta (mostly β) at 20 °C
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Ta
+    deposition: sputtering
+    deposition_temperature_C: 20
+    base_metal_detail: mostly β-Ta
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 400000
+    stat: mean
+    source: {kind: table, location: 'Table: Ta films vs growth temperature/substrate'}
+- id: Ta_380C
+  description: Ta (mixed β/α) at 380 °C
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Ta
+    deposition: sputtering
+    deposition_temperature_C: 380
+    base_metal_detail: mixed β and α
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 500000
+    stat: mean
+    source: {kind: table, location: 'Table: Ta films vs growth temperature/substrate'}
+- id: Ta_520C
+  description: α-Ta at 520 °C directly on sapphire
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Ta
+    deposition: sputtering
+    deposition_temperature_C: 520
+    base_metal_detail: α-Ta(111)
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 7400
+    stat: mean
+    source: {kind: table, location: 'Table: Ta films vs growth temperature/substrate'}
+- id: Ta_630C_A
+  description: α-Ta at 630 °C directly on sapphire (sample A)
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Ta
+    deposition: sputtering
+    deposition_temperature_C: 630
+    base_metal_detail: α-Ta(111)
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 8300
+    stat: mean
+    source: {kind: table, location: 'Table: Ta films vs growth temperature/substrate'}
+- id: Ta_630C_B
+  description: α-Ta at 630 °C on 5 nm Nb(111) seed (sample B)
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Ta
+    deposition: sputtering
+    deposition_temperature_C: 630
+    base_metal_detail: α-Ta on 5 nm Nb(111)
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 520000
+    stat: mean
+    source: {kind: table, location: 'Table: Ta films vs growth temperature/substrate'}
+- id: Ta_630C_C
+  description: α-Ta at 630 °C on Ar-plasma-treated sapphire (sample C)
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001), Ar-treated
+    base_metal: Ta
+    deposition: sputtering
+    deposition_temperature_C: 630
+    base_metal_detail: α-Ta (textured)
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 370000
+    stat: mean
+    source: {kind: table, location: 'Table: Ta films vs growth temperature/substrate'}
+- id: Ta_750C_vendorC
+  description: 200 nm α-Ta at 750 °C on air-annealed DSP sapphire (with JJ processing)
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001), annealed 3 h at 1100 °C in air
+    base_metal: Ta
+    deposition: sputtering
+    deposition_temperature_C: 750
+    base_metal_detail: α-Ta
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 32000
+    stat: mean
+    source: {kind: supplement, location: 'Table: additional α-Ta films'}
+- id: Ta_Nb_645C_DSP
+  description: 195 nm α-Ta on 5 nm Nb, 645 °C, DSP sapphire
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Ta
+    deposition: sputtering
+    deposition_temperature_C: 645
+    base_metal_detail: α-Ta on 5 nm Nb, RRR 78
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 1300000
+    stat: mean
+    source: {kind: supplement, location: 'Table: additional α-Ta films'}
+- id: Ta_Nb_645C_DSP_JJ
+  description: 195 nm α-Ta on 5 nm Nb, 645 °C, DSP sapphire, after JJ processing steps
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Ta
+    deposition: sputtering
+    deposition_temperature_C: 645
+    base_metal_detail: α-Ta on 5 nm Nb, RRR 52
+  resonators:
+  - id: mean
+    geometry: cpw
+    Qi_low_power: 740000
+    stat: mean
+    source: {kind: supplement, location: 'Table: additional α-Ta films'}

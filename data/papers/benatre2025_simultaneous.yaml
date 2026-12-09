@@ -1,0 +1,121 @@
+paper:
+  key: benatre2025_simultaneous
+  title: Simultaneous sweet-spot locking of gradiometric fluxonium qubits
+  authors:
+  - Denis Bénâtre
+  - Mathieu Féchant
+  - Nicolas Zapata
+  - Nicolas Gosling
+  - Patrick Paluch
+  - Thomas Reisinger
+  - Ioan M. Pop
+  year: 2025
+  journal: Physical Review Applied
+  publication_date: 2025-11-12
+  arxiv: '2505.08769'
+  arxiv_date: 2025-05-13
+  doi: 10.1103/gjks-ctvm
+  institutions:
+  - Karlsruhe Institute of Technology
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Energies from table (samples a-h). Only T2E values for samples a and b at the locked flux
+      (Φ_eff = -3e-4 Φ0) are given in text; T1 only in figures.
+  tags:
+  - gradiometric fluxonium
+  - granular aluminum
+  - flux locking
+  notes: 'Headline: gradiometric grAl fluxoniums self-lock to sweet spots without flux lines; T2E up to 44 µs.'
+devices:
+- id: gradiometric
+  description: Gradiometric fluxoniums with grAl inductances and Al ring (samples a-h), Al LC readout resonators
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al, superinductor: granular_al, fab_notes: 'single EBL
+      step, three-angle shadow evaporation'}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: a
+    type: fluxonium
+    subtype: gradiometric
+    tunable: true
+    EJ_GHz: 9.21
+    EC_GHz: 3.97
+    EL_GHz: 1.95
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T2_echo
+      value_us: 20.0
+      n_pulses: 1
+      stat: single
+      source: {kind: text, location: 'main text, Fig. 3'}
+  - id: b
+    type: fluxonium
+    subtype: gradiometric
+    tunable: true
+    EJ_GHz: 9.19
+    EC_GHz: 4.05
+    EL_GHz: 1.59
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence:
+    - quantity: T2_echo
+      value_us: 44.0
+      n_pulses: 1
+      stat: single
+      source: {kind: text, location: 'main text, Fig. 3'}
+  - id: c
+    type: fluxonium
+    subtype: gradiometric
+    tunable: true
+    EJ_GHz: 7.5
+    EC_GHz: 4.48
+    EL_GHz: 1.96
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence: []
+  - id: d
+    type: fluxonium
+    subtype: gradiometric
+    tunable: true
+    EJ_GHz: 8.87
+    EC_GHz: 3.88
+    EL_GHz: 1.87
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence: []
+  - id: e
+    type: fluxonium
+    subtype: gradiometric
+    tunable: true
+    EJ_GHz: 9.06
+    EC_GHz: 4.09
+    EL_GHz: 1.84
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence: []
+  - id: f
+    type: fluxonium
+    subtype: gradiometric
+    tunable: true
+    EJ_GHz: 8.45
+    EC_GHz: 4.16
+    EL_GHz: 2.05
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence: []
+  - id: g
+    type: fluxonium
+    subtype: gradiometric
+    tunable: true
+    EJ_GHz: 8.9
+    EC_GHz: 4.09
+    EL_GHz: 1.58
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence: []
+  - id: h
+    type: fluxonium
+    subtype: gradiometric
+    tunable: true
+    EJ_GHz: 9.22
+    EC_GHz: 3.97
+    EL_GHz: 2.01
+    source: {kind: table, location: 'Table: qubit parameters'}
+    coherence: []

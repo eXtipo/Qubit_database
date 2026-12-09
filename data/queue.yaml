@@ -269,10 +269,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2412.07978'
   kind: experiment
   priority: 4
+  reason: software/automation/design tooling
 - id: 10.1063/1.5015954
   title: General method for extracting the quantum efficiency of dispersive qubit readout in circuit QED
   year: 2018
@@ -540,9 +541,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: radiation-induced error correlations
 - id: '2610.34485'
   title: Real-Time Correlation of Relaxation, Dephasing, and Two-level System Dynamics in Transmon Qubits
   year: 2026
@@ -892,9 +894,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: software/automation/design tooling
 - id: '2606.01647'
   title: Extensible Fluxonium Architecture Using Tunable Couplers with Low Shunt Capacitance
   year: 2026
@@ -1354,9 +1357,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: measurement method
 - id: 10.1103/physrevapplied.22.064027
   title: Two-tone spectroscopy of high-frequency quantum circuits with a Josephson emitter
   year: 2024
@@ -1654,9 +1658,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: software/automation/design tooling
 - id: 10.22331/q-2021-11-17-583
   title: 'Scqubits: a Python package for superconducting qubits'
   year: 2021
@@ -1881,10 +1886,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2412.16730'
   kind: experiment
   priority: 4
+  record: mcfadden2025_interface
 - id: '2409.05988'
   title: Transmon qubit modeling and characterization for Dark Matter search
   year: 2024
@@ -2170,9 +2176,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: software/automation/design tooling
 - id: '2606.10719'
   title: Ultra-high Q-factor superconducting tantalum resonators on 300 mm Si wafers
   year: 2026
@@ -2954,10 +2961,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2505.08769'
   kind: experiment
   priority: 4
+  record: benatre2025_simultaneous
 - id: '2512.03138'
   title: The Pound-Drever-Hall Method for Superconducting-Qubit Readout
   year: 2025
@@ -2966,9 +2974,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: readout method demonstration (no standard fidelity benchmark)
 - id: 10.1063/1.4940230
   title: Concentric transmon qubit featuring fast tunability and an anisotropic magnetic dipole moment
   year: 2016
@@ -3013,10 +3022,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2412.16045'
   kind: experiment
   priority: 4
+  reason: nanoSQUID tunable resonator
 - id: 10.1103/physrevlett.109.137002
   title: 'Microwave Characterization of Josephson Junction Arrays: Implementing a Low Loss Superinductance'
   year: 2012
@@ -3462,9 +3472,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: Si/SiGe spin qubit (out of scope)
 - id: '2411.15039'
   title: Energy participation ratio analysis for very anharmonic superconducting circuits
   year: 2024
@@ -3845,9 +3856,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: simulation/design proposal
 - id: '2601.21528'
   title: 'High-Coherence and High-frequency Quantum Computing: The Design of a High-Frequency, High-Coherence
     and Scalable Quantum Computing Architecture'
@@ -3926,9 +3938,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: theory/proposal
 - id: '2512.21199'
   title: All-optical control and multiplexed readout of multiple superconducting qubits
   year: 2025
@@ -4012,9 +4025,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: Andreev level coupling
 - id: 10.1038/s41534-021-00461-8
   title: Energy-participation quantization of Josephson circuits
   year: 2021
@@ -4035,9 +4049,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: Josephson element characterization, no arXiv
 - id: 10.1038/nature13017
   title: Coherent suppression of electromagnetic dissipation due to superconducting quasiparticles
   year: 2014
@@ -4071,10 +4086,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2405.09988'
   kind: experiment
   priority: 4
+  reason: theory/proposal
 - id: 10.1103/prxquantum.3.030311
   title: Singlet-Doublet Transitions of a Quantum Dot Josephson Junction Detected in a Transmon Circuit
   year: 2022
@@ -4133,9 +4149,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: MIST characterization; no standard benchmarks
 - id: '2507.06943'
   title: No physics required! A visual-based introduction to GKP qubits for computer scientists
   year: 2025
@@ -6968,10 +6985,11 @@
   collections:
   - Papers
   relevance: likely
-  status: skip
+  status: done
   kind: experiment
   priority: 4
   reason: duplicate of 10.1103/lwn1-fznb
+  record: mcfadden2025_interface
 - id: 10.1038/ncomms15785
   title: Quantum annealing with all-to-all connected nonlinear oscillators
   year: 2017
