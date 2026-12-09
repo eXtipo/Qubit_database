@@ -1,0 +1,68 @@
+paper:
+  key: braumuller2016_concentric
+  title: Concentric transmon qubit featuring fast tunability and an anisotropic magnetic dipole moment
+  authors:
+  - Jochen Braumüller
+  - Martin Sandberg
+  - Michael R. Vissers
+  - Andre Schneider
+  - Steffen Schlör
+  - Lukas Grünhaupt
+  - Hannes Rotzinger
+  - Michael Marthaler
+  - Alexander Lukashenko
+  - Amadeus Dieter
+  - Alexey V. Ustinov
+  - Martin Weides
+  - David P. Pappas
+  year: 2016
+  journal: Applied Physics Letters
+  publication_date: 2016-01-21
+  arxiv: '1509.08014'
+  arxiv_date: 2015-09-26
+  doi: 10.1063/1.4940230
+  institutions:
+  - Karlsruhe Institute of Technology
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: 'arXiv source; T1 and T2 from Fig. 3 caption (''T2'' type: Ramsey, per pulse-sequence inset — recorded
+      as T2*).'
+  tags:
+  - concentric transmon
+  - gradiometric
+  notes: 'Headline: planar concentric (gradiometric) transmon with fast flux tunability; T1 = 9.1 µs, T2 = 10 µs.'
+devices:
+- id: D1
+  description: Concentric transmon (central island + outer ring, two junctions) coupled to a microstrip resonator,
+    Al backside ground plane
+  materials:
+    substrate: silicon
+    substrate_detail: intrinsic Si, 50 nm Al backside metallization
+    base_metal: Al
+    base_thickness_nm: 50
+    deposition: ebeam_evaporation
+    etch: liftoff
+    junction_material: Al/AlOx/Al
+    junction_detail: shadow angle evaporation, 30 nm + 50 nm
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    subtype: concentric transmon
+    tunable: true
+    frequency_GHz: 6.85
+    operating_point: off sweet spot
+    source: {kind: text, location: Fig. 3 caption}
+    coherence:
+    - quantity: T1
+      value_us: 9.1
+      stat: single
+      source: {kind: text, location: Fig. 3 caption}
+    - quantity: T2_star
+      value_us: 10.0
+      stat: single
+      source: {kind: text, location: Fig. 3 caption}

@@ -1,0 +1,72 @@
+paper:
+  key: ofek2016_demonstrating
+  title: Demonstrating Quantum Error Correction that Extends the Lifetime of Quantum Information
+  authors:
+  - Nissim Ofek
+  - Andrei Petrenko
+  - Reinier Heeres
+  - Philip Reinhold
+  - Zaki Leghtas
+  - Brian Vlastakis
+  - Yehan Liu
+  - Luigi Frunzio
+  - S. M. Girvin
+  - Liang Jiang
+  - Mazyar Mirrahimi
+  - M. H. Devoret
+  - R. J. Schoelkopf
+  year: 2016
+  arxiv: '1602.04768'
+  arxiv_date: 2016-02-15
+  institutions:
+  - Yale University
+  purpose:
+  - error_correction
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source, Methods tables. Storage Fock-state τ_s = 250 µs and T2s = 330 µs; ancilla T1 35 µs, T2
+      12 µs (type unstated, recorded as T2*). Logical cat-code lifetime 320 µs (process tomography) in notes.
+  tags:
+  - cat code
+  - break-even
+  - bosonic
+  notes: 'Headline: first QEC reaching break-even: cat-code logical lifetime 320 µs vs 250 µs (best uncorrected
+    Fock encoding ~10% shorter).'
+devices:
+- id: D1
+  description: 3D storage cavity (8.3056 GHz) with transmon ancilla (6.2815 GHz) and readout resonator (9.3149 GHz)
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: storage
+    type: bosonic_cat
+    tunable: false
+    frequency_GHz: 8.3056
+    source: {kind: table, location: 'Methods: Hamiltonian parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 250.0
+      stat: single
+      source: {kind: table, location: 'Methods: coherence table'}
+    - quantity: T2_star
+      value_us: 330.0
+      stat: single
+      source: {kind: table, location: 'Methods: coherence table'}
+    notes: single-photon Fock relaxation/coherence of the storage mode; QEC-protected cat logical lifetime 320 µs;
+      Kerr 4.5 kHz
+  - id: ancilla
+    type: transmon
+    tunable: false
+    frequency_GHz: 6.2815
+    anharmonicity_MHz: -297.0
+    source: {kind: table, location: 'Methods: Hamiltonian parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 35.0
+      stat: single
+      source: {kind: table, location: 'Methods: coherence table'}
+    - quantity: T2_star
+      value_us: 12.0
+      stat: single
+      source: {kind: table, location: 'Methods: coherence table'}

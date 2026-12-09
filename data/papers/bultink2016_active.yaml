@@ -1,0 +1,67 @@
+paper:
+  key: bultink2016_active
+  title: Active Resonator Reset in the Nonlinear Dispersive Regime of Circuit QED
+  authors:
+  - C. C. Bultink
+  - M. A. Rol
+  - T. E. O’Brien
+  - X. Fu
+  - B. C. S. Dikken
+  - C. Dickel
+  - R. F. L. Vermeulen
+  - J. C. de Sterke
+  - A. Bruno
+  - R. N. Schouten
+  - L. DiCarlo
+  year: 2016
+  journal: Physical Review Applied
+  publication_date: 2016-09-13
+  arxiv: '1604.00916'
+  arxiv_date: 2016-04-04
+  doi: 10.1103/physrevapplied.6.034008
+  institutions:
+  - QuTech, Delft University of Technology
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Average assignment fidelity F_a = 1 - (ε01+ε10)/2 with JPA, 300 ns pulse, 400 ns integration.
+  tags:
+  - active resonator reset
+  - readout
+  notes: 'Headline: active photon depletion of the readout resonator in the nonlinear regime; F_a = 98.8% in 300
+    ns.'
+devices:
+- id: D1
+  description: Flux-tunable transmon at its sweet spot with dispersively coupled readout resonator (6.85 GHz)
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: true
+    frequency_GHz: 6.477
+    operating_point: sweet spot
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 25.0
+      stat: mean
+      source: {kind: text, location: main text}
+    - quantity: T2_echo
+      value_us: 39.0
+      n_pulses: 1
+      stat: mean
+      source: {kind: text, location: main text}
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.988
+    definition: assignment
+    stat: single
+    duration_ns: 300
+    method: dispersive
+    amplifier: jpa
+    source: {kind: text, location: Fig. 1 caption}
+    notes: ε01 = 0.1%, ε10 = 2.3% (T1-limited); 400 ns integration
