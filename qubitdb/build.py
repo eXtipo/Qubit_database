@@ -141,9 +141,18 @@ def _qubit_rows(record: Record, device: Device) -> list[dict]:
             "excited_population": q.excited_population,
         }
         by_stat: dict[str, dict] = {}
+        tphi_rank = {"T2_echo": 3, "T2_CPMG": 2, "T2_star": 1}  # prefer echo-derived reported Tphi
+        tphi_src: dict[str, int] = {}
         for c in q.coherence:
             slot = by_stat.setdefault(c.stat, {})
             col = f"{c.quantity}_us"
+            if c.quantity == "Tphi" and col in slot and tphi_rank.get(c.tphi_from, 0) != tphi_src.get(c.stat, 0):
+                if tphi_rank.get(c.tphi_from, 0) > tphi_src.get(c.stat, 0):
+                    slot[col] = c.effective_value_us
+                    tphi_src[c.stat] = tphi_rank.get(c.tphi_from, 0)
+                continue
+            if c.quantity == "Tphi":
+                tphi_src.setdefault(c.stat, tphi_rank.get(c.tphi_from, 0))
             if col in slot:
                 warnings.warn(f"{record.paper.key}/{device.id}/{q.id}: duplicate {c.quantity} "
                               f"({c.stat}); keeping the larger value")
