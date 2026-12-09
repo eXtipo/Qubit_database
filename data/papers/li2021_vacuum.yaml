@@ -1,0 +1,418 @@
+paper:
+  key: li2021_vacuum
+  title: Vacuum-gap transmon qubits realized using flip-chip technology
+  authors:
+  - Xuegang Li
+  - Yingshan Zhang
+  - Chuhong Yang
+  - Zhiyuan Li
+  - Junhua Wang
+  - Tang Su
+  - Mo Chen
+  - Yongchao Li
+  - Chengyao Li
+  - Zhenyu Mi
+  - Xuehui Liang
+  - Chenlu Wang
+  - Zhen Yang
+  - Yulong Feng
+  - Kehuan Linghu
+  - Huikai Xu
+  - Jiaxiu Han
+  - Weiyang Liu
+  - Peng Zhao
+  - Teng Ma
+  - Ruixia Wang
+  - Jingning Zhang
+  - Yu Song
+  - Pei Liu
+  - Ziting Wang
+  - Zhaohua Yang
+  - Guangming Xue
+  - Yirong Jin
+  - Haifeng Yu
+  year: 2021
+  journal: Applied Physics Letters
+  publication_date: 2021-11-03
+  arxiv: '2106.00341'
+  arxiv_date: 2021-06-01
+  doi: 10.1063/5.0068255
+  institutions:
+  - Beijing Academy of Quantum Information Sciences
+  purpose:
+  - novel_qubit
+  - fabrication
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: 'arXiv source, appendix tables (flipmons: tab:barbell; parallel-plate design (b): tab:pplate). The ''traditional
+      transmon'' table is identical to chip Ta-1 of Wang 2022 (wang2022_practical) and is not duplicated here. Anharmonicity
+      stored negative.'
+  tags:
+  - flip-chip
+  - vacuum gap
+  - flipmon
+  - tantalum
+  notes: 'Headline: ''flipmon'' transmons whose shunt capacitor spans a 5 µm flip-chip vacuum gap; T1 ≈ 30-60 µs.'
+devices:
+- id: flipmons
+  description: 'Flipmon transmons: shunt capacitor formed across the vacuum gap between flip-chip-bonded chip and
+    carrier (samples #1-#3)'
+  materials:
+    substrate: sapphire
+    base_metal: Ta
+    base_thickness_nm: 120
+    deposition: sputtering
+    etch: dry_icp
+    junction_material: Al/AlOx/Al
+    surface_treatment:
+    - ion_mill
+    fab_notes: UHV DC-sputtered α-Ta, SF6 ICP etch; In bumps thermally evaporated after ion mill; stop bumps set
+      5 µm gap
+  environment: {architecture: flip_chip, purcell_filter: true}
+  qubits:
+  - id: F#1Q1
+    type: transmon
+    subtype: flipmon
+    tunable: false
+    frequency_GHz: 4.8
+    source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    coherence:
+    - quantity: T1
+      value_us: 27.7
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_star
+      value_us: 19.5
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_echo
+      value_us: 36.8
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    anharmonicity_MHz: -222.1
+  - id: F#1Q2
+    type: transmon
+    subtype: flipmon
+    tunable: false
+    frequency_GHz: 4.853
+    source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    coherence:
+    - quantity: T1
+      value_us: 31.3
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_star
+      value_us: 26.1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_echo
+      value_us: 42.5
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    anharmonicity_MHz: -219.9
+  - id: F#2Q1
+    type: transmon
+    subtype: flipmon
+    tunable: false
+    frequency_GHz: 4.642
+    source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    coherence:
+    - quantity: T1
+      value_us: 43.7
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_star
+      value_us: 48.7
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_echo
+      value_us: 53.3
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    anharmonicity_MHz: -247.0
+  - id: F#2Q2
+    type: transmon
+    subtype: flipmon
+    tunable: false
+    frequency_GHz: 4.823
+    source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    coherence:
+    - quantity: T1
+      value_us: 39.0
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_star
+      value_us: 32.6
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_echo
+      value_us: 43.5
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    anharmonicity_MHz: -241.3
+  - id: F#2Q3
+    type: transmon
+    subtype: flipmon
+    tunable: false
+    frequency_GHz: 4.72
+    source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    coherence:
+    - quantity: T1
+      value_us: 53.0
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_star
+      value_us: 33.9
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_echo
+      value_us: 54.8
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    anharmonicity_MHz: -231.4
+  - id: F#2Q4
+    type: transmon
+    subtype: flipmon
+    tunable: false
+    frequency_GHz: 4.608
+    source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    coherence:
+    - quantity: T1
+      value_us: 35.0
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_star
+      value_us: 42.7
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_echo
+      value_us: 46.4
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    anharmonicity_MHz: -223.0
+  - id: F#3Q1
+    type: transmon
+    subtype: flipmon
+    tunable: false
+    frequency_GHz: 4.965
+    source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    coherence:
+    - quantity: T1
+      value_us: 33.8
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_star
+      value_us: 56.4
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_echo
+      value_us: 67.6
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    anharmonicity_MHz: -226.6
+  - id: F#3Q2
+    type: transmon
+    subtype: flipmon
+    tunable: false
+    frequency_GHz: 4.732
+    source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    coherence:
+    - quantity: T1
+      value_us: 32.6
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_star
+      value_us: 32.4
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_echo
+      value_us: 37.4
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    anharmonicity_MHz: -228.6
+  - id: F#3Q3
+    type: transmon
+    subtype: flipmon
+    tunable: false
+    frequency_GHz: 4.986
+    source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    coherence:
+    - quantity: T1
+      value_us: 47.5
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_star
+      value_us: 32.6
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_echo
+      value_us: 45.7
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    anharmonicity_MHz: -224.2
+  - id: F#3Q4
+    type: transmon
+    subtype: flipmon
+    tunable: false
+    frequency_GHz: 4.978
+    source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    coherence:
+    - quantity: T1
+      value_us: 30.1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_star
+      value_us: 15.4
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_echo
+      value_us: 35.5
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    anharmonicity_MHz: -226.4
+  - id: F#3Q5
+    type: transmon
+    subtype: flipmon
+    tunable: false
+    frequency_GHz: 4.857
+    source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    coherence:
+    - quantity: T1
+      value_us: 44.4
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_star
+      value_us: 36.9
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_echo
+      value_us: 46.0
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    anharmonicity_MHz: -225.0
+  - id: F#3Q6
+    type: transmon
+    subtype: flipmon
+    tunable: false
+    frequency_GHz: 4.951
+    source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    coherence:
+    - quantity: T1
+      value_us: 42.7
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_star
+      value_us: 38.9
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    - quantity: T2_echo
+      value_us: 44.8
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: flipmon samples'}
+    anharmonicity_MHz: -226.1
+- id: design_b
+  description: Parallel-plate design (b) samples made with the flipmon recipe
+  materials:
+    substrate: sapphire
+    base_metal: Ta
+    base_thickness_nm: 120
+    deposition: sputtering
+    etch: dry_icp
+    junction_material: Al/AlOx/Al
+    surface_treatment:
+    - ion_mill
+    fab_notes: UHV DC-sputtered α-Ta, SF6 ICP etch; In bumps thermally evaporated after ion mill; stop bumps set
+      5 µm gap
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: B#1Q1
+    type: transmon
+    subtype: flip-chip design (b)
+    tunable: false
+    frequency_GHz: 5.228
+    source: {kind: supplement, location: 'Appendix table: design (b) samples'}
+    coherence:
+    - quantity: T1
+      value_us: 36.5
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: design (b) samples'}
+    - quantity: T2_star
+      value_us: 32.0
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: design (b) samples'}
+    - quantity: T2_echo
+      value_us: 73.0
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: design (b) samples'}
+  - id: B#1Q2
+    type: transmon
+    subtype: flip-chip design (b)
+    tunable: false
+    frequency_GHz: 5.128
+    source: {kind: supplement, location: 'Appendix table: design (b) samples'}
+    coherence:
+    - quantity: T1
+      value_us: 56.9
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: design (b) samples'}
+    - quantity: T2_star
+      value_us: 65.2
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: design (b) samples'}
+    - quantity: T2_echo
+      value_us: 95.1
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: design (b) samples'}
+    anharmonicity_MHz: -237.0
+  - id: B#2Q1
+    type: transmon
+    subtype: flip-chip design (b)
+    tunable: false
+    frequency_GHz: 4.973
+    source: {kind: supplement, location: 'Appendix table: design (b) samples'}
+    coherence:
+    - quantity: T1
+      value_us: 27.1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: design (b) samples'}
+    - quantity: T2_star
+      value_us: 29.9
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: design (b) samples'}
+    - quantity: T2_echo
+      value_us: 30.2
+      n_pulses: 1
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: design (b) samples'}
+    anharmonicity_MHz: -242.0
+  - id: B#3Q1
+    type: transmon
+    subtype: flip-chip design (b)
+    tunable: false
+    frequency_GHz: 5.161
+    source: {kind: supplement, location: 'Appendix table: design (b) samples'}
+    coherence:
+    - quantity: T1
+      value_us: 49.8
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: design (b) samples'}
+    - quantity: T2_star
+      value_us: 75.0
+      stat: single
+      source: {kind: supplement, location: 'Appendix table: design (b) samples'}

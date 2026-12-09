@@ -1639,10 +1639,11 @@
   collections:
   - Misc
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2107.08552'
   kind: experiment
   priority: 5
+  reason: software package
 - id: zotero:RSEW4C34
   title: Frequency- and time-domain characterization of a transmon qubit in a transmission line
   year: 2017
@@ -1901,10 +1902,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: cond-mat/0612576
   kind: experiment
   priority: 5
+  reason: JBA embedding circuit (no qubit metrics)
 - id: 10.1103/prxquantum.2.040202
   title: Practical Guide for Building Superconducting Quantum Devices
   year: 2021
@@ -2333,10 +2335,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2106.00341'
   kind: experiment
   priority: 5
+  record: li2021_vacuum
 - id: 10.21468/scipostphys.6.1.013
   title: 'Non-equilibrium quasiparticles in superconducting circuits: photons vs. phonons'
   year: 2019
@@ -3442,10 +3445,11 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1910.01090'
   kind: experiment
   priority: 5
+  reason: theory
 - id: 10.1103/prxquantum.5.040317
   title: High-Fidelity Two-Qubit Gates between Fluxonium Qubits with a Resonator Coupler
   year: 2024
@@ -5763,10 +5767,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1905.09749'
   kind: experiment
   priority: 5
+  reason: theory (resource estimate)
 - id: '2506.03286'
   title: Ultracoherent superconducting cavity-based multiqudit platform with error-resilient control
   year: 2025
@@ -6343,10 +6348,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1807.08072'
   kind: experiment
   priority: 5
+  record: earnest2018_substrate
 - id: 10.1117/12.2192740
   title: Characterizing a Four-Qubit Planar Lattice for Arbitrary Error Detection
   year: 2015
@@ -6393,10 +6399,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2002.12801'
   kind: experiment
   priority: 5
+  reason: simulation of dielectric loss
 - id: 10.1063/1.3552890
   title: Study of loss in superconducting coplanar waveguide resonators
   year: 2011

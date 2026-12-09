@@ -1,0 +1,108 @@
+paper:
+  key: earnest2018_substrate
+  title: Substrate surface engineering for high-quality silicon/aluminum superconducting resonators
+  authors:
+  - C T Earnest
+  - J H Béjanin
+  - T G McConkey
+  - E A Peters
+  - A Korinek
+  - H Yuan
+  - M Mariantoni
+  year: 2018
+  journal: Superconductor Science and Technology
+  publication_date: 2018-11-05
+  arxiv: '1807.08072'
+  arxiv_date: 2018-07-21
+  doi: 10.1088/1361-6668/aae548
+  institutions:
+  - University of Waterloo
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: 'arXiv source, loss table: Q_LP (×1e6) at ⟨n⟩ ~ 1 and 10 mK; Q_HP = 1/(1/Q_HP column ×1e-6).'
+  tags:
+  - Si/Al resonators
+  - surface treatment
+  - HF
+  - anneal
+  notes: 'Headline: RCA-1 + HF + 880 °C anneal of Si before Al deposition raises single-photon Qi to ~0.8e6.'
+devices:
+- id: Unprocessed
+  description: 'Al CPW resonator on Si, substrate treatment: Unprocessed'
+  materials:
+    substrate: silicon
+    base_metal: Al
+    deposition: ebeam_evaporation
+    substrate_treatment: []
+  resonators:
+  - id: R
+    geometry: cpw
+    frequency_GHz: 4.487
+    Qi_low_power: 320000
+    n_photon_low: 1
+    Qi_high_power: 5000000
+    stat: single
+    temperature_mK: 10
+    source: {kind: table, location: 'Table: loss analysis per sample'}
+- id: RCA_1_plus_HF
+  description: 'Al CPW resonator on Si, substrate treatment: RCA 1 + HF'
+  materials:
+    substrate: silicon
+    base_metal: Al
+    deposition: ebeam_evaporation
+    substrate_treatment:
+    - rca
+    - hf_dip
+  resonators:
+  - id: R
+    geometry: cpw
+    frequency_GHz: 4.501
+    Qi_low_power: 530000
+    n_photon_low: 1
+    Qi_high_power: 2127660
+    stat: single
+    temperature_mK: 10
+    source: {kind: table, location: 'Table: loss analysis per sample'}
+- id: 880_C_anneal
+  description: 'Al CPW resonator on Si, substrate treatment: 880 C anneal'
+  materials:
+    substrate: silicon
+    base_metal: Al
+    deposition: ebeam_evaporation
+    substrate_treatment:
+    - anneal
+  resonators:
+  - id: R
+    geometry: cpw
+    frequency_GHz: 4.512
+    Qi_low_power: 560000
+    n_photon_low: 1
+    Qi_high_power: 3448276
+    stat: single
+    temperature_mK: 10
+    source: {kind: table, location: 'Table: loss analysis per sample'}
+- id: RCA_1_plus_HF_plus_880_C_anneal
+  description: 'Al CPW resonator on Si, substrate treatment: RCA 1 + HF + 880 C anneal'
+  materials:
+    substrate: silicon
+    base_metal: Al
+    deposition: ebeam_evaporation
+    substrate_treatment:
+    - rca
+    - hf_dip
+    - anneal
+  resonators:
+  - id: R
+    geometry: cpw
+    frequency_GHz: 4.506
+    Qi_low_power: 820000
+    n_photon_low: 1
+    Qi_high_power: 2380952
+    stat: single
+    temperature_mK: 10
+    source: {kind: table, location: 'Table: loss analysis per sample'}
