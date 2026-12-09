@@ -1,0 +1,117 @@
+paper:
+  key: cai2025_multiplexed
+  title: Multiplexed double-transmon coupler scheme in scalable superconducting quantum processor
+  authors:
+  - Tianqi Cai
+  - Chitong Chen
+  - Kunliang Bu
+  - Sainan Huai
+  - Xiaopei Yang
+  - Zhiwen Zong
+  - Yuan Li
+  - Zhenxing Zhang
+  - Yi-Cong Zheng
+  - Shengyu Zhang
+  year: 2025
+  arxiv: '2511.02249'
+  arxiv_date: 2025-11-04
+  institutions:
+  - Tencent Quantum Laboratory
+  purpose:
+  - gates
+  - processor
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source, device-parameter table (idle frequencies). CZ fidelities from RB-based characterization
+      with the spectator idle (I); values with X and X/2 on the spectator (99.00-99.16%) in notes. Simulated 99.99%
+      process fidelities not recorded.
+  tags:
+  - double-transmon coupler
+  - multiplexed control
+  - CZ
+  notes: 'Headline: two double-transmon couplers share one Z line; CZ ≈ 99.1-99.2% with negligible spectator dependence.'
+devices:
+- id: 3Q_DTC
+  description: Three flux-tunable transmons coupled by two double-transmon couplers sharing a Z control line
+  n_qubits_on_chip: 3
+  environment: {architecture: 2d_planar, notes: fully capped airbridges over control lines}
+  materials: {airbridges: true}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 6.343
+    anharmonicity_MHz: -221.0
+    operating_point: idle
+    source: {kind: table, location: 'Table: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 55.6
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+    - quantity: T2_echo
+      value_us: 9.4
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 6.433
+    anharmonicity_MHz: -192.0
+    operating_point: idle
+    source: {kind: table, location: 'Table: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 25.4
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+    - quantity: T2_echo
+      value_us: 23.4
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+  - id: Q3
+    type: transmon
+    tunable: true
+    frequency_GHz: 6.033
+    anharmonicity_MHz: -218.0
+    operating_point: idle
+    source: {kind: table, location: 'Table: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 47.1
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+    - quantity: T2_echo
+      value_us: 1.3
+      n_pulses: 1
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9908
+    stat: single
+    method: irb
+    mechanism: tunable_coupler
+    coupler: double-transmon coupler (multiplexed Z line)
+    source: {kind: text, location: 'main text, Fig. 3(c)'}
+    notes: spectator Q3 idle; 99.16% / 99.15% with X / X/2 on Q3
+  - kind: two
+    name: CZ
+    qubits:
+    - Q2
+    - Q3
+    fidelity: 0.9921
+    stat: single
+    method: irb
+    mechanism: tunable_coupler
+    coupler: double-transmon coupler (multiplexed Z line)
+    source: {kind: text, location: 'main text, Fig. 3(c)'}
+    notes: spectator Q1 idle; 99.08% / 99.00% with X / X/2 on Q1

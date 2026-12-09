@@ -6263,9 +6263,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 5
+  reason: theory proposal
 - id: '2509.26363'
   title: Robust NbN on Si-SiGe hybrid superconducting-semiconducting microwave quantum circuit
   year: 2025
@@ -6832,10 +6833,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2409.09926'
   kind: experiment
   priority: 5
+  reason: T1 fluctuation statistics only in figures
 - id: 10.1038/s41534-024-00840-x
   title: Systematic improvements in transmon qubit coherence enabled by niobium surface encapsulation
   year: 2024
