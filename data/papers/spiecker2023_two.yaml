@@ -1,0 +1,58 @@
+paper:
+  key: spiecker2023_two
+  title: Two-level system hyperpolarization using a quantum Szilard engine
+  authors:
+  - Martin Spiecker
+  - Patrick Paluch
+  - Nicolas Gosling
+  - Niv Drucker
+  - Shlomi Matityahu
+  - Daria Gusenkova
+  - Simon Günzler
+  - Dennis Rieger
+  - Ivan Takmakov
+  - Francesco Valenti
+  - Patrick Winkel
+  - Richard Gebauer
+  - Oliver Sander
+  - Gianluigi Catelani
+  - Alexander Shnirman
+  - Alexey V. Ustinov
+  - Wolfgang Wernsdorfer
+  - Yonatan Cohen
+  - Ioan M. Pop
+  year: 2023
+  journal: Nature Physics
+  publication_date: 2023-06-08
+  arxiv: '2204.00499'
+  arxiv_date: 2022-04-01
+  doi: 10.1038/s41567-023-02082-8
+  institutions:
+  - Karlsruhe Institute of Technology
+  purpose:
+  - noise_study
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. T1 from quantum-jump analysis at 2 µs repetition; frequency not extracted from text.
+  tags:
+  - granular aluminum
+  - fluxonium
+  - TLS hyperpolarization
+  notes: 'Headline: a grAl fluxonium as quantum Szilard engine hyperpolarizes its TLS bath (to ~10 mK effective).'
+devices:
+- id: D1
+  description: Granular-aluminium fluxonium with active feedback (quantum Szilard engine)
+  materials: {base_metal: Al, superinductor: granular_al}
+  qubits:
+  - id: Q
+    type: fluxonium
+    tunable: true
+    source: {kind: text, location: 'Appendix: qubit relaxation'}
+    coherence:
+    - quantity: T1
+      value_us: 21.4
+      uncertainty_us: 2.2
+      stat: single
+      source: {kind: text, location: 'Appendix: quantum-jump analysis'}

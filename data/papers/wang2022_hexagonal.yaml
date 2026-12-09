@@ -1,0 +1,115 @@
+paper:
+  key: wang2022_hexagonal
+  title: Hexagonal boron nitride as a low-loss dielectric for superconducting quantum circuits and qubits
+  authors:
+  - Joel I-J. Wang
+  - Megan A. Yamoah
+  - Qing Li
+  - Amir H. Karamlou
+  - Thao Dinh
+  - Bharath Kannan
+  - Jochen Braumüller
+  - David Kim
+  - Alexander J. Melville
+  - Sarah E. Muschinske
+  - Bethany M. Niedzielski
+  - Kyle Serniak
+  - Youngkyu Sung
+  - Roni Winik
+  - Jonilyn L. Yoder
+  - Mollie E. Schwartz
+  - Kenji Watanabe
+  - Takashi Taniguchi
+  - Terry P. Orlando
+  - Simon Gustavsson
+  - Pablo Jarillo-Herrero
+  - William D. Oliver
+  year: 2022
+  journal: Nature Materials
+  publication_date: 2022-01-27
+  arxiv: '2109.00015'
+  arxiv_date: 2021-08-31
+  doi: 10.1038/s41563-021-01187-w
+  institutions:
+  - MIT
+  purpose:
+  - materials
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: 'Published PDF text (pypdf). PPC transmon NT-PPCQ4: best T1 24.4, T2* 25.1; mean over 64 measurements
+      in 12 h T1 17.9, T2* 17.2. Reference Al lateral-capacitor transmon on the same chip: mean (best) T1 49.0 (51.6),
+      T2* 38.2 (73.6). hBN-IDC resonator Qi ≈ 6e5 at single photon (4.63 GHz).'
+  tags:
+  - hBN
+  - van der Waals
+  - parallel-plate capacitor
+  notes: 'Headline: hBN loss tangent ≤ mid-1e-6; NbSe2/hBN PPC transmons with T1, T2* ≈ 25 µs and ~100× smaller
+    footprint.'
+devices:
+- id: PPC_chip
+  description: Three NbSe2-hBN-NbSe2 parallel-plate-capacitor transmons and one Al lateral-capacitor transmon on
+    Si
+  materials: {substrate: silicon, base_metal: Al, junction_material: Al/AlOx/Al, fab_notes: NbSe2/hBN/NbSe2 PPC
+      stacked in Ar glovebox}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: NT-PPCQ4
+    type: transmon
+    subtype: hBN parallel-plate capacitor
+    tunable: false
+    source: {kind: text, location: 'main text, Fig. 4'}
+    coherence:
+    - quantity: T1
+      value_us: 24.4
+      stat: best
+      source: {kind: text, location: 'main text, Fig. 4'}
+    - quantity: T2_star
+      value_us: 25.1
+      stat: best
+      source: {kind: text, location: 'main text, Fig. 4'}
+    - quantity: T1
+      value_us: 17.9
+      stat: mean
+      time_averaged: true
+      duration_h: 12
+      source: {kind: text, location: 'main text, Fig. 4'}
+    - quantity: T2_star
+      value_us: 17.2
+      stat: mean
+      time_averaged: true
+      duration_h: 12
+      source: {kind: text, location: 'main text, Fig. 4'}
+  - id: Al_ref
+    type: transmon
+    subtype: Al lateral capacitor (reference)
+    tunable: false
+    source: {kind: text, location: 'main text, Fig. 4'}
+    coherence:
+    - quantity: T1
+      value_us: 49.0
+      stat: mean
+      source: {kind: text, location: 'main text, Fig. 4'}
+    - quantity: T1
+      value_us: 51.6
+      stat: best
+      source: {kind: text, location: 'main text, Fig. 4'}
+    - quantity: T2_star
+      value_us: 38.2
+      stat: mean
+      source: {kind: text, location: 'main text, Fig. 4'}
+    - quantity: T2_star
+      value_us: 73.6
+      stat: best
+      source: {kind: text, location: 'main text, Fig. 4'}
+  resonators:
+  - id: hBN-Al-IDC
+    geometry: lumped
+    frequency_GHz: 4.63
+    Qi_low_power: 600000
+    n_photon_low: 1
+    stat: single
+    source: {kind: text, location: 'main text, Fig. 2A'}
+    notes: '''approximately 6e5'''

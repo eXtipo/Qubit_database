@@ -753,10 +753,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2301.05696'
   kind: experiment
   priority: 5
+  record: liu2023_single
 - id: '2610.08580'
   title: Physical Design Automation for Planar Superconducting Quantum Chips
   year: 2026
@@ -5844,10 +5845,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2110.02866'
   kind: experiment
   priority: 5
+  reason: field-cooled cavity AC loss (not qubit/standard resonator Qi)
 - id: 10.1038/s41567-022-01776-9
   title: Fast Universal Control of an Oscillator with Weak Dispersive Coupling to a Qubit
   year: 2022
@@ -7228,10 +7230,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2204.00499'
   kind: experiment
   priority: 5
+  record: spiecker2023_two
 - id: 10.1103/prxquantum.3.040332
   title: Identification of Different Types of High-Frequency Defects in Superconducting Qubits
   year: 2022
@@ -7644,10 +7647,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2109.00015'
   kind: experiment
   priority: 5
+  record: wang2022_hexagonal
 - id: 10.1021/acs.nanolett.1c04160
   title: Miniaturizing transmon qubits using van der Waals materials
   year: 2021

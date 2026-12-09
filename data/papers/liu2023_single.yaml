@@ -1,0 +1,71 @@
+paper:
+  key: liu2023_single
+  title: Single Flux Quantum-Based Digital Control of Superconducting Qubits in a Multichip Module
+  authors:
+  - C.H. Liu
+  - A. Ballard
+  - D. Olaya
+  - D.R. Schmidt
+  - J. Biesecker
+  - T. Lucas
+  - J. Ullom
+  - S. Patel
+  - O. Rafferty
+  - A. Opremcak
+  - K. Dodge
+  - V. Iaia
+  - T. McBroom
+  - J.L. DuBois
+  - P.F. Hopkins
+  - S.P. Benz
+  - B.L.T. Plourde
+  - R. McDermott
+  year: 2023
+  journal: PRX Quantum
+  publication_date: 2023-07-24
+  arxiv: '2301.05696'
+  arxiv_date: 2023-01-13
+  doi: 10.1103/prxquantum.4.030310
+  institutions:
+  - Syracuse University
+  - University of Colorado Boulder
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: 'arXiv source, parameter table. ''T2,white'' (20 µs) is a white-noise phase-relaxation parameter, not
+      a standard Ramsey/echo T2 — not recorded. Gate: average error per Clifford 1.2(1)% (SFQ drive at f01/4).'
+  tags:
+  - SFQ control
+  - multichip module
+  notes: 'Headline: SFQ digital control from a separate chip (MCM) cuts QP poisoning; error per Clifford 1.2%.'
+devices:
+- id: MCM
+  description: 'Quantum-classical multichip module: flux-tunable transmon chip flip-bonded to an SFQ driver chip'
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.906
+    operating_point: max frequency
+    source: {kind: table, location: 'Table: device parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 26.0
+      stat: single
+      source: {kind: table, location: 'Table: device parameters'}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - Q
+    fidelity: 0.988
+    uncertainty: 0.001
+    stat: single
+    method: rb
+    per_clifford: true
+    source: {kind: text, location: abstract}
+    notes: SFQ pulse train at f01/4 = 1.2264 GHz
