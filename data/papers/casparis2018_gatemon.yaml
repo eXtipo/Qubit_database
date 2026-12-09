@@ -1,0 +1,81 @@
+paper:
+  key: casparis2018_gatemon
+  title: Superconducting gatemon qubit based on a proximitized two-dimensional electron gas
+  authors:
+  - Lucas Casparis
+  - Malcolm R. Connolly
+  - Morten Kjaergaard
+  - Natalie J. Pearson
+  - Anders Kringhøj
+  - Thorvald W. Larsen
+  - Ferdinand Kuemmeth
+  - Tiantian Wang
+  - Candice Thomas
+  - Sergei Gronin
+  - Geoffrey C. Gardner
+  - Michael J. Manfra
+  - Charles M. Marcus
+  - Karl D. Petersson
+  year: 2018
+  journal: Nature Nanotechnology
+  publication_date: 2018-07-23
+  arxiv: '1711.07665'
+  arxiv_date: 2017-11-21
+  doi: 10.1038/s41565-018-0207-y
+  institutions:
+  - University of Copenhagen
+  - Microsoft Quantum
+  purpose:
+  - novel_qubit
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source. Coherence for sample S1 qubit Q2 at f ≈ 5 GHz (Fig. caption). Test resonator (5.35 GHz)
+      low-photon Qi ≈ 6.4e4.
+  tags:
+  - InAs 2DEG
+  - gatemon
+  - epitaxial Al
+  notes: 'Headline: first gatemon on a proximitized InAs 2DEG (epitaxial Al); T1 = 1.1 µs, T2echo = 2.2 µs.'
+devices:
+- id: S1
+  description: Six 2DEG gatemons (T-shaped islands) with individual readout cavities on an InAs/epitaxial-Al heterostructure
+  n_qubits_on_chip: 6
+  materials:
+    substrate: inp
+    base_metal: Al
+    base_thickness_nm: 50
+    deposition: mbe
+    junction_material: InAs_2DEG
+    fab_notes: in-situ epitaxial Al on InAs 2DEG
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q2
+    type: gatemon
+    subtype: InAs 2DEG
+    tunable: true
+    frequency_GHz: 5.0
+    source: {kind: text, location: 'Fig. 3 caption: f ≈ 5 GHz'}
+    coherence:
+    - quantity: T1
+      value_us: 1.1
+      stat: single
+      source: {kind: text, location: main text}
+    - quantity: T2_star
+      value_us: 0.4
+      stat: single
+      source: {kind: text, location: main text}
+    - quantity: T2_echo
+      value_us: 2.2
+      n_pulses: 1
+      stat: single
+      source: {kind: text, location: main text}
+  resonators:
+  - id: test_res
+    geometry: cpw
+    frequency_GHz: 5.35
+    Qi_low_power: 64000
+    stat: single
+    source: {kind: text, location: main text}
+    notes: '''Q ~ 6.4e4 at low photon number'''

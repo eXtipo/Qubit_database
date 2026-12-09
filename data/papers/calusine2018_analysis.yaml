@@ -1,0 +1,69 @@
+paper:
+  key: calusine2018_analysis
+  title: Analysis and mitigation of interface losses in trenched superconducting coplanar waveguide resonators
+  authors:
+  - G. Calusine
+  - A. Melville
+  - W. Woods
+  - R. Das
+  - C. Stull
+  - V. Bolkhovsky
+  - D. Braje
+  - D. Hover
+  - D. K. Kim
+  - X. Miloshi
+  - D. Rosenberg
+  - A. Sevi
+  - J. L. Yoder
+  - E. Dauler
+  - W. D. Oliver
+  year: 2018
+  journal: Applied Physics Letters
+  publication_date: 2018-02-05
+  arxiv: '1709.10015'
+  arxiv_date: 2017-09-28
+  doi: 10.1063/1.5006888
+  institutions:
+  - MIT Lincoln Laboratory
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: arXiv source. Mean Qi values from text ('mean Qi of 2.2e6' for 15 resonators, best process; mean 1.6e6
+      over ~100 resonators at 150 nm trench). The text does not state the power for these means explicitly; stored
+      as Qi_low_power with that caveat. Frequency not stated.
+  tags:
+  - TiN
+  - trenched CPW
+  - participation
+  notes: 'Headline: trenched TiN CPW resonators with mean Qi > 2e6; extracted interface loss tangents (MA 3.9e-3
+    dominant).'
+devices:
+- id: TiN_trenched
+  description: 150 nm TiN quarter-wave CPW resonators with Si trenches up to 2.2 µm
+  materials:
+    substrate: silicon
+    substrate_detail: 200 mm high-resistivity (≥3500 Ω·cm) (001)
+    base_metal: TiN
+    base_thickness_nm: 150
+    deposition: sputtering
+    etch: dry_rie
+    fab_notes: reactive sputtering from Ti target; subtractive etch; isotropic Si trench etch
+  resonators:
+  - id: best_process
+    geometry: trench_cpw
+    Qi_low_power: 2200000
+    stat: mean
+    n_resonators: 15
+    source: {kind: text, location: main text}
+    notes: w,g = 16, 8 µm; power not explicit
+  - id: 150nm_trench
+    geometry: trench_cpw
+    Qi_low_power: 1600000
+    stat: mean
+    n_resonators: 100
+    source: {kind: text, location: main text}
+    notes: ~100 nominally identical resonators, >87% above 1e6; power not explicit

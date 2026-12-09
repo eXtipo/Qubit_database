@@ -2108,10 +2108,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1706.00879'
   kind: experiment
   priority: 7
+  record: dunsworth2017_characterization
 - id: 10.1103/prxquantum.5.030341
   title: Dephasing in Fluxonium Qubits from Coherent Quantum Phase Slips
   year: 2024
@@ -4172,10 +4173,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1711.07665'
   kind: experiment
   priority: 7
+  record: casparis2018_gatemon
 - id: '2505.06040'
   title: Synthetic spin-orbit coupling in superconductor-semiconductor hybrid nanowires with micromagnet
     arrays
@@ -6113,10 +6115,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1709.10015'
   kind: experiment
   priority: 7
+  record: calusine2018_analysis
 - id: '2510.19928'
   title: 'Mind the gaps: The fraught road to quantum advantage'
   year: 2025

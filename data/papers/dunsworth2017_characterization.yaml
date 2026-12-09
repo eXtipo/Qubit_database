@@ -1,0 +1,113 @@
+paper:
+  key: dunsworth2017_characterization
+  title: Characterization and reduction of capacitive loss induced by sub-micron Josephson junction fabrication
+    in superconducting qubits
+  authors:
+  - A. Dunsworth
+  - A. Megrant
+  - C. Quintana
+  - Zijun Chen
+  - R. Barends
+  - B. Burkett
+  - B. Foxen
+  - Yu Chen
+  - B. Chiaro
+  - A. Fowler
+  - R. Graff
+  - E. Jeffrey
+  - J. Kelly
+  - E. Lucero
+  - J. Y. Mutus
+  - M. Neeley
+  - C. Neill
+  - P. Roushan
+  - D. Sank
+  - A. Vainsencher
+  - J. Wenner
+  - T. C. White
+  - John M. Martinis
+  year: 2017
+  journal: Applied Physics Letters
+  publication_date: 2017-07-11
+  arxiv: '1706.00879'
+  arxiv_date: 2017-06-03
+  doi: 10.1063/1.4993577
+  institutions:
+  - UC Santa Barbara
+  - Google
+  purpose:
+  - fabrication
+  - materials
+  extraction:
+    by: claude
+    date: '2026-11-30'
+    verified: false
+    notes: 'arXiv source (supplement). Single-photon Qi from the supplement table (order-of-magnitude values). Qubit
+      average T1: bandage-junction Xmon 49.4 µs vs ion-milled-substrate Xmon 9.5 µs; frequencies not stated.'
+  tags:
+  - bandage junction
+  - lift-off loss
+  notes: 'Headline: lift-off metal near the junction limits Q; ''bandage'' junction contacts raise Xmon T1 from
+    9.5 to 49.4 µs.'
+devices:
+- id: res_sapphire
+  description: Al CPW resonators on sapphire, etched vs lift-off center trace
+  materials: {substrate: sapphire, base_metal: Al}
+  resonators:
+  - id: sapphire_etched
+    geometry: cpw
+    Qi_low_power: 600000
+    n_photon_low: 1
+    stat: single
+    source: {kind: supplement, location: 'Supplementary table: resonator Qi'}
+    notes: w = 15 µm, g = 10 µm; etched center trace
+  - id: sapphire_liftoff
+    geometry: cpw
+    Qi_low_power: 300000
+    n_photon_low: 1
+    stat: single
+    source: {kind: supplement, location: 'Supplementary table: resonator Qi'}
+    notes: ion-milled lift-off center trace
+- id: res_silicon
+  description: Al CPW resonators on silicon, etched vs lift-off center trace
+  materials: {substrate: silicon, base_metal: Al}
+  resonators:
+  - id: silicon_etched
+    geometry: cpw
+    Qi_low_power: 2000000
+    n_photon_low: 1
+    stat: single
+    source: {kind: supplement, location: 'Supplementary table: resonator Qi'}
+    notes: w = 15 µm, g = 10 µm; etched center trace
+  - id: silicon_liftoff
+    geometry: cpw
+    Qi_low_power: 200000
+    n_photon_low: 1
+    stat: single
+    source: {kind: supplement, location: 'Supplementary table: resonator Qi'}
+    notes: ion-milled lift-off center trace
+- id: xmons
+  description: Xmon qubits with bandage junction contacts vs ion-milled substrate
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al, junction_style: overlap}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: bandage
+    type: transmon
+    subtype: Xmon, bandage contacts
+    tunable: true
+    source: {kind: supplement, location: Qubit T1 data}
+    coherence:
+    - quantity: T1
+      value_us: 49.4
+      stat: mean
+      source: {kind: supplement, location: Qubit T1 data}
+  - id: ion_milled
+    type: transmon
+    subtype: Xmon, ion-milled substrate
+    tunable: true
+    source: {kind: supplement, location: Qubit T1 data}
+    coherence:
+    - quantity: T1
+      value_us: 9.5
+      stat: mean
+      source: {kind: supplement, location: Qubit T1 data}
