@@ -1575,10 +1575,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1604.00916'
   kind: experiment
   priority: 7
+  record: bultink2016_active
 - id: 10.1103/revmodphys.93.025005
   title: Circuit quantum electrodynamics
   year: 2021
@@ -2203,10 +2204,11 @@
   collections:
   - Textbooks
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1304.3254'
   kind: experiment
   priority: 7
+  record: li2013_experimental
 - id: '2604.16216'
   title: A digitally controlled silicon quantum processing unit
   year: 2026
@@ -2276,10 +2278,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1208.0685'
   kind: experiment
   priority: 7
+  reason: theory (non-equilibrium QP modelling)
 - id: 10.1103/physrevapplied.20.014059
   title: Fano Interference in Microwave Resonator Measurements
   year: 2023
@@ -2709,10 +2712,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1410.3365'
   kind: experiment
   priority: 7
+  reason: fitting-method paper
 - id: 10.1103/physrevresearch.6.013329
   title: 'Circle fit optimization for resonator quality factor measurements: Point redistribution for
     maximal accuracy'
@@ -2926,10 +2930,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1509.08014'
   kind: experiment
   priority: 7
+  record: braumuller2016_concentric
 - id: '2512.23336'
   title: Novel qubits in hybrid semiconductor-superconductor nanostructures
   year: 2025
@@ -3719,10 +3724,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1005.5615'
   kind: experiment
   priority: 7
+  record: mallet2009_single
 - id: 10.1103/physrevapplied.23.024068
   title: Interferometric Purcell suppression of spontaneous emission in a superconducting qubit
   year: 2025
@@ -5248,9 +5254,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: brecht2015_demonstration
 - id: 10.1063/5.0203906
   title: Superconducting quantum memory with a suspended coaxial resonator
   year: 2024
@@ -5918,9 +5925,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 7
+  record: ofek2016_demonstrating
 - id: '2509.11535'
   title: Combinatorial optimization enhanced by shallow quantum circuits with 104 superconducting qubits
   year: 2025
@@ -6301,10 +6309,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1407.4769'
   kind: experiment
   priority: 7
+  reason: resonator Qi only in figures (text gives 1e5-1e6 range)
 - id: 10.1088/1361-6668/aae548
   title: Substrate surface engineering for high-quality silicon/aluminum superconducting resonators
   year: 2018
@@ -6375,10 +6384,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1010.6063'
   kind: experiment
   priority: 7
+  reason: loss tangents only; Qi in figures
 - id: 10.1103/physrevlett.95.210503
   title: Decoherence in Josephson Qubits from Dielectric Loss
   year: 2005
@@ -7316,10 +7326,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1007.2577'
   kind: experiment
   priority: 7
+  reason: TLS defect coherence, not qubit metrics
 - id: 10.1063/1.4744901
   title: A Josephson junction defect spectrometer for measuring two-level systems
   year: 2012

@@ -1,0 +1,66 @@
+paper:
+  key: mallet2009_single
+  title: Single-shot qubit readout in circuit quantum electrodynamics
+  authors:
+  - François Mallet
+  - Florian R. Ong
+  - Agustin Palacios-Laloy
+  - François Nguyen
+  - Patrice Bertet
+  - Denis Vion
+  - Daniel Esteve
+  year: 2009
+  journal: Nature Physics
+  publication_date: 2009-09-27
+  arxiv: '1005.5615'
+  arxiv_date: 2010-05-31
+  doi: 10.1038/nphys1400
+  institutions:
+  - CEA Saclay
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Readout contrast (max difference of S-curves, i.e. 1 - P(0|1) - P(1|0), 'total' definition)
+      86% direct and 92% with |1>→|2> shelving, converted to assignment fidelity 1 - (1-C)/2. Best contrast at qubit-resonator
+      detuning Δ = 0.38 GHz where T1 = 0.5 µs; qubit frequency not given explicitly.
+  tags:
+  - Josephson bifurcation amplifier
+  - single-shot readout
+  - transmon
+  notes: 'Headline: first single-shot transmon readout using a JBA-type nonlinear resonator; 92% contrast with shelving.'
+devices:
+- id: D1
+  description: Flux-tunable transmon capacitively coupled to a nonlinear CPW resonator (6.4535 GHz, Q = 685) acting
+    as a bifurcation amplifier
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: true
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 0.5
+      stat: single
+      source: {kind: text, location: 'main text, Δ = 0.38 GHz'}
+    notes: T1 Purcell-limited near the resonator
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.93
+    definition: assignment
+    stat: single
+    method: latching
+    source: {kind: text, location: main text}
+    notes: contrast 86% (total definition)
+  - qubits:
+    - Q
+    fidelity: 0.96
+    definition: assignment
+    stat: best
+    method: shelving
+    source: {kind: text, location: main text}
+    notes: contrast 92% with π12 shelving before latching readout

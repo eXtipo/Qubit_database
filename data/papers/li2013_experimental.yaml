@@ -1,0 +1,52 @@
+paper:
+  key: li2013_experimental
+  title: Experimental demonstrations of high-Q superconducting coplanar waveguide resonators
+  authors:
+  - HaiJie Li
+  - YiWen Wang
+  - LianFu Wei
+  - PinJia Zhou
+  - Qiang Wei
+  - ChunHai Cao
+  - YuRong Fang
+  - Yang Yu
+  - PeiHeng Wu
+  year: 2013
+  journal: Chinese Science Bulletin
+  publication_date: 2013-07-20
+  arxiv: '1304.3254'
+  arxiv_date: 2013-04-11
+  doi: 10.1007/s11434-013-5882-3
+  institutions: []
+  purpose:
+  - resonators
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Qi = 3.28e6 from |S21| minimum at 20 mK; drive power not stated, so stored as Qi_high_power
+      (not single-photon).
+  tags:
+  - Nb
+  - MKID
+  notes: 'Headline: meandered λ/4 Nb CPW resonators on Si with Qi ≈ 3.3e6 (power unspecified).'
+devices:
+- id: Nb_CPW
+  description: Meandered quarter-wave Nb CPW resonators (absorption type) on high-resistance Si
+  materials:
+    substrate: silicon
+    substrate_detail: 500 µm high-resistance
+    base_metal: Nb
+    base_thickness_nm: 160
+    deposition: sputtering
+    etch: dry_rie
+  resonators:
+  - id: R5
+    geometry: cpw
+    frequency_GHz: 1.8575
+    Qi_high_power: 3284500
+    Qc: 1806300
+    stat: single
+    temperature_mK: 20
+    source: {kind: text, location: main text}
+    notes: loaded Q = 1.1654e6; power not stated

@@ -1,0 +1,64 @@
+paper:
+  key: brecht2015_demonstration
+  title: Demonstration of superconducting micromachined cavities
+  authors:
+  - T. Brecht
+  - M. Reagor
+  - Y. Chu
+  - W. Pfaff
+  - C. Wang
+  - L. Frunzio
+  - M. H. Devoret
+  - R. J. Schoelkopf
+  year: 2015
+  arxiv: '1509.01119'
+  arxiv_date: 2015-09-03
+  institutions:
+  - Yale University
+  purpose:
+  - resonators
+  - fabrication
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Bulk cavity Qint values from text (frequency/power not stated for these); micromachined
+      cavity TE101 Qint at n̄ ≈ 7e3 photons (high power) and TE101 band 9.45-9.54 GHz (exact mode frequency not
+      given).
+  tags:
+  - micromachined cavity
+  - indium
+  - seam loss
+  notes: 'Headline: In-plated Cu cavities reach Qint = 8e7; first In-bonded Si micromachined cavity with Qint =
+    4.6e5.'
+devices:
+- id: In_plated_cavity
+  description: OFHC Cu rectangular cavity electroplated with 100 µm In (E-plane seam)
+  materials: {base_metal: In, base_metal_detail: 100 µm electroplated In on OFHC Cu}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: In_Eplane
+    geometry: 3d_cavity
+    Qi_low_power: 80000000
+    stat: best
+    source: {kind: text, location: main text}
+    notes: power not stated
+  - id: In_Hplane
+    geometry: 3d_cavity
+    Qi_low_power: 2700000
+    stat: single
+    source: {kind: text, location: main text}
+    notes: H-plane seam geometry; power not stated
+- id: micromachined
+  description: Si micromachined cavity, indium bonded
+  materials: {substrate: silicon, base_metal: In}
+  environment: {architecture: multilayer}
+  resonators:
+  - id: TE101
+    geometry: 3d_cavity
+    Qi_high_power: 460000
+    Qc: 140000
+    stat: best
+    temperature_mK: 20
+    source: {kind: text, location: Fig. caption}
+    notes: n̄ ≈ 7e3 photons; TE101 9.45-9.54 GHz across devices
