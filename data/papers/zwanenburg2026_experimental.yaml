@@ -1,0 +1,63 @@
+paper:
+  key: zwanenburg2026_experimental
+  title: Experimental Characterization and Modeling of Measurement-Induced State-Transitions in a Fluxonium Superconducting
+    Qubit
+  authors:
+  - Martijn F. S. Zwanenburg
+  - Jinlun Hu
+  - Eugene Y. Huang
+  - Figen Yilmaz
+  - Siddharth Singh
+  - Christian Kraglund Andersen
+  year: 2026
+  arxiv: '2606.17866'
+  arxiv_date: 2026-06-16
+  institutions:
+  - QuTech, Delft University of Technology
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: 'arXiv source. Average assignment fidelity F_a = (F_a^0 + F_a^1)/2: 86.1% with flux-pulse-assisted readout
+      (Δφ = 0.21), 82.9% at the flux symmetry point; 2 µs integration. Qubit coherence numbers not stated in text.'
+  tags:
+  - fluxonium
+  - MIST
+  - readout
+  notes: 'Headline: measurement-induced state transitions limit fluxonium dispersive readout; flux-pulse-assisted
+    point reaches F_a = 86.1%.'
+devices:
+- id: D1
+  description: Fluxonium with capacitively coupled readout resonator (6.79 GHz)
+  materials: {superinductor: jj_array}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: F
+    type: fluxonium
+    tunable: true
+    EJ_GHz: 2.571
+    EC_GHz: 0.872
+    EL_GHz: 0.449
+    source: {kind: table, location: 'Table: effective energy parameters'}
+    coherence: []
+  readout:
+  - qubits:
+    - F
+    fidelity: 0.861
+    definition: assignment
+    stat: best
+    duration_ns: 2000
+    method: dispersive
+    source: {kind: text, location: 'main text, Fig. 3'}
+    notes: flux-pulse-assisted readout point
+  - qubits:
+    - F
+    fidelity: 0.829
+    definition: assignment
+    stat: single
+    duration_ns: 2000
+    method: dispersive
+    source: {kind: text, location: main text}
+    notes: at flux symmetry point

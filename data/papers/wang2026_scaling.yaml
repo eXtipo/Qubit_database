@@ -1,0 +1,57 @@
+paper:
+  key: wang2026_scaling
+  title: Scaling Alternating-Bias-Assisted Annealing for Precision Transmon Frequency Targeting on Superconducting
+    Quantum Processors
+  authors:
+  - Xiqiao Wang
+  - Mark Field
+  - Teng Zhang
+  - Xian Wu
+  - Ferhat Aydinoglu
+  - Joel Howard
+  - Angela Q. Chen
+  - Sara Elzeiny
+  - Robert Smith
+  - Timothy McSorley
+  - Nicholas Sharac
+  - Eyob Sete
+  - Alysson Gold
+  - Hilal Cansizoglu
+  - Greg Stiehl
+  - Josh Mutus
+  - Kameshwar Yadavalli
+  - Andrew Bestwick
+  - Stefano Poletto
+  - Raja Katta
+  - David P. Pappas
+  year: 2026
+  arxiv: '2608.27789'
+  arxiv_date: 2026-08-27
+  institutions:
+  - Rigetti Computing
+  purpose:
+  - fabrication
+  - processor
+  extraction:
+    by: claude
+    date: '2026-12-09'
+    verified: false
+    notes: arXiv source. Only the processor-level median CZ fidelity (99.5%) is given numerically; benchmarking
+      method not specified in the sentence.
+  tags:
+  - ABAA
+  - frequency targeting
+  - Cepheus
+  notes: 'Headline: ABAA frequency trimming scaled to a 36-qubit quad-module processor (~30 MHz targeting); median
+    CZ 99.5%.'
+devices:
+- id: Cepheus-1-36Q
+  description: Rigetti Cepheus-1-36Q quad-module processor with ABAA-tuned tunable transmons
+  n_qubits_on_chip: 36
+  environment: {architecture: 2d_planar}
+  gates:
+  - kind: two
+    name: CZ
+    fidelity: 0.995
+    stat: median
+    source: {kind: text, location: 'main text, processor demonstration'}

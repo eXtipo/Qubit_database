@@ -1177,9 +1177,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: wang2026_scaling
 - id: 10.1088/1361-6668/acaa64
   title: Multi-mode architectures for noise-resilient superconducting qubits
   year: 2023
@@ -1249,10 +1250,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2601.04082'
   kind: experiment
   priority: 4
+  reason: Al resonator Qi only in figures
 - id: 10.1149/1.1837195
   title: Etching of Tantalum in Fluorine‐Containing High Density Plasmas
   year: 1996
@@ -1447,9 +1449,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: zwanenburg2026_experimental
 - id: 10.1103/revmodphys.82.1155
   title: Introduction to quantum noise, measurement, and amplification
   year: 2010
