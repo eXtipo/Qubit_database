@@ -1,0 +1,58 @@
+paper:
+  key: yang2025_gap
+  title: Superconducting Gap Engineering in Tantalum-Alloy-Based Resonators
+  authors:
+  - Chen Yang
+  - Faranak Bahrami
+  - Guangming Cheng
+  - Mayer Feldman
+  - Nana Shumiya
+  - Stephen A. Lyon
+  - Nan Yao
+  - Andrew A. Houck
+  - Nathalie P. de Leon
+  - Robert J. Cava
+  year: 2025
+  arxiv: '2510.15182'
+  arxiv_date: 2025-10-16
+  institutions:
+  - Princeton University
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv PDF (no LaTeX source). Transcribed 1 device(s): 1 resonator entry. Sources: Sec. Microwave losses
+      (Fig. 2). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: CPW resonator from Ta-Hf alloy (~83:17) film sputtered at 750 C for 2000 s on c-axis sapphire; Tc
+    enhanced ~40% vs Ta
+  materials:
+    substrate: sapphire
+    substrate_detail: c-axis HEMEX
+    substrate_treatment:
+    - piranha
+    base_metal: other:Ta-Hf alloy
+    base_metal_detail: Ta:Hf ~83:17 (EDS), single alloy target
+    deposition: sputtering
+    deposition_temperature_C: 750.0
+    etch: dry_icp
+    fab_notes: DC magnetron sputtering at ~14 nm/min for 2000 s; Cl-based ICP RIE; process otherwise as Place et
+      al. 2021
+  environment: {mxc_temperature_mK: 20.0}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 1000000.0
+    Qi_high_power: 40000000.0
+    stat: single
+    temperature_mK: 20.0
+    source: {kind: text, location: Sec. Microwave losses (Fig. 2)}
+    notes: '"Qint spans from approximately 1e6 at the lowest drive power to 4e7 at the highest"; similar range for
+      bare Ta devices'
+  qubits: []
+  gates: []
+  readout: []

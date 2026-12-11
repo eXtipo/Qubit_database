@@ -9909,10 +9909,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2510.09461'
   kind: experiment
   priority: 3
+  reason: simulation-only CZ scheme
 - id: '2510.15182'
   title: Superconducting Gap Engineering in Tantalum-Alloy-Based Resonators
   year: 2025
@@ -9920,10 +9921,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2510.15182'
   kind: experiment
   priority: 3
+  record: yang2025_gap
 - id: '2601.16369'
   title: Reducing TLS loss in tantalum CPW resonators using titanium sacrificial layers
   year: 2026
