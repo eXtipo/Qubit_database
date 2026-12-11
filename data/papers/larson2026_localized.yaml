@@ -1,0 +1,36 @@
+paper:
+  key: larson2026_localized
+  title: Localized quasiparticles in a fluxonium with quasi-two-dimensional amorphous kinetic inductors
+  authors:
+  - Trevyn F. Q. Larson
+  - Sarah Garcia Jones
+  - Tamás Kalmár
+  - Pablo Aramburu Sanchez
+  - Sai Pavan Chitta
+  - Varun Verma
+  - Kristen L. Genter
+  - Stephen T. Gill
+  - Katarina Cicak
+  - Sae Woo Nam
+  - Gergö Fülöp
+  - Jens Koch
+  - Raymond W. Simmonds
+  - András Gyenis
+  year: 2026
+  journal: Nature Communications
+  publication_date: 2026-02-21
+  arxiv: '2504.07950'
+  arxiv_date: 2025-04-10
+  doi: 10.1038/s41467-026-69709-1
+  institutions: []
+  purpose: []
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: TODO
+  materials: {}
+  environment: {}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

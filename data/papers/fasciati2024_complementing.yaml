@@ -1,0 +1,172 @@
+paper:
+  key: fasciati2024_complementing
+  title: Complementing the transmon by integrating a geometric shunt inductor
+  authors:
+  - Simone D. Fasciati
+  - Boris Shteynas
+  - Giulio Campanaro
+  - Mustafa Bakr
+  - Shuxiang Cao
+  - Vivek Chidambaram
+  - James Wills
+  - Peter J. Leek
+  year: 2024
+  arxiv: '2410.10416'
+  arxiv_date: 2024-10-14
+  institutions:
+  - University of Oxford
+  purpose:
+  - novel_qubit
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: A
+  description: 'Single inductively-shunted transmon (IST): single JJ shunted by a geometric meander inductor, coaxial
+    double-sided geometry'
+  materials:
+    substrate: silicon
+    substrate_treatment:
+    - boe
+    base_metal: Al
+    base_thickness_nm: 100.0
+    deposition: ebeam_evaporation
+    etch: wet
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    fab_notes: double-sided Al on intrinsic Si(100), qubit electrodes on one side and readout resonators on the
+      other
+  environment: {architecture: coaxial}
+  qubits:
+  - id: IST
+    type: other:inductively shunted transmon
+    tunable: true
+    frequency_GHz: 3.659
+    anharmonicity_MHz: 228.0
+    EC_GHz: 0.245
+    EJ_GHz: 14.9
+    coherence:
+    - quantity: T1
+      value_us: 37
+      uncertainty_us: 3
+      stat: mean
+      source: {kind: table, location: Supplementary Table (device overview)}
+      time_averaged: true
+      duration_h: 0.5
+    - quantity: T2_star
+      value_us: 39
+      uncertainty_us: 4
+      stat: mean
+      source: {kind: table, location: Supplementary Table (device overview)}
+      time_averaged: true
+      duration_h: 0.5
+    - quantity: T2_echo
+      value_us: 46
+      uncertainty_us: 3
+      stat: mean
+      source: {kind: table, location: Supplementary Table (device overview)}
+      time_averaged: true
+      duration_h: 0.5
+    source: {kind: table, location: Supplementary Table (device overview)}
+    notes: mean over 10 repetitions; uncertainty is std of repeated measurements
+    EL_GHz: 22.2
+    operating_point: half flux quantum (IST sweet spot)
+  gates: []
+  readout: []
+  resonators: []
+- id: B
+  description: IST capacitively coupled to a flux-tunable transmon; ZZ cancellation by opposite-sign anharmonicities;
+    red-sideband CZ
+  materials:
+    substrate: silicon
+    substrate_treatment:
+    - boe
+    base_metal: Al
+    base_thickness_nm: 100.0
+    deposition: ebeam_evaporation
+    etch: wet
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+  environment: {architecture: coaxial}
+  qubits:
+  - id: Tr
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.644
+    anharmonicity_MHz: -220.0
+    EC_GHz: 0.203
+    EJ_GHz: 21.2
+    coherence:
+    - quantity: T1
+      value_us: 38
+      uncertainty_us: 9
+      stat: mean
+      source: {kind: table, location: Supplementary Table (device overview)}
+      time_averaged: true
+      duration_h: 11.2
+    - quantity: T2_star
+      value_us: 18
+      uncertainty_us: 2
+      stat: mean
+      source: {kind: table, location: Supplementary Table (device overview)}
+      time_averaged: true
+      duration_h: 11.2
+    - quantity: T2_echo
+      value_us: 26
+      uncertainty_us: 3
+      stat: mean
+      source: {kind: table, location: Supplementary Table (device overview)}
+      time_averaged: true
+      duration_h: 11.2
+    source: {kind: table, location: Supplementary Table (device overview)}
+    notes: mean over 130 repetitions; uncertainty is std of repeated measurements
+    operating_point: integer flux quantum (max frequency)
+  - id: IST
+    type: other:inductively shunted transmon
+    tunable: true
+    frequency_GHz: 3.785
+    anharmonicity_MHz: 281.0
+    EC_GHz: 0.238
+    EJ_GHz: 19.4
+    coherence:
+    - quantity: T1
+      value_us: 47
+      uncertainty_us: 5
+      stat: mean
+      source: {kind: table, location: Supplementary Table (device overview)}
+      time_averaged: true
+      duration_h: 8.8
+    - quantity: T2_star
+      value_us: 12
+      uncertainty_us: 2
+      stat: mean
+      source: {kind: table, location: Supplementary Table (device overview)}
+      time_averaged: true
+      duration_h: 8.8
+    - quantity: T2_echo
+      value_us: 23
+      uncertainty_us: 2
+      stat: mean
+      source: {kind: table, location: Supplementary Table (device overview)}
+      time_averaged: true
+      duration_h: 8.8
+    source: {kind: table, location: Supplementary Table (device overview)}
+    notes: mean over 96 repetitions; uncertainty is std of repeated measurements
+    EL_GHz: 27.2
+    operating_point: half flux quantum (IST sweet spot)
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - Tr
+    - IST
+    fidelity: 0.958
+    uncertainty: 0.013
+    stat: single
+    method: irb
+    mechanism: microwave_activated
+    coupler: fixed capacitive
+    source: {kind: text, location: Sec. Sideband transitions; Fig. 4d}
+    notes: red-sideband |11>-|02> gate with IST biased away from sweet spot (IST T2* ~0.4 us there); fidelity averaged
+      over IRB data of both qubits
+  readout: []
+  resonators: []

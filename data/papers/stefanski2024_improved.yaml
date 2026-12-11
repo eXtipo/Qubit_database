@@ -1,0 +1,69 @@
+paper:
+  key: stefanski2024_improved
+  title: Improved fluxonium readout through dynamic flux pulsing
+  authors:
+  - Taryn V. Stefanski
+  - Figen Yilmaz
+  - Eugene Y. Huang
+  - Martijn F. S. Zwanenburg
+  - Siddharth Singh
+  - Siyu Wang
+  - Lukas J. Splitthoff
+  - Christian Kraglund Andersen
+  year: 2024
+  arxiv: '2411.13437'
+  arxiv_date: 2024-11-20
+  institutions:
+  - Delft University of Technology
+  - University of Bristol
+  purpose:
+  - readout
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Single fluxonium (100-JJ array inductor) with flux-pulse-assisted dispersive readout, no parametric
+    amplifier
+  materials:
+    substrate: silicon
+    substrate_detail: HR Si(100) >20 kOhm cm, 525 um
+    base_metal: NbTiN
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    superinductor: jj_array
+    surface_treatment:
+    - boe
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.377
+    EJ_GHz: 3.82
+    EC_GHz: 0.865
+    EL_GHz: 0.822
+    operating_point: half flux quantum (sweet spot)
+    coherence:
+    - quantity: T1
+      value_us: 10.0
+      stat: typical
+      source: {kind: text, location: Sec. Results}
+      notes: at Phi_ext/Phi0 = 0.6567 (3.47 GHz), the flux-pulsed readout point
+    source: {kind: text, location: Sec. Device; Table I}
+    notes: T1 ~10 us measured at the flux-pulsed readout point, not the sweet spot
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.943
+    definition: assignment
+    stat: best
+    duration_ns: 280.0
+    method: dispersive
+    multiplexed: false
+    source: {kind: table, location: Table I; Abstract}
+    notes: flux-pulse-assisted readout, no parametric amplifier (HEMT only, efficiency ~6%); SNR-limited assignment
+      fidelity 99.9% at 360 ns; limited by state initialization
+  gates: []
+  resonators: []

@@ -9188,10 +9188,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2404.08328'
   kind: experiment
   priority: 3
+  reason: numerical simulation of FTT coupler; no measured device data
 - id: '2410.10416'
   title: Complementing the transmon by integrating a geometric shunt inductor
   year: 2024
@@ -9199,10 +9200,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2410.10416'
   kind: experiment
   priority: 3
+  record: fasciati2024_complementing
 - id: '2411.13437'
   title: Improved fluxonium readout through dynamic flux pulsing
   year: 2024
@@ -9210,10 +9212,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2411.13437'
   kind: experiment
   priority: 3
+  record: stefanski2024_improved
 - id: '2501.16691'
   title: High-fidelity QND readout and measurement back-action in a Tantalum-based high-coherence fluxonium
     qubit
@@ -9234,10 +9237,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2504.07950'
   kind: experiment
   priority: 3
+  record: larson2026_localized
 - id: '2505.08104'
   title: Recovery dynamics of a gap-engineered transmon after a quasiparticle burst
   year: 2025
