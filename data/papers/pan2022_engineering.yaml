@@ -1,0 +1,430 @@
+paper:
+  key: pan2022_engineering
+  title: Engineering superconducting qubits to reduce quasiparticles and charge noise
+  authors:
+  - Xianchuang Pan
+  - Yuxuan Zhou
+  - Haolan Yuan
+  - Lifu Nie
+  - Weiwei Wei
+  - Libo Zhang
+  - Jian Li
+  - Song Liu
+  - Zhi Hao Jiang
+  - Gianluigi Catelani
+  - Ling Hu
+  - Fei Yan
+  - Dapeng Yu
+  year: 2022
+  journal: Nature Communications
+  publication_date: 2022-11-23
+  arxiv: '2202.01435'
+  arxiv_date: 2022-02-03
+  doi: 10.1038/s41467-022-34727-2
+  institutions:
+  - Southern University of Science and Technology
+  - International Quantum Academy
+  - Forschungszentrum Julich
+  purpose:
+  - noise_study
+  - coherence
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: S1
+  description: single-sided sapphire die; charge-sensitive qubits with varied pad geometry for parity-switching
+    study
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    fab_notes: base Al 100 nm in PLASSYS at 1 nm/s; junction leads ~30/40 nm; ion mill then 200 nm Al bandage layer
+  environment: {}
+  qubits:
+  - id: Q1
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC 3.34)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 24.4
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 22.8
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 4.473
+    EJ_GHz: 4.67
+    EC_GHz: 1.4
+  - id: Q2
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC 2.89)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 29.4
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 13.4
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 4.135
+    EJ_GHz: 4.27
+    EC_GHz: 1.48
+  - id: Q3
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC 2.93)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 16.7
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 14.1
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 4.289
+    EJ_GHz: 4.45
+    EC_GHz: 1.52
+  - id: Q4
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC 3.03)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 25.8
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 20.9
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 4.469
+    EJ_GHz: 4.63
+    EC_GHz: 1.53
+  - id: Q5
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC 2.94)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 22.0
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 22.3
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 4.364
+    EJ_GHz: 4.52
+    EC_GHz: 1.54
+  - id: Q6
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC 2.98)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 23.8
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 3.0
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 4.414
+    EJ_GHz: 4.59
+    EC_GHz: 1.54
+  gates: []
+  readout: []
+  resonators: []
+- id: S3
+  description: single-sided sapphire die; charge-sensitive qubits with varied pad geometry for parity-switching
+    study
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    fab_notes: base Al 100 nm in PLASSYS at 1 nm/s; junction leads ~30/40 nm; ion mill then 200 nm Al bandage layer
+  environment: {}
+  qubits:
+  - id: Q1
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC 2.17)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 54.2
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 76.9
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 3.126
+    EJ_GHz: 3.23
+    EC_GHz: 1.49
+  - id: Q2
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC 2.23)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 42.0
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 400.0
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 3.279
+    EJ_GHz: 3.36
+    EC_GHz: 1.51
+  gates: []
+  readout: []
+  resonators: []
+- id: S4
+  description: single-sided sapphire die; charge-sensitive qubits with varied pad geometry for parity-switching
+    study
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    fab_notes: base Al 100 nm in PLASSYS at 1 nm/s; junction leads ~30/40 nm; ion mill then 200 nm Al bandage layer
+  environment: {}
+  qubits:
+  - id: Q3
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC 28.09)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 4.4
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 7.2
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 6.067
+    EJ_GHz: 12.25
+    EC_GHz: 0.44
+  - id: Q4
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC 38.66)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 12.3
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 14.0
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 6.5401
+    EJ_GHz: 15.31
+    EC_GHz: 0.4
+  gates: []
+  readout: []
+  resonators: []
+- id: S5
+  description: single-sided sapphire die; charge-sensitive qubits with varied pad geometry for parity-switching
+    study
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    fab_notes: base Al 100 nm in PLASSYS at 1 nm/s; junction leads ~30/40 nm; ion mill then 200 nm Al bandage layer
+  environment: {}
+  qubits:
+  - id: Q4
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC 27.88)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 8.6
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 45.7
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 5.984
+    EJ_GHz: 11.99
+    EC_GHz: 0.43
+  - id: Q5
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC --)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 13.1
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 28.3
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 6.061
+  - id: Q6
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC --)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 16.1
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 22.6
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 5.8345
+  gates: []
+  readout: []
+  resonators: []
+- id: S8
+  description: flip-chip device; charge-sensitive qubits with varied pad geometry for parity-switching study
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    fab_notes: base Al 100 nm in PLASSYS at 1 nm/s; junction leads ~30/40 nm; ion mill then 200 nm Al bandage layer
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: Q2
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC 1.82)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 55.3
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 3.1
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 2.281
+    EJ_GHz: 2.35
+    EC_GHz: 1.29
+  - id: Q5
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC 6.74)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 39.2
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 3.858
+    EJ_GHz: 4.45
+    EC_GHz: 0.66
+  - id: Q7
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC 9.92)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 13.8
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 25.1
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 3.712
+    EJ_GHz: 4.84
+    EC_GHz: 0.49
+  - id: Q8
+    type: transmon
+    subtype: offset-charge-sensitive (EJ/EC 12.58)
+    tunable: true
+    operating_point: minimum qubit frequency at n_g = 0
+    source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    coherence:
+    - quantity: T1
+      value_us: 35.3
+      stat: single
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    - quantity: Tphi
+      value_us: 19.3
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. Table 1 (device parameters and setup)}
+    frequency_GHz: 4.059
+    EJ_GHz: 5.79
+    EC_GHz: 0.46
+  gates: []
+  readout: []
+  resonators: []

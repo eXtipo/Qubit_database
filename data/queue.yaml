@@ -2814,10 +2814,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2203.06586'
   kind: experiment
   priority: 4
+  record: iaia2022_phonon
 - id: '2502.17901'
   title: Enhancing Intrinsic Quality Factors Approaching 10 Million in Superconducting Planar Resonators
     via Spiral Geometry
@@ -4762,10 +4763,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2202.01435'
   kind: experiment
   priority: 4
+  record: pan2022_engineering
 - id: 10.1038/s43246-023-00351-w
   title: Hard superconducting gap in germanium
   year: 2023
@@ -5978,10 +5980,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2111.06414'
   kind: experiment
   priority: 4
+  record: eickbusch2022_fast
 - id: 10.1126/science.1226897
   title: Quantum back-action of variable-strength measurement
   year: 2013
@@ -6607,9 +6610,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: simulation study
 - id: 10.1109/tmtt.2020.2995894
   title: Analytical modeling of participation reduction in superconducting coplanar resonator and qubit
     designs through substrate trenching

@@ -1,0 +1,65 @@
+paper:
+  key: eickbusch2022_fast
+  title: Fast universal control of an oscillator with weak dispersive coupling to a qubit
+  authors:
+  - Alec Eickbusch
+  - Volodymyr Sivak
+  - Andy Z. Ding
+  - Salvatore S. Elder
+  - Shantanu R. Jha
+  - Jayameenakshi Venkatraman
+  - Baptiste Royer
+  - S. M. Girvin
+  - Robert J. Schoelkopf
+  - Michel H. Devoret
+  year: 2022
+  journal: Nature Physics
+  publication_date: 2022-10-17
+  arxiv: '2111.06414'
+  arxiv_date: 2021-11-11
+  doi: 10.1038/s41567-022-01776-9
+  institutions:
+  - Yale University
+  purpose:
+  - gates
+  - error_correction
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: 3D Al cavity (5.26 GHz) weakly dispersively coupled to transmon; echoed-conditional-displacement
+    control
+  materials: {substrate: sapphire, junction_material: Al/AlOx/Al}
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: cavity
+    type: bosonic_fock
+    frequency_GHz: 5.26
+    source: {kind: text, location: Main text (device description)}
+    coherence:
+    - quantity: T1
+      value_us: 436
+      stat: single
+      source: {kind: text, location: Main text (device description)}
+    notes: single-photon state prepared with 98 +- 1% fidelity; 11.1 dB intracavity squeezing
+  - id: transmon
+    type: transmon
+    frequency_GHz: 6.65
+    anharmonicity_MHz: -193
+    source: {kind: supplement, location: Supp. table (system parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 50
+      stat: single
+      source: {kind: supplement, location: Supp. table (system parameters)}
+    - quantity: T2_star
+      value_us: 30
+      stat: single
+      source: {kind: supplement, location: Supp. table (system parameters)}
+    - quantity: T2_echo
+      value_us: 65
+      stat: single
+      source: {kind: supplement, location: Supp. table (system parameters)}
+    notes: T1 drops to 30 us with 900 cavity photons
+  gates: []
+  readout: []
+  resonators: []

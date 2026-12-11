@@ -1,0 +1,133 @@
+paper:
+  key: iaia2022_phonon
+  title: Phonon downconversion to suppress correlated errors in superconducting qubits
+  authors:
+  - V. Iaia
+  - J. Ku
+  - A. Ballard
+  - C. P. Larson
+  - E. Yelton
+  - C. H. Liu
+  - S. Patel
+  - R. McDermott
+  - B. L. T. Plourde
+  year: 2022
+  journal: Nature Communications
+  publication_date: 2022-10-28
+  arxiv: '2203.06586'
+  arxiv_date: 2022-03-13
+  doi: 10.1038/s41467-022-33997-0
+  institutions:
+  - Syracuse University
+  - University of Wisconsin-Madison
+  purpose:
+  - noise_study
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: non-Cu
+  description: Three charge-sensitive Nb transmons, 55 nm Nb, no backside Cu
+  n_qubits_on_chip: 3
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity, double-side polished
+    substrate_treatment:
+    - hf_dip
+    base_metal: Nb
+    base_thickness_nm: 55
+    deposition: sputtering
+    etch: dry_rie
+  environment: {}
+  qubits:
+  - id: QA
+    type: transmon
+    subtype: charge-sensitive
+    frequency_GHz: 4.6555
+    source: {kind: supplement, location: Methods table "Qubit Parameters"}
+    coherence:
+    - quantity: T1
+      value_us: 34
+      stat: mean
+      source: {kind: supplement, location: Methods table "Qubit Parameters"}
+      notes: sigma(T1) = 10 us
+    notes: EJ/EC = 24
+  - id: QB
+    type: transmon
+    subtype: charge-sensitive
+    frequency_GHz: 4.7363
+    source: {kind: supplement, location: Methods table "Qubit Parameters"}
+    coherence:
+    - quantity: T1
+      value_us: 20
+      stat: mean
+      source: {kind: supplement, location: Methods table "Qubit Parameters"}
+      notes: sigma(T1) = 2 us
+    notes: EJ/EC = 26
+  - id: QC
+    type: transmon
+    subtype: charge-sensitive
+    frequency_GHz: 4.8408
+    source: {kind: supplement, location: Methods table "Qubit Parameters"}
+    coherence:
+    - quantity: T1
+      value_us: 16
+      stat: mean
+      source: {kind: supplement, location: Methods table "Qubit Parameters"}
+      notes: sigma(T1) = 2 us
+    notes: EJ/EC = 25
+  gates: []
+  readout: []
+  resonators: []
+- id: Cu
+  description: Three charge-sensitive Nb transmons, 80 nm Nb, 10-um electrodeposited Cu phonon-downconversion islands
+    on chip backside
+  n_qubits_on_chip: 3
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity, double-side polished
+    substrate_treatment:
+    - hf_dip
+    base_metal: Nb
+    base_thickness_nm: 80
+    deposition: sputtering
+    etch: dry_rie
+  environment: {}
+  qubits:
+  - id: QA
+    type: transmon
+    subtype: charge-sensitive
+    frequency_GHz: 4.9959
+    source: {kind: supplement, location: Methods table "Qubit Parameters"}
+    coherence:
+    - quantity: T1
+      value_us: 16
+      stat: mean
+      source: {kind: supplement, location: Methods table "Qubit Parameters"}
+      notes: sigma(T1) = 3 us
+    notes: EJ/EC = 29
+  - id: QB
+    type: transmon
+    subtype: charge-sensitive
+    frequency_GHz: 5.2536
+    source: {kind: supplement, location: Methods table "Qubit Parameters"}
+    coherence:
+    - quantity: T1
+      value_us: 21
+      stat: mean
+      source: {kind: supplement, location: Methods table "Qubit Parameters"}
+      notes: sigma(T1) = 5 us
+    notes: EJ/EC = 32
+  - id: QC
+    type: transmon
+    subtype: charge-sensitive
+    frequency_GHz: 5.319
+    source: {kind: supplement, location: Methods table "Qubit Parameters"}
+    coherence:
+    - quantity: T1
+      value_us: 13
+      stat: mean
+      source: {kind: supplement, location: Methods table "Qubit Parameters"}
+      notes: sigma(T1) = 4 us
+    notes: EJ/EC = 31
+  gates: []
+  readout: []
+  resonators: []
