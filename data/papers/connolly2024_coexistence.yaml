@@ -1,0 +1,62 @@
+paper:
+  key: connolly2024_coexistence
+  title: Coexistence of Nonequilibrium Density and Equilibrium Energy Distribution of Quasiparticles in a Superconducting
+    Qubit
+  authors:
+  - Thomas Connolly
+  - Pavel D. Kurilovich
+  - Spencer Diamond
+  - Heekun Nho
+  - Charlotte G. L. Bøttcher
+  - Leonid I. Glazman
+  - Valla Fatemi
+  - Michel H. Devoret
+  year: 2024
+  journal: Physical Review Letters
+  publication_date: 2024-05-20
+  arxiv: '2302.12330'
+  arxiv_date: 2023-02-23
+  doi: 10.1103/physrevlett.132.217001
+  institutions:
+  - Yale University
+  purpose:
+  - noise_study
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: T1
+  description: Offset-charge-sensitive transmon (EJ/EC = 17.5) in 3D Al cavity; parity-switching study with Eccosorb
+    filters and sealed shields
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    fab_notes: two Al films (20 nm and 30 nm) in single double-angle deposition; PMMA/MMA bilayer e-beam lithography
+  environment:
+    architecture: 3d_cavity
+    ir_shielding: true
+    notes: Eccosorb CR-110 filters up to 63 mm; indium-sealed shield gives lowest parity switching (0.14 /s)
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.826
+    EJ_GHz: 6.24
+    EC_GHz: 0.357
+    operating_point: offset charge n_g = 0
+    source: {kind: text, location: Device section}
+    coherence:
+    - quantity: T1
+      value_us: 193
+      uncertainty_us: 25
+      stat: single
+      source: {kind: text, location: Device section}
+    - quantity: T2_star
+      value_us: 5
+      uncertainty_us: 1
+      stat: single
+      source: {kind: text, location: Device section}
+      notes: limited by charge dispersion (EJ/EC = 17.5)
+  gates: []
+  readout: []
+  resonators: []

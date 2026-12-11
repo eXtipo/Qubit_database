@@ -1,0 +1,152 @@
+paper:
+  key: lacroix2025_fast
+  title: Fast Flux-Activated Leakage Reduction for Superconducting Quantum Circuits
+  authors:
+  - Nathan Lacroix
+  - Luca Hofele
+  - Ants Remm
+  - Othmane Benhayoune-Khadraoui
+  - Alexander McDonald
+  - Ross Shillito
+  - Stefania Lazar
+  - Christoph Hellings
+  - François Swiadek
+  - Dante Colao-Zanuz
+  - Alexander Flasby
+  - Mohsen Bahrami Panah
+  - Michael Kerschbaum
+  - Graham J. Norris
+  - Alexandre Blais
+  - Andreas Wallraff
+  - Sebastian Krinner
+  year: 2025
+  journal: Physical Review Letters
+  publication_date: 2025-03-25
+  arxiv: '2309.07060'
+  arxiv_date: 2023-09-13
+  doi: 10.1103/physrevlett.134.120601
+  institutions:
+  - ETH Zurich
+  - Universite de Sherbrooke
+  purpose:
+  - error_correction
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: ETH17
+  description: Three qubits (D1, A, D2) of a 17-qubit surface-code device similar to Krinner 2022; flux-modulation
+    leakage reduction unit (~50 ns, 2.5e-3 error) on qubit A
+  n_qubits_on_chip: 17
+  materials: {}
+  environment: {purcell_filter: true}
+  qubits:
+  - id: D1
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.041
+    anharmonicity_MHz: -167
+    operating_point: idle frequency
+    source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+    coherence:
+    - quantity: T1
+      value_us: 29
+      stat: single
+      source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+    - quantity: T2_star
+      value_us: 39
+      stat: single
+      source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+    - quantity: T2_echo
+      value_us: 51
+      stat: single
+      source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+  - id: A
+    type: transmon
+    tunable: true
+    frequency_GHz: 6.281
+    anharmonicity_MHz: -154
+    operating_point: idle frequency
+    source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+    coherence:
+    - quantity: T1
+      value_us: 21
+      stat: single
+      source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+    - quantity: T2_star
+      value_us: 34
+      stat: single
+      source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+    - quantity: T2_echo
+      value_us: 35
+      stat: single
+      source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+  - id: D2
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.999
+    anharmonicity_MHz: -167
+    operating_point: idle frequency
+    source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+    coherence:
+    - quantity: T1
+      value_us: 64
+      stat: single
+      source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+    - quantity: T2_star
+      value_us: 79
+      stat: single
+      source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+    - quantity: T2_echo
+      value_us: 99
+      stat: single
+      source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+  gates:
+  - kind: two
+    name: other:unspecified (not named in paper)
+    qubits:
+    - D1
+    - A
+    fidelity: 0.9918
+    stat: single
+    source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+    notes: table lists two-qubit gate errors 0.82% and 0.73% spanning the D1|A|D2 columns; pair assignment inferred
+      from table layout
+  - kind: two
+    name: other:unspecified (not named in paper)
+    qubits:
+    - A
+    - D2
+    fidelity: 0.9927
+    stat: single
+    source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+    notes: table lists two-qubit gate errors 0.82% and 0.73% spanning the D1|A|D2 columns; pair assignment inferred
+      from table layout
+  readout:
+  - qubits:
+    - D1
+    fidelity: 0.9944
+    definition: other
+    stat: single
+    amplifier: twpa
+    multiplexed: true
+    source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+    notes: '"two-state readout error" 0.56% (definition not stated); three-state error 1.29%'
+  - qubits:
+    - A
+    fidelity: 0.9946
+    definition: other
+    stat: single
+    amplifier: twpa
+    multiplexed: true
+    source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+    notes: '"two-state readout error" 0.54% (definition not stated); three-state error 1.53%'
+  - qubits:
+    - D2
+    fidelity: 0.9948
+    definition: other
+    stat: single
+    amplifier: twpa
+    multiplexed: true
+    source: {kind: supplement, location: 'App. A, Table (qubit parameters)'}
+    notes: '"two-state readout error" 0.52% (definition not stated); three-state error 1.53%'
+  resonators: []

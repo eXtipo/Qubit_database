@@ -1,0 +1,73 @@
+paper:
+  key: fechant2025_offset
+  title: Offset Charge Dependence of Measurement-Induced Transitions in Transmons
+  authors:
+  - Mathieu Féchant
+  - Marie Frédérique Dumas
+  - Denis Bénâtre
+  - Nicolas Gosling
+  - Philipp Lenhard
+  - Martin Spiecker
+  - Simon Geisert
+  - Sören Ihssen
+  - Wolfgang Wernsdorfer
+  - Benjamin D’Anjou
+  - Alexandre Blais
+  - Ioan M. Pop
+  year: 2025
+  journal: Physical Review Letters
+  publication_date: 2025-10-29
+  arxiv: '2505.00674'
+  arxiv_date: 2025-05-01
+  doi: 10.1103/yljv-b4kj
+  institutions:
+  - Karlsruhe Institute of Technology
+  - Universite de Sherbrooke
+  purpose:
+  - readout
+  - noise_study
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: A
+  description: Shallow flux-tunable transmon, EJ/EC ~ 18.5 (charge dispersion ~9 MHz)
+  materials: {}
+  environment:
+    notes: copper waveguide sample holder in shielding barrel (eccosorb-coated Cu, Al cylinder, Cryoperm)
+  qubits:
+  - id: A
+    type: transmon
+    tunable: true
+    EC_GHz: 0.365
+    EJ_GHz: 6.71
+    operating_point: flux sweet spot
+    source: {kind: text, location: Sec. II (device A)}
+    coherence:
+    - quantity: T1
+      value_us: 30
+      stat: single
+      source: {kind: text, location: Sec. II (device A), note: T1 ~ 30 us at the sweet spot}
+  gates: []
+  readout: []
+  resonators: []
+- id: B
+  description: Flux-tunable transmon, EJ/EC <= 40.2
+  materials: {}
+  environment:
+    notes: copper waveguide sample holder in shielding barrel (eccosorb-coated Cu, Al cylinder, Cryoperm)
+  qubits:
+  - id: B
+    type: transmon
+    tunable: true
+    frequency_GHz: 3.604
+    EC_GHz: 0.217
+    EJ_GHz: 8.72
+    operating_point: flux sweet spot
+    source: {kind: text, location: Sec. II (device B); Fig. 4 caption}
+    coherence:
+    - quantity: T1
+      value_us: 50
+      stat: single
+      source: {kind: text, location: Sec. II (device B), note: T1 ~ 50 us at the sweet spot}
+  gates: []
+  readout: []
+  resonators: []

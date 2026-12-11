@@ -42,10 +42,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2302.12330'
   kind: experiment
   priority: 4
+  record: connolly2024_coexistence
 - id: '2611.23165'
   title: Teleportation of Logical Qubits using Lattice Surgery with Superconducting Circuits
   year: 2026
@@ -447,9 +448,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: calibration/radiation/fab-reproducibility/spectroscopy method; no coherence benchmarks
 - id: '2610.10432'
   title: Dynamically protected erasure qubit via low-frequency charge driving
   year: 2026
@@ -493,9 +495,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: calibration/radiation/fab-reproducibility/spectroscopy method; no coherence benchmarks
 - id: '2609.26880'
   title: Bosonic Error Correction with Fluxonium
   year: 2026
@@ -1242,9 +1245,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: no arXiv version; publisher PDF not reachable
 - id: 10.1103/mwsd-q1zm
   title: Surface Optimization of Superconducting Aluminum Resonators for Robust Quantum Device Fabrication
   year: 2026
@@ -1369,10 +1373,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2406.08066'
   kind: experiment
   priority: 4
+  reason: calibration/radiation/fab-reproducibility/spectroscopy method; no coherence benchmarks
 - id: 10.1063/pt.3.5291
   title: Quasiparticle poisoning in superconducting quantum computers
   year: 2023
@@ -1646,9 +1651,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: noise-injection purity dynamics; no coherence benchmarks
 - id: '2507.10676'
   title: 'Manarat: A Scalable QICK-Based Control System for Superconducting Quantum Processors Supporting
     Synchronized Control of 10 Flux-Tunable Qubits'
@@ -2655,10 +2661,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2109.11742'
   kind: experiment
   priority: 4
+  reason: resonator Qi only in figures
 - id: 10.1103/physrevapplied.13.054079
   title: Characterizing and optimizing qubit coherence based on SQUID geometry
   year: 2020
@@ -2912,9 +2919,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: review
 - id: 10.1063/5.0075909
   title: Operating in a deep underground facility improves the locking of gradiometric fluxonium qubits
     at the sweet spots
@@ -4406,9 +4414,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: no arXiv version; publisher PDF not reachable
 - id: 10.1021/acs.nanolett.4c05539
   title: Gatemon qubit on a germanium quantum-well heterostructure
   year: 2025
@@ -4442,10 +4451,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2310.20661'
   kind: experiment
   priority: 4
+  reason: Ge hole-photon coupling (not SC qubit)
 - id: 10.1038/s41467-025-57252-4
   title: Strong charge-photon coupling in planar germanium enabled by granular aluminium superinductors
   year: 2025
@@ -6624,10 +6634,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2310.06621'
   kind: experiment
   priority: 4
+  record: gao2025_effects
 - id: 10.1038/s41586-024-07941-9
   title: High-coherence superconducting qubits made using industry-standard, advanced semiconductor manufacturing
   year: 2024
@@ -6819,9 +6830,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: atomic (cold-atom) Josephson junctions
 - id: '2511.06096'
   title: Converting coherence into work with a fully quantum engine
   year: 2025
@@ -6841,9 +6853,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: lisenfeld2025_mapping
 - id: '2511.06533'
   title: Flux-modulated tunable interaction regimes in two strongly nonlinear oscillators
   year: 2025
@@ -6852,9 +6865,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: parametric coupler simulation; no coherence values
 - id: '2511.06291'
   title: Spontaneous emission of a three-level artificial atom in a one-dimensional open waveguide
   year: 2025
@@ -6960,10 +6974,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2506.04631'
   kind: experiment
   priority: 4
+  reason: THz imaging; T1 only in figure
 - id: '2504.03481'
   title: Native-oxide-passivated trilayer junctions for superconducting qubits
   year: 2025
@@ -7224,10 +7239,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2503.04610'
   kind: experiment
   priority: 4
+  reason: calibration/radiation/fab-reproducibility/spectroscopy method; no coherence benchmarks
 - id: 10.1103/physrevapplied.23.044054
   title: Mitigating Losses of Superconducting Qubits Strongly Coupled to Defect Modes
   year: 2025
@@ -7249,10 +7265,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2309.07060'
   kind: experiment
   priority: 4
+  record: lacroix2025_fast
 - id: 10.1021/acs.nanolett.4c01791
   title: Electric Dipole Coupling of a Bilayer Graphene Quantum Dot to a High-Impedance Microwave Resonator
   year: 2024
@@ -7412,10 +7429,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2401.02738'
   kind: experiment
   priority: 4
+  reason: photon-photon nonlinearity; no qubit coherence
 - id: 10.1103/physrevb.77.180502
   title: Suppressing charge noise decoherence in superconducting charge qubits
   year: 2008
@@ -7557,9 +7575,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: Dolan bridge mechanics
 - id: 10.1103/physrevapplied.22.054021
   title: Parametrically controlled microwave-photonic interface for the fluxonium
   year: 2024
@@ -7650,9 +7669,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: cochran2026_experimental
 - id: '2511.08931'
   title: All-nitride superconducting qubits based on atomic layer deposition
   year: 2025
@@ -7719,9 +7739,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: TI-junction transmon design; no measured coherence
 - id: '2402.02118'
   title: Generalized transmon Hamiltonian for Andreev spin qubits
   year: 2024
@@ -7795,10 +7816,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2505.00674'
   kind: experiment
   priority: 4
+  record: fechant2025_offset
 - id: '2501.18521'
   title: Impact of qubit anharmonicity on near-resonant Rabi oscillations
   year: 2025

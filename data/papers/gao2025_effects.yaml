@@ -1,0 +1,70 @@
+paper:
+  key: gao2025_effects
+  title: The effects of disorder in superconducting materials on qubit coherence
+  authors:
+  - Ran Gao
+  - Feng Wu
+  - Hantao Sun
+  - Jianjun Chen
+  - Hao Deng
+  - Xizheng Ma
+  - Xiaohe Miao
+  - Zhijun Song
+  - Xin Wan
+  - Fei Wang
+  - Tian Xia
+  - Make Ying
+  - Chao Zhang
+  - Yaoyun Shi
+  - Hui-Hai Zhao
+  - Chunqing Deng
+  year: 2025
+  journal: Nature Communications
+  publication_date: 2025-04-16
+  arxiv: '2310.06621'
+  arxiv_date: 2023-10-10
+  doi: 10.1038/s41467-025-58745-y
+  institutions:
+  - Zhongguancun Laboratory
+  - Westlake University
+  - Z-Axis Quantum
+  purpose:
+  - coherence
+  - materials
+  - novel_qubit
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: best
+  description: Fluxonium with spinodal TiAlN superinductor; best of ~30 devices (Fig. 1c-d), at flux frustration
+  materials:
+    substrate: sapphire
+    substrate_detail: single-side-polished
+    base_metal: TiN
+    base_thickness_nm: 100
+    deposition: sputtering
+    etch: wet
+    junction_style: manhattan
+    superinductor: nanowire_kinetic
+    fab_notes: Ti_xAl_{1-x}N films sputtered at 300 C, patterned, annealed 30 min (900-1100 C, Ar or N2) to induce
+      spinodal segregation; TiN backbone wet-etched via SiNx hardmask; DHF rinse; inductor wire ICP Cl-etched; shadow-evaporated
+      Manhattan JJ with ion-mill clean
+  environment: {magnetic_shielding: true, notes: 'Cu, Al and mu-metal shields around sample'}
+  qubits:
+  - id: best
+    type: fluxonium
+    tunable: true
+    operating_point: flux frustration (half flux quantum)
+    coherence:
+    - quantity: T1
+      value_us: 65
+      stat: best
+      source: {kind: text, location: 'Results, coherence measurement paragraph', note: T_1 ~ 65 us}
+    - quantity: T2_echo
+      value_us: 78.2
+      stat: best
+      source: {kind: text, location: 'Results, coherence measurement paragraph', note: 'T_{2e} ~ 78.2 us'}
+    notes: Device ID not stated for the headline values; Supp. Table 1 lists EC/EJ/EL and T_eff for 30 devices (D1-D13)
+      but no per-device T1.
+  gates: []
+  readout: []
+  resonators: []

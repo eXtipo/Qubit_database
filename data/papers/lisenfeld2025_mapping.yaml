@@ -1,0 +1,64 @@
+paper:
+  key: lisenfeld2025_mapping
+  title: Mapping the positions of Two-Level-Systems on the surface of a superconducting transmon qubit
+  authors:
+  - Jürgen Lisenfeld
+  - Alexander K. Händel
+  - Etienne Daum
+  - Benedikt Berlitz
+  - Alexander Bilmes
+  - Alexey V. Ustinov
+  year: 2025
+  arxiv: '2511.05365'
+  arxiv_date: 2025-11-07
+  institutions:
+  - Karlsruhe Institute of Technology
+  - Google Research
+  purpose:
+  - materials
+  - noise_study
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: Q1
+  description: Xmon-style tunable transmon with four on-chip gate electrodes for TLS E-field tuning/localization
+  materials:
+    substrate: sapphire
+    substrate_treatment:
+    - piranha
+    - o2_ash
+    - anneal
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: ebeam_evaporation
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    fab_notes: wafer piranha-cleaned 10 min, O2 plasma 10 min, tempered 200 C 2 h in evaporator; optical lithography
+      + dry etch for ground plane/island; 3-angle shadow evaporation avoiding stray junctions; base Al oxidized
+      in situ 10 min at 30 mbar O2
+  environment: {mxc_temperature_mK: 25}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.56
+    EC_GHz: 0.229
+    EJ_GHz: 23.4
+    operating_point: max frequency (5.56 GHz); measured 5-5.5 GHz
+    coherence:
+    - quantity: T1
+      value_us: 8
+      stat: best
+      source: {kind: table, location: Table 1 (appendix parameters), note: observed maximum qubit T1 8 us}
+    - quantity: T1
+      value_us: 5
+      stat: mean
+      source: {kind: table, location: Table 1 (appendix parameters), note: qubit T1-time averaged over frequency
+          5 us}
+      notes: averaged over operating frequency
+    notes: T1 limited by radiative loss to the nearby gate electrodes; similar qubits without electrodes reach 10-20
+      us.
+    source: {kind: table, location: Table 1 (appendix parameters)}
+  gates: []
+  readout: []
+  resonators: []
