@@ -1,0 +1,59 @@
+paper:
+  key: kowsari2021_fabrication
+  title: Fabrication and surface treatment of electron-beam evaporated niobium for low-loss coplanar waveguide resonators
+  authors:
+  - D. Kowsari
+  - K. Zheng
+  - J. T. Monroe
+  - N. J. Thobaben
+  - X. Du
+  - P. M. Harrington
+  - E. A. Henriksen
+  - D. S. Wisbey
+  - K. W. Murch
+  year: 2021
+  journal: Applied Physics Letters
+  publication_date: 2021-09-27
+  arxiv: '2108.05354'
+  arxiv_date: 2021-08-11
+  doi: 10.1063/5.0066441
+  institutions:
+  - Washington University in St. Louis
+  - Saint Louis University
+  - MIT
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: Sec. Results (Fig. 3). Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Quarter-wave Nb CPW resonators (5.2-7 GHz) from UHV e-beam evaporated Nb, post-fabrication cleaned
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity Si(100)
+    base_metal: Nb
+    base_thickness_nm: 200.0
+    deposition: ebeam_evaporation
+    surface_treatment:
+    - piranha
+    - boe
+    fab_notes: UHV electron-beam evaporated Nb; post-fabrication piranha + BOE clean
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 1130000.0
+    stat: mean
+    tls_loss: 3.2e-07
+    source: {kind: text, location: Sec. Results (Fig. 3)}
+    notes: average low-power Qi of post-cleaned devices; best single-photon Qi 1.06e6 quoted elsewhere; tls_loss
+      is the filling-factor-weighted F*delta_TLS average (0.32 ppm), untreated devices ~1.21 ppm; gap/width 2/3
+      um
+  qubits: []
+  gates: []
+  readout: []

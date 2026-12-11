@@ -1,0 +1,68 @@
+paper:
+  key: lecocq2021_control
+  title: Control and readout of a superconducting qubit using a photonic link
+  authors:
+  - F. Lecocq
+  - F. Quinlan
+  - K. Cicak
+  - J. Aumentado
+  - S. A. Diddams
+  - J. D. Teufel
+  year: 2021
+  journal: Nature
+  publication_date: 2021-03-24
+  arxiv: '2009.01167'
+  arxiv_date: 2020-09-02
+  doi: 10.1038/s41586-021-03268-x
+  institutions:
+  - NIST
+  - University of Colorado Boulder
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T2_star); 1 readout entry. Sources: Methods;
+      Fig. 2c caption; main text; Sec. readout (Fig. 2b). Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: D1
+  description: 3D-cavity transmon controlled and read out via a cryogenic photodiode driven by optical (photonic
+    link) signals
+  materials:
+    substrate: sapphire
+    base_metal: Nb
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    fab_notes: sputtered patterned Nb capacitor electrodes; shadow-evaporated Al junction; evaporated Al patch layer
+      connects junction to Nb
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.052
+    coherence:
+    - quantity: T2_star
+      value_us: 37.0
+      stat: single
+      notes: Ramsey; same T2 via photonic link and coaxial line
+      source: {kind: text, location: Fig. 2c caption; main text}
+    source: {kind: text, location: Methods}
+    notes: f_q 5.052 GHz in readout experiment, 5.088 GHz quoted for control experiment; cavity 10.866 GHz
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.98
+    definition: total
+    stat: single
+    duration_ns: 400.0
+    method: dispersive
+    multiplexed: false
+    source: {kind: text, location: Sec. readout (Fig. 2b)}
+    notes: F = 1 - P(e|g) - P(g|e); cavity driven by photodiode (~15 photons, 20 nA); identical to coaxial-line
+      readout; limited by qubit decay
+  gates: []
+  resonators: []

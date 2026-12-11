@@ -1,0 +1,148 @@
+paper:
+  key: sete2021_parametric
+  title: Parametric-Resonance Entangling Gates with a Tunable Coupler
+  authors:
+  - Eyob A. Sete
+  - Nicolas Didier
+  - Angela Q. Chen
+  - Shobhan Kulshreshtha
+  - Riccardo Manenti
+  - Stefano Poletto
+  year: 2021
+  journal: Physical Review Applied
+  publication_date: 2021-08-27
+  arxiv: '2104.03511'
+  arxiv_date: 2021-04-08
+  doi: 10.1103/physrevapplied.16.024050
+  institutions:
+  - Rigetti Computing
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_echo, T2_star); 6 gate entries
+      (CZ, average_1q, iSWAP). Sources: Table I; Abstract; Sec. iSWAP; Fig. 4; Abstract; Sec. CZ; Fig. 5. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Two flux-tunable transmons coupled via a flux-tunable coupler; parametric-resonance iSWAP and CZ
+    gates
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 3.803
+    anharmonicity_MHz: -235.0
+    coherence:
+    - quantity: T1
+      value_us: 70.0
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 14.0
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 44.0
+      stat: single
+      source: {kind: table, location: Table I}
+    source: {kind: table, location: Table I}
+    notes: max frequency 3.803 GHz, min 3.173 GHz; coherence at sweet spot; anharmonicity tabulated as positive
+      magnitude 235.0 MHz (sign negated); readout fidelity 90.1% (definition not stated, not entered)
+  - id: q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 3.862
+    anharmonicity_MHz: -233.0
+    coherence:
+    - quantity: T1
+      value_us: 56.0
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 19.0
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 44.0
+      stat: single
+      source: {kind: table, location: Table I}
+    source: {kind: table, location: Table I}
+    notes: max frequency 3.862 GHz, min 3.207 GHz; coherence at sweet spot; anharmonicity tabulated as positive
+      magnitude 233.0 MHz (sign negated); readout fidelity 92.0% (definition not stated, not entered)
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - q1
+    fidelity: 0.9994
+    uncertainty: 0.0002
+    stat: single
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table I}
+  - kind: single
+    name: average_1q
+    qubits:
+    - q1
+    fidelity: 0.9984
+    uncertainty: 0.0002
+    stat: single
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Table I}
+  - kind: single
+    name: average_1q
+    qubits:
+    - q2
+    fidelity: 0.9995
+    uncertainty: 0.0002
+    stat: single
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table I}
+  - kind: single
+    name: average_1q
+    qubits:
+    - q2
+    fidelity: 0.9991
+    uncertainty: 0.0001
+    stat: single
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Table I}
+  - kind: two
+    name: iSWAP
+    qubits:
+    - q1
+    - q2
+    fidelity: 0.993
+    stat: best
+    method: process_tomography
+    duration_ns: 44.0
+    mechanism: parametric_flux
+    coupler: flux-tunable coupler
+    source: {kind: text, location: Abstract; Sec. iSWAP; Fig. 4}
+    notes: QPT with readout-error compensation; paper calls it "average fidelity" (coherence-limit formula uses
+      average-gate-fidelity 1/5 factor), so entered as average gate fidelity without conversion; repeated QPT over
+      2 h ranged 96.2-99.3%
+  - kind: two
+    name: CZ
+    qubits:
+    - q1
+    - q2
+    fidelity: 0.979
+    stat: best
+    method: process_tomography
+    duration_ns: 124.0
+    mechanism: parametric_flux
+    coupler: flux-tunable coupler
+    source: {kind: text, location: Abstract; Sec. CZ; Fig. 5}
+    notes: QPT with readout-error compensation, treated as average gate fidelity as for iSWAP; CZ-like fSim fidelity
+      98.4%
+  readout: []
+  resonators: []

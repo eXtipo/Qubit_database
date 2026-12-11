@@ -9578,10 +9578,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2009.01167'
   kind: experiment
   priority: 3
+  record: lecocq2021_control
 - id: '2010.14053'
   title: Realisation of adiabatic and diabatic CZ gates in superconducting qubits coupled with a tunable
     coupler
@@ -9590,10 +9591,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2010.14053'
   kind: experiment
   priority: 3
+  record: xu2021_realization
 - id: '2104.03511'
   title: Parametric-resonance entangling gates with a tunable coupler
   year: 2021
@@ -9601,10 +9603,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2104.03511'
   kind: experiment
   priority: 3
+  record: sete2021_parametric
 - id: '2108.05354'
   title: Fabrication and surface treatment of electron-beam evaporated niobium for low-loss coplanar waveguide
     resonators
@@ -9613,10 +9616,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2108.05354'
   kind: experiment
   priority: 3
+  record: kowsari2021_fabrication
 - id: '2109.05680'
   title: Realization of high-fidelity CZ gates in extensible superconducting qubits design with a tunable
     coupler
