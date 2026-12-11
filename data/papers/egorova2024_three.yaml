@@ -1,0 +1,165 @@
+paper:
+  key: egorova2024_three
+  title: Three-mode tunable coupler for superconducting two-qubit gates
+  authors:
+  - Elena Yu. Egorova
+  - Alena S. Kazmina
+  - Ilya A. Simakov
+  - Ilya N. Moskalenko
+  - Nikolay N. Abramov
+  - Daria A. Kalacheva
+  - Viktor B. Lubsanov
+  - Alexey N. Bolgar
+  - Nataliya Maleeva
+  - Ilya S. Besedin
+  year: 2024
+  arxiv: '2405.10886'
+  arxiv_date: 2024-05-17
+  institutions:
+  - NUST MISIS
+  - Russian Quantum Center
+  - Moscow Institute of Physics and Technology
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 4 qubit entries (T1, T2_star); 5 gate entries (CZ, X/2,
+      average_1q). Sources: Table I (device parameters); Appendix (error analysis, individual benchmarking); Sec.
+      Benchmarking. Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Two concentric weakly flux-tunable transmons coupled by a tunable three-mode coupler (extended coplanar
+    capacitor with a junction at each end and a SQUID); native CZ via cross-Kerr
+  materials:
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    surface_treatment:
+    - ion_mill
+    fab_notes: Ar milling of Al oxide then bandage deposition through single-layer organic mask for galvanic contact;
+      details in Kazmina et al. 2024
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A
+    type: transmon
+    tunable: true
+    frequency_GHz: 6.45
+    anharmonicity_MHz: -156.0
+    coherence:
+    - quantity: T1
+      value_us: 15.8
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 8.6
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    source: {kind: table, location: Table I (device parameters)}
+    notes: concentric transmon; setup 1 (gate benchmarking)
+  - id: B
+    type: transmon
+    tunable: true
+    frequency_GHz: 6.494
+    anharmonicity_MHz: -157.0
+    coherence:
+    - quantity: T1
+      value_us: 8.3
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 10.8
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    source: {kind: table, location: Table I (device parameters)}
+    notes: concentric transmon; setup 1 (gate benchmarking)
+  - id: A2
+    type: transmon
+    tunable: true
+    coherence:
+    - quantity: T1
+      value_us: 16.7
+      stat: single
+      source: {kind: text, location: 'Appendix (error analysis, individual benchmarking)'}
+    - quantity: T2_star
+      value_us: 8.9
+      stat: single
+      source: {kind: text, location: 'Appendix (error analysis, individual benchmarking)'}
+    source: {kind: text, location: 'Appendix (error analysis, individual benchmarking)'}
+    notes: qubit A measured in a different experimental setup (same sample)
+  - id: B2
+    type: transmon
+    tunable: true
+    coherence:
+    - quantity: T1
+      value_us: 14.5
+      stat: single
+      source: {kind: text, location: 'Appendix (error analysis, individual benchmarking)'}
+    - quantity: T2_star
+      value_us: 10.5
+      stat: single
+      source: {kind: text, location: 'Appendix (error analysis, individual benchmarking)'}
+    source: {kind: text, location: 'Appendix (error analysis, individual benchmarking)'}
+    notes: qubit B measured in a different experimental setup (same sample)
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - A
+    fidelity: 0.991
+    stat: single
+    method: xeb
+    per_clifford: true
+    simultaneous: true
+    source: {kind: table, location: Table I (device parameters)}
+    notes: simultaneous XEB; Clifford = two 46.66 ns Rx(pi/2) + virtual Z
+  - kind: single
+    name: average_1q
+    qubits:
+    - B
+    fidelity: 0.983
+    stat: single
+    method: xeb
+    per_clifford: true
+    simultaneous: true
+    source: {kind: table, location: Table I (device parameters)}
+    notes: simultaneous XEB; Clifford = two 46.66 ns Rx(pi/2) + virtual Z
+  - kind: single
+    name: X/2
+    qubits:
+    - A2
+    fidelity: 0.9977
+    stat: single
+    method: xeb
+    duration_ns: 20.0
+    simultaneous: false
+    source: {kind: text, location: 'Appendix (error analysis, individual benchmarking)'}
+    notes: individual XEB, different setup
+  - kind: single
+    name: X/2
+    qubits:
+    - B2
+    fidelity: 0.9981
+    stat: single
+    method: xeb
+    duration_ns: 20.0
+    simultaneous: false
+    source: {kind: text, location: 'Appendix (error analysis, individual benchmarking)'}
+    notes: individual XEB, different setup
+  - kind: two
+    name: CZ
+    qubits:
+    - A
+    - B
+    fidelity: 0.9814
+    uncertainty: 0.0012
+    stat: single
+    method: xeb
+    duration_ns: 60.0
+    mechanism: tunable_coupler
+    coupler: tunable three-mode coupler
+    source: {kind: text, location: Sec. Benchmarking}
+    notes: interleaved XEB, F = p + (1-p)/D with p = p2/p1; QPT PTM fidelity 83.3% (readout-limited, not entered)
+  readout: []
+  resonators: []

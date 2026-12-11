@@ -9785,10 +9785,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2405.10886'
   kind: experiment
   priority: 3
+  record: egorova2024_three
 - id: '2407.10934'
   title: Benchmarking the readout of a superconducting qubit for repeated measurements
   year: 2024
