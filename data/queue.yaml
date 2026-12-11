@@ -9810,10 +9810,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2409.04967'
   kind: experiment
   priority: 3
+  record: spring2025_fast
 - id: '2412.05482'
   title: Loss tangent fluctuations due to two-level systems in superconducting microwave resonators
   year: 2024
@@ -9821,10 +9822,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2412.05482'
   kind: experiment
   priority: 3
+  record: vallieres2025_loss
 - id: '2412.14853'
   title: Multiplexed Readout of Superconducting Qubits Using a 3D Re-entrant Cavity Filter
   year: 2024

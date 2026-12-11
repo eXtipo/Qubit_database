@@ -1,0 +1,63 @@
+paper:
+  key: vallieres2025_loss
+  title: Loss tangent fluctuations due to two-level systems in superconducting microwave resonators
+  authors:
+  - André Vallières
+  - Megan E. Russell
+  - Xinyuan You
+  - David A. Garcia-Wetten
+  - Dominic P. Goronzy
+  - Mitchell J. Walker
+  - Michael J. Bedzyk
+  - Mark C. Hersam
+  - Alexander Romanenko
+  - Yao Lu
+  - Anna Grassellino
+  - Jens Koch
+  - Corey Rae H. McRae
+  year: 2025
+  journal: Applied Physics Letters
+  publication_date: 2025-03-25
+  arxiv: '2412.05482'
+  arxiv_date: 2024-12-07
+  doi: 10.1063/5.0253375
+  institutions:
+  - Northwestern University
+  - Fermilab
+  purpose:
+  - resonators
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: Sec. TLS loss tangent fluctuations.
+      Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Nb on Si quarter-wave CPW resonators (4-8 GHz, eight per die, inductively coupled); Qi time series
+    over 12-16 h at several powers/temperatures
+  materials:
+    substrate: silicon
+    substrate_detail: Si (001) and (111)
+    base_metal: Nb
+    base_thickness_nm: 172.0
+    deposition: sputtering
+    etch: dry_rie
+    fab_notes: room-temperature sputtered Nb, optical lithography, SF6-based RIE; design per Kopas et al. 2022
+  environment: {mxc_temperature_mK: 10.0}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 1000000.0
+    tls_loss: 9.0e-07
+    Qc: 500000.0
+    stat: best
+    temperature_mK: 10.0
+    source: {kind: text, location: Sec. TLS loss tangent fluctuations}
+    notes: Q_LP varied between 3.3e5 and 1.0e6 over a 12 h trace (upper end entered); Q_HP roughly constant (value
+      not stated in text); F*delta_TLS = (9.0 +/- 2.2)e-7 over time; sigma_Qi/Qi ~13% at low power across resonators/cooldowns;
+      Qc is the design target
+  qubits: []
+  gates: []
+  readout: []
