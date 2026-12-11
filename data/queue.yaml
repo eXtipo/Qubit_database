@@ -493,9 +493,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -2
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:C6ASBP8W
   title: Superconducting Microwave Resonator Arrays for Submillimeter/Far-Infrared Imaging
   year: null
@@ -504,9 +506,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: '2403.19614'
   title: 'Optimizing Josephson Junction Reproducibility in 30 kV E-beam Lithography: Analysis of Backscattered
     Electron Distribution'
@@ -1369,9 +1373,11 @@
   collections:
   - Thesis
   relevance: unclear
-  status: todo
+  status: skip
   kind: thesis
   priority: -2
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: '2506.18130'
   title: Thermal phase slips in superconducting films
   year: 2026
@@ -1392,9 +1398,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:LQAUFVHU
   title: Design of tunable couplers and investigation of materials loss   mechanisms in superconducting
     2D and 3D systems
@@ -1404,9 +1412,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: '2507.14394'
   title: An Effective Reflection Mode Measurement for Hanger-Coupled Microwave Resonators
   year: 2025
@@ -1465,9 +1475,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: 10.1007/s13538-025-01983-8
   title: 'Tutorial on Superconducting Quantum Circuits: From Basics to Applications'
   year: 2026
@@ -1628,9 +1640,11 @@
   collections:
   - Thesis
   relevance: unclear
-  status: todo
+  status: skip
   kind: thesis
   priority: -2
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: 10.1103/np2t-48rm
   title: Spatial addressing of qubits in a dispersive waveguide
   year: 2025
@@ -1754,9 +1768,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:2G78QCEL
   title: 'The C-shunt Flux Qubit:  A New Generation of Superconducting Flux Qubit'
   year: 2014
@@ -1765,9 +1781,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:H4532S7A
   title: Design and Measurement of Superconducting Spiral Microwave Resonators
   year: 2013
@@ -1776,9 +1794,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:2SP4F2WM
   title: Hamiltonian and materials engineering for superconducting qubit lifetime enhancement
   year: 2023
@@ -1787,9 +1807,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:RFKZ7RQA
   title: Fast, Accurate State Measurement in Superconducting Qubits
   year: 2014
@@ -1798,9 +1820,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:53TUM7Z8
   title: QUANTUM NONLINEARITIES IN STRONG COUPLING CIRCUIT QED
   year: null
@@ -1809,9 +1833,11 @@
   collections:
   - Thesis
   relevance: unclear
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: 10.1103/yx15-jyl7
   title: Subharmonic Control of a Fluxonium Qubit via a Purcell-Protected Flux Line
   year: 2025
@@ -2683,9 +2709,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:AV3BLR9M
   title: 'Reciprocal lumped-element superconducting circuits: quantization, decomposition, and model extraction'
   year: null
@@ -8189,9 +8217,11 @@
   collections:
   - Thesis
   relevance: unclear
-  status: todo
+  status: skip
   kind: thesis
   priority: -2
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: 10.1557/mrs.2013.229
   title: Materials in superconducting quantum bits
   year: 2013
@@ -8212,9 +8242,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:GPRJIVGG
   title: Heterogeneous Architectures for Superconducting Quantum Computing
   year: 2024
@@ -8223,9 +8255,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:XDXUKXNV
   title: Design of Microwave Superconducting Resonators for Materials Characterization
   year: 2023
@@ -8234,9 +8268,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:GIJ3MCYM
   title: Fast control of low-frequency fluxonium qubits
   year: 2023
@@ -8245,9 +8281,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:QBWUZ74Z
   title: Circuit Quantum Electrodynamics
   year: 2007
@@ -8256,9 +8294,11 @@
   collections:
   - Thesis
   relevance: unclear
-  status: todo
+  status: skip
   kind: thesis
   priority: -2
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:JIZ89J7J
   title: Increasing Lifetimes of Superconducting Qubits
   year: 2022
@@ -8267,9 +8307,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:QJ46QVXU
   title: Metrology of Quantum Control and Measurement in Superconducting Qubits
   year: 2018
@@ -8278,9 +8320,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:CDQE94PV
   title: The Physics of Superconducting Microwave Resonators
   year: 2008
@@ -8289,9 +8333,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:A6L3KNTV
   title: Disentangling Losses in Tantalum Superconducting Circuits
   year: 2025
@@ -8300,9 +8346,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:AXAYB4HF
   title: Engineering Light Matter Interactions with Metastable States in a Heavy Fluxonium
   year: 2019
@@ -8311,9 +8359,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:VJWUSI92
   title: Building Blocks for Modular Circuit QED Quantum Computing
   year: 2018
@@ -8322,9 +8372,11 @@
   collections:
   - Thesis
   relevance: unclear
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:BRPYR582
   title: Thin-film 3D resonators for Superconducting Quantum Circuits
   year: 2022
@@ -8333,9 +8385,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:JS9D9AUZ
   title: Circuit Quantum Electrodynamics with Silicon Charge and Spin Qubits
   year: 2018
@@ -8344,9 +8398,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -2
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:RSIQPDAR
   title: Towards the Fluxonium Quantum Processor
   year: 2020
@@ -8355,9 +8411,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:5UKHH89U
   title: Mitigating Leakage and Noise in Superconducting Quantum Computing
   year: 2022
@@ -8366,9 +8424,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:ZAQVYPM8
   title: Improving the Coherence of Superconducting Quantum Circuits through Loss Characterization and
     Design Optimization
@@ -8378,9 +8438,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:T8J5FUCX
   title: Approaches to Building a Quantum Computer Based on Semiconductors
   year: 2019
@@ -8389,9 +8451,11 @@
   collections:
   - Thesis
   relevance: unclear
-  status: todo
+  status: skip
   kind: thesis
   priority: -2
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:ACXWQUVZ
   title: Design of Protected Superconducting Qubits
   year: 2019
@@ -8400,9 +8464,11 @@
   collections:
   - Thesis
   relevance: likely
-  status: todo
+  status: skip
   kind: thesis
   priority: -1
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:KTXHAXQ6
   title: 'Lecture notes: Superconductivity'
   year: null
@@ -8458,9 +8524,11 @@
   collections:
   - Thesis
   relevance: unclear
-  status: todo
+  status: skip
   kind: thesis
   priority: -2
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:9LNPVBN9
   title: Reducing the losses of the ﬂuxonium artiﬁcial atom
   year: 2012
@@ -8469,9 +8537,11 @@
   collections:
   - Thesis
   relevance: unclear
-  status: todo
+  status: skip
   kind: thesis
   priority: -2
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: zotero:RAJEYFJR
   title: Realizing an Andreev Spin Qubit
   year: 2012
@@ -8480,9 +8550,11 @@
   collections:
   - Thesis
   relevance: unlikely
-  status: todo
+  status: skip
   kind: thesis
   priority: -2
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: '2507.11536'
   title: Understanding Quantum Information and Computation
   year: 2025
@@ -8527,9 +8599,11 @@
   collections:
   - Thesis
   relevance: unclear
-  status: todo
+  status: skip
   kind: thesis
   priority: -2
+  reason: 'thesis: deferred (results largely duplicated in journal papers; avoid double counting; no arXiv
+    source)'
 - id: cond-mat/9904003
   title: Coherent control of macroscopic quantum states in a single-Cooper-pair box
   year: null
@@ -8803,3 +8877,504 @@
   arxiv: '2612.10230'
   note: added by hand (user tip)
   record: bahrami2026_silicon
+- id: '1406.1769'
+  title: Non-Poissonian Quantum Jumps of a Fluxonium Qubit due to Quasiparticle Excitations
+  year: 2014
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '1406.1769'
+  kind: experiment
+  priority: 3
+- id: '1409.6031'
+  title: Coherence and Decay of Higher Energy Levels of a Superconducting Transmon Qubit
+  year: 2014
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '1409.6031'
+  kind: experiment
+  priority: 3
+- id: '1504.03360'
+  title: Meissner transmon qubit - architecture and characterization
+  year: 2015
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '1504.03360'
+  kind: experiment
+  priority: 3
+- id: '1706.06562'
+  title: Parametrically Activated Entangling Gates Using Transmon Qubits
+  year: 2017
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '1706.06562'
+  kind: experiment
+  priority: 3
+- id: '1711.07961'
+  title: Evolution of Nanowire Transmons and Their Quantum Coherence in Magnetic Field
+  year: 2017
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '1711.07961'
+  kind: experiment
+  priority: 3
+- id: '1901.05352'
+  title: 'Correlating decoherence in transmon qubits: Low frequency noise by single fluctuators'
+  year: 2019
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '1901.05352'
+  kind: experiment
+  priority: 3
+- id: '1905.05670'
+  title: Calibration of the cross-resonance two-qubit gate between directly-coupled transmons
+  year: 2019
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '1905.05670'
+  kind: experiment
+  priority: 3
+- id: '2005.01748'
+  title: Destructive Little-Parks Effect in a Full-Shell Nanowire-based Transmon
+  year: 2020
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2005.01748'
+  kind: experiment
+  priority: 3
+- id: '2005.02630'
+  title: Fast parametric two-qubit gates with suppressed residual interaction using a parity-violated
+    superconducting qubit
+  year: 2020
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2005.02630'
+  kind: experiment
+  priority: 3
+- id: '2005.05696'
+  title: Benchmarking the noise sensitivity of different parametric two-qubit gates in a single superconducting
+    quantum computing platform
+  year: 2020
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2005.05696'
+  kind: experiment
+  priority: 3
+- id: '2007.13756'
+  title: Floquet-engineered enhancement of coherence times in a driven fluxonium qubit
+  year: 2020
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2007.13756'
+  kind: experiment
+  priority: 3
+- id: '2101.05194'
+  title: Magnetic-Field-Compatible Superconducting Transmon Qubit
+  year: 2021
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2101.05194'
+  kind: experiment
+  priority: 3
+- id: '2103.07970'
+  title: Effects of surface treatments on flux tunable transmon qubits
+  year: 2021
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2103.07970'
+  kind: experiment
+  priority: 3
+- id: '2106.09034'
+  title: Optical Direct Write of Dolan--Niemeyer-Bridge Junctions for Transmon Qubits
+  year: 2021
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2106.09034'
+  kind: experiment
+  priority: 3
+- id: '2202.01776'
+  title: 'Gralmonium: Granular Aluminum Nano-Junction Fluxonium Qubit'
+  year: 2022
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2202.01776'
+  kind: experiment
+  priority: 3
+- id: '2203.16302'
+  title: High fidelity two-qubit gates on fluxoniums using a tunable coupler
+  year: 2022
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2203.16302'
+  kind: experiment
+  priority: 3
+- id: '2204.11829'
+  title: Demonstration of the Two-Fluxonium Cross-Resonance Gate
+  year: 2022
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2204.11829'
+  kind: experiment
+  priority: 3
+- id: '2206.07716'
+  title: Implementing two-qubit gates at the quantum speed limit
+  year: 2022
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2206.07716'
+  kind: experiment
+  priority: 3
+- id: '2305.11395'
+  title: Stable and low loss oxide layer on α-Ta (110) film for superconducting qubits
+  year: 2023
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2305.11395'
+  kind: experiment
+  priority: 3
+- id: '2306.09568'
+  title: Epitaxial α-Ta (110) film on a-plane sapphire substrate for superconducting qubits on wafer scale
+  year: 2023
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2306.09568'
+  kind: experiment
+  priority: 3
+- id: '2307.08737'
+  title: Demonstrating a long-coherence dual-rail erasure qubit using tunable transmons
+  year: 2023
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2307.08737'
+  kind: experiment
+  priority: 3
+- id: '2309.05720'
+  title: Tunable inductive coupler for high fidelity gates between fluxonium qubits
+  year: 2023
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2309.05720'
+  kind: experiment
+  priority: 3
+- id: '2310.12146'
+  title: Native two-qubit gates in fixed-coupling, fixed-frequency transmons beyond cross-resonance interaction
+  year: 2023
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2310.12146'
+  kind: experiment
+  priority: 3
+- id: '2312.15753'
+  title: Control and readout of a transmon using a compact superconducting resonator
+  year: 2023
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2312.15753'
+  kind: experiment
+  priority: 3
+- id: '2401.08762'
+  title: 'The Floquet Fluxonium Molecule: Driving Down Dephasing in Coupled Superconducting Qubits'
+  year: 2024
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2401.08762'
+  kind: experiment
+  priority: 3
+- id: '2404.08328'
+  title: Realization of two-qubit gates and multi-body entanglement states in an asymmetric superconducting
+    circuits
+  year: 2024
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2404.08328'
+  kind: experiment
+  priority: 3
+- id: '2410.10416'
+  title: Complementing the transmon by integrating a geometric shunt inductor
+  year: 2024
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2410.10416'
+  kind: experiment
+  priority: 3
+- id: '2411.13437'
+  title: Improved fluxonium readout through dynamic flux pulsing
+  year: 2024
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2411.13437'
+  kind: experiment
+  priority: 3
+- id: '2501.16691'
+  title: High-fidelity QND readout and measurement back-action in a Tantalum-based high-coherence fluxonium
+    qubit
+  year: 2025
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2501.16691'
+  kind: experiment
+  priority: 3
+- id: '2504.07950'
+  title: Localized quasiparticles in a fluxonium with quasi-two-dimensional amorphous kinetic inductors
+  year: 2025
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2504.07950'
+  kind: experiment
+  priority: 3
+- id: '2505.08104'
+  title: Recovery dynamics of a gap-engineered transmon after a quasiparticle burst
+  year: 2025
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2505.08104'
+  kind: experiment
+  priority: 3
+- id: '2505.23641'
+  title: Fluxonium as a control qubit for bosonic quantum information
+  year: 2025
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2505.23641'
+  kind: experiment
+  priority: 3
+- id: '2506.02187'
+  title: Demonstrating magnetic field robustness and reducing temporal T1 noise in transmon qubits through
+    magnetic field engineering
+  year: 2025
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2506.02187'
+  kind: experiment
+  priority: 3
+- id: '2508.17105'
+  title: A fluxonium qubit-based hybrid electromechanical system
+  year: 2025
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2508.17105'
+  kind: experiment
+  priority: 3
+- id: '2512.08059'
+  title: Coherent and compact van der Waals transmon qubits
+  year: 2025
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2512.08059'
+  kind: experiment
+  priority: 3
+- id: '2512.18037'
+  title: Stability studies on subtractively-fabricated CMOS-compatible superconducting transmon qubits
+  year: 2025
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2512.18037'
+  kind: experiment
+  priority: 3
+- id: '2603.10699'
+  title: Two-qubit-gate operation in a high-connectivity transmon lattice utilizing a tunable coupling
+    to a shared mode
+  year: 2026
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2603.10699'
+  kind: experiment
+  priority: 3
+- id: '2603.12367'
+  title: Absence of Charge Offset Drift in a Transmon Qubit
+  year: 2026
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2603.12367'
+  kind: experiment
+  priority: 3
+- id: '2605.06372'
+  title: Coherence limitations of a Fourier-engineered $\cos(2\varphi)$ transmon qubit
+  year: 2026
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2605.06372'
+  kind: experiment
+  priority: 3
+- id: '2606.24772'
+  title: A high-fidelity two-qubit gate for multimode superconducting P-mon qubits
+  year: 2026
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2606.24772'
+  kind: experiment
+  priority: 3
+- id: '2607.27094'
+  title: Native CCZ Gate with Fluxonium Qubits and a Microwave-Driven Coupler
+  year: 2026
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2607.27094'
+  kind: experiment
+  priority: 3
+- id: '2608.26018'
+  title: The Gain-Engineered Transmon
+  year: 2026
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2608.26018'
+  kind: experiment
+  priority: 3
+- id: '2608.25503'
+  title: High-Fidelity Entangled States in a Connectivity-Four Fluxonium Quantum Processor
+  year: 2026
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2608.25503'
+  kind: experiment
+  priority: 3
+- id: '2609.05222'
+  title: A double-resonator coupler for high-fidelity two-qubit gates between superconducting qubits
+  year: 2026
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2609.05222'
+  kind: experiment
+  priority: 3
+- id: '2610.27137'
+  title: Active isolation of transmon readout with a tunable inductive bridge
+  year: 2026
+  type: preprint
+  collections:
+  - arxiv-search
+  relevance: likely
+  status: todo
+  arxiv: '2610.27137'
+  kind: experiment
+  priority: 3
