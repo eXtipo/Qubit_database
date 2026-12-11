@@ -9933,10 +9933,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2601.16369'
   kind: experiment
   priority: 3
+  record: degnan2026_reducing
 - id: '2603.28526'
   title: Tunable Nonlocal $ZZ$ Interaction for Remote Controlled-Z Gates Between Distributed Fixed-Frequency
     Qubits
@@ -9945,10 +9946,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2603.28526'
   kind: experiment
   priority: 3
+  reason: simulation-only remote coupler proposal
 - id: '2604.09050'
   title: 'Tantalum-Encapsulated Niobium Superconducting Resonators: High Internal Quality Factor and Improved
     Temporal Stability via Surface Passivation'

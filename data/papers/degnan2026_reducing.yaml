@@ -1,0 +1,230 @@
+paper:
+  key: degnan2026_reducing
+  title: Reducing TLS loss in tantalum CPW resonators using titanium sacrificial layers
+  authors:
+  - Zachary Degnan
+  - Chun-Ching Chiu
+  - Yi-Hsun Chen
+  - David Sommers
+  - Leonid Abdurakhimov
+  - Lihuang Zhu
+  - Arkady Fedorov
+  - Peter Jacobson
+  year: 2026
+  journal: Applied Physics Reviews
+  publication_date: 2026-09-11
+  arxiv: '2601.16369'
+  arxiv_date: 2026-01-22
+  doi: 10.1063/5.0324744
+  institutions:
+  - University of Queensland
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 6 device(s): 6 resonator entries. Sources: Table I (Qi and TLS loss
+      per sample). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: R-L
+  description: 'Sample R-L: five lambda/4 Ta CPW resonators (9 um width, 5 um gap) capacitively coupled to a feedline'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Ta
+    base_metal_detail: alpha-Ta
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    etch: dry_rie
+    surface_treatment:
+    - boe
+    fab_notes: 200 nm sputtered alpha-Ta on high-resistivity Si; CF4 RIE; bare Ta (no Ti layer); post-fab BOE 20
+      min
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 420000.0
+    n_photon_low: 1.0
+    Qi_high_power: 2290000.0
+    tls_loss: 2.8599999999999997e-06
+    center_width_um: 9.0
+    gap_um: 5.0
+    stat: mean
+    n_resonators: 5
+    source: {kind: table, location: Table I (Qi and TLS loss per sample)}
+    notes: mean over resonators on sample; LP <n>~1 (std 0.03e6), HP <n> >= 1e6 (some not saturated); max single-photon
+      Qi 0.44e6
+  qubits: []
+  gates: []
+  readout: []
+- id: R-LA
+  description: 'Sample R-LA: five lambda/4 Ta CPW resonators (9 um width, 5 um gap) capacitively coupled to a feedline'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Ta
+    base_metal_detail: alpha-Ta
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    etch: dry_rie
+    surface_treatment:
+    - boe
+    - anneal
+    fab_notes: 200 nm sputtered alpha-Ta on high-resistivity Si; CF4 RIE; bare Ta (no Ti layer); post-fab BOE 20
+      min; vacuum anneal 700 C 10 h
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 570000.0
+    n_photon_low: 1.0
+    Qi_high_power: 1570000.0
+    tls_loss: 1.11e-06
+    center_width_um: 9.0
+    gap_um: 5.0
+    stat: mean
+    n_resonators: 5
+    source: {kind: table, location: Table I (Qi and TLS loss per sample)}
+    notes: mean over resonators on sample; LP <n>~1 (std 0.09e6), HP <n> >= 1e6 (some not saturated); max single-photon
+      Qi 0.66e6
+  qubits: []
+  gates: []
+  readout: []
+- id: T-SA
+  description: 'Sample T-SA: five lambda/4 Ta CPW resonators (9 um width, 5 um gap) capacitively coupled to a feedline'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Ta
+    base_metal_detail: alpha-Ta
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    etch: dry_rie
+    surface_treatment:
+    - boe
+    - anneal
+    - ion_mill
+    fab_notes: 200 nm sputtered alpha-Ta on high-resistivity Si; CF4 RIE; Ar ion mill of native Ta oxide then in-situ
+      2 A Ti sacrificial layer (removed by BOE); post-fab BOE 1 min; vacuum anneal 700 C 10 h
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 430000.0
+    n_photon_low: 1.0
+    Qi_high_power: 1480000.0
+    tls_loss: 2.2599999999999995e-06
+    center_width_um: 9.0
+    gap_um: 5.0
+    stat: mean
+    n_resonators: 5
+    source: {kind: table, location: Table I (Qi and TLS loss per sample)}
+    notes: mean over resonators on sample; LP <n>~1 (std 0.07e6), HP <n> >= 1e6 (some not saturated); max single-photon
+      Qi 0.48e6
+  qubits: []
+  gates: []
+  readout: []
+- id: T-L
+  description: 'Sample T-L: five lambda/4 Ta CPW resonators (9 um width, 5 um gap) capacitively coupled to a feedline'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Ta
+    base_metal_detail: alpha-Ta
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    etch: dry_rie
+    surface_treatment:
+    - boe
+    - ion_mill
+    fab_notes: 200 nm sputtered alpha-Ta on high-resistivity Si; CF4 RIE; Ar ion mill of native Ta oxide then in-situ
+      2 A Ti sacrificial layer (removed by BOE); post-fab BOE 20 min
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 580000.0
+    n_photon_low: 1.0
+    Qi_high_power: 1680000.0
+    tls_loss: 1.1699999999999998e-06
+    center_width_um: 9.0
+    gap_um: 5.0
+    stat: mean
+    n_resonators: 5
+    source: {kind: table, location: Table I (Qi and TLS loss per sample)}
+    notes: mean over resonators on sample; LP <n>~1 (std 0.05e6), HP <n> >= 1e6 (some not saturated); max single-photon
+      Qi 0.68e6
+  qubits: []
+  gates: []
+  readout: []
+- id: T-LA1
+  description: 'Sample T-LA1: five lambda/4 Ta CPW resonators (9 um width, 5 um gap) capacitively coupled to a feedline'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Ta
+    base_metal_detail: alpha-Ta
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    etch: dry_rie
+    surface_treatment:
+    - boe
+    - anneal
+    - ion_mill
+    fab_notes: 200 nm sputtered alpha-Ta on high-resistivity Si; CF4 RIE; Ar ion mill of native Ta oxide then in-situ
+      2 A Ti sacrificial layer (removed by BOE); post-fab BOE 20 min; vacuum anneal 700 C 10 h
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 1270000.0
+    n_photon_low: 1.0
+    Qi_high_power: 5380000.0
+    tls_loss: 8.9e-07
+    center_width_um: 9.0
+    gap_um: 5.0
+    stat: mean
+    n_resonators: 5
+    source: {kind: table, location: Table I (Qi and TLS loss per sample)}
+    notes: mean over resonators on sample; LP <n>~1 (std 0.09e6), HP <n> >= 1e6 (some not saturated); max single-photon
+      Qi 1.55e6
+  qubits: []
+  gates: []
+  readout: []
+- id: T-LA2
+  description: 'Sample T-LA2: five lambda/4 Ta CPW resonators (9 um width, 5 um gap) capacitively coupled to a feedline'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Ta
+    base_metal_detail: alpha-Ta
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    etch: dry_rie
+    surface_treatment:
+    - boe
+    - anneal
+    - ion_mill
+    fab_notes: 200 nm sputtered alpha-Ta on high-resistivity Si; CF4 RIE; Ar ion mill of native Ta oxide then in-situ
+      2 A Ti sacrificial layer (removed by BOE); post-fab BOE 20 min; vacuum anneal 700 C 10 h
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 1810000.0
+    n_photon_low: 1.0
+    Qi_high_power: 13360000.0
+    tls_loss: 5.8e-07
+    center_width_um: 9.0
+    gap_um: 5.0
+    stat: mean
+    n_resonators: 5
+    source: {kind: table, location: Table I (Qi and TLS loss per sample)}
+    notes: mean over resonators on sample; LP <n>~1 (std 0.13e6), HP <n> >= 1e6 (some not saturated); max single-photon
+      Qi 2.14e6
+  qubits: []
+  gates: []
+  readout: []
