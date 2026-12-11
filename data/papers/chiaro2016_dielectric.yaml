@@ -1,0 +1,95 @@
+paper:
+  key: chiaro2016_dielectric
+  title: Dielectric surface loss in superconducting resonators with flux-trapping holes
+  authors:
+  - B Chiaro
+  - A Megrant
+  - A Dunsworth
+  - Z Chen
+  - R Barends
+  - B Campbell
+  - Y Chen
+  - A Fowler
+  - I C Hoi
+  - E Jeffrey
+  - J Kelly
+  - J Mutus
+  - C Neill
+  - P J J O’Malley
+  - C Quintana
+  - P Roushan
+  - D Sank
+  - A Vainsencher
+  - J Wenner
+  - T C White
+  - John M Martinis
+  year: 2016
+  journal: Superconductor Science and Technology
+  publication_date: 2016-08-19
+  arxiv: '1607.05841'
+  arxiv_date: 2016-07-20
+  doi: 10.1088/0953-2048/29/10/104006
+  institutions:
+  - UC Santa Barbara
+  - Google
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 2 resonator entries. Sources: Sec. Fabrication. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: EB
+  description: Al CPW resonators (15/10 um), 10 per chip at 4.6-5.5 GHz, with and without flux-trapping hole arrays;
+    conventional e-beam evaporated Al
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    base_thickness_nm: 100.0
+    etch: dry_icp
+    deposition: ebeam_evaporation
+    fab_notes: BCl3/Cl2 ICP etch
+  environment: {packaging: Al sample mount, magnetic_shielding: true, notes: ADR at ~40 mK}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 800000.0
+    n_photon_low: 1.0
+    stat: typical
+    temperature_mK: 40.0
+    source: {kind: text, location: Sec. Fabrication}
+    notes: '"Films from this tool yield resonators with Qi ~ 8e5 near N_photon = 1"; per-resonator 1/Q_TLS and 1/Q0
+      fits in Table I'
+  qubits: []
+  gates: []
+  readout: []
+- id: MBE
+  description: Same resonator design; MBE Al with in-situ O2 plasma substrate clean at 650 C
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    base_thickness_nm: 100.0
+    etch: dry_icp
+    deposition: mbe
+    substrate_treatment:
+    - other:in-situ O2 plasma clean at 650 C
+    fab_notes: BCl3/Cl2 ICP etch
+  environment: {packaging: Al sample mount, magnetic_shielding: true, notes: ADR at ~40 mK}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 1500000.0
+    n_photon_low: 1.0
+    stat: typical
+    temperature_mK: 40.0
+    source: {kind: text, location: Sec. Fabrication}
+    notes: Qi ~ 1.5e6 at N_photon = 1 with in-situ O2 plasma clean; flux-trap holes 2 um from the edge raise TLS
+      loss ~25%
+  qubits: []
+  gates: []
+  readout: []

@@ -9530,10 +9530,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1512.02553'
   kind: experiment
   priority: 3
+  reason: Qi only at <n>~100 (uncoupled Q), noise study; no single-photon Qi
 - id: '1607.05841'
   title: Dielectric surface loss in superconducting resonators with flux-trapping holes
   year: 2016
@@ -9541,10 +9542,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1607.05841'
   kind: experiment
   priority: 3
+  record: chiaro2016_dielectric
 - id: '1808.10347'
   title: Determining interface dielectric losses in superconducting coplanar waveguide resonators
   year: 2018
@@ -9552,10 +9554,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1808.10347'
   kind: experiment
   priority: 3
+  reason: interface loss tangents from participation analysis; Qi only in figures
 - id: '1909.07428'
   title: Dielectric loss extraction for superconducting microwave resonators
   year: 2019
@@ -9563,10 +9566,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1909.07428'
   kind: experiment
   priority: 3
+  reason: thin-film dielectric TLS loss (F tan delta) only; no Qi reported
 - id: '2009.01167'
   title: Control and readout of a superconducting qubit using a photonic link
   year: 2020
