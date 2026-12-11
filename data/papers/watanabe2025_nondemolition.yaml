@@ -1,0 +1,70 @@
+paper:
+  key: watanabe2025_nondemolition
+  title: Nondemolition fluorescence readout and high-fidelity unconditional reset of a fluxonium qubit via dissipation
+    engineering
+  authors:
+  - Shu Watanabe
+  - Kotaro Hida
+  - Kohei Matsuura
+  - Yasunobu Nakamura
+  year: 2025
+  journal: Physical Review A
+  publication_date: 2025-07-28
+  arxiv: '2504.15901'
+  arxiv_date: 2025-04-22
+  doi: 10.1103/gcgj-srgy
+  institutions:
+  - University of Tokyo
+  - RIKEN Center for Quantum Computing
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo, T2_star); 1 gate entry (average_1q).
+      Sources: Appendix Table (device parameters). Interpretations and values not entered are noted in the field-level
+      notes.'
+devices:
+- id: D1
+  description: Low-frequency fluxonium (255 MHz) with dissipation-engineered fluorescence readout and unconditional
+    reset
+  materials: {}
+  environment: {}
+  qubits:
+  - id: Q
+    type: fluxonium
+    frequency_GHz: 0.255
+    coherence:
+    - quantity: T1
+      value_us: 51.0
+      uncertainty_us: 1.0
+      stat: single
+      source: {kind: table, location: Appendix Table (device parameters)}
+    - quantity: T2_star
+      value_us: 32.9
+      uncertainty_us: 0.6
+      stat: single
+      source: {kind: table, location: Appendix Table (device parameters)}
+    - quantity: T2_echo
+      value_us: 33.0
+      uncertainty_us: 1.0
+      stat: single
+      source: {kind: table, location: Appendix Table (device parameters)}
+    source: {kind: table, location: Appendix Table (device parameters)}
+    notes: EJ/h 6.23, EC/h 1.25, EL/h 0.86 GHz; thermal ground population 0.77; T1 during readout 46 us; reset >99.5%
+      in 250 ns
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q
+    fidelity: 0.9994
+    uncertainty: 5.0e-05
+    stat: single
+    method: rb
+    per_clifford: true
+    source: {kind: table, location: Appendix Table (device parameters)}
+    notes: single-qubit Clifford-gate fidelity 99.940(5)%
+  readout: []
+  resonators: []

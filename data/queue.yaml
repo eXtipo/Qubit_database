@@ -9884,10 +9884,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2502.19818'
   kind: experiment
   priority: 3
+  reason: Hf KID detectors; Qi ~1e5 without stated power regime
 - id: '2504.15901'
   title: Non-demolition fluorescence readout and high-fidelity unconditional reset of a fluxonium qubit
     via dissipation engineering
@@ -9896,10 +9897,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2504.15901'
   kind: experiment
   priority: 3
+  record: watanabe2025_nondemolition
 - id: '2510.09461'
   title: Fast CZ Gate via Energy-Level Engineering in Superconducting Qubits with a Tunable Coupler
   year: 2025
