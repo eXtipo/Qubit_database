@@ -1,0 +1,124 @@
+paper:
+  key: pappas2024_alternating
+  title: Alternating-bias assisted annealing of amorphous oxide tunnel junctions
+  authors:
+  - David P. Pappas
+  - Mark Field
+  - Cameron J. Kopas
+  - Joel A. Howard
+  - Xiqiao Wang
+  - Ella Lachman
+  - Jinsu Oh
+  - Lin Zhou
+  - Alysson Gold
+  - Gregory M. Stiehl
+  - Kameshwar Yadavalli
+  - Eyob A. Sete
+  - Andrew Bestwick
+  - Matthew J. Kramer
+  - Josh Y. Mutus
+  year: 2024
+  journal: Communications Materials
+  publication_date: 2024-08-12
+  arxiv: '2401.07415'
+  arxiv_date: 2024-01-15
+  doi: 10.1038/s43246-024-00596-z
+  institutions:
+  - Rigetti Computing
+  - Ames National Laboratory
+  - Iowa State University
+  purpose:
+  - fabrication
+  - coherence
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: ABAA
+  description: Qubits with alternating-bias-assisted-annealed junctions (+-0.8 V, 1 s, 80 C)
+  materials: {junction_detail: amorphous AlOx tunnel barrier; ABAA trimming of junction resistance}
+  environment: {}
+  qubits:
+  - id: ABAA
+    type: transmon
+    source: {kind: supplement, location: Supp. Table (coherence times for qubits in this study)}
+    coherence:
+    - quantity: T1
+      value_us: 28.4
+      stat: mean
+      source: {kind: supplement, location: Supp. Table (coherence times for qubits in this study)}
+      notes: 1-sigma spread 8.7 us
+    - quantity: T2_star
+      value_us: 34.1
+      stat: mean
+      source: {kind: supplement, location: Supp. Table (coherence times for qubits in this study)}
+      notes: 1-sigma spread 10.6 us
+    - quantity: Tphi
+      value_us: 62.5
+      stat: mean
+      tphi_from: T2_star
+      source: {kind: supplement, location: Supp. Table (coherence times for qubits in this study)}
+      notes: 1-sigma spread 23.1 us
+    notes: each point is the median of >=60 measurements per qubit; ensemble of ~70 qubits across groups. Median
+      loss tangent ABAA 1.4e-6 (main text).
+  gates: []
+  readout: []
+  resonators: []
+- id: anneal80C
+  description: Control qubits heated to 80 C only
+  materials: {}
+  environment: {}
+  qubits:
+  - id: anneal80C
+    type: transmon
+    source: {kind: supplement, location: Supp. Table (coherence times for qubits in this study)}
+    coherence:
+    - quantity: T1
+      value_us: 20.9
+      stat: mean
+      source: {kind: supplement, location: Supp. Table (coherence times for qubits in this study)}
+      notes: 1-sigma spread 4.6 us
+    - quantity: T2_star
+      value_us: 29.0
+      stat: mean
+      source: {kind: supplement, location: Supp. Table (coherence times for qubits in this study)}
+      notes: 1-sigma spread 12.7 us
+    - quantity: Tphi
+      value_us: 37.9
+      stat: mean
+      tphi_from: T2_star
+      source: {kind: supplement, location: Supp. Table (coherence times for qubits in this study)}
+      notes: 1-sigma spread 39.9 us
+    notes: each point is the median of >=60 measurements per qubit; ensemble of ~70 qubits across groups. Median
+      loss tangent ABAA 1.4e-6 (main text).
+  gates: []
+  readout: []
+  resonators: []
+- id: unprocessed
+  description: Unprocessed control qubits
+  materials: {}
+  environment: {}
+  qubits:
+  - id: unprocessed
+    type: transmon
+    source: {kind: supplement, location: Supp. Table (coherence times for qubits in this study)}
+    coherence:
+    - quantity: T1
+      value_us: 19.5
+      stat: mean
+      source: {kind: supplement, location: Supp. Table (coherence times for qubits in this study)}
+      notes: 1-sigma spread 5.0 us
+    - quantity: T2_star
+      value_us: 22.7
+      stat: mean
+      source: {kind: supplement, location: Supp. Table (coherence times for qubits in this study)}
+      notes: 1-sigma spread 12.3 us
+    - quantity: Tphi
+      value_us: 41.4
+      stat: mean
+      tphi_from: T2_star
+      source: {kind: supplement, location: Supp. Table (coherence times for qubits in this study)}
+      notes: 1-sigma spread 45.1 us
+    notes: each point is the median of >=60 measurements per qubit; ensemble of ~70 qubits across groups. Median
+      loss tangent ABAA 1.4e-6 (main text).
+  gates: []
+  readout: []
+  resonators: []

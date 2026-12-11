@@ -1,0 +1,104 @@
+paper:
+  key: kim2024_flux
+  title: Superconducting flux qubit with ferromagnetic Josephson π-junction operating at zero magnetic field
+  authors:
+  - Sunmi Kim
+  - Leonid V. Abdurakhimov
+  - Duong Pham
+  - Wei Qiu
+  - Hirotaka Terai
+  - Sahel Ashhab
+  - Shiro Saito
+  - Taro Yamashita
+  - Kouichi Semba
+  year: 2024
+  journal: Communications Materials
+  publication_date: 2024-10-11
+  arxiv: '2401.14597'
+  arxiv_date: 2024-01-26
+  doi: 10.1038/s43246-024-00659-1
+  institutions:
+  - NICT
+  - NTT Basic Research Laboratories
+  - Nagoya University
+  purpose:
+  - novel_qubit
+  - materials
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: conventional
+  description: NbN C-shunt flux qubit (3 NbN/AlN/NbN JJs, alpha = 0.458)
+  materials:
+    substrate: silicon
+    substrate_detail: TiN buffer layer on Si
+    base_metal: NbN
+    deposition: sputtering
+    junction_material: NbN/AlN/NbN
+    junction_style: trilayer
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 10}
+  qubits:
+  - id: conv
+    type: csfq
+    tunable: true
+    frequency_GHz: 4.173
+    EJ_GHz: 225
+    EC_GHz: 0.13
+    operating_point: phi = 0.5 (flux-insensitive)
+    source: {kind: text, location: 'Results (spectroscopy, Eq. 3 parameters)'}
+    coherence:
+    - quantity: T1
+      value_us: 15.8
+      uncertainty_us: 1.3
+      stat: single
+      source: {kind: text, location: 'Results, "Energy relaxation time T1 and dephasing time T2"'}
+    - quantity: T2_echo
+      value_us: 11.3
+      uncertainty_us: 0.76
+      stat: single
+      source: {kind: text, location: 'Results, "Energy relaxation time T1 and dephasing time T2"'}
+    - quantity: Tphi
+      value_us: 17.6
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: text, location: 'Results, "Energy relaxation time T1 and dephasing time T2"'}
+  gates: []
+  readout: []
+  resonators: []
+- id: pi_junction
+  description: Same C-shunt flux qubit with NbN/PdNi/NbN ferromagnetic pi-junction phase shifter; optimal point
+    at zero flux
+  materials:
+    substrate: silicon
+    substrate_detail: TiN buffer layer on Si
+    base_metal: NbN
+    deposition: sputtering
+    junction_material: NbN/AlN/NbN
+    junction_style: trilayer
+    junction_detail: additional NbN/Pd89Ni11/NbN pi-junction (overdamped)
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 10}
+  qubits:
+  - id: pi
+    type: csfq
+    tunable: true
+    frequency_GHz: 4.055
+    operating_point: phi = 0 (zero external flux)
+    source: {kind: text, location: Results (spectroscopy)}
+    coherence:
+    - quantity: T1
+      value_us: 1.45
+      uncertainty_us: 0.15
+      stat: single
+      source: {kind: text, location: 'Results, "Energy relaxation time T1 and dephasing time T2"'}
+    - quantity: T2_echo
+      value_us: 1.47
+      uncertainty_us: 0.15
+      stat: single
+      source: {kind: text, location: 'Results, "Energy relaxation time T1 and dephasing time T2"'}
+    - quantity: Tphi
+      value_us: 2.98
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: text, location: 'Results, "Energy relaxation time T1 and dephasing time T2"'}
+  gates: []
+  readout: []
+  resonators: []

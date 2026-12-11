@@ -1041,10 +1041,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2302.08110'
   kind: experiment
   priority: 4
+  reason: fluxonium loss vs flux; T1 only in figures
 - id: 10.1063/1.3693409
   title: Planar Superconducting Resonators with Internal Quality Factors above One Million
   year: 2012
@@ -2747,9 +2748,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: JJ e-beam tuning; T1 before/after only in figure
 - id: 10.21105/joss.02004
   title: 'CMasher: Scientific colormaps for making accessible, informative and ''cmashing'' plots'
   year: 2020
@@ -2945,10 +2947,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2401.14597'
   kind: experiment
   priority: 4
+  record: kim2024_flux
 - id: 10.22331/q-2023-12-04-1193
   title: 'The quartic Blochnium: an anharmonic quasicharge superconducting qubit'
   year: 2023
@@ -3251,10 +3254,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2301.04065'
   kind: experiment
   priority: 4
+  reason: fab process (JJ uniformity / airbridges / JJ-array inductance); no coherence
 - id: 10.1016/s0167-9317(02)00468-9
   title: Comparison of MIBK/IPA and water/IPA as PMMA developers for electron beam nanolithography
   year: 2002
@@ -4147,10 +4151,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2303.18220'
   kind: experiment
   priority: 4
+  reason: simulation method (IEPR); no measured coherence
 - id: '2506.05306'
   title: Full characterization of measurement-induced transitions of a superconducting qubit
   year: 2025
@@ -4600,10 +4605,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: '2207.02472'
   kind: experiment
   priority: 4
+  reason: Andreev-bound-state / hybrid-gap / quantum-dot spectroscopy; not a SC qubit benchmark
 - id: '2503.01978'
   title: 'Superconducting qubit based on a single molecule: the carbon nanotube gatemon'
   year: 2025
@@ -4736,10 +4742,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2403.03800'
   kind: experiment
   priority: 4
+  reason: Andreev-bound-state / hybrid-gap / quantum-dot spectroscopy; not a SC qubit benchmark
 - id: 10.1038/s41467-022-34727-2
   title: Engineering superconducting qubits to reduce quasiparticles and charge noise
   year: 2022
@@ -4760,10 +4767,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2206.00569'
   kind: experiment
   priority: 4
+  reason: Andreev-bound-state / hybrid-gap / quantum-dot spectroscopy; not a SC qubit benchmark
 - id: 10.1038/s41567-024-02497-x
   title: Strong tunable coupling between two distant superconducting spin qubits
   year: 2024
@@ -4772,10 +4780,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2307.15654'
   kind: experiment
   priority: 4
+  reason: Andreev spin qubit (outside SC circuit-qubit scope)
 - id: 10.1038/s41534-019-0231-2
   title: Superconducting circuit protected by two-Cooper-pair tunneling
   year: 2020
@@ -4835,10 +4844,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2208.09314'
   kind: experiment
   priority: 4
+  reason: Andreev-bound-state / hybrid-gap / quantum-dot spectroscopy; not a SC qubit benchmark
 - id: 10.1038/s41567-023-02071-x
   title: Direct manipulation of a superconducting spin qubit strongly coupled to a transmon qubit
   year: 2023
@@ -4847,10 +4857,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2208.10094'
   kind: experiment
   priority: 4
+  reason: Andreev spin qubit (outside SC circuit-qubit scope)
 - id: 10.1063/5.0138811
   title: Noise-specific beats in the higher-level Ramsey curves of a transmon qubit
   year: 2023
@@ -4910,10 +4921,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2212.11164'
   kind: experiment
   priority: 4
+  reason: Andreev-bound-state / hybrid-gap / quantum-dot spectroscopy; not a SC qubit benchmark
 - id: 10.1117/12.2678477
   title: 'Josephson tunnel junction arrays and Andreev weak links: linked by a single energy-phase relation'
   year: 2023
@@ -4981,9 +4993,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: Andreev-bound-state / hybrid-gap / quantum-dot spectroscopy; not a SC qubit benchmark
 - id: 10.1021/acs.nanolett.2c03130
   title: Controlling Andreev bound states with the magnetic vector potential
   year: 2022
@@ -5281,10 +5294,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2402.04322'
   kind: experiment
   priority: 4
+  record: delia2024_characterization
 - id: 10.1038/s41598-023-39420-y
   title: High-quality superconducting α-Ta film sputtered on the heated silicon substrate
   year: 2023
@@ -5466,10 +5480,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2404.06592'
   kind: experiment
   priority: 4
+  reason: Andreev-bound-state / hybrid-gap / quantum-dot spectroscopy; not a SC qubit benchmark
 - id: '2509.07935'
   title: Cross-Resonant Gates in Hybrid Fluxonium-Transmon Systems
   year: 2025
@@ -5694,10 +5709,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2405.00873'
   kind: experiment
   priority: 4
+  record: rosen2024_synthetic
 - id: 10.1088/1367-2630/adb77b
   title: Verifying the analogy between transversely coupled spin-1/2 systems and inductively-coupled fluxoniums
   year: 2025
@@ -5719,10 +5735,11 @@
   collections:
   - Papers
   relevance: unlikely
-  status: todo
+  status: skip
   arxiv: '2212.02736'
   kind: experiment
   priority: 4
+  reason: Andreev-bound-state / hybrid-gap / quantum-dot spectroscopy; not a SC qubit benchmark
 - id: '2309.17273'
   title: Characterizing losses in InAs two-dimensional electron gas-based gatemon qubits
   year: 2024
@@ -5778,10 +5795,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2210.12119'
   kind: experiment
   priority: 4
+  reason: fab process (JJ uniformity / airbridges / JJ-array inductance); no coherence
 - id: '2103.04491'
   title: Arbitrary controlled-phase gate on fluxonium qubits using differential ac-Stark shifts
   year: 2021
@@ -7417,10 +7435,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: done
   arxiv: '2401.07415'
   kind: experiment
   priority: 4
+  record: pappas2024_alternating
 - id: 10.1038/s41467-025-63783-7
   title: Strong coupling between a single-photon and a two-photon Fock state
   year: 2025
@@ -7528,10 +7547,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2304.09111'
   kind: experiment
   priority: 4
+  reason: fab process (JJ uniformity / airbridges / JJ-array inductance); no coherence
 - id: '2511.21443'
   title: 'Making sense of quantum teleportation: An intervention study on students'' conceptions using
     a diagrammatic approach'
@@ -7587,10 +7607,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2404.11847'
   kind: experiment
   priority: 4
+  reason: fluxonium photon interface; coherence only in figures
 - id: 10.1103/physrevlett.121.060502
   title: Fast and Unconditional All-Microwave Reset of a Superconducting Qubit
   year: 2018

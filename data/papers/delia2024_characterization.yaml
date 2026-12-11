@@ -1,0 +1,78 @@
+paper:
+  key: delia2024_characterization
+  title: Characterization of a Transmon Qubit in a 3D Cavity for Quantum Machine Learning and Photon Counting
+  authors:
+  - Alessandro D’Elia
+  - Boulos Alfakes
+  - Anas Alkhazaleh
+  - Leonardo Banchi
+  - Matteo Beretta
+  - Stefano Carrazza
+  - Fabio Chiarello
+  - Daniele Di Gioacchino
+  - Andrea Giachero
+  - Felix Henrich
+  - Alex Stephane Piedjou Komnang
+  - Carlo Ligi
+  - Giovanni Maccarrone
+  - Massimo Macucci
+  - Emanuele Palumbo
+  - Andrea Pasquale
+  - Luca Piersanti
+  - Florent Ravaux
+  - Alessio Rettaroli
+  - Matteo Robbiati
+  - Simone Tocci
+  - Claudio Gatti
+  year: 2024
+  journal: Applied Sciences
+  publication_date: 2024-02-11
+  arxiv: '2402.04322'
+  arxiv_date: 2024-02-06
+  doi: 10.3390/app14041478
+  institutions:
+  - INFN Laboratori Nazionali di Frascati
+  - University of Milano-Bicocca
+  - University of Florence
+  purpose:
+  - coherence
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: Q
+  description: Single transmon in Al 3D cavity (TE110 mode)
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (>20 kOhm cm) (100) FZ
+    base_metal: Al
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    fab_notes: Plassys MEB 550s; 55 deg tilt; 35 nm Al, static oxidation 0.625 mbar 25 min, 55 nm Al
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 10}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 6.4296
+    source: {kind: text, location: Sec. 3 (spectroscopy)}
+    coherence:
+    - quantity: T1
+      value_us: 8.68
+      uncertainty_us: 0.72
+      stat: single
+      source: {kind: table, location: Table 1 (measured parameters)}
+    - quantity: T2_star
+      value_us: 2.3
+      uncertainty_us: 0.11
+      stat: single
+      source: {kind: table, location: Table 1 (measured parameters)}
+      notes: Ramsey
+    - quantity: Tphi
+      value_us: 2.65
+      uncertainty_us: 0.15
+      stat: single
+      tphi_from: T2_star
+      source: {kind: table, location: Table 1 (measured parameters)}
+  gates: []
+  readout: []
+  resonators: []

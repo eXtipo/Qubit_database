@@ -1,0 +1,63 @@
+paper:
+  key: rosen2024_synthetic
+  title: A synthetic magnetic vector potential in a 2D superconducting qubit array
+  authors:
+  - Ilan T. Rosen
+  - Sarah Muschinske
+  - Cora N. Barrett
+  - Arkya Chatterjee
+  - Max Hays
+  - Michael A. DeMarco
+  - Amir H. Karamlou
+  - David A. Rower
+  - Rabindra Das
+  - David K. Kim
+  - Bethany M. Niedzielski
+  - Meghan Schuldt
+  - Kyle Serniak
+  - Mollie E. Schwartz
+  - Jonilyn L. Yoder
+  - Jeffrey A. Grover
+  - William D. Oliver
+  year: 2024
+  journal: Nature Physics
+  publication_date: 2024-10-30
+  arxiv: '2405.00873'
+  arxiv_date: 2024-05-01
+  doi: 10.1038/s41567-024-02661-3
+  institutions:
+  - MIT
+  - MIT Lincoln Laboratory
+  purpose:
+  - processor
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: 4x4
+  description: 4x4 lattice of capacitively coupled flux-tunable transmons; flip-chip control/readout chip
+  n_qubits_on_chip: 16
+  materials: {}
+  environment: {architecture: flip_chip, mxc_temperature_mK: 22}
+  qubits:
+  - id: all
+    type: transmon
+    tunable: true
+    n_qubits: 16
+    operating_point: operational frequency setpoints
+    source: {kind: supplement, location: Supp. "Coherence times" section}
+    coherence:
+    - quantity: T1
+      value_us: 16.7
+      stat: mean
+      source: {kind: supplement, location: Supp. "Coherence times" section}
+    - quantity: T2_star
+      value_us: 2.61
+      stat: mean
+      source: {kind: supplement, location: Supp. "Coherence times" section}
+    - quantity: Tphi
+      value_us: 10.0
+      stat: mean
+      tphi_from: T2_echo
+      source: {kind: supplement, location: Supp. "Coherence times" section}
+  gates: []
+  readout: []
+  resonators: []
