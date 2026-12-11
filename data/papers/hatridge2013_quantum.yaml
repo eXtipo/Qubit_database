@@ -1,0 +1,62 @@
+paper:
+  key: hatridge2013_quantum
+  title: Quantum Back-Action of an Individual Variable-Strength Measurement
+  authors:
+  - M. Hatridge
+  - S. Shankar
+  - M. Mirrahimi
+  - F. Schackert
+  - K. Geerlings
+  - T. Brecht
+  - K. M. Sliwa
+  - B. Abdo
+  - L. Frunzio
+  - S. M. Girvin
+  - R. J. Schoelkopf
+  - M. H. Devoret
+  year: 2013
+  journal: Science
+  publication_date: 2013-01-11
+  arxiv: '1903.11732'
+  arxiv_date: 2019-03-27
+  doi: 10.1126/science.1226897
+  institutions:
+  - Yale University
+  purpose:
+  - readout
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Transmon in cavity read out with Josephson parametric converter (phase-preserving) for variable-strength
+    measurement
+  materials: {}
+  environment: {}
+  qubits:
+  - id: Q
+    type: transmon
+    excited_population: 0.08
+    source: {kind: text, location: Main text}
+    coherence:
+    - quantity: T1
+      value_us: 2.8
+      stat: single
+      source: {kind: text, location: Main text}
+    - quantity: T2_star
+      range_us:
+      - 0.7
+      - 2.0
+      stat: typical
+      source: {kind: text, location: Main text}
+  gates: []
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.98
+    definition: separation
+    stat: single
+    duration_ns: 240
+    amplifier: jpc
+    source: {kind: text, location: Main text}
+    notes: Gaussian separation 4.8 sigma -> 98% with threshold at I_m = 0; JPC amplifier (G = 12.5 dB); T_m = 240
+      ns filter
+  resonators: []

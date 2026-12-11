@@ -1612,10 +1612,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1503.08483'
   kind: experiment
   priority: 4
+  reason: 'NbTiN/InAs nanowire circuits: spectroscopy only'
 - id: 10.1103/physrevapplied.6.034008
   title: Active resonator reset in the nonlinear dispersive regime of circuit QED
   year: 2016
@@ -3412,10 +3413,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1210.3982'
   kind: experiment
   priority: 4
+  reason: 'flux qubit gap tuning: spectroscopy only'
 - id: 10.1103/physrevlett.96.127001
   title: Experimental Demonstration of an Oscillator Stabilized Josephson Flux Qubit
   year: 2006
@@ -6023,10 +6025,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1903.11732'
   kind: experiment
   priority: 4
+  record: hatridge2013_quantum
 - id: 10.1063/1.5138953
   title: Free-standing silicon shadow masks for transmon qubit fabrication
   year: 2020
