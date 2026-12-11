@@ -1,0 +1,69 @@
+paper:
+  key: majer2007_coupling
+  title: Coupling superconducting qubits via a cavity bus
+  authors:
+  - J. Majer
+  - J. M. Chow
+  - J. M. Gambetta
+  - Jens Koch
+  - B. R. Johnson
+  - J. A. Schreier
+  - L. Frunzio
+  - D. I. Schuster
+  - A. A. Houck
+  - A. Wallraff
+  - A. Blais
+  - M. H. Devoret
+  - S. M. Girvin
+  - R. J. Schoelkopf
+  year: 2007
+  journal: Nature
+  arxiv: '0709.2135'
+  arxiv_date: 2007-09-13
+  doi: 10.1038/nature06184
+  institutions:
+  - Yale University
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Two flux-tunable transmons coupled via CPW cavity bus (5.19 GHz)
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    EC_GHz: 0.424
+    EJ_GHz: 14.9
+    source: {kind: text, location: Main text}
+    coherence:
+    - quantity: T1
+      value_us: 0.078
+      stat: single
+      source: {kind: text, location: Main text}
+    - quantity: T2_star
+      value_us: 0.12
+      stat: single
+      source: {kind: text, location: Main text}
+    notes: EJ is maximum Josephson energy
+  - id: Q2
+    type: transmon
+    tunable: true
+    EC_GHz: 0.442
+    EJ_GHz: 18.9
+    source: {kind: text, location: Main text}
+    coherence:
+    - quantity: T1
+      value_us: 0.12
+      stat: single
+      source: {kind: text, location: Main text}
+    - quantity: T2_star
+      value_us: 0.16
+      stat: single
+      source: {kind: text, location: Main text}
+    notes: EJ is maximum Josephson energy
+  gates: []
+  readout: []
+  resonators: []

@@ -1,0 +1,48 @@
+paper:
+  key: leek2007_observation
+  title: Observation of Berry's Phase in a Solid-State Qubit
+  authors:
+  - P. J. Leek
+  - J. M. Fink
+  - A. Blais
+  - R. Bianchetti
+  - M. Göppl
+  - J. M. Gambetta
+  - D. I. Schuster
+  - L. Frunzio
+  - R. J. Schoelkopf
+  - A. Wallraff
+  year: 2007
+  journal: Science
+  publication_date: 2007-12-21
+  arxiv: '0711.0218'
+  arxiv_date: 2007-11-01
+  doi: 10.1126/science.1149858
+  institutions:
+  - ETH Zurich
+  purpose:
+  - coherence
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Cooper pair box in circuit QED, operated at charge degeneracy
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: CPB
+    type: cpb
+    frequency_GHz: 3.7
+    operating_point: charge degeneracy
+    source: {kind: text, location: Main text}
+    coherence:
+    - quantity: T1
+      value_us: 10
+      stat: single
+      source: {kind: text, location: Main text}
+    - quantity: T2_echo
+      value_us: 2
+      stat: single
+      source: {kind: text, location: Main text}
+  gates: []
+  readout: []
+  resonators: []

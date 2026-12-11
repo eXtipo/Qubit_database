@@ -1405,10 +1405,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: quant-ph/0002077
   kind: experiment
   priority: 4
+  reason: theory
 - id: zotero:RJR726UT
   title: 'Extending Coherence in Superconducting Qubits: from microseconds to milliseconds'
   year: 2013
@@ -1828,10 +1829,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: cond-mat/0412668
   kind: experiment
   priority: 4
+  reason: phase-slip/TLS/QD physics or simulation; no qubit benchmark
 - id: 10.1103/r4v5-wyyt
   title: Balanced cross-Kerr coupling for superconducting qubit readout
   year: 2025
@@ -2051,10 +2053,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1204.0587'
   kind: experiment
   priority: 4
+  reason: quantization method; no measured coherence in text
 - id: zotero:H33R2247
   title: Hopf Fibration and Spinors
   year: null
@@ -2882,10 +2885,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1012.1928'
   kind: experiment
   priority: 4
+  reason: phase-slip/TLS/QD physics or simulation; no qubit benchmark
 - id: '2602.18388'
   title: 'Qubit error bursts in superconducting quantum processors of Quantum Inspire: quasiparticle pumping
     and anomalous time dependence'
@@ -3166,10 +3170,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1011.2862'
   kind: experiment
   priority: 4
+  record: wang2011_deterministic
 - id: 10.1103/physrevapplied.17.034060
   title: Mediated interactions beyond the nearest neighbor in an array of superconducting qubits
   year: 2022
@@ -4369,10 +4374,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: cond-mat/0703002
   kind: experiment
   priority: 4
+  reason: theory
 - id: 10.1103/physrevb.104.174517
   title: Microwave response of an Andreev bound state
   year: 2021
@@ -5095,10 +5101,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1107.4698'
   kind: experiment
   priority: 4
+  reason: phase-slip/TLS/QD physics or simulation; no qubit benchmark
 - id: 10.1016/j.mser.2021.100646
   title: Material matters in superconducting qubits
   year: 2021
@@ -6772,10 +6779,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '0802.4457'
   kind: experiment
   priority: 4
+  reason: phase-slip/TLS/QD physics or simulation; no qubit benchmark
 - id: 10.1103/physrevapplied.20.024045
   title: Characterization of Microwave Loss Using Multimode Superconducting Resonators
   year: 2023
@@ -7163,10 +7171,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '0709.2135'
   kind: experiment
   priority: 4
+  record: majer2007_coupling
 - id: 10.1103/physreva.69.062320
   title: 'Cavity quantum electrodynamics for superconducting electrical circuits: an architecture for
     quantum computation'
@@ -7200,10 +7209,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: cond-mat/0608693
   kind: experiment
   priority: 4
+  reason: no coherence values in text
 - id: 10.1103/physrevlett.95.060501
   title: Approaching Unit Visibility for Control of a Superconducting Qubit with Dispersive Readout
   year: 2005
@@ -7251,10 +7261,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1407.6747'
   kind: experiment
   priority: 4
+  reason: no coherence values in text
 - id: 10.1103/physrevlett.94.123602
   title: AC-Stark Shift and Dephasing of a Superconducting Qubit Strongly Coupled to a Cavity Field
   year: 2005
@@ -7288,10 +7299,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '0711.0218'
   kind: experiment
   priority: 4
+  record: leek2007_observation
 - id: 10.1038/nature10713
   title: Implementation of a Toffoli Gate with Superconducting Circuits
   year: 2012
@@ -7405,10 +7417,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1211.2175'
   kind: experiment
   priority: 4
+  record: gustavsson2013_improving
 - id: 10.1038/s41567-023-02082-8
   title: Two-level system hyperpolarization using a quantum Szilard engine
   year: 2023
@@ -7559,10 +7572,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1203.4431'
   kind: experiment
   priority: 4
+  reason: phase-slip/TLS/QD physics or simulation; no qubit benchmark
 - id: 10.1103/prxquantum.4.020356
   title: Two-Level-System Dynamics in a Superconducting Qubit Due to Background Ionizing Radiation
   year: 2023
@@ -8200,10 +8214,11 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: skip
   arxiv: cond-mat/0609723
   kind: experiment
   priority: 4
+  reason: phase-slip/TLS/QD physics or simulation; no qubit benchmark
 - id: zotero:JICMYFPI
   title: Magnetic field compatible hybrid circuit quantum electrodynamics
   year: 2019

@@ -1,0 +1,56 @@
+paper:
+  key: gustavsson2013_improving
+  title: Improving Quantum Gate Fidelities by Using a Qubit to Measure Microwave Pulse Distortions
+  authors:
+  - Simon Gustavsson
+  - Olger Zwier
+  - Jonas Bylander
+  - Fei Yan
+  - Fumiki Yoshihara
+  - Yasunobu Nakamura
+  - Terry P. Orlando
+  - William D. Oliver
+  year: 2013
+  journal: Physical Review Letters
+  publication_date: 2013-01-24
+  arxiv: '1211.2175'
+  arxiv_date: 2012-11-09
+  doi: 10.1103/physrevlett.110.040502
+  institutions:
+  - MIT
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Persistent-current flux qubit (I_p = 180 nA) with pulse-distortion-corrected control
+  materials: {}
+  environment: {}
+  qubits:
+  - id: Q
+    type: flux
+    tunable: true
+    operating_point: optimal point (degeneracy)
+    source: {kind: text, location: Main text}
+    coherence:
+    - quantity: T1
+      value_us: 12
+      stat: single
+      source: {kind: text, location: Main text}
+    - quantity: T2_star
+      value_us: 2.5
+      stat: single
+      source: {kind: text, location: Main text}
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q
+    fidelity: 0.998
+    stat: single
+    method: rb
+    source: {kind: text, location: Main text}
+    notes: average gate fidelity "better than 99.8%" with optimized pulse shapes (randomized benchmarking, pi and
+      pi/2 pulses)
+  readout: []
+  resonators: []

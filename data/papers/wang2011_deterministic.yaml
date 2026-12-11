@@ -1,0 +1,77 @@
+paper:
+  key: wang2011_deterministic
+  title: Deterministic Entanglement of Photons in Two Superconducting Microwave Resonators
+  authors:
+  - H. Wang
+  - Matteo Mariantoni
+  - Radoslaw C. Bialczak
+  - M. Lenander
+  - Erik Lucero
+  - M. Neeley
+  - A. D. O’Connell
+  - D. Sank
+  - M. Weides
+  - J. Wenner
+  - T. Yamamoto
+  - Y. Yin
+  - J. Zhao
+  - John M. Martinis
+  - A. N. Cleland
+  year: 2011
+  journal: Physical Review Letters
+  publication_date: 2011-02-07
+  arxiv: '1011.2862'
+  arxiv_date: 2010-11-12
+  doi: 10.1103/physrevlett.106.060401
+  institutions:
+  - UC Santa Barbara
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Two phase qubits coupled to three CPW resonators (A, B, C) for NOON-state generation
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: q0
+    type: phase
+    tunable: true
+    frequency_GHz: 6.65
+    anharmonicity_MHz: -200
+    source: {kind: table, location: Table I (resonator and qubit parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 0.45
+      stat: single
+      source: {kind: table, location: Table I (resonator and qubit parameters)}
+    - quantity: Tphi
+      range_us:
+      - 0.2
+      - 0.3
+      stat: typical
+      tphi_from: other
+      source: {kind: table, location: Table I (resonator and qubit parameters)}
+    notes: nonlinearity f_ge - f_ef ~ 0.20 GHz; values quoted off-resonance
+  - id: q1
+    type: phase
+    tunable: true
+    frequency_GHz: 6.58
+    anharmonicity_MHz: -200
+    source: {kind: table, location: Table I (resonator and qubit parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 0.32
+      stat: single
+      source: {kind: table, location: Table I (resonator and qubit parameters)}
+    - quantity: Tphi
+      range_us:
+      - 0.2
+      - 0.3
+      stat: typical
+      tphi_from: other
+      source: {kind: table, location: Table I (resonator and qubit parameters)}
+    notes: nonlinearity f_ge - f_ef ~ 0.20 GHz; values quoted off-resonance
+  gates: []
+  readout: []
+  resonators: []
