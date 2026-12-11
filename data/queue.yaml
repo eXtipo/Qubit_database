@@ -9139,10 +9139,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2309.05720'
   kind: experiment
   priority: 3
+  record: zhang2023_tunable
 - id: '2310.12146'
   title: Native two-qubit gates in fixed-coupling, fixed-frequency transmons beyond cross-resonance interaction
   year: 2023
@@ -9150,10 +9151,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2310.12146'
   kind: experiment
   priority: 3
+  record: wei2024_native
 - id: '2312.15753'
   title: Control and readout of a transmon using a compact superconducting resonator
   year: 2023
@@ -9161,10 +9163,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2312.15753'
   kind: experiment
   priority: 3
+  record: zotova2024_control
 - id: '2401.08762'
   title: 'The Floquet Fluxonium Molecule: Driving Down Dephasing in Coupled Superconducting Qubits'
   year: 2024
@@ -9172,10 +9175,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2401.08762'
   kind: experiment
   priority: 3
+  reason: theory proposal (Floquet fluxonium molecule), no device data
 - id: '2404.08328'
   title: Realization of two-qubit gates and multi-body entanglement states in an asymmetric superconducting
     circuits

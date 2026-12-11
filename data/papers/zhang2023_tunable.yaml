@@ -1,0 +1,152 @@
+paper:
+  key: zhang2023_tunable
+  title: Tunable inductive coupler for high fidelity gates between fluxonium qubits
+  authors:
+  - Helin Zhang
+  - Chunyang Ding
+  - D. K. Weiss
+  - Ziwen Huang
+  - Yuwei Ma
+  - Charles Guinn
+  - Sara Sussman
+  - Sai Pavan Chitta
+  - Danyang Chen
+  - Andrew A. Houck
+  - Jens Koch
+  - David I. Schuster
+  year: 2023
+  arxiv: '2309.05720'
+  arxiv_date: 2023-09-11
+  institutions:
+  - University of Chicago
+  - Princeton University
+  - Stanford University
+  - Northwestern University
+  - Yale University
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Two heavy fluxoniums (~50-60 MHz) galvanically coupled through a tunable inductive (rf-SQUID-like)
+    coupler; parametric coupler-flux drives for sqrt(iSWAP) and sqrt(bSWAP)
+  materials:
+    substrate: sapphire
+    substrate_detail: 430 um C-plane, annealed
+    substrate_treatment:
+    - nanostrip
+    base_metal: Ta
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    deposition_temperature_C: 800.0
+    etch: wet
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    superinductor: jj_array
+    fab_notes: TAMI clean, nanostrip 50C, sulfuric acid 140C; Ta etched with Transene 111 (HF); 70/90 nm Al double-angle
+      evaporation
+  environment:
+    packaging: PCB, OFHC copper post
+    mxc_temperature_mK: 15.0
+    magnetic_shielding: true
+    ir_shielding: true
+    notes: inner lead shield plus two mu-metal cans; light-tight sample shield
+  qubits:
+  - id: A
+    type: fluxonium
+    subtype: heavy fluxonium
+    tunable: true
+    frequency_GHz: 0.0618
+    anharmonicity_MHz: 4410.0
+    EJ_GHz: 5.65
+    EC_GHz: 0.95
+    EL_GHz: 0.292
+    operating_point: half flux quantum, coupler off point
+    coherence:
+    - quantity: T1
+      value_us: 180.0
+      stat: single
+      source: {kind: table, location: 'Appendix table (table:freqs)'}
+    - quantity: T2_star
+      value_us: 150.0
+      stat: single
+      source: {kind: table, location: 'Appendix table (table:freqs)'}
+    - quantity: T2_echo
+      value_us: 250.0
+      stat: single
+      source: {kind: table, location: 'Appendix table (table:freqs)'}
+    source: {kind: table, location: 'Appendix table (table:freqs)'}
+  - id: B
+    type: fluxonium
+    subtype: heavy fluxonium
+    tunable: true
+    frequency_GHz: 0.0484
+    anharmonicity_MHz: 5060.0
+    EJ_GHz: 4.88
+    EC_GHz: 0.905
+    EL_GHz: 0.286
+    operating_point: half flux quantum, coupler off point
+    coherence:
+    - quantity: T1
+      value_us: 300.0
+      stat: single
+      source: {kind: table, location: 'Appendix table (table:freqs)'}
+    - quantity: T2_star
+      value_us: 200.0
+      stat: single
+      source: {kind: table, location: 'Appendix table (table:freqs)'}
+    - quantity: T2_echo
+      value_us: 300.0
+      stat: single
+      source: {kind: table, location: 'Appendix table (table:freqs)'}
+    source: {kind: table, location: 'Appendix table (table:freqs)'}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - A
+    fidelity: 0.9994
+    stat: single
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: figure, location: Fig. 4}
+    notes: after DRAG; 99.90% before
+  - kind: single
+    name: clifford
+    qubits:
+    - B
+    fidelity: 0.9995
+    stat: single
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: figure, location: Fig. 4}
+    notes: after DRAG; 99.88% before
+  - kind: two
+    name: sqrt_iSWAP
+    qubits:
+    - A
+    - B
+    fidelity: 0.9972
+    uncertainty: 0.0004
+    stat: mean
+    method: xeb
+    duration_ns: 258.0
+    mechanism: parametric_flux
+    coupler: tunable inductive coupler
+    source: {kind: text, location: Sec. Two-qubit gates; Fig. 4c}
+    notes: average over >25 h of consecutive interleaved XEB runs
+  - kind: two
+    name: other:sqrt_bSWAP
+    qubits:
+    - A
+    - B
+    fidelity: 0.9991
+    stat: mean
+    method: xeb
+    duration_ns: 102.0
+    mechanism: parametric_flux
+    coupler: tunable inductive coupler
+    source: {kind: figure, location: Fig. 4d; Abstract}
+    notes: average over >20 h of consecutive XEB; a single run gave 99.93% (Fig. 4b)
+  readout: []
+  resonators: []

@@ -1,0 +1,69 @@
+paper:
+  key: zotova2024_control
+  title: Control and readout of a transmon using a compact superconducting resonator
+  authors:
+  - Julia Zotova
+  - Shtefan Sanduleanu
+  - Gleb Fedorov
+  - Rui Wang
+  - Jaw Shen Tsai
+  - Oleg Astafiev
+  year: 2024
+  journal: Applied Physics Letters
+  publication_date: 2024-03-07
+  arxiv: '2312.15753'
+  arxiv_date: 2023-12-25
+  doi: 10.1063/5.0194276
+  institutions:
+  - MIPT
+  - RIKEN
+  - Tokyo University of Science
+  - NUST MISIS
+  purpose:
+  - readout
+  - resonators
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: 'Flux-tunable transmons read out via compact (~200x200 um) lumped resonators: Al/AlOx/Al parallel-plate
+    capacitor plus wire geometric inductor (17 resonators, 4.6-10.3 GHz)'
+  materials:
+    substrate: silicon
+    base_metal: Nb
+    base_thickness_nm: 50.0
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    fab_notes: RIE in CF4; parallel-plate capacitors are Al electrodes with AlOx dielectric
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: 1A
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.19
+    anharmonicity_MHz: -334.0
+    EJ_GHz: 11.4
+    EC_GHz: 0.334
+    operating_point: Phi_e = 0
+    coherence:
+    - quantity: T1
+      value_us: 6.63
+      uncertainty_us: 0.53
+      stat: single
+      source: {kind: text, location: Sec. Time-domain measurements (Fig. 4b-d)}
+    - quantity: T2_star
+      value_us: 2.17
+      uncertainty_us: 0.12
+      stat: single
+      source: {kind: text, location: Sec. Time-domain measurements (Fig. 4b-d)}
+    - quantity: T2_echo
+      value_us: 2.92
+      uncertainty_us: 0.37
+      stat: single
+      source: {kind: text, location: Sec. Time-domain measurements (Fig. 4b-d)}
+    source: {kind: text, location: Sec. Spectroscopy}
+    notes: 'EJ is the combined (SQUID) value; spectroscopy parameters are for transmon 1A, the text does not explicitly name the transmon used for the time-domain T1/T2 data; compact resonator Qi ~1e3-1e4 at single-photon level (text)'
+  gates: []
+  readout: []
+  resonators: []

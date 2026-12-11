@@ -1,0 +1,227 @@
+paper:
+  key: wei2024_native
+  title: Native Two-Qubit Gates in Fixed-Coupling, Fixed-Frequency Transmons Beyond Cross-Resonance Interaction
+  authors:
+  - Ken Xuan Wei
+  - Isaac Lauer
+  - Emily Pritchett
+  - William Shanks
+  - David C. McKay
+  - Ali Javadi-Abhari
+  year: 2024
+  journal: PRX Quantum
+  publication_date: 2024-05-20
+  arxiv: '2310.12146'
+  arxiv_date: 2023-10-18
+  doi: 10.1103/prxquantum.5.020338
+  institutions:
+  - IBM Quantum
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: IBM fixed-frequency, fixed-coupling transmon processor (J ~2 MHz); native iSWAP/SWAP/bSWAP/B gates
+    from on- and off-resonant (Stark) microwave drives
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q8
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.726
+    anharmonicity_MHz: -333
+    coherence:
+    - quantity: T1
+      value_us: 277
+      uncertainty_us: 9
+      stat: single
+      source: {kind: table, location: Table I (qubit parameters)}
+    - quantity: T2_echo
+      value_us: 53
+      uncertainty_us: 4
+      stat: single
+      source: {kind: table, location: Table I (qubit parameters)}
+    source: {kind: table, location: Table I (qubit parameters)}
+  - id: Q9
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.78
+    anharmonicity_MHz: -332
+    coherence:
+    - quantity: T1
+      value_us: 231
+      uncertainty_us: 5
+      stat: single
+      source: {kind: table, location: Table I (qubit parameters)}
+    - quantity: T2_echo
+      value_us: 219
+      uncertainty_us: 14
+      stat: single
+      source: {kind: table, location: Table I (qubit parameters)}
+    source: {kind: table, location: Table I (qubit parameters)}
+  - id: Q12
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.85
+    anharmonicity_MHz: -332
+    coherence:
+    - quantity: T1
+      value_us: 184
+      uncertainty_us: 4
+      stat: single
+      source: {kind: table, location: Table I (qubit parameters)}
+    - quantity: T2_echo
+      value_us: 334
+      uncertainty_us: 26
+      stat: single
+      source: {kind: table, location: Table I (qubit parameters)}
+    source: {kind: table, location: Table I (qubit parameters)}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - Q8
+    fidelity: 0.999776
+    uncertainty: 5.3e-05
+    stat: single
+    method: rb
+    per_clifford: true
+    source: {kind: table, location: Table I (qubit parameters)}
+    notes: EPC 0.000224
+  - kind: single
+    name: clifford
+    qubits:
+    - Q9
+    fidelity: 0.99985
+    uncertainty: 3.6e-05
+    stat: single
+    method: rb
+    per_clifford: true
+    source: {kind: table, location: Table I (qubit parameters)}
+    notes: EPC 0.00015
+  - kind: single
+    name: clifford
+    qubits:
+    - Q12
+    fidelity: 0.999831
+    uncertainty: 4.0e-05
+    stat: single
+    method: rb
+    per_clifford: true
+    source: {kind: table, location: Table I (qubit parameters)}
+    notes: EPC 0.000169
+  - kind: two
+    name: iSWAP
+    qubits:
+    - Q8
+    - Q9
+    fidelity: 0.99352
+    uncertainty: 0.00021
+    stat: single
+    method: irb
+    duration_ns: 398.0
+    mechanism: microwave_activated
+    coupler: fixed capacitive
+    source: {kind: table, location: Table III (EPG summary)}
+    notes: EPG 0.00648; on-resonant drive; length includes single-qubit rotations (64 ns 1q gates + 270 ns drive)
+  - kind: two
+    name: other:SWAP
+    qubits:
+    - Q8
+    - Q9
+    fidelity: 0.99179
+    uncertainty: 0.00023
+    stat: single
+    method: irb
+    duration_ns: 398.0
+    mechanism: microwave_activated
+    coupler: fixed capacitive
+    source: {kind: table, location: Table III (EPG summary)}
+    notes: EPG 0.00821; on-resonant + off-resonant drives; length includes single-qubit rotations
+  - kind: two
+    name: iSWAP
+    qubits:
+    - Q8
+    - Q9
+    fidelity: 0.99591
+    uncertainty: 0.00027
+    stat: single
+    method: irb
+    duration_ns: 192.0
+    mechanism: differential_ac_stark
+    coupler: fixed capacitive
+    source: {kind: table, location: Table III (EPG summary)}
+    notes: EPG 0.00409; Stark (off-resonant) iSWAP
+  - kind: two
+    name: bSWAP
+    qubits:
+    - Q8
+    - Q12
+    fidelity: 0.99064
+    uncertainty: 0.00039
+    stat: single
+    method: irb
+    duration_ns: 462.0
+    mechanism: differential_ac_stark
+    coupler: fixed capacitive
+    source: {kind: table, location: Table III (EPG summary)}
+    notes: EPG 0.00936; Stark bSWAP
+  - kind: two
+    name: sqrt_iSWAP
+    qubits:
+    - Q8
+    - Q9
+    fidelity: 0.99573
+    uncertainty: 0.00016
+    stat: single
+    method: irb
+    duration_ns: 149.0
+    mechanism: microwave_activated
+    coupler: fixed capacitive
+    source: {kind: table, location: Table III (EPG summary)}
+    notes: EPG 0.00427; on-resonant; EPG = half of interleaved iSWAP (two sqrt-iSWAPs) EPG
+  - kind: two
+    name: sqrt_iSWAP
+    qubits:
+    - Q8
+    - Q9
+    fidelity: 0.99706
+    uncertainty: 0.00015
+    stat: single
+    method: irb
+    duration_ns: 117.0
+    mechanism: differential_ac_stark
+    coupler: fixed capacitive
+    source: {kind: table, location: Table III (EPG summary)}
+    notes: EPG 0.00294; Stark sqrt-iSWAP; EPG = half of interleaved iSWAP EPG
+  - kind: two
+    name: other:B
+    qubits:
+    - Q8
+    - Q9
+    fidelity: 0.994
+    uncertainty: 0.00021
+    stat: single
+    method: irb
+    duration_ns: 302.0
+    mechanism: microwave_activated
+    coupler: fixed capacitive
+    source: {kind: table, location: Table III (EPG summary)}
+    notes: EPG 0.006; native B gate
+  - kind: two
+    name: CZ
+    qubits:
+    - Q8
+    - Q9
+    fidelity: 0.99334
+    uncertainty: 0.00024
+    stat: single
+    method: irb
+    duration_ns: 512.0
+    mechanism: cross_resonance
+    coupler: fixed capacitive
+    source: {kind: table, location: Table III (EPG summary)}
+    notes: EPG 0.00666; echoed CR with target rotary; length includes single-qubit rotations
+  readout: []
+  resonators: []
