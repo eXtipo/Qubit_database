@@ -32,6 +32,7 @@ from collections.abc import Iterable
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+import matplotlib.patheffects as pe
 from matplotlib.colors import LinearSegmentedColormap, Normalize
 from matplotlib.lines import Line2D
 from matplotlib.ticker import MaxNLocator
@@ -202,23 +203,29 @@ def _annotate(ax, df, x, y, max_labels=10, best="max", dy=3):
     grp = df.groupby("paper_key")[y]
     pick = df.loc[grp.idxmax() if best == "max" else grp.idxmin()]
     pick = pick.sort_values(y, ascending=(best != "max"))
-    ax.figure.canvas.draw_idle()
-    trans = ax.transData
+    fig = ax.figure
+    fig.canvas.draw()  # finalise layout and limits so display coordinates are meaningful
+    renderer = fig.canvas.get_renderer()
+    pad = 4 * fig.dpi / 72
     placed: list[tuple[float, float, float, float]] = []
+    seen: set[str] = set()
     n = 0
     for _, r in pick.iterrows():
         if n >= max_labels:
             break
-        px, py = trans.transform((r[x], r[y]))
-        k = ax.figure.dpi / 72  # points -> display pixels
-        w, h = (0.58 * 7 * len(str(r["label"])) + 2) * k, 9.5 * k
-        x0, y0 = px + 4 * k, py + dy * k
-        box = (x0, y0, x0 + w, y0 + h)
+        text = str(r["label"])
+        if text in seen:
+            continue
+        a = ax.annotate(text, (r[x], r[y]), xytext=(4, dy), textcoords="offset points",
+                        fontsize=7, color=TEXT, zorder=5,
+                        path_effects=[pe.withStroke(linewidth=2.5, foreground="white", alpha=0.85)])
+        bb = a.get_window_extent(renderer)
+        box = (bb.x0 - pad, bb.y0 - pad, bb.x1 + pad, bb.y1 + pad)
         if any(not (box[2] < b[0] or box[0] > b[2] or box[3] < b[1] or box[1] > b[3]) for b in placed):
+            a.remove()
             continue
         placed.append(box)
-        ax.annotate(r["label"], (r[x], r[y]), xytext=(4, dy), textcoords="offset points",
-                    fontsize=7, color=TEXT_2)
+        seen.add(text)
         n += 1
 
 
@@ -236,10 +243,10 @@ def _time_panel(ax, df, y, cat, styles, labels=None, time_basis="published", hol
     d = df.assign(_t=time_values(df, time_basis), _cat=cat).dropna(subset=[y])
     _scatter(ax, d, "_t", y, "_cat", styles, labels,
              hollow=None if hollow is None else hollow.reindex(d.index))
-    if label_points:
-        _annotate(ax, d, "_t", y, best=best, dy=3 if best == "max" else -9)
     _style(ax, TIME_LABEL[time_basis], ylabel if ylabel is not None else COLUMN_LABEL.get(y, y), logy=logy)
     _time_axis(ax)
+    if label_points:
+        _annotate(ax, d, "_t", y, best=best, dy=3 if best == "max" else -9)
     return d
 
 
@@ -321,10 +328,10 @@ def t1_vs_frequency(tables, q_lines=(1e5, 1e6, 1e7, 1e8), label_points=True,
     else:
         _scatter(ax, q, "frequency_GHz", "T1_us", "_cat", styles)
         _legend(fig, styles, labels, loc="outside right upper")
-    if label_points:
-        _annotate(ax, q, "frequency_GHz", "T1_us")
     ax.set_ylim(q.T1_us.min() / 3, q.T1_us.max() * 3)
     _style(ax, "Qubit frequency $f_{01}$ (GHz)", "$T_1$ (µs)", logx=True)
+    if label_points:
+        _annotate(ax, q, "frequency_GHz", "T1_us")
     return fig
 
 
@@ -370,8 +377,9 @@ def gate_error_vs_coherence_limit(tables, color_by_time=False, time_basis="publi
                                         norm=norm, marker=marker, s=42, edgecolor="white", linewidth=0.8, zorder=3)
             else:
                 _scatter(ax, sub, "coherence_limit_error", "error_per_gate", "_cat", styles)
-            _annotate(ax, sub, "coherence_limit_error", "error_per_gate", best="min")
         _style(ax, "Coherence-limited error", "Measured error per gate", logx=True)
+        if len(sub):
+            _annotate(ax, sub, "coherence_limit_error", "error_per_gate", best="min")
         ax.set_title(title, color=TEXT, loc="left")
     if color_by_time and sc is not None:
         cb = fig.colorbar(sc, ax=axes, pad=0.02)
