@@ -43,7 +43,7 @@ devices:
     tunable: false
     frequency_GHz: 6.01059
     source: {kind: table, location: Supplementary Table S1}
-    notes: Type A geometry, mounted in cavity Al1
+    notes: Type A geometry, mounted in cavity Al1; T1 = 50 us when field-cooled at B~100 mG
     EC_GHz: 0.341
     anharmonicity_MHz: -341.0
     EJ_GHz: 14.79
@@ -53,18 +53,13 @@ devices:
       stat: single
       notes: cooled in near-zero field (B~0)
       source: {kind: table, location: Supplementary Table S1}
-    - quantity: T1
-      value_us: 50
-      stat: single
-      notes: field-cooled at B~100 mG (vortices trap quasiparticles)
-      source: {kind: table, location: Supplementary Table S1}
   - id: A2_Al2
     type: transmon
     subtype: 3D
     tunable: false
     frequency_GHz: 6.06365
     source: {kind: table, location: Supplementary Table S1}
-    notes: Type A geometry, mounted in cavity Al2
+    notes: Type A geometry, mounted in cavity Al2; T1 = 65 us when field-cooled at B~100 mG
     EC_GHz: 0.3418
     anharmonicity_MHz: -341.8
     EJ_GHz: 15.01
@@ -73,11 +68,6 @@ devices:
       value_us: 95
       stat: single
       notes: cooled in near-zero field (B~0)
-      source: {kind: table, location: Supplementary Table S1}
-    - quantity: T1
-      value_us: 65
-      stat: single
-      notes: field-cooled at B~100 mG (vortices trap quasiparticles)
       source: {kind: table, location: Supplementary Table S1}
   - id: A3_Al3
     type: transmon
@@ -117,7 +107,7 @@ devices:
     tunable: false
     frequency_GHz: 5.712
     source: {kind: table, location: Supplementary Table S1}
-    notes: Type B geometry, mounted in cavity Al4
+    notes: Type B geometry, mounted in cavity Al4; T1 = 25 us when field-cooled at B~100 mG
     EC_GHz: 0.2917
     anharmonicity_MHz: -291.7
     EJ_GHz: 15.45
@@ -127,18 +117,13 @@ devices:
       stat: single
       notes: cooled in near-zero field (B~0)
       source: {kind: table, location: Supplementary Table S1}
-    - quantity: T1
-      value_us: 25
-      stat: single
-      notes: field-cooled at B~100 mG (vortices trap quasiparticles)
-      source: {kind: table, location: Supplementary Table S1}
   - id: B2_Al5
     type: transmon
     subtype: 3D
     tunable: false
     frequency_GHz: 5.75975
     source: {kind: table, location: Supplementary Table S1}
-    notes: Type B geometry, mounted in cavity Al5
+    notes: Type B geometry, mounted in cavity Al5; T1 = 19 us when field-cooled at B~100 mG
     EC_GHz: 0.2858
     anharmonicity_MHz: -285.8
     EJ_GHz: 15.99
@@ -148,18 +133,13 @@ devices:
       stat: single
       notes: cooled in near-zero field (B~0)
       source: {kind: table, location: Supplementary Table S1}
-    - quantity: T1
-      value_us: 19
-      stat: single
-      notes: field-cooled at B~100 mG (vortices trap quasiparticles)
-      source: {kind: table, location: Supplementary Table S1}
   - id: B2_Cu1
     type: transmon
     subtype: 3D
     tunable: false
     frequency_GHz: 5.67777
     source: {kind: table, location: Supplementary Table S1}
-    notes: Type B geometry, mounted in cavity Cu1 (copper cavity)
+    notes: Type B geometry, mounted in cavity Cu1 (copper cavity); T1 = 16 us when field-cooled at B~100 mG
     EC_GHz: 0.2871
     anharmonicity_MHz: -287.1
     EJ_GHz: 15.49
@@ -169,18 +149,13 @@ devices:
       stat: single
       notes: cooled in near-zero field (B~0)
       source: {kind: table, location: Supplementary Table S1}
-    - quantity: T1
-      value_us: 16
-      stat: single
-      notes: field-cooled at B~100 mG (vortices trap quasiparticles)
-      source: {kind: table, location: Supplementary Table S1}
   - id: B3_Al6
     type: transmon
     subtype: 3D
     tunable: false
     frequency_GHz: 5.8831
     source: {kind: table, location: Supplementary Table S1}
-    notes: Type B geometry, mounted in cavity Al6
+    notes: Type B geometry, mounted in cavity Al6; T1 = 30 us when field-cooled at B~100 mG
     EC_GHz: 0.29460000000000003
     anharmonicity_MHz: -294.6
     EJ_GHz: 16.19
@@ -189,11 +164,6 @@ devices:
       value_us: 20
       stat: single
       notes: cooled in near-zero field (B~0)
-      source: {kind: table, location: Supplementary Table S1}
-    - quantity: T1
-      value_us: 30
-      stat: single
-      notes: field-cooled at B~100 mG (vortices trap quasiparticles)
       source: {kind: table, location: Supplementary Table S1}
   - id: B3_Cu2
     type: transmon
