@@ -1,0 +1,52 @@
+paper:
+  key: alkhazaleh2026_tantalum
+  title: 'Tantalum-Encapsulated Niobium Superconducting Resonators: High Internal Quality Factor and Improved Temporal
+    Stability via Surface Passivation'
+  authors:
+  - Anas Alkhazaleh
+  - Juan Villegas
+  - Florent Ravaux
+  - Alexey Zharinov
+  year: 2026
+  arxiv: '2604.09050'
+  arxiv_date: 2026-04-10
+  institutions:
+  - Technology Innovation Institute
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: Abstract; Sec. Results. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: A
+  description: 'Chip A: eight Nb CPW resonators (5.0-6.4 GHz) with in-situ Ta cap (Nb/Ta bilayer) on high-resistivity
+    Si, fresh'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity FZ intrinsic Si(100)
+    substrate_treatment:
+    - solvent_clean
+    - hf_dip
+    base_metal: Nb
+    deposition: sputtering
+    etch: wet
+    encapsulation: Ta
+    fab_notes: DC magnetron sputtered Nb capped in situ with thin Ta; photolithography and wet etching; 1% HF dip
+      before loading
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 2400000.0
+    stat: best
+    n_resonators: 8
+    source: {kind: abstract, location: Abstract; Sec. Results}
+    notes: '"internal quality factors up to 2.4e6 in the near-single-photon regime"; fitted Q_TLS typically 4e6-1e7
+      (fresh), mean ~3.5e6 after six months aging; Nb-only control mean Q_TLS ~2.3e6 (Qi not stated in text)'
+  qubits: []
+  gates: []
+  readout: []

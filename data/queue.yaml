@@ -9959,10 +9959,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2604.09050'
   kind: experiment
   priority: 3
+  record: alkhazaleh2026_tantalum
 - id: '2604.12261'
   title: Long-range tunable coupler for modular fluxonium quantum processors
   year: 2026
@@ -9970,10 +9971,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2604.12261'
   kind: experiment
   priority: 3
+  reason: theory/simulation (fluxonium long-range coupler)
 - id: '2604.13363'
   title: Scalable Fluxonium Quantum Processors via Tunable-Coupler Architecture
   year: 2026
