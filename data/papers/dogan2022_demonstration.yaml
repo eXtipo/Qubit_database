@@ -1,0 +1,101 @@
+paper:
+  key: dogan2022_demonstration
+  title: Demonstration of the Two-Fluxonium Cross-Resonance Gate
+  authors:
+  - Ebru Dogan
+  - Dario Rosenstock
+  - Loïck Le Guevel
+  - Haonan Xiong
+  - Raymond A. Mencia
+  - Aaron Somoroff
+  - Konstantin N. Nesterov
+  - Maxim G. Vavilov
+  - Vladimir E. Manucharyan
+  - Chen Wang
+  year: 2022
+  arxiv: '2204.11829'
+  arxiv_date: 2022-04-25
+  institutions:
+  - University of Massachusetts Amherst
+  - University of Maryland
+  - University of Wisconsin-Madison
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Two heavy fluxonium qubits with extended dipole antennas on a sapphire chip in a 3D cavity; ZZ-cancelled
+    cross-resonance CNOT
+  materials: {substrate: sapphire}
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: A
+    type: fluxonium
+    frequency_GHz: 0.5552
+    EJ_GHz: 4.03
+    EC_GHz: 1.18
+    EL_GHz: 0.78
+    operating_point: half flux quantum
+    coherence:
+    - quantity: T1
+      stat: typical
+      range_us:
+      - 52.0
+      - 60.0
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      stat: typical
+      range_us:
+      - 14.0
+      - 15.5
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      stat: typical
+      range_us:
+      - 22.0
+      - 24.0
+      source: {kind: table, location: Table I (device parameters)}
+    source: {kind: table, location: Table I (device parameters)}
+  - id: B
+    type: fluxonium
+    frequency_GHz: 1.0045
+    EJ_GHz: 4.34
+    EC_GHz: 1.13
+    EL_GHz: 1.42
+    operating_point: half flux quantum
+    coherence:
+    - quantity: T1
+      stat: typical
+      range_us:
+      - 17.0
+      - 33.0
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      stat: typical
+      range_us:
+      - 5.5
+      - 7.0
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      stat: typical
+      range_us:
+      - 13.0
+      - 16.5
+      source: {kind: table, location: Table I (device parameters)}
+    source: {kind: table, location: Table I (device parameters)}
+  gates:
+  - kind: two
+    name: CNOT
+    qubits:
+    - A
+    - B
+    fidelity: 0.9949
+    uncertainty: 0.0006
+    stat: best
+    method: irb
+    duration_ns: 70.0
+    mechanism: cross_resonance
+    source: {kind: abstract, location: Abstract, note: averaged over 7 hours}
+    notes: 99.42(6)% averaged over 4 separate trials spanning 2 months; >99% CNOT as fast as 54 ns
+  readout: []
+  resonators: []

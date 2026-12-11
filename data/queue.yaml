@@ -9079,10 +9079,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2204.11829'
   kind: experiment
   priority: 3
+  record: dogan2022_demonstration
 - id: '2206.07716'
   title: Implementing two-qubit gates at the quantum speed limit
   year: 2022
@@ -9090,10 +9091,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2206.07716'
   kind: experiment
   priority: 3
+  record: howard2023_implementing
 - id: '2305.11395'
   title: Stable and low loss oxide layer on α-Ta (110) film for superconducting qubits
   year: 2023
@@ -9101,10 +9103,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2305.11395'
   kind: experiment
   priority: 3
+  record: ding2024_stable
 - id: '2306.09568'
   title: Epitaxial α-Ta (110) film on a-plane sapphire substrate for superconducting qubits on wafer scale
   year: 2023
@@ -9112,10 +9115,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2306.09568'
   kind: experiment
   priority: 3
+  record: zhou2023_epitaxial
 - id: '2307.08737'
   title: Demonstrating a long-coherence dual-rail erasure qubit using tunable transmons
   year: 2023

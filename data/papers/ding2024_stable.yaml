@@ -1,0 +1,64 @@
+paper:
+  key: ding2024_stable
+  title: Stable and low loss oxide layer on α-Ta (110) film for superconducting qubits
+  authors:
+  - Zengqian Ding
+  - Boyi Zhou
+  - Tao Wang
+  - Lina Yang
+  - Yanfu Wu
+  - Xiao Cai
+  - Kanglin Xiong
+  - Jiagui Feng
+  year: 2024
+  journal: Journal of Vacuum Science & Technology B
+  publication_date: 2024-02-26
+  arxiv: '2305.11395'
+  arxiv_date: 2023-05-19
+  doi: 10.1116/6.0003368
+  institutions:
+  - Gusu Laboratory of Materials
+  - Suzhou Institute of Nano-Tech and Nano-Bionics, CAS
+  purpose:
+  - materials
+  - resonators
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Quarter-wave CPW resonators (w=10 um, g=6 um) in alpha-Ta(110) with piranha-grown Ta2O5 surface oxide,
+    6 resonators across a 2-inch wafer
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane, 2-inch
+    base_metal: Ta
+    base_metal_detail: alpha-Ta (110)
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    deposition_temperature_C: 400.0
+    etch: wet
+    surface_treatment:
+    - piranha
+    fab_notes: DC magnetron sputtering, substrate thermally cleaned at 700 C; wafer soaked in piranha before lithography
+      and chips rinsed in piranha again after dicing; Ta2O5 oxide ~2.61 nm
+  environment:
+    packaging: high-purity Al sample box
+    mxc_temperature_mK: 10.0
+    magnetic_shielding: true
+    ir_shielding: false
+    notes: no infrared shielding covers on samples (text, Sec. III)
+  resonators:
+  - id: R
+    geometry: cpw
+    frequency_GHz: 6.5
+    Qi_low_power: 3000000.0
+    n_photon_low: 1.0
+    stat: best
+    n_resonators: 6
+    temperature_mK: 10.0
+    source: {kind: text, location: Sec. III; Abstract, note: '"One resonator has a Qi of 3.0x10^6 in the single
+        photon region"'}
+    notes: Qi of most devices > 2.0e6; most still > 1e6 after 4 months in air (Fig. 3). Design Qc = 300,000. Upper-limit
+      loss tangent of amorphous Ta2O5 ~1.5e-2 from participation analysis.
+  qubits: []
+  gates: []
+  readout: []

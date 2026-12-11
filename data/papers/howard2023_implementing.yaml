@@ -1,0 +1,89 @@
+paper:
+  key: howard2023_implementing
+  title: Implementing two-qubit gates at the quantum speed limit
+  authors:
+  - Joel Howard
+  - Alexander Lidiak
+  - Casey Jameson
+  - Bora Basyildiz
+  - Kyle Clark
+  - Tongyu Zhao
+  - Mustafa Bal
+  - Junling Long
+  - David P. Pappas
+  - Meenakshi Singh
+  - Zhexuan Gong
+  year: 2023
+  journal: Physical Review Research
+  publication_date: 2023-12-01
+  arxiv: '2206.07716'
+  arxiv_date: 2022-06-15
+  doi: 10.1103/physrevresearch.5.043194
+  institutions:
+  - Colorado School of Mines
+  - Rigetti Computing
+  - NIST Boulder
+  - University of Colorado Boulder
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Two fixed-frequency transmons with static capacitive (Ising) coupling g/2pi ~1.75 MHz, hanger readout;
+    optimal-control non-native gates near the quantum speed limit
+  materials: {substrate: silicon, junction_material: Al/AlOx/Al, junction_style: overlap}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.1
+    anharmonicity_MHz: -270.0
+    coherence:
+    - {quantity: T1, value_us: 40.0, stat: single}
+    - {quantity: T2_star, value_us: 12.0, stat: single}
+    source: {kind: text, location: Sec. Experimental setup}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.26
+    anharmonicity_MHz: -320.0
+    coherence:
+    - {quantity: T1, value_us: 21.0, stat: single}
+    - {quantity: T2_star, value_us: 10.0, stat: single}
+    source: {kind: text, location: Sec. Experimental setup}
+  gates:
+  - kind: two
+    name: CNOT
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.983
+    stat: best
+    method: process_tomography
+    source: {kind: text, location: Sec. Results}
+    notes: average gate fidelity from QPT at T~1.84 T_min
+  - kind: two
+    name: other:SWAP
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.959
+    stat: single
+    method: process_tomography
+    duration_ns: 216.0
+    source: {kind: text, location: Sec. Results}
+    notes: T~1.01 T_min
+  - kind: two
+    name: other:sqrt_SWAP
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.97
+    stat: single
+    method: process_tomography
+    duration_ns: 126.0
+    source: {kind: text, location: Sec. Results}
+    notes: T~1.18 T_min
+  readout: []
+  resonators: []

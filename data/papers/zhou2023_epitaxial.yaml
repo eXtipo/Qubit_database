@@ -1,0 +1,128 @@
+paper:
+  key: zhou2023_epitaxial
+  title: Epitaxial <i>α</i> -Ta (110) film on a-plane sapphire substrate for superconducting qubits on wafer scale
+  authors:
+  - Boyi Zhou
+  - Lina Yang
+  - Tao Wang
+  - Yu Wang
+  - Zengqian Ding
+  - Yanfu Wu
+  - Kanglin Xiong
+  - Jiagui Feng
+  year: 2023
+  journal: Japanese Journal of Applied Physics
+  publication_date: 2023-10-12
+  arxiv: '2306.09568'
+  arxiv_date: 2023-06-16
+  doi: 10.35848/1347-4065/acfde6
+  institutions:
+  - Gusu Laboratory of Materials
+  - Suzhou Institute of Nano-Tech and Nano-Bionics, CAS
+  purpose:
+  - materials
+  - coherence
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Six transmons with epitaxial alpha-Ta(110) on a-plane sapphire, wet-etched, Al/AlOx/Al Dolan junctions
+  materials:
+    substrate: sapphire
+    substrate_detail: a-plane, wafer scale
+    base_metal: Ta
+    base_metal_detail: alpha-Ta (110) epitaxial, RRR 15.5
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    deposition_temperature_C: 700.0
+    etch: wet
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    surface_treatment:
+    - piranha
+    - ion_mill
+    fab_notes: DC magnetron sputtering after 850 C substrate thermal clean; HF/HNO3/H2O wet etch; piranha 20 min
+      forms Ta2O5 passivation; Ar ion mill before junction evaporation for contact
+  environment: {packaging: Al sample box, mxc_temperature_mK: 10.0}
+  qubits:
+  - id: Q1
+    type: transmon
+    frequency_GHz: 4.058
+    coherence:
+    - quantity: T1
+      value_us: 150
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 22.1
+      stat: single
+      source: {kind: table, location: Table I}
+    source: {kind: table, location: Table I}
+    notes: T1 = 150 us is the long-time average (Fig. 4b); highest single trace ~198 us (Fig. 4a)
+  - id: Q2
+    type: transmon
+    frequency_GHz: 3.848
+    coherence:
+    - quantity: T1
+      value_us: 112.5
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 27.2
+      stat: single
+      source: {kind: table, location: Table I}
+    source: {kind: table, location: Table I}
+  - id: Q3
+    type: transmon
+    frequency_GHz: 4.207
+    coherence:
+    - quantity: T1
+      value_us: 106.2
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 25.7
+      stat: single
+      source: {kind: table, location: Table I}
+    source: {kind: table, location: Table I}
+  - id: Q4
+    type: transmon
+    frequency_GHz: 4.4626
+    coherence:
+    - quantity: T1
+      value_us: 80.6
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 30.7
+      stat: single
+      source: {kind: table, location: Table I}
+    source: {kind: table, location: Table I}
+  - id: Q5
+    type: transmon
+    frequency_GHz: 3.97
+    coherence:
+    - quantity: T1
+      value_us: 97
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 22
+      stat: single
+      source: {kind: table, location: Table I}
+    source: {kind: table, location: Table I}
+  - id: Q6
+    type: transmon
+    frequency_GHz: 3.933
+    coherence:
+    - quantity: T1
+      value_us: 89
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 38.6
+      stat: single
+      source: {kind: table, location: Table I}
+    source: {kind: table, location: Table I}
+  gates: []
+  readout: []
+  resonators: []
