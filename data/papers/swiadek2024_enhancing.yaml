@@ -1,0 +1,78 @@
+paper:
+  key: swiadek2024_enhancing
+  title: 'Enhancing Dispersive Readout of Superconducting Qubits through Dynamic Control of the Dispersive Shift:
+    Experiment and Theory'
+  authors:
+  - François Swiadek
+  - Ross Shillito
+  - Paul Magnard
+  - Ants Remm
+  - Christoph Hellings
+  - Nathan Lacroix
+  - Quentin Ficheux
+  - Dante Colao Zanuz
+  - Graham J. Norris
+  - Alexandre Blais
+  - Sebastian Krinner
+  - Andreas Wallraff
+  year: 2024
+  journal: PRX Quantum
+  publication_date: 2024-11-20
+  arxiv: '2307.07765'
+  arxiv_date: 2023-07-15
+  doi: 10.1103/prxquantum.5.040326
+  institutions:
+  - ETH Zurich
+  purpose:
+  - readout
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Dynamic flux pulse reduces qubit-resonator detuning during readout: two-state assignment error 0.25% in
+    100 ns integration.'
+  tags:
+  - fast readout
+  - Purcell filter
+  - flux-pulse readout
+devices:
+- id: D1
+  description: One flux-tunable transmon of a 17-qubit surface-code device (Krinner 2022) with individual Purcell
+    filter
+  n_qubits_on_chip: 17
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity intrinsic Si
+    base_metal: Nb
+    deposition: sputtering
+    fab_notes: 150 nm Nb film
+  environment: {architecture: 2d_planar, purcell_filter: true, notes: TWPA + HEMT readout chain}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.144
+    anharmonicity_MHz: -181
+    operating_point: lower flux sweet spot
+    source: {kind: text, location: App. (device characterization)}
+    coherence:
+    - quantity: T1
+      value_us: 30.4
+      stat: single
+      source: {kind: text, location: App. (device characterization)}
+    - quantity: T2_star
+      value_us: 29.2
+      stat: single
+      source: {kind: text, location: App. (device characterization)}
+    - quantity: T2_echo
+      value_us: 33.9
+      stat: single
+      source: {kind: text, location: App. (device characterization)}
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.9975
+    definition: assignment
+    duration_ns: 100
+    amplifier: jtwpa
+    source: {kind: abstract, location: Abstract / Fig. 3}
+    notes: two-state assignment error 0.25% at 100 ns integration, detuning -1.3 GHz during readout
+  gates: []
+  resonators: []

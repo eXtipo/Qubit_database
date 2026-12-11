@@ -1,0 +1,90 @@
+paper:
+  key: spring2026_low
+  title: Low-leakage superconducting-qubit measurement with sub-100-ns total duration
+  authors:
+  - Peter A. Spring
+  - Adrian L. Hesse
+  - Shiyu Wang
+  - Shuhei Tamate
+  - Yasunobu Nakamura
+  year: 2026
+  arxiv: '2608.25484'
+  arxiv_date: 2026-08-26
+  institutions:
+  - RIKEN RQC
+  purpose:
+  - readout
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Fast low-leakage readout: assignment error 0.17(1)% with 58-ns pulse, total measurement duration 97(1)
+    ns, filter resonator with kappa_eff/2pi = 30.8 MHz.'
+  tags:
+  - fast readout
+  - MIST
+  - leakage
+  - Purcell filter
+devices:
+- id: D1
+  description: Qubit Q16 of a 64-qubit 3D-integrated (TSV) transmon processor with dedicated filter resonators
+  n_qubits_on_chip: 64
+  materials:
+    junction_material: Al/AlOx/Al
+    fab_notes: qubit frequencies tuned by JJ laser annealing; Al-metallized superconducting TSV
+  environment: {architecture: tsv, mxc_temperature_mK: 20, purcell_filter: true, notes: Bluefors XLD1000; IMPA readout}
+  qubits:
+  - id: Q16
+    type: transmon
+    tunable: false
+    frequency_GHz: 8.2597
+    anharmonicity_MHz: -360.2
+    EJ_GHz: 27.487
+    EC_GHz: 0.342
+    source: {kind: table, location: 'Table (App. A, qubit parameters)'}
+    notes: anharmonicity from f12 - f01 in Table; EJ, EC from main-text parameter table
+    coherence:
+    - quantity: T1
+      value_us: 19
+      stat: single
+      source: {kind: table, location: 'Table (App. A, qubit parameters)'}
+    - quantity: T2_star
+      value_us: 19
+      stat: single
+      source: {kind: table, location: 'Table (App. A, qubit parameters)'}
+    - quantity: T2_echo
+      value_us: 26
+      stat: single
+      source: {kind: table, location: 'Table (App. A, qubit parameters)'}
+    - quantity: Tphi
+      value_us: 81
+      stat: single
+      tphi_from: T2_echo
+      source: {kind: table, location: 'Table (App. A, qubit parameters)'}
+    excited_population: 0.0035
+  - id: all52
+    type: transmon
+    tunable: false
+    source: {kind: text, location: App. A}
+    notes: 52 operational qubits of the 64-qubit chip
+    coherence:
+    - quantity: T1
+      value_us: 19
+      uncertainty_us: 9
+      stat: mean
+      source: {kind: text, location: App. A}
+    - quantity: T2_echo
+      value_us: 23
+      uncertainty_us: 8
+      stat: mean
+      source: {kind: text, location: App. A}
+    n_qubits: 52
+  readout:
+  - qubits:
+    - Q16
+    fidelity: 0.9983
+    uncertainty: 0.0001
+    definition: assignment
+    duration_ns: 58
+    amplifier: impa
+    source: {kind: abstract, location: Abstract / Sec. IV}
+    notes: assignment error 0.17(1)%; 72-ns integration window; total duration 97 ns
+  gates: []
+  resonators: []

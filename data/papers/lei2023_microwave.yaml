@@ -1,0 +1,286 @@
+paper:
+  key: lei2023_microwave
+  title: Microwave loss characterization using multi-mode superconducting resonators
+  authors:
+  - Chan U Lei
+  - Suhas Ganjam
+  - Lev Krayzman
+  - Archan Banerjee
+  - Kim Kisslinger
+  - Sooyeon Hwang
+  - Luigi Frunzio
+  - Robert J. Schoelkopf
+  year: 2023
+  arxiv: '2305.01872'
+  arxiv_date: 2023-05-03
+  institutions:
+  - Yale University
+  purpose:
+  - materials
+  - resonators
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: Multimode 3D Al resonators separate conductor, surface-dielectric and seam losses; etching 5N5 Al improves
+    surface resistance 44x; ellipsoidal cavity Qint up to 1.2e9 (etched 5N5Al TE011). Only best mode per device
+    recorded.
+  tags:
+  - 3D cavity
+  - multimode loss
+  - aluminum
+  - seam loss
+devices:
+- id: E1
+  description: ellipsoidal cavity, 5N5Al
+  materials: {base_metal: Al, fab_notes: 5N5Al}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: TE011
+    geometry: 3d_cavity
+    frequency_GHz: 10.723
+    Qi_low_power: 195000000.0
+    stat: best
+    source: {kind: table, location: Table (ellipsoidal cavities)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []
+- id: E1(e)
+  description: ellipsoidal cavity, 5N5Al etched
+  materials: {base_metal: Al, fab_notes: 5N5Al etched}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: TE011
+    geometry: 3d_cavity
+    frequency_GHz: 10.731
+    Qi_low_power: 1200000000.0
+    stat: best
+    source: {kind: table, location: Table (ellipsoidal cavities)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []
+- id: E2
+  description: ellipsoidal cavity, 6061Al
+  materials: {base_metal: Al, fab_notes: 6061Al}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: TE011
+    geometry: 3d_cavity
+    frequency_GHz: 10.756
+    Qi_low_power: 150000000.0
+    stat: best
+    source: {kind: table, location: Table (ellipsoidal cavities)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []
+- id: E3(eb)
+  description: ellipsoidal cavity, 6061Al hand-polished + 600 nm e-beam Al coating
+  materials: {base_metal: Al, fab_notes: 6061Al hand-polished + 600 nm e-beam Al coating}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: TE011
+    geometry: 3d_cavity
+    frequency_GHz: 10.783
+    Qi_low_power: 863000000.0
+    stat: best
+    source: {kind: table, location: Table (ellipsoidal cavities)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []
+- id: E4(d)
+  description: ellipsoidal cavity, 6061Al diamond-turned 25 um
+  materials: {base_metal: Al, fab_notes: 6061Al diamond-turned 25 um}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: TE011
+    geometry: 3d_cavity
+    frequency_GHz: 10.759
+    Qi_low_power: 55000000.0
+    stat: best
+    source: {kind: table, location: Table (ellipsoidal cavities)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []
+- id: E4(eb)
+  description: ellipsoidal cavity, 6061Al diamond-turned + e-beam Al coating
+  materials: {base_metal: Al, fab_notes: 6061Al diamond-turned + e-beam Al coating}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: TE311
+    geometry: 3d_cavity
+    frequency_GHz: 12.002
+    Qi_low_power: 302000000.0
+    stat: best
+    source: {kind: table, location: Table (ellipsoidal cavities)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []
+- id: E4(sp)
+  description: ellipsoidal cavity, 6061Al diamond-turned + 1.6 um sputtered Al coating
+  materials: {base_metal: Al, fab_notes: 6061Al diamond-turned + 1.6 um sputtered Al coating}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: TM210
+    geometry: 3d_cavity
+    frequency_GHz: 9.457
+    Qi_low_power: 536000000.0
+    stat: best
+    source: {kind: table, location: Table (ellipsoidal cavities)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []
+- id: F1
+  description: flute/whispering-gallery multimode resonator (FWGMR), 5N5Al
+  materials: {base_metal: Al, fab_notes: 5N5Al}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: CWGM-1
+    geometry: 3d_cavity
+    frequency_GHz: 10.862
+    Qi_low_power: 1740000.0
+    stat: best
+    source: {kind: table, location: Table (FWGMRs)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []
+- id: F1(e)
+  description: flute/whispering-gallery multimode resonator (FWGMR), 5N5Al etched
+  materials: {base_metal: Al, fab_notes: 5N5Al etched}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: CWGM-1
+    geometry: 3d_cavity
+    frequency_GHz: 10.879
+    Qi_low_power: 59000000.0
+    stat: best
+    source: {kind: table, location: Table (FWGMRs)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []
+- id: F2
+  description: flute/whispering-gallery multimode resonator (FWGMR), 5N5Al
+  materials: {base_metal: Al, fab_notes: 5N5Al}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: DFM-1
+    geometry: 3d_cavity
+    frequency_GHz: 3.696
+    Qi_low_power: 960000.0
+    stat: best
+    source: {kind: table, location: Table (FWGMRs)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []
+- id: F2(e)
+  description: flute/whispering-gallery multimode resonator (FWGMR), 5N5Al etched
+  materials: {base_metal: Al, fab_notes: 5N5Al etched}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: DFM-2
+    geometry: 3d_cavity
+    frequency_GHz: 10.562
+    Qi_low_power: 8700000.0
+    stat: best
+    source: {kind: table, location: Table (FWGMRs)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []
+- id: F2(ed)
+  description: flute/whispering-gallery multimode resonator (FWGMR), 5N5Al etched + diamond-turned 25 um
+  materials: {base_metal: Al, fab_notes: 5N5Al etched + diamond-turned 25 um}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: CWGM-1
+    geometry: 3d_cavity
+    frequency_GHz: 10.881
+    Qi_low_power: 19000000.0
+    stat: best
+    source: {kind: table, location: Table (FWGMRs)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []
+- id: F5(d)
+  description: flute/whispering-gallery multimode resonator (FWGMR), 5N5Al diamond-turned 150 um
+  materials: {base_metal: Al, fab_notes: 5N5Al diamond-turned 150 um}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: DFM-2
+    geometry: 3d_cavity
+    frequency_GHz: 3.281
+    Qi_low_power: 5000000.0
+    stat: best
+    source: {kind: table, location: Table (FWGMRs)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []
+- id: F3
+  description: flute/whispering-gallery multimode resonator (FWGMR), 6061Al
+  materials: {base_metal: Al, fab_notes: 6061Al}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: DFM-1
+    geometry: 3d_cavity
+    frequency_GHz: 3.417
+    Qi_low_power: 3400000.0
+    stat: best
+    source: {kind: table, location: Table (FWGMRs)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []
+- id: F3(d)
+  description: flute/whispering-gallery multimode resonator (FWGMR), 6061Al diamond-turned 25 um
+  materials: {base_metal: Al, fab_notes: 6061Al diamond-turned 25 um}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: CWGM-1
+    geometry: 3d_cavity
+    frequency_GHz: 10.865
+    Qi_low_power: 7970000.0
+    stat: best
+    source: {kind: table, location: Table (FWGMRs)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []
+- id: F4
+  description: flute/whispering-gallery multimode resonator (FWGMR), 6061Al
+  materials: {base_metal: Al, fab_notes: 6061Al}
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: CWGM-1
+    geometry: 3d_cavity
+    frequency_GHz: 10.863
+    Qi_low_power: 7400000.0
+    stat: best
+    source: {kind: table, location: Table (FWGMRs)}
+    notes: highest-Qint mode of the device; power regime not stated, losses reported power-independent up to n~1e6
+      except diamond-turned etched 5N5Al
+  qubits: []
+  gates: []
+  readout: []

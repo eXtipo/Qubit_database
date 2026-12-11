@@ -30,9 +30,10 @@
   collections:
   - Textbooks
   relevance: likely
-  status: todo
+  status: skip
   kind: other
   priority: 2
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1103/physrevlett.132.217001
   title: Coexistence of nonequilibrium density and equilibrium energy distribution of quasiparticles in
     a superconducting qubit
@@ -79,9 +80,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2611.14358'
   title: High-Speed Control of a Fluxonium Qubit via Picosecond Pulses from Josephson Digital Circuits
   year: 2026
@@ -103,9 +105,10 @@
   collections:
   - Papers
   relevance: unlikely
-  status: todo
+  status: skip
   kind: other
   priority: 2
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2605.15554'
   title: Interface Piezoelectric Loss in Superconducting Qubits
   year: 2026
@@ -126,9 +129,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2610.12227'
   title: A quasiparticle-protected superconducting qubit
   year: 2026
@@ -175,9 +179,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: experiment without qubit coherence/gate/readout/resonator-Q headline numbers (junction aging,
+    MAR, spectroscopy, MIST physics)
 - id: '2611.14391'
   title: Implementing rapid reset of superconducting qubits with on-chip dissipation
   year: 2026
@@ -237,10 +243,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1005.0004'
   kind: theory
   priority: 0
+  reason: 'theory/proposal/algorithm: no new measured device numbers'
 - id: zotero:MNBGM6F6
   title: 1 Introduction to Legendre transforms
   year: null
@@ -286,10 +293,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1711.05336'
   kind: theory
   priority: 2
+  record: bultink2018_general
 - id: '2607.07614'
   title: Multi-stage Quantum Amplifier Readout Chain
   year: 2026
@@ -310,9 +318,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2610.38604'
   title: Pulse-Informed Physical Placement for Parallel Two-Qubit Gates in Qubit Arrays
   year: 2026
@@ -321,9 +330,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2610.35227'
   title: A Control Line Multiplexing Framework for Scalable Quantum Computing
   year: 2026
@@ -332,9 +342,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2610.40638'
   title: 'Entanglement diagnostics of stochastic-resetting steady states: theory and measurement on superconducting
     qubits'
@@ -344,9 +355,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2610.38635'
   title: 'Quantum Gate Engineering in Superconducting NISQ Platforms: Experimental Methods and Emerging
     Directions'
@@ -356,9 +368,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2610.38049'
   title: Perspective on AI and quantum open-source software
   year: 2026
@@ -367,9 +380,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: review
   priority: -5
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2610.40490'
   title: Fast and accurate neural triage decoding of ultra-high-rate quantum LDPC codes
   year: 2026
@@ -378,9 +392,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: other
   priority: 2
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2610.37839'
   title: 'Shor''s algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days'
   year: 2026
@@ -389,9 +404,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2005.05843'
   title: Circuit-model formulas for external-Q factor of resonant cavities with capacitive and inductive
     coupling
@@ -401,9 +417,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevb.79.180511
   title: Using Sideband Transitions for Two-Qubit Operations in Superconducting Circuits
   year: 2009
@@ -439,10 +456,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2511.01260'
   kind: theory
   priority: 2
+  record: shirai2026_fidelity
 - id: '2402.03208'
   title: Synchronous Detection of Cosmic Rays and Correlated Errors in Superconducting Qubit Arrays
   year: 2024
@@ -522,10 +540,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2109.07762'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2610.29901'
   title: Superconducting parametric amplifiers based on arrays of unequal Josephson junction elements
   year: 2026
@@ -583,10 +602,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2606.13750'
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevapplied.23.034025
   title: Cryogenic growth of tantalum thin films for low-loss superconducting circuits
   year: 2025
@@ -648,10 +668,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2412.14788'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/algorithm: no new measured device numbers'
 - id: zotero:QWXVWBC2
   title: 'Feasibility of Distributed Fault-Tolerant Quantum Computing: From Quantum Links to Algorithms'
   year: null
@@ -672,9 +693,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: review
   priority: -1
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2610.27743'
   title: Multimode Parametric Amplifier for K-Band Quantum Measurements
   year: 2026
@@ -708,10 +730,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2603.21003'
   kind: theory
   priority: 3
+  reason: theory proposal (simulation only)
 - id: 10.1103/physrevb.99.174512
   title: Circuit quantization in the presence of time-dependent external flux
   year: 2019
@@ -720,10 +743,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: '1902.04734'
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2610.21853'
   title: Superconducting circuits host two-level systems with lifetimes exceeding one second
   year: 2026
@@ -870,9 +894,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2610.12556'
   title: TLS loss in superconducting resonators on epitaxial hBN thin films
   year: 2026
@@ -893,9 +918,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2508.18027'
   title: Automated, physics-guided, multi-parameter design optimization for superconducting quantum devices
   year: 2025
@@ -916,9 +942,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 3
+  reason: 'theory/proposal/algorithm: no new measured device numbers'
 - id: '2607.00172'
   title: 'Superconducting Spiral Inductors for RF Reflectometry: Operation at Elevated Temperatures and
     Magnetic Fields'
@@ -966,10 +993,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '0801.4417'
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1109/mmm.2020.2993476
   title: 'Superconducting Parametric Amplifiers: The State of the Art in Josephson Parametric Amplifiers'
   year: 2020
@@ -1002,9 +1030,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: other
   priority: 2
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1103/physrevapplied.22.064038
   title: Measurement-induced state transitions in dispersive qubit readout schemes
   year: 2024
@@ -1013,10 +1042,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2402.07360'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/algorithm: no new measured device numbers'
 - id: 10.1038/s41586-022-04566-8
   title: Realizing repeated quantum error correction in a distance-three surface code
   year: 2022
@@ -1077,9 +1107,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/algorithm: no new measured device numbers'
 - id: 10.1103/physreva.86.013814
   title: 'Josephson-junction-embedded transmission-line resonators: From Kerr medium to in-line transmon'
   year: 2012
@@ -1088,10 +1119,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1204.2237'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevlett.127.100501
   title: Exploiting dynamic quantum circuits in a quantum algorithm with superconducting qubits
   year: 2021
@@ -1113,9 +1145,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 3
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2601.21507'
   title: Quantum Simulation with Fluxonium Qutrit Arrays
   year: 2026
@@ -1136,9 +1169,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 3
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevb.108.064512
   title: Quasiparticle dynamics in superconducting quantum-classical hybrid circuits
   year: 2023
@@ -1172,9 +1206,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: theory
   priority: 2
+  record: spring2026_low
 - id: '2607.29443'
   title: Erasure surface code circuit without mid-circuit erasure checks
   year: 2026
@@ -1183,9 +1218,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2608.27789'
   title: Scaling Alternating-Bias-Assisted Annealing for Precision Transmon Frequency Targeting on Superconducting
     Quantum Processors
@@ -1320,10 +1356,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2109.07766'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: zotero:GX2VC3VB
   title: Quantum Annealing
   year: 2018
@@ -1343,9 +1380,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: zotero:TUK6ECAR
   title: Improving Coherence of Superconducting Qubits and Resonators
   year: 2013
@@ -1402,9 +1440,10 @@
   collections:
   - Misc
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1002/1521-3978(200009)48:9/11<771::aid-prop771>3.0.co;2-e
   title: The Physical Implementation of Quantum Computation
   year: 2000
@@ -1437,10 +1476,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2512.20913'
   kind: review
   priority: -1
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1103/physrevapplied.23.034046
   title: Systematic study of High $E_J/E_C$ transmon qudits up to $d = 12$
   year: 2025
@@ -1487,10 +1527,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: '0810.4729'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevb.87.024510
   title: 'Circuit QED with fluxonium qubits: theory of the dispersive regime'
   year: 2013
@@ -1575,9 +1616,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: zotero:IXJKM5FH
   title: Catching and Reversing a Quantum Jump Mid-Flight
   year: 2018
@@ -1649,10 +1691,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: '2005.12667'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2408.03730'
   title: Dynamic sweet spot of driven flopping-mode spin qubits in planar quantum dots
   year: 2024
@@ -1661,9 +1704,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: other
   priority: 3
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2409.12303'
   title: Qubit-State Purity Oscillations from Anisotropic Transverse Noise
   year: 2024
@@ -1853,10 +1897,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2501.09010'
   kind: theory
   priority: 3
+  reason: theory proposal (junction readout simulation)
 - id: 10.1103/physrevb.94.144507
   title: Quantization of inductively-shunted superconducting circuits
   year: 2016
@@ -1865,10 +1910,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1602.01793'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevlett.122.010504
   title: Nanowire Superinductance Fluxonium Qubit
   year: 2019
@@ -1993,9 +2039,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/algorithm: no new measured device numbers'
 - id: 10.1103/physrevapplied.11.034006
   title: 'Bridging the Gap Between Nanowires and Josephson Junctions: A Superconducting Device Based on
     Controlled Fluxon Transfer'
@@ -2018,10 +2065,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1007.4187'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevapplied.14.044055
   title: Surpassing the resistance quantum with a geometric superinductor
   year: 2020
@@ -2179,10 +2227,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: '1010.5022'
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1063/1.4993577
   title: Characterization and Reduction of Capacitive Loss Induced by Sub-Micron Josephson Junction Fabrication
     in Superconducting Qubits
@@ -2329,9 +2378,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1038/s41598-025-11744-x
   title: Engineering high-Q superconducting tantalum microwave coplanar waveguide resonators for compact
     coherent quantum circuit
@@ -2456,10 +2506,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2503.07443'
   kind: theory
   priority: 2
+  reason: 'noise/QP study: headline numbers are noise amplitudes or QP densities, coherence/Qi only in
+    figures'
 - id: '2507.12141'
   title: Material Loss Model Calibration for Tantalum Superconducting Resonators
   year: 2025
@@ -2468,9 +2520,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 3
+  reason: only 'Qi ~ 10^6' stated; per-resonator Qi only in figures
 - id: 10.1063/1.3517152
   title: Readout-power heating and hysteretic switching between thermal quasiparticle states in kinetic
     inductance detectors
@@ -2517,9 +2570,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2603.13174'
   title: Beta Tantalum Transmon Qubits with Quality Factors Approaching 10 Million
   year: 2026
@@ -2578,9 +2632,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2603.29525'
   title: 'Non-perturbative CPMG scaling and qutrit-driven breakdown under compiled superconducting-qubit
     control: a single-qubit study'
@@ -2615,10 +2670,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1412.5750'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: zotero:PHRRKW74
   title: SUPERCONDUCTING COPLANAR WAVEGUIDE RESONATORS FOR QUANTUM COMPUTING
   year: null
@@ -2663,9 +2719,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1109/lawp.2022.3146888
   title: Wireless Rotation Sensor Using Dual-Layered Twofold Spiral Resonator
   year: 2022
@@ -2686,9 +2743,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1103/4ny9-9n5b
   title: Vortex motion induced losses in tantalum resonators
   year: 2026
@@ -2723,10 +2781,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2002.09372'
   kind: theory
   priority: 0
+  reason: 'noise/QP study: headline numbers are noise amplitudes or QP densities, coherence/Qi only in
+    figures'
 - id: 10.1063/1.4826271
   title: Photon-induced thermal effects in superconducting coplanar waveguide resonators
   year: 2013
@@ -2748,10 +2808,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2203.06577'
   kind: theory
   priority: 2
+  reason: experiment without qubit coherence/gate/readout/resonator-Q headline numbers (junction aging,
+    MAR, spectroscopy, MIST physics)
 - id: '2602.05806'
   title: Assessing the Sensitivity of Niobium- and Tantalum-Based Superconducting Qubits to Infrared Radiation
   year: 2026
@@ -2809,10 +2871,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: '2003.01069'
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1063/1.4907935
   title: Efficient and robust analysis of complex scattering data under noise in microwave resonators
   year: 2015
@@ -3013,10 +3076,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2304.10401'
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/gjks-ctvm
   title: Simultaneous sweet-spot locking of gradiometric fluxonium qubits
   year: 2025
@@ -3075,9 +3139,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: experiment without qubit coherence/gate/readout/resonator-Q headline numbers (junction aging,
+    MAR, spectroscopy, MIST physics)
 - id: 10.1063/5.0230505
   title: Millikelvin Nb nanoSQUID-embedded tuneable resonator fabricated with a neon focused-ion-beam
   year: 2025
@@ -3125,10 +3191,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '0802.2404'
   kind: theory
   priority: 2
+  reason: reports filling-corrected intrinsic loss tangents (table), not resonator Qi values
 - id: 10.1103/physreva.95.022306
   title: Proposal for detecting a single electron spin in a microwave resonator
   year: 2017
@@ -3137,10 +3204,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1609.01132'
   kind: theory
   priority: 3
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1038/s41586-023-06097-2
   title: Single-electron spin resonance detection by microwave photon counting
   year: 2023
@@ -3162,9 +3230,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1063/1.3651277
   title: Optical characterization of the quantum capacitance detector at 200 <i>μ</i> m
   year: 2011
@@ -3211,10 +3280,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2110.01699'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/algorithm: no new measured device numbers'
 - id: 10.1063/1.4792698
   title: Long-lived, radiation-suppressed superconducting quantum bit in a planar geometry
   year: 2013
@@ -3287,9 +3357,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2602.18122'
   title: Flux-Activated Resonant Control of a Bosonic Quantum Memory
   year: 2026
@@ -3400,10 +3471,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: '1411.6738'
   kind: other
   priority: 2
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1103/physrevlett.105.100502
   title: High-Coherence Hybrid Superconducting Qubit
   year: 2010
@@ -3536,10 +3608,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1710.03265'
   kind: other
   priority: 5
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1103/31wk-5yqp
   title: Coupling between a Si/SiGe Resonant Exchange Qubit and a High-Impedance Microwave Resonator
   year: 2025
@@ -3560,9 +3633,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevb.102.014512
   title: Right-sizing fluxonium against charge noise
   year: 2020
@@ -3671,9 +3745,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1038/s42254-022-00484-w
   title: Review of performance metrics of spin qubits in gated semiconducting nanostructures
   year: 2022
@@ -3682,10 +3757,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2107.06485'
   kind: review
   priority: -1
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1103/physrevresearch.2.012006
   title: Flopping-mode electric dipole spin resonance
   year: 2020
@@ -3694,10 +3770,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: '1905.00346'
   kind: other
   priority: 5
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: zotero:9YZHHIC7
   title: High coherence fluxonium manufactured with a wafer-scale uniformity process
   year: null
@@ -3719,9 +3796,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2602.06812'
   title: Hybrid Coupling Topology with Dynamic ZZ Suppression for Optimizing Circuit Depth during Runtime
     in Superconducting Quantum Processor
@@ -3743,9 +3821,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physreva.57.120
   title: Quantum computation with quantum dots
   year: 1998
@@ -3754,10 +3833,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: cond-mat/9701055
   kind: other
   priority: -2
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2601.07018'
   title: 'Van der Waals superconducting electronics: materials, devices and circuit integration'
   year: 2026
@@ -3790,9 +3870,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: review
   priority: 4
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2602.03938'
   title: Detailed, interpretable characterization of mid-circuit measurement on a transmon qubit
   year: 2026
@@ -3826,10 +3907,11 @@
   collections:
   - Papers
   relevance: unlikely
-  status: todo
+  status: skip
   arxiv: '2310.09722'
   kind: other
   priority: 5
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1103/physrevb.100.125430
   title: Electric-field control and noise protection of the flopping-mode spin qubit
   year: 2019
@@ -3838,10 +3920,11 @@
   collections:
   - Papers
   relevance: unlikely
-  status: todo
+  status: skip
   arxiv: '1904.13117'
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2512.08470'
   title: Higher Josephson harmonics in a tunable double-junction transmon qubit
   year: 2025
@@ -3862,9 +3945,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1038/nphys1400
   title: Single-shot qubit readout in circuit Quantum Electrodynamics
   year: 2009
@@ -3924,9 +4008,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2602.03186'
   title: A Tunable, Modeless, and Hybridization-free Cross-Kerr Coupler for Miniaturized Superconducting
     Qubits
@@ -3985,9 +4070,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: theory
   priority: 2
+  record: riccardi2026_experimental
 - id: '2601.05226'
   title: Fast convergence of Majorana Propagation for weakly interacting fermions
   year: 2026
@@ -3996,9 +4082,10 @@
   collections:
   - Papers
   relevance: unlikely
-  status: todo
+  status: skip
   kind: other
   priority: 2
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2601.02183'
   title: Developments in superconducting erasure qubits for hardware-efficient quantum error correction
   year: 2026
@@ -4007,9 +4094,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2512.24992'
   title: Mathieu Control of the Effective Coupling in Superconducting Qubits
   year: 2025
@@ -4093,10 +4181,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: '1710.02508'
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2502.09243'
   title: Approaching the ultrastrong coupling regime between an Andreev level and a microwave resonator
   year: 2025
@@ -4155,10 +4244,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: cond-mat/0612038
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/prxquantum.6.010308
   title: Blueprint for All-to-All-Connected Superconducting Spin Qubits
   year: 2025
@@ -4245,9 +4335,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2507.01175'
   title: Temperature and Magnetic-Field Dependence of Energy Relaxation in a Fluxonium Qubit
   year: 2025
@@ -4268,10 +4359,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2106.10296'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2507.08953'
   title: Universal scaling of microwave dissipation in superconducting circuits
   year: 2025
@@ -4306,10 +4398,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1606.05721'
   kind: theory
   priority: 2
+  reason: experiment without qubit coherence/gate/readout/resonator-Q headline numbers (junction aging,
+    MAR, spectroscopy, MIST physics)
 - id: 10.1103/physrevapplied.14.064038
   title: Gate-Tunable Field-Compatible Fluxonium
   year: 2020
@@ -4358,9 +4452,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1038/s41467-024-50763-6
   title: A gate tunable transmon qubit in planar Ge
   year: 2024
@@ -4421,10 +4516,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2106.00028'
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevb.81.144519
   title: Theoretical proposal for superconducting spin qubits
   year: 2010
@@ -4433,10 +4529,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '0912.3910'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2506.19762'
   title: Fast readout of quantum dot spin qubits via Andreev spins
   year: 2025
@@ -4445,9 +4542,10 @@
   collections:
   - Papers
   relevance: unlikely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2506.13988'
   title: Resolving Andreev spin qubits in germanium-based Josephson junctions
   year: 2025
@@ -4456,9 +4554,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2501.11627'
   title: Andreev spin relaxation time in a shadow-evaporated InAs weak link
   year: 2025
@@ -4568,10 +4667,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1904.06560'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevb.111.045304
   title: Decoherence in Andreev spin qubits
   year: 2025
@@ -4580,10 +4680,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2403.00710'
   kind: theory
   priority: 3
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2507.13427'
   title: 'Two-photon coupling via Josephson element II: Interaction renormalizations and cross-Kerr coupling'
   year: 2025
@@ -4730,10 +4831,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: '2111.15170'
   kind: other
   priority: 2
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2506.24070'
   title: Spectroscopy of drive-induced unwanted state transitions in superconducting circuits
   year: 2025
@@ -4766,9 +4868,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 3
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2412.11611'
   title: Gatemon Qubit Revisited for Improved Reliability and Stability
   year: 2024
@@ -4896,9 +4999,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1038/nnano.2014.306
   title: Hard gap in epitaxial semiconductor-superconductor nanowires
   year: 2015
@@ -4973,10 +5077,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2010.13775'
   kind: review
   priority: 1
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2508.06180'
   title: Finite Length Effects and Coulomb Interaction in Ge Quantum Well-Based Josephson Junctions Probed
     with Microwave Spectroscopy
@@ -5011,10 +5116,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2408.06462'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2506.04959'
   title: Gate-tunable spectrum and charge dispersion mitigation in a graphene superconducting qubit
   year: 2025
@@ -5035,9 +5141,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevx.9.011010
   title: Spin-Orbit Splitting of Andreev States Revealed by Microwave Spectroscopy
   year: 2019
@@ -5046,10 +5153,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: '1810.02591'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevresearch.4.023170
   title: Microwave sensing of Andreev bound states in a gate-defined superconducting quantum point contact
   year: 2022
@@ -5109,10 +5217,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2402.06615'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevlett.114.240501
   title: Thermal and Residual Excited-State Population in a 3D Transmon Qubit
   year: 2015
@@ -5186,10 +5295,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: cond-mat/9808029
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1038/s41578-021-00370-4
   title: Engineering high-coherence superconducting qubits
   year: 2021
@@ -5224,10 +5334,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1407.2131'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1088/1361-6668/ab8617
   title: Improving wafer-scale Josephson junction resistance variation in superconducting quantum coherent
     circuits
@@ -5250,10 +5361,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1101.1341'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevlett.103.217004
   title: Charging Effects in the Inductively Shunted Josephson Junction
   year: 2009
@@ -5262,10 +5374,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '0902.2980'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1063/5.0037093
   title: Simplified Josephson-junction fabrication process for reproducibly high-performance superconducting
     qubits
@@ -5353,10 +5466,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1605.08009'
   kind: theory
   priority: 2
+  record: gambetta2017_investigating
 - id: 10.1038/s41598-024-57248-y
   title: Wiring surface loss of a superconducting transmon qubit
   year: 2024
@@ -5493,9 +5607,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: theory
   priority: 2
+  record: lei2023_microwave
 - id: 10.1038/ncomms12964
   title: The flux qubit revisited to enhance coherence and reproducibility
   year: 2016
@@ -5543,10 +5658,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2201.09374'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1016/j.xcrp.2024.102105
   title: Quantum computing and chemistry
   year: 2024
@@ -5581,9 +5697,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevlett.124.246802
   title: Observation of vanishing charge dispersion of a nearly-open superconducting island
   year: 2020
@@ -5642,10 +5759,11 @@
   collections:
   - Papers
   relevance: unlikely
-  status: todo
+  status: skip
   arxiv: '1609.00637'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1088/1361-6668/ab6179
   title: Geometric scaling of two-level-system loss in superconducting resonators
   year: 2020
@@ -5680,10 +5798,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1703.05643'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevresearch.3.013036
   title: Circuit-QED with phase-biased Josephson weak links
   year: 2021
@@ -5705,10 +5824,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: cond-mat/0206342
   kind: other
   priority: 2
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2504.21494'
   title: Towards a $\cos(2\varphi)$ Josephson element using aluminum junctions with well-transmitted channels
   year: 2025
@@ -5717,9 +5837,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: experiment without qubit coherence/gate/readout/resonator-Q headline numbers (junction aging,
+    MAR, spectroscopy, MIST physics)
 - id: 10.1103/physrevlett.125.077701
   title: From Adiabatic to Dispersive Readout of Quantum Circuits
   year: 2020
@@ -5741,9 +5863,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2406.08295'
   title: Suppressing Counter-Rotating Errors for Fast Single-Qubit Gates with Fluxonium
   year: 2024
@@ -5765,9 +5888,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2502.15459'
   title: Non-degenerate noise-resilient superconducting qubit
   year: 2025
@@ -5788,10 +5912,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2301.07804'
   kind: theory
   priority: 2
+  reason: 'noise/QP study: headline numbers are noise amplitudes or QP densities, coherence/Qi only in
+    figures'
 - id: 10.1038/s41567-024-02661-3
   title: Implementing a synthetic magnetic vector potential in a 2D superconducting qubit array
   year: 2024
@@ -5875,9 +6001,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 0
+  reason: 'theory/proposal/algorithm: no new measured device numbers'
 - id: 10.1063/5.0171047
   title: Tuning the inductance of Josephson junction arrays without SQUIDs
   year: 2023
@@ -5899,9 +6026,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: theory
   priority: 2
+  record: xiong2021_arbitrary
 - id: 10.1103/physrevlett.126.197701
   title: Inelastic scattering of a photon by a quantum phase-slip
   year: 2021
@@ -5923,10 +6051,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2010.02630'
   kind: theory
   priority: 0
+  reason: 'theory/proposal/algorithm: no new measured device numbers'
 - id: 10.1038/s41586-020-2687-9
   title: The superconducting quasicharge qubit
   year: 2020
@@ -5949,10 +6078,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2103.01225'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.22331/q-2021-04-15-433
   title: How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits
   year: 2021
@@ -5986,10 +6116,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1406.7300'
   kind: theory
   priority: 2
+  record: wang2014_measurement
 - id: '2311.04423'
   title: Erasure detection of a dual-rail qubit encoded in a double-post superconducting cavity
   year: 2023
@@ -6010,9 +6141,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: theory
   priority: 2
+  record: ding2024_quantum
 - id: 10.1038/s41586-023-05782-6
   title: Real-time quantum error correction beyond break-even
   year: 2023
@@ -6137,10 +6269,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1606.00817'
   kind: theory
   priority: 2
+  record: blumoff2016_implementing
 - id: '1602.04768'
   title: Demonstrating Quantum Error Correction that Extends the Lifetime of Quantum Information
   year: 2016
@@ -6161,9 +6294,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/algorithm: no new measured device numbers'
 - id: '2505.09684'
   title: Demonstration of low-overhead quantum error correction codes
   year: 2025
@@ -6235,9 +6369,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2509.17517'
   title: Magnetic flux controlled current phase relationship in double Quantum Dot Josephson junction
   year: 2025
@@ -6258,10 +6393,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2508.13477'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2508.15174'
   title: Identity and Quantify Various Dissipation Mechanisms of Josephson Junction in Superconducting
     Circuits
@@ -6283,9 +6419,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1088/2058-9565/aceb18
   title: Tunable capacitor for superconducting qubits using an InAs/InGaAs heterostructure
   year: 2023
@@ -6294,10 +6431,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2212.04598'
   kind: theory
   priority: 2
+  reason: design/simulation study (participation-ratio T1 estimates), no measured qubit numbers
 - id: zotero:2GQ6YII5
   title: Manufacturing high-Q superconducting α-tantalum resonators on silicon wafers
   year: null
@@ -6369,9 +6507,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: other
   priority: 2
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1103/physrevapplied.14.064006
   title: Merged-Element Transmon
   year: 2020
@@ -6393,9 +6532,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2510.20127'
   title: Electronically-controlled one- and two-qubit gates for transmon quasicharge qubits
   year: 2025
@@ -6441,9 +6581,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2508.11593'
   title: Low barrier ZrO$_x$-based Josephson junctions
   year: 2025
@@ -6452,9 +6593,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: experiment without qubit coherence/gate/readout/resonator-Q headline numbers (junction aging,
+    MAR, spectroscopy, MIST physics)
 - id: '2510.21029'
   title: Characterizing Neon Thin Film Growth with an NbTiN Superconducting Resonator Array
   year: 2025
@@ -6576,10 +6719,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1509.02815'
   kind: theory
   priority: 2
+  record: chow2015_characterizing
 - id: 10.1038/s41534-019-0168-5
   title: Decoherence benchmarking of superconducting qubits
   year: 2019
@@ -6601,10 +6745,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1705.01108'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1088/1361-648x/ab98c8
   title: Effects of device geometry and material properties on dielectric losses in superconducting coplanar-waveguide
     resonators
@@ -6747,10 +6892,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1508.01099'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1038/s41467-025-58745-y
   title: The effects of disorder in superconducting materials on qubit coherence
   year: 2025
@@ -6797,10 +6943,11 @@
   collections:
   - Papers
   relevance: unlikely
-  status: todo
+  status: skip
   arxiv: '2307.04812'
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1038/s41567-023-02247-5
   title: Electron charge qubit with 0.1 millisecond coherence time
   year: 2024
@@ -6836,9 +6983,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: duplicate of 2305.01872 (same paper, arXiv entry kept)
 - id: 10.1103/physrevb.72.014517
   title: Quasiparticle decay rate of Josephson charge qubit oscillations
   year: 2005
@@ -6847,10 +6995,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: cond-mat/0503028
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevb.68.224518
   title: Accurate control of Josephson phase qubits
   year: 2003
@@ -6948,9 +7097,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2511.05645'
   title: Controlled generation of 3D vortices in driven atomic Josephson junctions
   year: 2025
@@ -6971,9 +7121,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: other
   priority: 2
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2511.05365'
   title: Mapping the positions of Two-Level-Systems on the surface of a superconducting transmon qubit
   year: 2025
@@ -7006,9 +7157,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 0
+  reason: 'theory/proposal/algorithm: no new measured device numbers'
 - id: '2511.03164'
   title: Frequency- and Amplitude-Modulated Gates for Universal Quantum Control
   year: 2025
@@ -7017,9 +7169,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/algorithm: no new measured device numbers'
 - id: '2511.04194'
   title: Quantum Chip Co-Design for Fidelity and Entanglement Preservation
   year: 2025
@@ -7028,9 +7181,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2511.01260'
   title: High-fidelity all-microwave CZ gate with partial erasure-error detection via a transmon coupler
   year: 2025
@@ -7039,10 +7193,11 @@
   collections:
   - Papers
   relevance: likely
-  status: skip
+  status: done
   kind: theory
   priority: 2
   reason: duplicate of 10.1103/zglk-gd95
+  record: shirai2026_fidelity
 - id: '2511.02249'
   title: Multiplexed double-transmon coupler scheme in scalable superconducting quantum processor
   year: 2025
@@ -7128,9 +7283,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  arxiv: '2212.05097'
+  reason: experiment without qubit coherence/gate/readout/resonator-Q headline numbers (junction aging,
+    MAR, spectroscopy, MIST physics)
 - id: 10.1103/physrevx.7.011030
   title: Strong Coupling Cavity QED with Gate-Defined Double Quantum Dots Enabled by a High Impedance
     Resonator
@@ -7140,10 +7298,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1701.03433'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2412.16730'
   title: Interface-sensitive microwave loss in superconducting tantalum films sputtered on c-plane sapphire
   year: 2025
@@ -7165,10 +7324,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1609.07117'
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevapplied.10.034040
   title: Rapid High-fidelity Multiplexed Readout of Superconducting Qubits
   year: 2018
@@ -7231,10 +7391,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: cond-mat/0402216
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1088/1367-2630/aad1ea
   title: 'The quantum technologies roadmap: a European community view'
   year: 2018
@@ -7243,10 +7404,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1712.03773'
   kind: review
   priority: -3
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1038/nature05461
   title: Resolving photon number states in a superconducting circuit
   year: 2007
@@ -7333,10 +7495,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: cond-mat/0602322
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1126/science.1149858
   title: Observation of Berry's Phase in a Solid State Qubit
   year: 2007
@@ -7425,10 +7588,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2307.07765'
   kind: theory
   priority: 2
+  record: swiadek2024_enhancing
 - id: '2511.17460'
   title: Improved error correction with leakage reduction units built into qubit measurement in a superconducting
     quantum processor
@@ -7528,10 +7692,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2210.01024'
   kind: other
   priority: 5
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1038/s41598-022-21256-7
   title: Experimentally revealing anomalously large dipoles in the dielectric of a quantum circuit
   year: 2022
@@ -7593,10 +7758,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: '1307.3870'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1103/physrevlett.105.177001
   title: Lifetime and Coherence of Two-Level Defects in a Josephson Junction
   year: 2010
@@ -7644,9 +7810,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1103/physrevlett.103.097002
   title: Energy Decay in Superconducting Josephson-Junction Qubits from Nonequilibrium Quasiparticle Excitations
   year: 2009
@@ -7682,9 +7849,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: other
   priority: 2
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2511.15177'
   title: 'Fail fast: techniques to probe rare events in quantum error correction'
   year: 2025
@@ -7693,9 +7861,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: other
   priority: -2
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2501.17807'
   title: Readout-induced leakage of the fluxonium qubit
   year: 2025
@@ -7754,9 +7923,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2511.05465'
   title: 'Helios: A 98-qubit trapped-ion quantum computer'
   year: 2025
@@ -7765,9 +7935,10 @@
   collections:
   - Papers
   relevance: unlikely
-  status: todo
+  status: skip
   kind: other
   priority: 5
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: '2511.22580'
   title: Superconducting Qubit Gates Robust to Parameter Fluctuations
   year: 2025
@@ -7776,9 +7947,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 0
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2511.22764'
   title: Raising the Cavity Frequency in cQED
   year: 2025
@@ -7836,9 +8008,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2509.01579'
   title: Superstrong Dynamics and Directional Emission of a Giant Atom in a Structured Bath
   year: 2025
@@ -7847,9 +8020,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2508.13150'
   title: Driven-Dissipative Interpretation of Measurement-Induced State Transitions Beyond Semiclassical
     Predictions
@@ -7859,9 +8033,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1088/1361-6633/adb072
   title: Perturbative framework for engineering arbitrary Floquet Hamiltonian
   year: 2025
@@ -7870,10 +8045,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: '2410.10467'
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: '2506.18232'
   title: Towards a hybrid 3D transmon qubit with topological insulator-based Josephson junctions
   year: 2025
@@ -7894,9 +8070,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1038/s41563-021-01187-w
   title: Hexagonal Boron Nitride (hBN) as a Low-loss Dielectric for Superconducting Quantum Circuits and
     Qubits
@@ -7932,10 +8109,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2202.03605'
   kind: other
   priority: 5
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: 10.1103/physrevlett.107.240501
   title: Observation of High Coherence in Josephson Junction Qubits Measured in a Three-Dimensional Circuit
     QED Architecture
@@ -7972,9 +8150,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/simulation: no new measured device numbers'
 - id: 10.1063/1.3529457
   title: Quantitative evaluation of defect-models in superconducting phase qubits
   year: 2010
@@ -7983,10 +8162,12 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1010.6037'
   kind: theory
   priority: 2
+  reason: experiment without qubit coherence/gate/readout/resonator-Q headline numbers (junction aging,
+    MAR, spectroscopy, MIST physics)
 - id: 10.1103/physrevx.10.011001
   title: High-Fidelity Measurement of Qubits Encoded in Multilevel Superconducting Circuits
   year: 2020
@@ -8241,9 +8422,10 @@
   type: preprint
   collections: []
   relevance: likely
-  status: todo
+  status: skip
   kind: theory
   priority: 2
+  reason: 'theory/proposal/algorithm: no new measured device numbers'
 - id: 10.1063/5.0016463
   title: High quality three-dimensional aluminum microwave cavities
   year: 2020
@@ -8309,9 +8491,10 @@
   collections:
   - Textbooks
   relevance: unclear
-  status: todo
+  status: skip
   kind: other
   priority: 0
+  reason: out of scope (non-superconducting platform, QEC/software, review/tutorial, or unrelated)
 - id: zotero:A34AYN6I
   title: Quantum Mechanics for Engineers
   year: null

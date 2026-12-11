@@ -1,0 +1,193 @@
+paper:
+  key: chow2015_characterizing
+  title: Characterizing a four-qubit planar lattice for arbitrary error detection
+  authors:
+  - Jerry M. Chow
+  - Srikanth J. Srinivasan
+  - Easwar Magesan
+  - A. D. Córcoles
+  - David W. Abraham
+  - Jay M. Gambetta
+  - Matthias Steffen
+  year: 2015
+  journal: SPIE Proceedings
+  publication_date: 2015-05-21
+  arxiv: '1509.02815'
+  arxiv_date: 2015-09-09
+  doi: 10.1117/12.2192740
+  institutions:
+  - IBM T.J. Watson
+  purpose:
+  - processor
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: '2x2 transmon lattice (IBM) for arbitrary error detection: fixed-frequency transmons, CR gates via bus
+    resonators; 1Q RB ~0.9987, 2Q Clifford RB 0.937-0.965.'
+  tags:
+  - surface code lattice
+  - cross-resonance
+devices:
+- id: D1
+  description: Four fixed-frequency transmons in a ring coupled by four CPW bus resonators (2x2 lattice)
+  n_qubits_on_chip: 4
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.303
+    anharmonicity_MHz: -340
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 33.2
+      uncertainty_us: 2.4
+      stat: single
+      source: {kind: text, location: Sec. 3}
+    - quantity: T2_echo
+      value_us: 16.9
+      uncertainty_us: 1.4
+      stat: single
+      source: {kind: text, location: Sec. 3}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.101
+    anharmonicity_MHz: -340
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 36.0
+      uncertainty_us: 5.7
+      stat: single
+      source: {kind: text, location: Sec. 3}
+    - quantity: T2_echo
+      value_us: 16.0
+      uncertainty_us: 3.5
+      stat: single
+      source: {kind: text, location: Sec. 3}
+  - id: Q3
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.291
+    anharmonicity_MHz: -341
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 30.8
+      uncertainty_us: 2.7
+      stat: single
+      source: {kind: text, location: Sec. 3}
+    - quantity: T2_echo
+      value_us: 18.2
+      uncertainty_us: 1.9
+      stat: single
+      source: {kind: text, location: Sec. 3}
+  - id: Q4
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.415
+    anharmonicity_MHz: -340
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 28.6
+      uncertainty_us: 3.6
+      stat: single
+      source: {kind: text, location: Sec. 3}
+    - quantity: T2_echo
+      value_us: 22.2
+      uncertainty_us: 3.3
+      stat: single
+      source: {kind: text, location: Sec. 3}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - Q1
+    fidelity: 0.9986
+    method: rb
+    duration_ns: 53.3
+    source: {kind: text, location: Sec. 4}
+  - kind: single
+    name: clifford
+    qubits:
+    - Q2
+    fidelity: 0.9988
+    method: rb
+    duration_ns: 53.3
+    source: {kind: text, location: Sec. 4}
+  - kind: single
+    name: clifford
+    qubits:
+    - Q3
+    fidelity: 0.9988
+    method: rb
+    duration_ns: 53.3
+    source: {kind: text, location: Sec. 4}
+  - kind: single
+    name: clifford
+    qubits:
+    - Q4
+    fidelity: 0.9989
+    method: rb
+    duration_ns: 53.3
+    source: {kind: text, location: Sec. 4}
+    uncertainty: 0.0003
+  - kind: two
+    name: 2q_clifford
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9396
+    uncertainty: 0.0006
+    per_clifford: true
+    method: rb
+    simultaneous: false
+    mechanism: cross_resonance
+    coupler: CPW bus resonator
+    source: {kind: text, location: Sec. 4 / Fig. 3}
+    notes: two-qubit Clifford RB of CR gate; simultaneous RB lower (0.90-0.94)
+  - kind: two
+    name: 2q_clifford
+    qubits:
+    - Q2
+    - Q3
+    fidelity: 0.9369
+    uncertainty: 0.0007
+    per_clifford: true
+    method: rb
+    simultaneous: false
+    mechanism: cross_resonance
+    coupler: CPW bus resonator
+    source: {kind: text, location: Sec. 4 / Fig. 3}
+    notes: two-qubit Clifford RB of CR gate; simultaneous RB lower (0.90-0.94)
+  - kind: two
+    name: 2q_clifford
+    qubits:
+    - Q3
+    - Q4
+    fidelity: 0.9431
+    uncertainty: 0.0015
+    per_clifford: true
+    method: rb
+    simultaneous: false
+    mechanism: cross_resonance
+    coupler: CPW bus resonator
+    source: {kind: text, location: Sec. 4 / Fig. 3}
+    notes: two-qubit Clifford RB of CR gate; simultaneous RB lower (0.90-0.94)
+  - kind: two
+    name: 2q_clifford
+    qubits:
+    - Q4
+    - Q1
+    fidelity: 0.9647
+    uncertainty: 0.0015
+    per_clifford: true
+    method: rb
+    simultaneous: false
+    mechanism: cross_resonance
+    coupler: CPW bus resonator
+    source: {kind: text, location: Sec. 4 / Fig. 3}
+    notes: two-qubit Clifford RB of CR gate; simultaneous RB lower (0.90-0.94)
+  readout: []
+  resonators: []

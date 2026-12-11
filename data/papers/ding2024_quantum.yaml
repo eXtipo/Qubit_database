@@ -1,0 +1,94 @@
+paper:
+  key: ding2024_quantum
+  title: Quantum Control of an Oscillator with a Kerr-cat Qubit
+  authors:
+  - Andy Z. Ding
+  - Benjamin L. Brock
+  - Alec Eickbusch
+  - Akshay Koottandavida
+  - Nicholas E. Frattini
+  - Rodrigo G. Cortinas
+  - Vidul R. Joshi
+  - Stijn J. de Graaf
+  - Benjamin J. Chapman
+  - Suhas Ganjam
+  - Luigi Frunzio
+  - Robert J. Schoelkopf
+  - Michel H. Devoret
+  year: 2024
+  arxiv: '2407.10940'
+  arxiv_date: 2024-07-15
+  institutions:
+  - Yale University
+  purpose:
+  - error_correction
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: Kerr-cat qubit (SNAIL) parametrically coupled to high-Q storage cavity; universal oscillator control; frequency-selective
+    dissipation removes KCQ-induced cavity dephasing (cavity T2 up to 433 us ~ 2T1).
+  tags:
+  - Kerr cat
+  - SNAIL
+  - bosonic ancilla
+devices:
+- id: D1
+  description: SNAIL Kerr-cat qubit and storage mode in 3D Al post cavities, Ta circuits on sapphire
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane HEM
+    substrate_treatment:
+    - piranha
+    - anneal
+    base_metal: Ta
+    deposition: sputtering
+    etch: dry_rie
+    surface_treatment:
+    - boe
+    - hmds
+    junction_material: Al/AlOx/Al
+    fab_notes: recipe of Ganjam 2024; Ta sputtered 300 W; SF6 RIE; BOE oxide strip; e-beam Al junctions at +-20
+      deg; 5N5 Al package chemically etched
+  environment: {architecture: 3d_cavity, packaging: '5N5 Al 3D post cavities, chemically etched'}
+  qubits:
+  - id: SNAIL
+    type: other:SNAIL
+    tunable: true
+    frequency_GHz: 3.998
+    operating_point: Phi/Phi0 = 0.32
+    source: {kind: supplement, location: Table of parameters (SI)}
+    notes: bare SNAIL; hosts Kerr-cat qubit when squeeze-driven
+    coherence:
+    - quantity: T1
+      value_us: 16.0
+      uncertainty_us: 0.4
+      stat: single
+      source: {kind: supplement, location: Table of parameters (SI)}
+    - quantity: T2_star
+      value_us: 7.2
+      uncertainty_us: 0.1
+      stat: single
+      source: {kind: supplement, location: Table of parameters (SI)}
+    - quantity: T2_echo
+      value_us: 9.5
+      uncertainty_us: 0.1
+      stat: single
+      source: {kind: supplement, location: Table of parameters (SI)}
+  - id: storage
+    type: bosonic_fock
+    frequency_GHz: 7.025
+    source: {kind: supplement, location: Table of parameters (SI)}
+    notes: storage cavity single-photon coherence; T2 433(12) us with frequency-selective dissipation on KCQ
+    coherence:
+    - quantity: T1
+      value_us: 204
+      uncertainty_us: 9
+      stat: single
+      source: {kind: supplement, location: Table of parameters (SI)}
+    - quantity: T2_star
+      value_us: 381
+      uncertainty_us: 8
+      stat: single
+      notes: Ramsey
+      source: {kind: supplement, location: Table of parameters (SI)}
+  gates: []
+  readout: []
+  resonators: []

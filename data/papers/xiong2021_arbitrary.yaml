@@ -1,0 +1,151 @@
+paper:
+  key: xiong2021_arbitrary
+  title: Arbitrary controlled-phase gate on fluxonium qubits using differential ac-Stark shifts
+  authors:
+  - Haonan Xiong
+  - Quentin Ficheux
+  - Aaron Somoroff
+  - Long B. Nguyen
+  - Ebru Dogan
+  - Dario Rosenstock
+  - Chen Wang
+  - Konstantin N. Nesterov
+  - Maxim G. Vavilov
+  - Vladimir E. Manucharyan
+  year: 2021
+  arxiv: '2103.04491'
+  arxiv_date: 2021-03-08
+  institutions:
+  - University of Maryland
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Off-resonant drive on non-computational transitions of two capacitively coupled fluxoniums gives differential
+    ac-Stark ZZ: arbitrary CP gates (XEB, ~8e-3 phase-averaged error); CZ 99.1%.'
+  tags:
+  - fluxonium
+  - CZ
+  - arbitrary controlled phase
+  - ac Stark
+devices:
+- id: D1
+  description: Two capacitively coupled fluxoniums (junction-array superinductors) in a 3D cavity, similar to Ficheux
+    2021
+  n_qubits_on_chip: 2
+  materials: {superinductor: jj_array}
+  environment:
+    architecture: 3d_cavity
+    notes: all drives share one cavity port; Ramsey times limited by insufficient line thermalization
+  qubits:
+  - id: A
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.2172
+    operating_point: half flux
+    source: {kind: text, location: main text (device)}
+    coherence:
+    - quantity: T1
+      value_us: 207
+      uncertainty_us: 3.7
+      stat: single
+      notes: Table I range 158-207 us
+      source: {kind: supplement, location: Supplementary Note 2}
+    - quantity: T2_star
+      value_us: 9.69
+      uncertainty_us: 0.33
+      stat: single
+      source: {kind: supplement, location: Supplementary Note 2}
+    - quantity: T2_echo
+      value_us: 14.3
+      uncertainty_us: 0.27
+      stat: single
+      source: {kind: supplement, location: Supplementary Note 2}
+  - id: B
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.4889
+    operating_point: half flux
+    source: {kind: text, location: main text (device)}
+    coherence:
+    - quantity: T1
+      value_us: 141
+      uncertainty_us: 5.2
+      stat: single
+      notes: Table I range 116-141 us
+      source: {kind: supplement, location: Supplementary Note 2}
+    - quantity: T2_star
+      value_us: 13
+      uncertainty_us: 0.4
+      stat: single
+      source: {kind: supplement, location: Supplementary Note 2}
+    - quantity: T2_echo
+      value_us: 24.6
+      uncertainty_us: 0.47
+      stat: single
+      source: {kind: supplement, location: Supplementary Note 2}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - A
+    fidelity: 0.9969
+    uncertainty: 0.0001
+    method: rb
+    duration_ns: 45
+    simultaneous: false
+    source: {kind: supplement, location: Supplementary Note 4}
+  - kind: single
+    name: clifford
+    qubits:
+    - B
+    fidelity: 0.9991
+    uncertainty: 3.0e-05
+    method: rb
+    duration_ns: 26
+    simultaneous: false
+    source: {kind: supplement, location: Supplementary Note 4}
+  - kind: single
+    name: clifford
+    qubits:
+    - A
+    fidelity: 0.9963
+    uncertainty: 0.0001
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: text, location: 'main text, benchmarking'}
+  - kind: single
+    name: clifford
+    qubits:
+    - B
+    fidelity: 0.9957
+    uncertainty: 0.0001
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: text, location: 'main text, benchmarking'}
+  - kind: two
+    name: CZ
+    qubits:
+    - A
+    - B
+    fidelity: 0.991
+    uncertainty: 0.001
+    stat: best
+    method: irb
+    mechanism: differential_ac_stark
+    coupler: fixed capacitive
+    source: {kind: text, location: 'main text, CZ benchmarking'}
+    notes: drive at 6.665 GHz; 0.989(1) at 4.545 GHz; XEB at 4.545 GHz gives 0.988(1)
+  - kind: two
+    name: CPHASE
+    qubits:
+    - A
+    - B
+    fidelity: 0.992
+    stat: mean
+    method: xeb
+    mechanism: differential_ac_stark
+    coupler: fixed capacitive
+    source: {kind: text, location: 'main text, XEB of CP gates'}
+    notes: phase-averaged CP gate error 8e-3 over 16 phases
+  readout: []
+  resonators: []

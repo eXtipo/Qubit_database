@@ -1,0 +1,134 @@
+paper:
+  key: shirai2026_fidelity
+  title: High-fidelity all-microwave CZ gate with partial erasure-error detection via a transmon coupler
+  authors:
+  - Shotaro Shirai
+  - Shinichi Inoue
+  - Shuhei Tamate
+  - Rui Li
+  - Yasunobu Nakamura
+  - Atsushi Noguchi
+  year: 2026
+  journal: Physical Review Research
+  publication_date: 2026-09-02
+  arxiv: '2511.01260'
+  arxiv_date: 2025-11-03
+  doi: 10.1103/zglk-gd95
+  institutions:
+  - RIKEN RQC
+  - University of Tokyo
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: All-microwave CZ via fixed-frequency transmon coupler (transition-induced phase); CZ 99.7(1)% in 140 ns;
+    partial erasure detection on coupler.
+  tags:
+  - CZ
+  - all-microwave
+  - erasure detection
+  - transmon coupler
+devices:
+- id: D1
+  description: Two fixed-frequency data transmons (Qa, Qb) coupled via fixed-frequency transmon coupler Qc
+  n_qubits_on_chip: 3
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (>20 kOhm cm) (100) Si
+    base_metal: TiN
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    fab_notes: ~100 nm domain-matched epitaxial TiN sputtered at 850 C on precleaned Si; Al/AlOx/Al junctions
+  environment:
+    architecture: 2d_planar
+    magnetic_shielding: true
+    ir_shielding: true
+    mxc_temperature_mK: 10
+    notes: three-layer magnetic shield, light-tight package, ECCOSORB filters; TWPA + HEMT readout chain
+  qubits:
+  - id: Qa
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.464
+    anharmonicity_MHz: -225
+    source: {kind: table, location: Table I (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 168
+      uncertainty_us: 32
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 90
+      uncertainty_us: 11
+      stat: single
+      notes: T2 from Hahn echo (App.)
+      source: {kind: table, location: Table I (device parameters)}
+  - id: Qb
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.985
+    anharmonicity_MHz: -230
+    source: {kind: table, location: Table I (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 80
+      uncertainty_us: 23
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 85
+      uncertainty_us: 10
+      stat: single
+      notes: T2 from Hahn echo (App.)
+      source: {kind: table, location: Table I (device parameters)}
+  - id: Qc
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.746
+    anharmonicity_MHz: -314
+    source: {kind: table, location: Table I (device parameters)}
+    notes: coupler transmon; T1f 32(5) us, T2f 26(4) us
+    coherence:
+    - quantity: T1
+      value_us: 42
+      uncertainty_us: 5
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 64
+      uncertainty_us: 10
+      stat: single
+      notes: T2 from Hahn echo (App.)
+      source: {kind: table, location: Table I (device parameters)}
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - Qa
+    - Qb
+    fidelity: 0.997
+    uncertainty: 0.001
+    method: irb
+    duration_ns: 140
+    mechanism: microwave_activated
+    coupler: fixed-frequency transmon coupler
+    source: {kind: text, location: Sec. IV / Fig. 3}
+    notes: 1Q SRB fidelities reported only as >99.9% (not recorded)
+  readout:
+  - qubits:
+    - Qa
+    fidelity: 0.975
+    uncertainty: 0.003
+    definition: other
+    source: {kind: table, location: readout table (App.)}
+    notes: three-state assignment fidelity (Pg(g)+Pe(e)+Pf(f))/3
+    amplifier: jtwpa
+  - qubits:
+    - Qb
+    fidelity: 0.909
+    uncertainty: 0.007
+    definition: other
+    source: {kind: table, location: readout table (App.)}
+    notes: three-state assignment fidelity
+    amplifier: jtwpa
+  resonators: []

@@ -1,0 +1,125 @@
+paper:
+  key: blumoff2016_implementing
+  title: Implementing and Characterizing Precise Multiqubit Measurements
+  authors:
+  - J. Z. Blumoff
+  - K. Chou
+  - C. Shen
+  - M. Reagor
+  - C. Axline
+  - R. T. Brierley
+  - M. P. Silveri
+  - C. Wang
+  - B. Vlastakis
+  - S. E. Nigg
+  - L. Frunzio
+  - M. H. Devoret
+  - L. Jiang
+  - S. M. Girvin
+  - R. J. Schoelkopf
+  year: 2016
+  journal: Physical Review X
+  publication_date: 2016-09-14
+  arxiv: '1606.00817'
+  arxiv_date: 2016-06-02
+  doi: 10.1103/physrevx.6.031041
+  institutions:
+  - Yale University
+  purpose:
+  - error_correction
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: Four 3D transmons collectively coupled to a high-Q 6061-Al cavity (T1 72 us); arbitrary register-wide Pauli
+    parity measurements characterized by detector and process tomography.
+  tags:
+  - parity measurement
+  - 3D transmon
+  - multi-qubit measurement
+devices:
+- id: D1
+  description: Four 3D transmons (1 ancilla, 3 register) coupled to a shared 6061 Al cavity
+  n_qubits_on_chip: 4
+  materials: {base_metal: Al}
+  environment: {architecture: 3d_cavity, packaging: 6061 aluminum cavity}
+  qubits:
+  - id: ancilla
+    type: transmon
+    subtype: 3D
+    tunable: false
+    coherence:
+    - quantity: T1
+      value_us: 23
+      uncertainty_us: 2
+      stat: single
+      source: {kind: supplement, location: Coherence Details table}
+    - quantity: T2_star
+      value_us: 19
+      uncertainty_us: 2
+      stat: single
+      source: {kind: supplement, location: Coherence Details table}
+    - quantity: T2_echo
+      value_us: 26
+      uncertainty_us: 3
+      stat: single
+      source: {kind: supplement, location: Coherence Details table}
+    notes: ancilla (Purcell-limited T1)
+  - id: B
+    type: transmon
+    subtype: 3D
+    tunable: false
+    coherence:
+    - quantity: T1
+      value_us: 86
+      uncertainty_us: 5
+      stat: single
+      source: {kind: supplement, location: Coherence Details table}
+    - quantity: T2_star
+      value_us: 57
+      uncertainty_us: 8
+      stat: single
+      source: {kind: supplement, location: Coherence Details table}
+    - quantity: T2_echo
+      value_us: 73
+      uncertainty_us: 10
+      stat: single
+      source: {kind: supplement, location: Coherence Details table}
+    notes: register qubit
+  - id: C
+    type: transmon
+    subtype: 3D
+    tunable: false
+    coherence:
+    - quantity: T1
+      value_us: 87
+      uncertainty_us: 5
+      stat: single
+      source: {kind: supplement, location: Coherence Details table}
+    - quantity: T2_star
+      value_us: 62
+      uncertainty_us: 10
+      stat: single
+      source: {kind: supplement, location: Coherence Details table}
+    - quantity: T2_echo
+      value_us: 77
+      uncertainty_us: 7
+      stat: single
+      source: {kind: supplement, location: Coherence Details table}
+    notes: register qubit
+  - id: D
+    type: transmon
+    subtype: 3D
+    tunable: false
+    coherence:
+    - quantity: T1
+      value_us: 58
+      uncertainty_us: 18
+      stat: single
+      source: {kind: supplement, location: Coherence Details table}
+    - quantity: T2_echo
+      value_us: 52
+      uncertainty_us: 8
+      stat: single
+      source: {kind: supplement, location: Coherence Details table}
+    notes: register qubit
+  resonators: []
+  gates: []
+  readout: []

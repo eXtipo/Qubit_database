@@ -1,0 +1,59 @@
+paper:
+  key: gambetta2017_investigating
+  title: Investigating Surface Loss Effects in Superconducting Transmon Qubits
+  authors:
+  - Jay M. Gambetta
+  - Conal E. Murray
+  - Y.-K.-K. Fung
+  - Douglas T. McClure
+  - Oliver Dial
+  - William Shanks
+  - Jeffrey W. Sleight
+  - Matthias Steffen
+  year: 2017
+  journal: IEEE Transactions on Applied Superconductivity
+  arxiv: '1605.08009'
+  arxiv_date: 2016-05-25
+  doi: 10.1109/tasc.2016.2629670
+  institutions:
+  - IBM T.J. Watson
+  purpose:
+  - materials
+  - coherence
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Five transmon capacitor footprints (MOD A-E) on Si: small footprints surface-loss limited (SA interface);
+    large footprints saturate near T1 ~ 50 us (Q ~ 1.5M). Per-design Q only in figure.'
+  tags:
+  - surface participation
+  - footprint
+  - interface loss
+devices:
+- id: D1
+  description: 2D fixed-frequency transmons with large-footprint shunt capacitors (MOD D/E, pads 500 um long), Nb
+    on Si
+  materials:
+    substrate: silicon
+    substrate_detail: high resistivity (~1 kOhm cm)
+    substrate_treatment:
+    - hf_dip
+    base_metal: Nb
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    fab_notes: HF clean before sputtered Nb; Cl-based RIE overetches 50-100 nm into Si; Dolan bridge PMMA/MMA junctions
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: large
+    type: transmon
+    tunable: false
+    notes: f ~ 4-5 GHz; T1 averaged over hours, fluctuating ~ +-20%
+    coherence:
+    - quantity: T1
+      value_us: 50
+      stat: typical
+      notes: large-footprint designs saturate near T1 ~ 50 us (Q ~ 1.5M)
+      source: {kind: text, location: Introduction / Results}
+  gates: []
+  readout: []
+  resonators: []
