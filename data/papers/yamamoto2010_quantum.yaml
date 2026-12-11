@@ -1,0 +1,102 @@
+paper:
+  key: yamamoto2010_quantum
+  title: Quantum process tomography of two-qubit controlled-Z and controlled-NOT gates using superconducting phase
+    qubits
+  authors:
+  - T. Yamamoto
+  - M. Neeley
+  - E. Lucero
+  - R. C. Bialczak
+  - J. Kelly
+  - M. Lenander
+  - Matteo Mariantoni
+  - A. D. O’Connell
+  - D. Sank
+  - H. Wang
+  - M. Weides
+  - J. Wenner
+  - Y. Yin
+  - A. N. Cleland
+  - John M. Martinis
+  year: 2010
+  journal: Physical Review B
+  publication_date: 2010-11-09
+  arxiv: '1006.5084'
+  arxiv_date: 2010-06-25
+  doi: 10.1103/physrevb.82.184515
+  institutions:
+  - UC Santa Barbara
+  - NEC
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Two capacitively coupled phase qubits; CZ via the |2> state (non-adiabatic Z pulse) characterized
+    by QPT
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    fab_notes: photolithographic Al process with a-Si:H dielectric for shunt capacitors and crossovers
+  environment: {packaging: superconducting Al sample holder, mxc_temperature_mK: 25.0}
+  qubits:
+  - id: A
+    type: phase
+    tunable: true
+    frequency_GHz: 7.16
+    coherence:
+    - quantity: T1
+      value_us: 0.51
+      stat: single
+      source: {kind: text, location: Device paragraph}
+    - quantity: T2_star
+      value_us: 0.2
+      stat: single
+      notes: Ramsey, Gaussian decay
+      source: {kind: text, location: Device paragraph}
+    source: {kind: text, location: Device paragraph}
+  - id: B
+    type: phase
+    tunable: true
+    frequency_GHz: 7.36
+    coherence:
+    - quantity: T1
+      value_us: 0.5
+      stat: single
+      source: {kind: text, location: Device paragraph}
+    - quantity: T2_star
+      value_us: 0.23
+      stat: single
+      notes: Ramsey, Gaussian decay
+      source: {kind: text, location: Device paragraph}
+    source: {kind: text, location: Device paragraph}
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - A
+    - B
+    fidelity: 0.76
+    stat: single
+    method: process_tomography
+    mechanism: flux_tuned_direct
+    coupler: fixed capacitive
+    source: {kind: abstract, location: Abstract; Fig. S1}
+    notes: converted from process fidelity F_p = 0.7 via F_avg = (d F_p + 1)/(d + 1), d = 4; QPT sequence 101.8
+      ns
+  - kind: two
+    name: CNOT
+    qubits:
+    - A
+    - B
+    fidelity: 0.648
+    stat: single
+    method: process_tomography
+    mechanism: flux_tuned_direct
+    coupler: fixed capacitive
+    source: {kind: abstract, location: Abstract; Fig. S1}
+    notes: converted from process fidelity F_p = 0.56 via F_avg = (d F_p + 1)/(d + 1), d = 4; QPT sequence 141.8
+      ns
+  readout: []
+  resonators: []

@@ -9431,10 +9431,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '0810.1976'
   kind: experiment
   priority: 3
+  reason: reports only capacitor loss tangent (4e-5, vacuum-gap capacitors); no Qi or qubit data
 - id: '1004.4323'
   title: High-Fidelity Readout in Circuit Quantum Electrodynamics Using the Jaynes-Cummings Nonlinearity
   year: 2010
@@ -9442,10 +9443,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1004.4323'
   kind: experiment
   priority: 3
+  record: reed2010_fidelity
 - id: '1006.5084'
   title: Quantum process tomography of two-qubit controlled-Z and controlled-NOT gates using superconducting
     phase qubits
@@ -9454,10 +9456,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1006.5084'
   kind: experiment
   priority: 3
+  record: yamamoto2010_quantum
 - id: '1008.2929'
   title: Loss Dependence on Geometry and Applied Power in Superconducting Coplanar Resonators
   year: 2010
@@ -9465,10 +9468,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1008.2929'
   kind: experiment
   priority: 3
+  record: khalil2011_loss
 - id: '1203.4442'
   title: Superconducting Resonators with Parasitic Electromagnetic Environments
   year: 2012

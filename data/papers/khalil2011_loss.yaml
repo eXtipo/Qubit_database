@@ -1,0 +1,46 @@
+paper:
+  key: khalil2011_loss
+  title: Loss Dependence on Geometry and Applied Power in Superconducting Coplanar Resonators
+  authors:
+  - Moe S. Khalil
+  - F. C. Wellstood
+  - Kevin D. Osborn
+  year: 2011
+  journal: IEEE Transactions on Applied Superconductivity
+  arxiv: '1008.2929'
+  arxiv_date: 2010-08-17
+  doi: 10.1109/tasc.2010.2090330
+  institutions:
+  - Laboratory for Physical Sciences
+  - University of Maryland
+  purpose:
+  - resonators
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Single-layer Al resonators of four geometries (quasi-lumped, coplanar strip, two hybrids) at 5-7
+    GHz, inductively coupled to a CPW
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    base_thickness_nm: 100.0
+    deposition: sputtering
+    etch: wet
+    fab_notes: positive photoresist, phosphoric/nitric acid wet etch
+  environment: {}
+  resonators:
+  - id: CPS
+    geometry: other:coplanar strip
+    frequency_GHz: 6.44
+    Qi_low_power: 200000.0
+    n_photon_low: 1.0
+    Qi_high_power: 1100000.0
+    stat: best
+    temperature_mK: 30.0
+    source: {kind: text, location: Sec. V Results; Figs. 4-5}
+    notes: best resonator (CPS); high-power value at 1e6 photons; loss within a factor 2 for all resonators; three
+      chips, two wafers
+  qubits: []
+  gates: []
+  readout: []

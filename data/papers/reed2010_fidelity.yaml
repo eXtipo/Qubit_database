@@ -1,0 +1,73 @@
+paper:
+  key: reed2010_fidelity
+  title: High-Fidelity Readout in Circuit Quantum Electrodynamics Using the Jaynes-Cummings Nonlinearity
+  authors:
+  - M. D. Reed
+  - L. DiCarlo
+  - B. R. Johnson
+  - L. Sun
+  - D. I. Schuster
+  - L. Frunzio
+  - R. J. Schoelkopf
+  year: 2010
+  journal: Physical Review Letters
+  publication_date: 2010-10-19
+  arxiv: '1004.4323'
+  arxiv_date: 2010-04-25
+  doi: 10.1103/physrevlett.105.173601
+  institutions:
+  - Yale University
+  purpose:
+  - readout
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Four flux-tunable transmons in a Nb CPW cavity (cQED); high-power "bright state" Jaynes-Cummings
+    nonlinearity readout without a parametric amplifier
+  materials:
+    substrate: sapphire
+    substrate_detail: C-plane
+    base_metal: Nb
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    fab_notes: fluorine RIE of Nb CPW; transmons by double-angle Al e-beam evaporation
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    EJ_GHz: 42.0
+    source: {kind: text, location: 'Supplement: Device fabrication and parameters'}
+    notes: EJ is maximum (SQUID) value
+  - id: Q2
+    type: transmon
+    tunable: true
+    EJ_GHz: 29.0
+    source: {kind: text, location: 'Supplement: Device fabrication and parameters'}
+    notes: EJ is maximum (SQUID) value
+  - id: Q3
+    type: transmon
+    tunable: true
+    EJ_GHz: 47.0
+    source: {kind: text, location: 'Supplement: Device fabrication and parameters'}
+    notes: EJ is maximum (SQUID) value
+  - id: Q4
+    type: transmon
+    tunable: true
+    EJ_GHz: 57.0
+    source: {kind: text, location: 'Supplement: Device fabrication and parameters'}
+    notes: EJ is maximum (SQUID) value
+  readout:
+  - qubits: []
+    fidelity: 0.87
+    definition: other
+    stat: best
+    duration_ns: 240.0
+    method: other:Jaynes-Cummings bright-state (high-power) readout
+    amplifier: hemt
+    source: {kind: text, location: 'Main text, Fig. 2'}
+    notes: qubit at 8 GHz (which of Q1-Q4 not stated); fidelity = maximal separation of cumulative histograms; 80%
+      at 120 ns integration; 61% joint 3-qubit fidelity
+  gates: []
+  resonators: []
