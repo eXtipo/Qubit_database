@@ -191,6 +191,45 @@ def _legend(fig_or_ax, styles, labels=None, title=None, extra=None, **kw):
     return leg
 
 
+_LABEL_GID = "qubitdb-point-label"
+
+
+def declutter(fig) -> int:
+    """Final pass before saving: keep point labels readable.
+
+    Layout can change after ``_annotate`` runs (legends, constrained layout), so call this
+    right before ``savefig``. Labels are visited in priority order; each one tries a few
+    placements around its point (right/left, above/below) and is dropped only if none fits
+    inside its axes without overlapping a label already kept. Returns the number removed.
+    """
+    fig.canvas.draw()
+    renderer = fig.canvas.get_renderer()
+    pad = 2 * fig.dpi / 72
+    removed = 0
+    for ax in fig.axes:
+        abox = ax.get_window_extent(renderer)
+        placed: list[tuple[float, float, float, float]] = []
+        for a in [t for t in ax.texts if t.get_gid() == _LABEL_GID]:
+            dx, dy = a.xyann
+            options = [(abs(dx), dy, "left"), (-abs(dx), dy, "right"),
+                       (abs(dx), -9 if dy >= 0 else 3, "left"), (-abs(dx), -9 if dy >= 0 else 3, "right")]
+            for ox, oy, ha in options:
+                a.xyann = (ox, oy)
+                a.set_ha(ha)
+                bb = a.get_window_extent(renderer)
+                box = (bb.x0 - pad, bb.y0 - pad, bb.x1 + pad, bb.y1 + pad)
+                inside = (bb.x0 >= abox.x0 - 1 and bb.x1 <= abox.x1 + 1
+                          and bb.y0 >= abox.y0 - 1 and bb.y1 <= abox.y1 + 1)
+                if inside and all(box[2] < b[0] or box[0] > b[2] or box[3] < b[1] or box[1] > b[3]
+                                  for b in placed):
+                    placed.append(box)
+                    break
+            else:
+                a.remove()
+                removed += 1
+    return removed
+
+
 def _annotate(ax, df, x, y, max_labels=10, best="max", dy=3):
     """Label one point per paper (its best ``y``), best papers first, skipping overlapping labels.
 
@@ -217,8 +256,9 @@ def _annotate(ax, df, x, y, max_labels=10, best="max", dy=3):
         if text in seen:
             continue
         a = ax.annotate(text, (r[x], r[y]), xytext=(4, dy), textcoords="offset points",
-                        fontsize=7, color=TEXT, zorder=5,
+                        fontsize=7, color=TEXT, zorder=5, gid=_LABEL_GID,
                         path_effects=[pe.withStroke(linewidth=2.5, foreground="white", alpha=0.85)])
+        a.set_in_layout(False)  # labels must not move the axes under constrained layout
         bb = a.get_window_extent(renderer)
         box = (bb.x0 - pad, bb.y0 - pad, bb.x1 + pad, bb.y1 + pad)
         if any(not (box[2] < b[0] or box[0] > b[2] or box[3] < b[1] or box[1] > b[3]) for b in placed):

@@ -58,6 +58,7 @@ def cmd_plot(args) -> int:
         except (KeyError, ValueError, AttributeError) as exc:  # empty table etc.
             print(f"skip {name}: {exc}", file=sys.stderr)
             continue
+        plots.declutter(fig)
         for ext in args.formats.split(","):
             path = out / f"{name}.{ext}"
             fig.savefig(path, dpi=args.dpi)
@@ -81,6 +82,7 @@ def cmd_plot_time(args) -> int:
         return 2
     fig = plots.vs_time(df, args.y, by=args.by, time_basis=args.time_basis, logy=not args.linear,
                         best="min" if args.lower_is_better else "max", title=args.query)
+    plots.declutter(fig)
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(out, dpi=args.dpi)
