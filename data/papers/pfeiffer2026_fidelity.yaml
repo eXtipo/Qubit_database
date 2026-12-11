@@ -1,0 +1,102 @@
+paper:
+  key: pfeiffer2026_fidelity
+  title: A high-fidelity two-qubit gate for multimode superconducting P-mon qubits
+  authors:
+  - Frederik Pfeiffer
+  - Federico A. Roy
+  - Niklas J. Glaser
+  - Julius Feigl
+  - Leon Koch
+  - Kevin Kiener
+  - Gleb Krylov
+  - Johannes Schirk
+  - Christian M. F. Schneider
+  - Lasse Södergren
+  - Florian Wallner
+  - Max Werninghaus
+  - Carlos A. Riofrío
+  - Stefan Filipp
+  year: 2026
+  arxiv: '2606.24772'
+  arxiv_date: 2026-06-23
+  institutions:
+  - Walther-Meissner-Institut
+  - Technical University of Munich
+  - Saarland University
+  - BMW Group
+  purpose:
+  - gates
+  - novel_qubit
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Two P-mons (multimode circuits with protected qubit mode A and flux-tunable mediator mode B) coupled
+    via a fixed-frequency resonator; CPHASE/CZ by selectively driving mediator transitions
+  materials: {substrate: silicon, substrate_detail: high-resistivity, base_metal: Nb, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A1
+    type: other:P-mon
+    tunable: true
+    frequency_GHz: 4.499
+    anharmonicity_MHz: -126.0
+    coherence:
+    - quantity: T1
+      value_us: 139.0
+      uncertainty_us: 18.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Appendix table (time-averaged T1, T2 at gate operation point)'}
+    source: {kind: table, location: Appendix table (mode parameters at gate point)}
+    notes: qubit mode of P-mon 1 at gate operation point; time-averaged T2 = 102(11) us (Ramsey vs echo not specified)
+  - id: A2
+    type: other:P-mon
+    tunable: true
+    frequency_GHz: 4.633
+    anharmonicity_MHz: -143.0
+    coherence:
+    - quantity: T1
+      value_us: 141.0
+      uncertainty_us: 13.0
+      stat: mean
+      time_averaged: true
+      source: {kind: table, location: 'Appendix table (time-averaged T1, T2 at gate operation point)'}
+    source: {kind: table, location: Appendix table (mode parameters at gate point)}
+    notes: qubit mode of P-mon 2 at gate operation point; time-averaged T2 = 78(4) us (Ramsey vs echo not specified)
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - A1
+    fidelity: 0.99971
+    uncertainty: 2.0e-05
+    stat: single
+    method: rb
+    source: {kind: text, location: Sec. Device}
+    notes: individual; simultaneous 99.963(1)%
+  - kind: single
+    name: average_1q
+    qubits:
+    - A2
+    fidelity: 0.9995
+    uncertainty: 1.0e-05
+    stat: single
+    method: rb
+    source: {kind: text, location: Sec. Device}
+    notes: individual; simultaneous 99.944(1)%
+  - kind: two
+    name: CZ
+    qubits:
+    - A1
+    - A2
+    fidelity: 0.9962
+    uncertainty: 0.0004
+    stat: best
+    method: irb
+    duration_ns: 180.0
+    mechanism: microwave_activated
+    coupler: mediator modes + fixed-frequency resonator
+    source: {kind: text, location: Abstract; Sec. Benchmarking}
+    notes: HD-DRAG pulse; 99.49(6)% with Gaussian at 250 ns
+  readout: []
+  resonators: []

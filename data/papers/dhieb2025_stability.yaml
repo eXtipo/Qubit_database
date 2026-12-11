@@ -1,0 +1,163 @@
+paper:
+  key: dhieb2025_stability
+  title: Stability studies on subtractively-fabricated CMOS-compatible superconducting transmon qubits
+  authors:
+  - Chawki Dhieb
+  - Johannes Weber
+  - Samuel Taubenberger
+  - Carla Moran Guizan
+  - Simon J. K. Lang
+  - Zhen Luo
+  - Emir Music
+  - Alwin Maiwald
+  - Wilfried Lerch
+  - Lars Nebrich
+  - Marc Tornow
+  - Thomas Mayer
+  - Daniela Zahn
+  - Rui N. Pereira
+  - Christoph Kutter
+  year: 2025
+  arxiv: '2512.18037'
+  arxiv_date: 2025-12-19
+  institutions:
+  - Fraunhofer EMFT
+  - Universität der Bundeswehr München
+  - Technical University of Munich
+  purpose:
+  - noise_study
+  - fabrication
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: A
+  description: 'Chip A: four fixed-frequency transmons on a common feedline, CMOS-compatible subtractive (etch-based)
+    fabrication'
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al, fab_notes: 'industrial CMOS-compatible subtractive
+      process (no lift-off), Fraunhofer EMFT'}
+  environment: {packaging: copper package covered with Eccosorb}
+  qubits:
+  - id: A.1
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.332736
+    anharmonicity_MHz: -225.075
+    coherence:
+    - quantity: T2_star
+      value_us: 28.56
+      stat: mean
+      time_averaged: true
+      duration_h: 95.0
+      source: {kind: table, location: Ramsey parameters table (appendix)}
+    source: {kind: table, location: Table I (qubit parameters)}
+    notes: anharmonicity tabulated as magnitude; mean T1 shown only in figures; only first valid T2* values averaged
+  - id: A.2
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.32085
+    anharmonicity_MHz: -219.487
+    coherence:
+    - quantity: T2_star
+      value_us: 51.26
+      stat: mean
+      time_averaged: true
+      duration_h: 95.0
+      source: {kind: table, location: Ramsey parameters table (appendix)}
+    source: {kind: table, location: Table I (qubit parameters)}
+    notes: anharmonicity tabulated as magnitude; mean T1 shown only in figures
+  - id: A.3
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.563595
+    anharmonicity_MHz: -228.126
+    coherence:
+    - quantity: T2_star
+      value_us: 38.88
+      stat: mean
+      time_averaged: true
+      duration_h: 95.0
+      source: {kind: table, location: Ramsey parameters table (appendix)}
+    source: {kind: table, location: Table I (qubit parameters)}
+    notes: anharmonicity tabulated as magnitude; mean T1 shown only in figures
+  - id: A.4
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.671054
+    anharmonicity_MHz: -220.046
+    coherence:
+    - quantity: T2_star
+      value_us: 34.96
+      stat: mean
+      time_averaged: true
+      duration_h: 95.0
+      source: {kind: table, location: Ramsey parameters table (appendix)}
+    source: {kind: table, location: Table I (qubit parameters)}
+    notes: anharmonicity tabulated as magnitude; mean T1 shown only in figures
+  gates: []
+  readout: []
+  resonators: []
+- id: B
+  description: 'Chip B: four fixed-frequency transmons on a common feedline, CMOS-compatible subtractive (etch-based)
+    fabrication'
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al, fab_notes: 'industrial CMOS-compatible subtractive
+      process (no lift-off), Fraunhofer EMFT'}
+  environment: {packaging: copper package covered with Eccosorb}
+  qubits:
+  - id: B.1
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.441636
+    anharmonicity_MHz: -224.806
+    coherence:
+    - quantity: T2_star
+      value_us: 39.38
+      stat: mean
+      time_averaged: true
+      duration_h: 95.0
+      source: {kind: table, location: Ramsey parameters table (appendix)}
+    source: {kind: table, location: Table I (qubit parameters)}
+    notes: anharmonicity tabulated as magnitude; mean T1 shown only in figures
+  - id: B.2
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.54178
+    anharmonicity_MHz: -223.012
+    coherence:
+    - quantity: T2_star
+      value_us: 44.15
+      stat: mean
+      time_averaged: true
+      duration_h: 95.0
+      source: {kind: table, location: Ramsey parameters table (appendix)}
+    source: {kind: table, location: Table I (qubit parameters)}
+    notes: anharmonicity tabulated as magnitude; mean T1 shown only in figures
+  - id: B.3
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.16475
+    anharmonicity_MHz: -228.386
+    coherence:
+    - quantity: T2_star
+      value_us: 44.03
+      stat: mean
+      time_averaged: true
+      duration_h: 95.0
+      source: {kind: table, location: Ramsey parameters table (appendix)}
+    source: {kind: table, location: Table I (qubit parameters)}
+    notes: anharmonicity tabulated as magnitude; mean T1 shown only in figures
+  - id: B.4
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.62197
+    anharmonicity_MHz: -228.406
+    coherence:
+    - quantity: T2_star
+      value_us: 15.96
+      stat: mean
+      time_averaged: true
+      duration_h: 95.0
+      source: {kind: table, location: Ramsey parameters table (appendix)}
+    source: {kind: table, location: Table I (qubit parameters)}
+    notes: anharmonicity tabulated as magnitude; mean T1 shown only in figures
+  gates: []
+  readout: []
+  resonators: []

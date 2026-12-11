@@ -1,0 +1,55 @@
+paper:
+  key: rospars2026_absence
+  title: Absence of Charge Offset Drift in a Transmon Qubit
+  authors:
+  - Adria Rospars
+  - Hector Hutin
+  - Yannick Seis
+  - Cristóbal Lledó
+  - Réouven Assouly
+  - Romain Cazali
+  - Rémy Dassonneville
+  - Ambroise Peugeot
+  - Alexandre Blais
+  - Audrey Bienfait
+  - Benjamin Huard
+  year: 2026
+  arxiv: '2603.12367'
+  arxiv_date: 2026-03-12
+  institutions:
+  - ENS de Lyon
+  - Universidad de Chile
+  - Université de Sherbrooke
+  purpose:
+  - noise_study
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Transmon (EJ/EC = 83) with Ta wet-etched on sapphire; charge offset stable in early cooldowns, attributed
+    to a thin Ta-rich superconducting layer shunting the junction
+  materials:
+    substrate: sapphire
+    base_metal: Ta
+    etch: wet
+    fab_notes: 17 s dip in Transene Tantalum Etchant 111; XPS shows incomplete Ta etch (possible Ta/sapphire intermixing
+      layer)
+  environment: {}
+  qubits:
+  - id: Q
+    type: transmon
+    EJ_GHz: 16.5
+    EC_GHz: 0.199
+    coherence:
+    - quantity: T1
+      value_us: 27.0
+      stat: best
+      range_us:
+      - 14.0
+      - 27.0
+      notes: 'per run: 17: 23-24, 18: 21, 22: 27, 23: 26, 25: 14-16 us'
+      source: {kind: table, location: 'Supplementary Table (T1, T2 per run)'}
+    source: {kind: text, location: Fig. 1 caption}
+    notes: T2 per run 15-45 us (Ramsey vs echo not specified in table)
+  gates: []
+  readout: []
+  resonators: []

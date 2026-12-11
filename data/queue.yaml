@@ -9310,10 +9310,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2512.18037'
   kind: experiment
   priority: 3
+  record: dhieb2025_stability
 - id: '2603.10699'
   title: Two-qubit-gate operation in a high-connectivity transmon lattice utilizing a tunable coupling
     to a shared mode
@@ -9322,10 +9323,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2603.10699'
   kind: experiment
   priority: 3
+  reason: theory (honeycomb coupler lattice simulation), no device data
 - id: '2603.12367'
   title: Absence of Charge Offset Drift in a Transmon Qubit
   year: 2026
@@ -9333,10 +9335,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2603.12367'
   kind: experiment
   priority: 3
+  record: rospars2026_absence
 - id: '2605.06372'
   title: Coherence limitations of a Fourier-engineered $\cos(2\varphi)$ transmon qubit
   year: 2026
@@ -9356,10 +9359,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2606.24772'
   kind: experiment
   priority: 3
+  record: pfeiffer2026_fidelity
 - id: '2607.27094'
   title: Native CCZ Gate with Fluxonium Qubits and a Microwave-Driven Coupler
   year: 2026
