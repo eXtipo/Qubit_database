@@ -1,0 +1,167 @@
+paper:
+  key: balgley2025_coherent
+  title: Coherent and compact van der Waals transmon qubits
+  authors:
+  - Jesse Balgley
+  - Jinho Park
+  - Xuanjing Chu
+  - Jiru Liu
+  - Madisen Holbrook
+  - Kenji Watanabe
+  - Takashi Taniguchi
+  - Archana Kamal
+  - Leonardo Ranzani
+  - Martin V. Gustafsson
+  - James Hone
+  - Kin Chung Fong
+  year: 2025
+  arxiv: '2512.08059'
+  arxiv_date: 2025-12-08
+  institutions:
+  - Columbia University
+  - Northwestern University
+  - RTX BBN
+  - Northeastern University
+  - NIMS
+  purpose:
+  - novel_qubit
+  - materials
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Fully crystalline van der Waals merged-element transmons: NbSe2/WSe2/NbSe2 vertical junction serves as
+    both JJ and capacitor; T1 up to 2.46 us; T1 vs temperature consistent with TLS-limited dielectric loss.'
+  tags:
+  - van der Waals
+  - merged-element transmon
+  - NbSe2
+  - WSe2
+devices:
+- id: D1
+  description: vdW merged-element transmons on Si integrated into Nb CPW readout circuit
+  materials:
+    substrate: silicon
+    base_metal: Nb
+    junction_material: other:NbSe2/WSe2/NbSe2
+    fab_notes: stacked vdW heterostructure; Al wiring contacts NbSe2 electrodes; hBN dielectric
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: dev1
+    type: transmon
+    subtype: merged-element (vdW)
+    frequency_GHz: 4.76
+    anharmonicity_MHz: -174
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 1.11
+      uncertainty_us: 0.12
+      stat: mean
+      notes: std. dev. over ~100 repetitions
+      source: {kind: table, location: Table I}
+    - quantity: T1
+      value_us: 1.39
+      stat: best
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 0.7
+      uncertainty_us: 0.07
+      stat: mean
+      notes: std. dev. over ~100 repetitions
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 0.88
+      stat: best
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 1.26
+      uncertainty_us: 0.09
+      stat: mean
+      notes: std. dev. over ~100 repetitions
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 1.47
+      stat: best
+      source: {kind: table, location: Table I}
+  - id: dev2
+    type: transmon
+    subtype: merged-element (vdW)
+    frequency_GHz: 5.79
+    anharmonicity_MHz: -618
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 1.67
+      uncertainty_us: 0.27
+      stat: mean
+      notes: std. dev. over ~100 repetitions
+      source: {kind: table, location: Table I}
+    - quantity: T1
+      value_us: 2.46
+      stat: best
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 0.92
+      uncertainty_us: 0.53
+      stat: mean
+      notes: std. dev. over ~100 repetitions
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 2.77
+      stat: best
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 3.29
+      uncertainty_us: 0.74
+      stat: mean
+      notes: std. dev. over ~100 repetitions
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 4.82
+      stat: best
+      source: {kind: table, location: Table I}
+  - id: dev3
+    type: transmon
+    subtype: merged-element (vdW)
+    frequency_GHz: 5.29
+    anharmonicity_MHz: -100
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 0.27
+      uncertainty_us: 0.05
+      stat: mean
+      notes: std. dev. over ~100 repetitions
+      source: {kind: table, location: Table I}
+    - quantity: T1
+      value_us: 0.38
+      stat: best
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 0.4
+      uncertainty_us: 0.13
+      stat: mean
+      notes: std. dev. over ~100 repetitions
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 0.29
+      uncertainty_us: 0.1
+      stat: mean
+      notes: std. dev. over ~100 repetitions
+      source: {kind: table, location: Table I}
+  - id: dev4
+    type: transmon
+    subtype: merged-element (vdW)
+    frequency_GHz: 5.15
+    anharmonicity_MHz: -242
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 0.2
+      stat: best
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 0.16
+      stat: best
+      source: {kind: table, location: Table I}
+  gates: []
+  readout: []
+  resonators: []

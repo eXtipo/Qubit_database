@@ -1,0 +1,111 @@
+paper:
+  key: mazhorin2026_native
+  title: Native CCZ Gate with Fluxonium Qubits and a Microwave-Driven Coupler
+  authors:
+  - Grigoriy S. Mazhorin
+  - Tatyana A. Chudakova
+  - Alena S. Kazmina
+  - Nikolai G. Berezkin
+  - Arina V. Zotova
+  - Artyom M. Polyanskiy
+  - Nikolay N. Abramov
+  - Mikhail A. Tarkhov
+  - Alexander M. Mumlyakov
+  - Igor V. Trofimov
+  - Elizaveta A. Krivko
+  - Nikita Yu. Rudenko
+  - Maxim V. Chichkov
+  - Vladimir I. Chichkov
+  - Ilya A. Simakov
+  year: 2026
+  arxiv: '2607.27094'
+  arxiv_date: 2026-07-29
+  institutions:
+  - NUST MISIS
+  - International Center for Quantum Optics and Quantum Technologies
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Native 65-ns CCZ-bar (Toffoli-equivalent) on three fluxoniums via microwave-driven transmon coupler: XEB
+    fidelity 99.39(5)% (equivalent to ~99.94% CZ in decomposition). Three-qubit gate not representable in gates
+    table.'
+  tags:
+  - fluxonium
+  - CCZ
+  - three-qubit gate
+  - transmon coupler
+devices:
+- id: D1
+  description: Three fluxoniums all coupled to one transmon coupler
+  n_qubits_on_chip: 4
+  materials:
+    substrate: silicon
+    substrate_detail: high resistivity
+    substrate_treatment:
+    - rca
+    - piranha
+    - boe
+    base_metal: Al
+    deposition: ebeam_evaporation
+    fab_notes: 100 nm e-beam Al; laser lithography + plasma-chemical etch of Al
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: F1
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.73
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 92
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 17
+      stat: single
+      source: {kind: table, location: Table I}
+  - id: F2
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.956
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 90
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 10
+      stat: single
+      source: {kind: table, location: Table I}
+  - id: F3
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.984
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 75
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 12
+      stat: single
+      source: {kind: table, location: Table I}
+  - id: T
+    type: transmon
+    frequency_GHz: 4.901
+    source: {kind: table, location: Table I}
+    notes: microwave-driven transmon coupler
+    coherence:
+    - quantity: T1
+      value_us: 6
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 6
+      stat: single
+      source: {kind: table, location: Table I}
+  gates: []
+  readout: []
+  resonators: []

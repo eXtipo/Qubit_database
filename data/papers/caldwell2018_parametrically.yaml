@@ -1,0 +1,160 @@
+paper:
+  key: caldwell2018_parametrically
+  title: Parametrically Activated Entangling Gates Using Transmon Qubits
+  authors:
+  - S. A. Caldwell
+  - N. Didier
+  - C. A. Ryan
+  - E. A. Sete
+  - A. Hudson
+  - P. Karalekas
+  - R. Manenti
+  - M. P. da Silva
+  - R. Sinclair
+  - E. Acala
+  - N. Alidoust
+  - J. Angeles
+  - A. Bestwick
+  - M. Block
+  - B. Bloom
+  - A. Bradley
+  - C. Bui
+  - L. Capelluto
+  - R. Chilcott
+  - J. Cordova
+  - G. Crossman
+  - M. Curtis
+  - S. Deshpande
+  - T. El Bouayadi
+  - D. Girshovich
+  - S. Hong
+  - K. Kuang
+  - M. Lenihan
+  - T. Manning
+  - A. Marchenkov
+  - J. Marshall
+  - R. Maydra
+  - Y. Mohan
+  - W. O’Brien
+  - C. Osborn
+  - J. Otterbach
+  - A. Papageorge
+  - J.-P. Paquette
+  - M. Pelstring
+  - A. Polloreno
+  - G. Prawiroatmodjo
+  - V. Rawat
+  - M. Reagor
+  - R. Renzas
+  - N. Rubin
+  - D. Russell
+  - M. Rust
+  - D. Scarabelli
+  - M. Scheer
+  - M. Selvanayagam
+  - R. Smith
+  - A. Staley
+  - M. Suska
+  - N. Tezak
+  - D. C. Thompson
+  - T.-W. To
+  - M. Vahidpour
+  - N. Vodrahalli
+  - T. Whyland
+  - K. Yadav
+  - W. Zeng
+  - C. Rigetti
+  year: 2018
+  journal: Physical Review Applied
+  publication_date: 2018-09-24
+  arxiv: '1706.06562'
+  arxiv_date: 2017-06-20
+  doi: 10.1103/physrevapplied.10.034050
+  institutions:
+  - Rigetti Computing
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Parametric (RF flux-modulation) entangling gates between tunable and fixed transmon: iSWAP 0.94, CZ 0.92/0.91
+    by IRB.'
+  tags:
+  - parametric gates
+  - iSWAP
+  - CZ
+devices:
+- id: D1
+  description: Tunable + fixed transmon, statically coupled
+  n_qubits_on_chip: 2
+  materials: {substrate: silicon, substrate_detail: high resistivity (>10 kOhm cm)}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: T
+    type: transmon
+    tunable: true
+    operating_point: max frequency
+    coherence:
+    - quantity: T1
+      value_us: 13
+      stat: single
+      source: {kind: text, location: Sec. III}
+    - quantity: T2_star
+      value_us: 10
+      stat: single
+      source: {kind: text, location: Sec. III}
+  - id: F
+    type: transmon
+    tunable: false
+    coherence:
+    - quantity: T1
+      value_us: 34
+      stat: single
+      source: {kind: text, location: Sec. III}
+    - quantity: T2_star
+      value_us: 20
+      stat: single
+      source: {kind: text, location: Sec. III}
+  gates:
+  - kind: two
+    name: iSWAP
+    qubits:
+    - T
+    - F
+    fidelity: 0.94
+    method: irb
+    duration_ns: 150
+    mechanism: parametric_flux
+    source: {kind: table, location: Table I}
+  - kind: two
+    name: CZ
+    qubits:
+    - T
+    - F
+    fidelity: 0.92
+    method: irb
+    duration_ns: 210
+    mechanism: parametric_flux
+    source: {kind: table, location: Table I}
+    notes: CZ02
+  - kind: two
+    name: CZ
+    qubits:
+    - T
+    - F
+    fidelity: 0.91
+    method: irb
+    duration_ns: 290
+    mechanism: parametric_flux
+    source: {kind: table, location: Table I}
+    notes: CZ20
+  readout:
+  - qubits:
+    - F
+    fidelity: 0.85
+    definition: assignment
+    source: {kind: text, location: Sec. III}
+  - qubits:
+    - T
+    fidelity: 0.92
+    definition: assignment
+    source: {kind: text, location: Sec. III}
+  resonators: []

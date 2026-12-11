@@ -1,0 +1,66 @@
+paper:
+  key: peterer2015_coherence
+  title: Coherence and Decay of Higher Energy Levels of a Superconducting Transmon Qubit
+  authors:
+  - Michael J. Peterer
+  - Samuel J. Bader
+  - Xiaoyue Jin
+  - Fei Yan
+  - Archana Kamal
+  - Theodore J. Gudmundsen
+  - Peter J. Leek
+  - Terry P. Orlando
+  - William D. Oliver
+  - Simon Gustavsson
+  year: 2015
+  journal: Physical Review Letters
+  publication_date: 2015-01-06
+  arxiv: '1409.6031'
+  arxiv_date: 2014-09-21
+  doi: 10.1103/physrevlett.114.010501
+  institutions:
+  - MIT RLE
+  - MIT Lincoln Laboratory
+  - University of Oxford
+  purpose:
+  - coherence
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Coherence and sequential decay of transmon levels up to |4>: decay times 84/41/30/22 us, Ramsey T2 72/32/12/<2
+    us for 01..34 transitions.'
+  tags:
+  - higher levels
+  - qudit
+  - 3D transmon
+devices:
+- id: D1
+  description: 3D transmon on 5x5 mm sapphire chip in Al cavity (f_c = 10.975 GHz)
+  materials: {substrate: sapphire, base_metal: Al}
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 15}
+  qubits:
+  - id: Q
+    type: transmon
+    subtype: 3D
+    tunable: false
+    frequency_GHz: 4.9692
+    anharmonicity_MHz: -274.8
+    source: {kind: table, location: Table I}
+    notes: anharmonicity from f12 - f01 in Table I; higher-level decay times 41 (2->1), 30 (3->2), 22 (4->3) us
+    coherence:
+    - quantity: T1
+      value_us: 84
+      uncertainty_us: 0.24
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 72
+      stat: single
+      notes: +-20%; Ramsey of 0-1 superposition
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 154
+      stat: single
+      notes: different cooldown; T2* 90-115 us in that cooldown
+      source: {kind: supplement, location: Supplement (different cooldown)}
+  gates: []
+  readout: []
+  resonators: []

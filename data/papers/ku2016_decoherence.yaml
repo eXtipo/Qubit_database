@@ -1,0 +1,57 @@
+paper:
+  key: ku2016_decoherence
+  title: Decoherence and radiation-free relaxation in Meissner transmon qubit coupled to Abrikosov vortices
+  authors:
+  - Jaseung Ku
+  - Zack Yoscovits
+  - Alex Levchenko
+  - James Eckstein
+  - Alexey Bezryadin
+  year: 2016
+  journal: Physical Review B
+  publication_date: 2016-10-14
+  arxiv: '1504.03360'
+  arxiv_date: 2015-04-13
+  doi: 10.1103/physrevb.94.165128
+  institutions:
+  - University of Illinois Urbana-Champaign
+  - Michigan State University
+  purpose:
+  - novel_qubit
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Meissner transmon: split-junction transmon tuned by Meissner screening currents in adjacent film electrodes;
+    best T1 ~50 us, T2 ~40 us.'
+  tags:
+  - Meissner transmon
+  - field tuning
+devices:
+- id: D1
+  description: Meissner transmons (samples N1-N7) on c-plane sapphire in a copper cavity
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    deposition: mbe
+    fab_notes: double-angle evaporation in UHV MBE system
+  environment: {architecture: 3d_cavity, packaging: copper cavity}
+  qubits:
+  - id: N7
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.97
+    operating_point: B = 0 sweet spot
+    coherence:
+    - quantity: T1
+      value_us: 50
+      stat: best
+      notes: best detected T1 of the order of 50 us
+      source: {kind: abstract, location: Abstract}
+    - quantity: T2_echo
+      value_us: 40
+      stat: best
+      notes: dephasing time ~40 us (Hahn echo T2 in this paper)
+      source: {kind: abstract, location: Abstract}
+  gates: []
+  readout: []
+  resonators: []

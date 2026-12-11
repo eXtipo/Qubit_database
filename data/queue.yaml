@@ -8884,10 +8884,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1406.1769'
   kind: experiment
   priority: 3
+  reason: QP jump statistics; no T1/T2 headline values in text
 - id: '1409.6031'
   title: Coherence and Decay of Higher Energy Levels of a Superconducting Transmon Qubit
   year: 2014
@@ -8895,10 +8896,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1409.6031'
   kind: experiment
   priority: 3
+  record: peterer2015_coherence
 - id: '1504.03360'
   title: Meissner transmon qubit - architecture and characterization
   year: 2015
@@ -8906,10 +8908,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1504.03360'
   kind: experiment
   priority: 3
+  record: ku2016_decoherence
 - id: '1706.06562'
   title: Parametrically Activated Entangling Gates Using Transmon Qubits
   year: 2017
@@ -8917,10 +8920,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1706.06562'
   kind: experiment
   priority: 3
+  record: caldwell2018_parametrically
 - id: '1711.07961'
   title: Evolution of Nanowire Transmons and Their Quantum Coherence in Magnetic Field
   year: 2017
@@ -9106,10 +9110,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2307.08737'
   kind: experiment
   priority: 3
+  record: levine2024_demonstrating
 - id: '2309.05720'
   title: Tunable inductive coupler for high fidelity gates between fluxonium qubits
   year: 2023
@@ -9196,10 +9201,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2501.16691'
   kind: experiment
   priority: 3
+  record: bothara2025_fidelity
 - id: '2504.07950'
   title: Localized quasiparticles in a fluxonium with quasi-two-dimensional amorphous kinetic inductors
   year: 2025
@@ -9263,10 +9269,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2512.08059'
   kind: experiment
   priority: 3
+  record: balgley2025_coherent
 - id: '2512.18037'
   title: Stability studies on subtractively-fabricated CMOS-compatible superconducting transmon qubits
   year: 2025
@@ -9308,10 +9315,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2605.06372'
   kind: experiment
   priority: 3
+  record: zhurbina2026_coherence
 - id: '2606.24772'
   title: A high-fidelity two-qubit gate for multimode superconducting P-mon qubits
   year: 2026
@@ -9330,10 +9338,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2607.27094'
   kind: experiment
   priority: 3
+  record: mazhorin2026_native
 - id: '2608.26018'
   title: The Gain-Engineered Transmon
   year: 2026
@@ -9352,10 +9361,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2608.25503'
   kind: experiment
   priority: 3
+  record: schirk2026_fidelity
 - id: '2609.05222'
   title: A double-resonator coupler for high-fidelity two-qubit gates between superconducting qubits
   year: 2026

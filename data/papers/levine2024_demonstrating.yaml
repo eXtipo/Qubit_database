@@ -1,0 +1,238 @@
+paper:
+  key: levine2024_demonstrating
+  title: Demonstrating a Long-Coherence Dual-Rail Erasure Qubit Using Tunable Transmons
+  authors:
+  - H. Levine
+  - A. Haim
+  - J. S. C. Hung
+  - N. Alidoust
+  - M. Kalaee
+  - L. DeLorenzo
+  - E. A. Wollack
+  - P. Arrangoiz-Arriola
+  - A. Khalajhedayati
+  - R. Sanil
+  - H. Moradinejad
+  - Y. Vaknin
+  - A. Kubica
+  - D. Hover
+  - S. Aghaeimeibodi
+  - J. A. Alcid
+  - C. Baek
+  - J. Barnett
+  - K. Bawdekar
+  - P. Bienias
+  - H. A. Carson
+  - C. Chen
+  - L. Chen
+  - H. Chinkezian
+  - E. M. Chisholm
+  - A. Clifford
+  - R. Cosmic
+  - N. Crisosto
+  - A. M. Dalzell
+  - E. Davis
+  - J. M. D’Ewart
+  - S. Diez
+  - N. D’Souza
+  - P. T. Dumitrescu
+  - E. Elkhouly
+  - M. T. Fang
+  - Y. Fang
+  - S. Flammia
+  - M. J. Fling
+  - G. Garcia
+  - M. K. Gharzai
+  - A. V. Gorshkov
+  - M. J. Gray
+  - S. Grimberg
+  - A. L. Grimsmo
+  - C. T. Hann
+  - Y. He
+  - S. Heidel
+  - S. Howell
+  - M. Hunt
+  - J. Iverson
+  - I. Jarrige
+  - L. Jiang
+  - W. M. Jones
+  - R. Karabalin
+  - P. J. Karalekas
+  - A. J. Keller
+  - D. Lasi
+  - M. Lee
+  - V. Ly
+  - G. MacCabe
+  - N. Mahuli
+  - G. Marcaud
+  - M. H. Matheny
+  - S. McArdle
+  - G. McCabe
+  - G. Merton
+  - C. Miles
+  - A. Milsted
+  - A. Mishra
+  - L. Moncelsi
+  - M. Naghiloo
+  - K. Noh
+  - E. Oblepias
+  - G. Ortuno
+  - J. C. Owens
+  - J. Pagdilao
+  - A. Panduro
+  - J.-P. Paquette
+  - R. N. Patel
+  - G. Peairs
+  - D. J. Perello
+  - E. C. Peterson
+  - S. Ponte
+  - H. Putterman
+  - G. Refael
+  - P. Reinhold
+  - R. Resnick
+  - O. A. Reyna
+  - R. Rodriguez
+  - J. Rose
+  - A. H. Rubin
+  - M. Runyan
+  - C. A. Ryan
+  - A. Sahmoud
+  - T. Scaffidi
+  - B. Shah
+  - S. Siavoshi
+  - P. Sivarajah
+  - T. Skogland
+  - C.-J. Su
+  - L. J. Swenson
+  - J. Sylvia
+  - S. M. Teo
+  - A. Tomada
+  - G. Torlai
+  - M. Wistrom
+  - K. Zhang
+  - I. Zuk
+  - A. A. Clerk
+  - F. G. S. L. Brandão
+  - A. Retzker
+  - O. Painter
+  year: 2024
+  journal: Physical Review X
+  publication_date: 2024-03-20
+  arxiv: '2307.08737'
+  arxiv_date: 2023-07-17
+  doi: 10.1103/physrevx.14.011051
+  institutions:
+  - AWS Center for Quantum Computing
+  purpose:
+  - novel_qubit
+  - error_correction
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Dual-rail erasure qubit from two resonantly coupled tunable transmons: within-subspace T2_CPMG up to 1.25
+    ms, T1 ~0.9 ms; X90 erasure prob. 2.19e-3, residual (postselected) error 5.06e-5; erasure check false negative
+    1.54%.'
+  tags:
+  - dual-rail
+  - erasure qubit
+  - tunable transmon
+devices:
+- id: D1
+  description: 'Three tunable transmons: Q1+Q2 form dual-rail qubit, Q3 ancilla for erasure checks'
+  n_qubits_on_chip: 3
+  materials:
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    airbridges: true
+    fab_notes: EBL-patterned 100 nm Al ground plane; Al air-bridge crossovers; double-angle evaporated junctions
+      with Al bandages
+  environment: {architecture: 2d_planar, purcell_filter: true}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.1
+    anharmonicity_MHz: -193
+    operating_point: idle (max frequency)
+    source: {kind: table, location: 'Table (device properties, App.)'}
+    coherence:
+    - quantity: T1
+      value_us: 36
+      uncertainty_us: 12
+      stat: single
+      source: {kind: table, location: 'Table (device properties, App.)'}
+    - quantity: T2_star
+      value_us: 31
+      uncertainty_us: 14
+      stat: single
+      source: {kind: table, location: 'Table (device properties, App.)'}
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.1
+    anharmonicity_MHz: -204
+    operating_point: idle (on resonance with Q1)
+    source: {kind: table, location: 'Table (device properties, App.)'}
+    coherence:
+    - quantity: T1
+      value_us: 14
+      uncertainty_us: 4
+      stat: single
+      source: {kind: table, location: 'Table (device properties, App.)'}
+    - quantity: T2_star
+      value_us: 1.29
+      uncertainty_us: 0.06
+      stat: single
+      source: {kind: table, location: 'Table (device properties, App.)'}
+  - id: Q3
+    type: transmon
+    tunable: true
+    frequency_GHz: 3.74
+    anharmonicity_MHz: -196
+    source: {kind: table, location: 'Table (device properties, App.)'}
+    notes: ancilla
+    coherence:
+    - quantity: T1
+      value_us: 38
+      uncertainty_us: 5
+      stat: single
+      source: {kind: table, location: 'Table (device properties, App.)'}
+    - quantity: T2_star
+      value_us: 4.4
+      uncertainty_us: 0.2
+      stat: single
+      source: {kind: table, location: 'Table (device properties, App.)'}
+  - id: DR
+    type: dual_rail
+    source: {kind: text, location: 'main text, Fig. 2'}
+    notes: coherence within dual-rail subspace postselected against erasure; erasure lifetime ~30 us
+    coherence:
+    - quantity: T1
+      value_us: 906
+      uncertainty_us: 15
+      stat: single
+      notes: extrapolated
+      source: {kind: text, location: 'main text, Fig. 2'}
+    - quantity: T2_echo
+      value_us: 543
+      uncertainty_us: 23
+      stat: single
+      notes: CPMG with one pulse
+      source: {kind: text, location: 'main text, Fig. 2'}
+    - quantity: T2_CPMG
+      value_us: 1250
+      uncertainty_us: 80
+      stat: single
+      n_pulses: 256
+      source: {kind: text, location: 'main text, Fig. 2'}
+  gates:
+  - kind: single
+    name: X90
+    qubits:
+    - DR
+    fidelity: 0.99776
+    duration_ns: 48
+    method: rb
+    source: {kind: text, location: 'main text, Fig. 3'}
+    notes: error = erasure probability 2.19(2)e-3 + residual postselected error 5.06(6)e-5 per X90 (sum computed
+      here); erasure bias 43
+  readout: []
+  resonators: []

@@ -1,0 +1,66 @@
+paper:
+  key: bothara2025_fidelity
+  title: High-fidelity QND readout and measurement back-action in a Tantalum-based high-coherence fluxonium qubit
+  authors:
+  - Gaurav Bothara
+  - Srijita Das
+  - Kishor V Salunkhe
+  - Madhavi Chand
+  - Jay Deshmukh
+  - Meghan P Patankar
+  - R Vijay
+  year: 2025
+  arxiv: '2501.16691'
+  arxiv_date: 2025-01-28
+  institutions:
+  - TIFR Mumbai
+  purpose:
+  - readout
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Ta-pad fluxonium (Al overlap-JJ array superinductor): assignment fidelity 96.2% without / 97.8% with JPA;
+    QND repeatability 99.6%.'
+  tags:
+  - fluxonium
+  - tantalum
+  - QND readout
+devices:
+- id: D1
+  description: Fluxonium with Ta capacitor pads, Al overlap-junction array superinductor, 3D/2D readout cavity at
+    7.167 GHz
+  materials: {base_metal: Ta, junction_material: Al/AlOx/Al, junction_style: overlap, superinductor: jj_array}
+  qubits:
+  - id: Q
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.32812
+    EJ_GHz: 4.098
+    EC_GHz: 0.754
+    EL_GHz: 0.998
+    operating_point: half flux
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 402
+      stat: best
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 298
+      stat: best
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 627
+      stat: best
+      notes: column labelled T2,max (no Ramsey superscript); interpreted as echo
+      source: {kind: table, location: Table I}
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.978
+    definition: assignment
+    duration_ns: 260
+    amplifier: jpa
+    qnd_fidelity: 0.996
+    source: {kind: text, location: Sec. II}
+    notes: n ~ 126; 96.2% without JPA at 2.82 us integration
+  gates: []
+  resonators: []

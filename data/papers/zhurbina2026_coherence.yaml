@@ -1,0 +1,57 @@
+paper:
+  key: zhurbina2026_coherence
+  title: Coherence limitations of a Fourier-engineered $\cos(2\varphi)$ transmon qubit
+  authors:
+  - Nataliia K. Zhurbina
+  - Siddharth Singh
+  - Lukas J. Splitthoff
+  - Eugene Y. Huang
+  - Figen Yilmaz
+  - A. Mert Bozkurt
+  - Christian Kraglund Andersen
+  year: 2026
+  arxiv: '2605.06372'
+  arxiv_date: 2026-05-07
+  institutions:
+  - QuTech / TU Delft
+  purpose:
+  - novel_qubit
+  - noise_study
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: cos(2phi) qubit by Fourier-engineering the energy-phase relation with series SIS junctions; T1 rises toward
+    symmetry point but saturates ~25 us, below noise-model predictions.
+  tags:
+  - cos2phi
+  - protected qubit
+  - Fourier engineering
+devices:
+- id: D1
+  description: Multi-junction circuit (series SIS junctions in SQUID-like loops) with cos(2phi) potential, two flux
+    controls
+  materials:
+    substrate: silicon
+    substrate_detail: high resistivity
+    substrate_treatment:
+    - hf_dip
+    - boe
+    base_metal: Ta
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    fab_notes: 15 nm Nb seed + 200 nm Ta base; HNO3 + 40% HF clean; SF6/O2 RIE; HNO3 + BOE before junctions; Al
+      patches after ion milling
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: cos2phi
+    tunable: true
+    operating_point: near symmetry point, Phi_ctrl = 0.378 Phi0
+    coherence:
+    - quantity: T1
+      value_us: 25
+      stat: typical
+      notes: lifetime appears limited to around 25 us near the symmetry point
+      source: {kind: text, location: Sec. IV (T1 vs flux)}
+  gates: []
+  readout: []
+  resonators: []

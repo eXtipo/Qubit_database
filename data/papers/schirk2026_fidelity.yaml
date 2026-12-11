@@ -1,0 +1,258 @@
+paper:
+  key: schirk2026_fidelity
+  title: High-Fidelity Entangled States in a Connectivity-Four Fluxonium Quantum Processor
+  authors:
+  - J. Schirk
+  - N. Bruckmoser
+  - S. M. Taubenberger
+  - F. Wallner
+  - N. J. Glaser
+  - M. Zetzl
+  - L. Huang
+  - I. Tsitsilin
+  - M. Werninghaus
+  - L. Södergren
+  - K. Liegener
+  - C. M. F. Schneider
+  - Stefan Filipp
+  year: 2026
+  arxiv: '2608.25503'
+  arxiv_date: 2026-08-26
+  institutions:
+  - WMI / TU Munich
+  purpose:
+  - processor
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Connectivity-four fluxonium unit cell with lumped-element resonator couplers (FRF): simultaneous 1Q >99.95%,
+    RIP CZ up to 99.44%, static ZZ < 1 kHz, 5-qubit GHZ 90%.'
+  tags:
+  - fluxonium
+  - RIP gate
+  - resonator coupler
+  - connectivity four
+devices:
+- id: D1
+  description: Five fluxoniums (q5 central) coupled via four grounded lumped-element Nb resonators
+  n_qubits_on_chip: 5
+  materials:
+    substrate: silicon
+    substrate_detail: 100 mm high-resistivity (>10 kOhm cm)
+    substrate_treatment:
+    - boe
+    base_metal: Nb
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    airbridges: true
+    fab_notes: 150 nm Nb sputtered after BOE; SF6 RIE; Nb air bridges (subtractive); double-angle evaporated Dolan
+      junctions at die level
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: q1
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.433
+    operating_point: half flux
+    source: {kind: table, location: Table I (single-qubit parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 87
+      uncertainty_us: 38
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+    - quantity: T2_star
+      value_us: 53
+      uncertainty_us: 2
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+    - quantity: T2_echo
+      value_us: 68
+      uncertainty_us: 4
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+  - id: q2
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.441
+    operating_point: half flux
+    source: {kind: table, location: Table I (single-qubit parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 65
+      uncertainty_us: 12
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+    - quantity: T2_star
+      value_us: 52
+      uncertainty_us: 4
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+    - quantity: T2_echo
+      value_us: 87
+      uncertainty_us: 12
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+  - id: q3
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.493
+    operating_point: half flux
+    source: {kind: table, location: Table I (single-qubit parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 57
+      uncertainty_us: 41
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+    - quantity: T2_star
+      value_us: 70
+      uncertainty_us: 40
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+    - quantity: T2_echo
+      value_us: 82
+      uncertainty_us: 4
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+  - id: q4
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.399
+    operating_point: half flux
+    source: {kind: table, location: Table I (single-qubit parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 73
+      uncertainty_us: 34
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+    - quantity: T2_star
+      value_us: 43
+      uncertainty_us: 5
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+    - quantity: T2_echo
+      value_us: 69
+      uncertainty_us: 4
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+  - id: q5
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.462
+    operating_point: half flux
+    source: {kind: table, location: Table I (single-qubit parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 62
+      uncertainty_us: 11
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+    - quantity: T2_star
+      value_us: 48
+      uncertainty_us: 27
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+    - quantity: T2_echo
+      value_us: 65
+      uncertainty_us: 4
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - q1
+    fidelity: 0.99968
+    uncertainty: 1.0e-05
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Table I (single-qubit parameters)}
+  - kind: single
+    name: clifford
+    qubits:
+    - q2
+    fidelity: 0.99957
+    uncertainty: 1.0e-05
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Table I (single-qubit parameters)}
+  - kind: single
+    name: clifford
+    qubits:
+    - q3
+    fidelity: 0.99963
+    uncertainty: 1.0e-05
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Table I (single-qubit parameters)}
+  - kind: single
+    name: clifford
+    qubits:
+    - q4
+    fidelity: 0.99957
+    uncertainty: 1.0e-05
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Table I (single-qubit parameters)}
+  - kind: single
+    name: clifford
+    qubits:
+    - q5
+    fidelity: 0.99953
+    uncertainty: 1.0e-05
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Table I (single-qubit parameters)}
+  - kind: two
+    name: CZ
+    qubits:
+    - q1
+    - q5
+    fidelity: 0.992
+    uncertainty: 0.0005
+    method: irb
+    mechanism: resonator_mediated
+    coupler: lumped-element LC resonator r15
+    source: {kind: table, location: Table II (couplers)}
+    notes: resonator-induced phase (RIP) gate; 128 ns plain or 2x96 ns refocused
+  - kind: two
+    name: CZ
+    qubits:
+    - q2
+    - q5
+    fidelity: 0.984
+    uncertainty: 0.001
+    method: irb
+    mechanism: resonator_mediated
+    coupler: lumped-element LC resonator r25
+    source: {kind: table, location: Table II (couplers)}
+    notes: resonator-induced phase (RIP) gate; 128 ns plain or 2x96 ns refocused
+  - kind: two
+    name: CZ
+    qubits:
+    - q3
+    - q5
+    fidelity: 0.962
+    uncertainty: 0.002
+    method: irb
+    mechanism: resonator_mediated
+    coupler: lumped-element LC resonator r35
+    source: {kind: table, location: Table II (couplers)}
+    notes: resonator-induced phase (RIP) gate; 128 ns plain or 2x96 ns refocused
+  - kind: two
+    name: CZ
+    qubits:
+    - q4
+    - q5
+    fidelity: 0.9944
+    uncertainty: 0.0003
+    method: irb
+    mechanism: resonator_mediated
+    coupler: lumped-element LC resonator r45
+    source: {kind: table, location: Table II (couplers)}
+    notes: resonator-induced phase (RIP) gate; 128 ns plain or 2x96 ns refocused
+  readout: []
+  resonators: []
