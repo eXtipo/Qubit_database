@@ -9383,10 +9383,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2608.26018'
   kind: experiment
   priority: 3
+  record: yang2026_gain
 - id: '2608.25503'
   title: High-Fidelity Entangled States in a Connectivity-Four Fluxonium Quantum Processor
   year: 2026
@@ -9406,10 +9407,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2609.05222'
   kind: experiment
   priority: 3
+  reason: theory proposal (double-resonator coupler, simulated gates), no device data
 - id: '2610.27137'
   title: Active isolation of transmon readout with a tunable inductive bridge
   year: 2026
@@ -9417,7 +9419,8 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2610.27137'
   kind: experiment
   priority: 3
+  record: ding2026_active

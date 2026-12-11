@@ -1,0 +1,61 @@
+paper:
+  key: ding2026_active
+  title: Active isolation of transmon readout with a tunable inductive bridge
+  authors:
+  - Chunyang Ding
+  - Chuyao Tong
+  - Paul Varosy
+  - Nikitha Jain
+  - Ziyi Zhao
+  - Eric I. Rosenthal
+  - Konrad W. Lehnert
+  - David I. Schuster
+  year: 2026
+  arxiv: '2610.27137'
+  arxiv_date: 2026-10-19
+  institutions:
+  - Stanford University
+  - Yale University
+  purpose:
+  - readout
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: MIT Lincoln Lab "standard candle" chip (six fixed-frequency transmons on a feedline, hanger lambda/2
+    CPW resonators); one transmon read out through a chip-scale tunable inductive bridge (TIB) switch replacing
+    isolators
+  materials: {}
+  environment: {magnetic_shielding: true, ir_shielding: true, packaging: mu-metal container}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.393
+    coherence:
+    - quantity: T1
+      value_us: 139.0
+      uncertainty_us: 33.0
+      stat: mean
+      notes: switch static; pulsed 138 +/- 30 us
+      source: {kind: text, location: Sec. Results}
+    - quantity: T2_echo
+      value_us: 288.0
+      uncertainty_us: 88.0
+      stat: mean
+      notes: switch static; pulsed 263 +/- 40 us
+      source: {kind: text, location: Sec. Results}
+    source: {kind: text, location: Appendix A}
+    notes: f_ef = 3.242 GHz; resonator 7.1717 GHz
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.9982
+    definition: separation
+    stat: single
+    duration_ns: 10000.0
+    method: dispersive
+    source: {kind: text, location: Sec. Results; Appendix (single shot)}
+    notes: statistical fidelity = overlap of fitted Gaussians, switch pulsed; 99.07% with switch static; 10 us readout
+      pulse
+  gates: []
+  resonators: []

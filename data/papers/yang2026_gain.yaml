@@ -1,0 +1,81 @@
+paper:
+  key: yang2026_gain
+  title: The Gain-Engineered Transmon
+  authors:
+  - Ian Yang
+  - Francesco Adinolfi
+  - Alessandro Bruno
+  - Venus Hasanuzzaman Kamrul
+  - Daniel Z. Haxell
+  - Alexander Grimm
+  year: 2026
+  arxiv: '2608.26018'
+  arxiv_date: 2026-08-26
+  institutions:
+  - Paul Scherrer Institute
+  - University of Basel
+  purpose:
+  - novel_qubit
+  - error_correction
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Single transmon in a rectangular Al 3D cavity; gain-engineered transmon encoding |g>,|f> with a frequency-selective
+    engineered gain channel counteracting f->e loss (noise-biased qubit)
+  materials:
+    substrate: sapphire
+    substrate_detail: C-plane HEMEX
+    substrate_treatment:
+    - piranha
+    base_metal: Ta
+    base_metal_detail: alpha-Ta (supplier Star Cryoelectronics)
+    base_thickness_nm: 200.0
+    deposition_temperature_C: 500.0
+    etch: wet
+    junction_material: Al/AlOx/Al
+    surface_treatment:
+    - ion_mill
+    fab_notes: Ta etched 21 s in Transene 111; Ar ion mill before double-angle Al evaporation (25/35 nm), static
+      oxidation 30 mbar 10 min
+  environment: {architecture: 3d_cavity, packaging: rectangular Al 3D cavity (readout + lossy buffer mode)}
+  qubits:
+  - id: Q
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 4.872
+    anharmonicity_MHz: -172.0
+    coherence:
+    - quantity: T1
+      value_us: 133.57
+      uncertainty_us: 2.2
+      stat: single
+      source: {kind: table, location: Supplementary Table (device parameters)}
+    - quantity: T2_star
+      value_us: 107.2
+      uncertainty_us: 2.8
+      stat: single
+      source: {kind: table, location: Supplementary Table (device parameters)}
+    - quantity: T2_echo
+      value_us: 138.0
+      uncertainty_us: 6.0
+      stat: single
+      source: {kind: table, location: Supplementary Table (device parameters)}
+    source: {kind: table, location: Supplementary Table (device parameters)}
+    notes: 'g-e transition values. Gain-engineered g-f encoding at g_gain/2pi = 133 kHz: decay from f 2.22(0.06)
+      ms, from g 1.67(0.34) ms, Ramsey 7.49 us, echo 65 us (Table: encoding comparison). Anharmonicity reported
+      as 172 MHz (alpha = 2K).'
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - Q
+    fidelity: 0.9958
+    uncertainty: 0.0001
+    stat: single
+    method: rb
+    source: {kind: text, location: Sec. Gate operations; Fig. 4}
+    notes: g-f encoded qubit gates (two-photon) with engineered gain on at 133 kHz; >99.55% over the full gain range;
+      not optimized
+  readout: []
+  resonators: []
