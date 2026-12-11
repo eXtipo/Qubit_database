@@ -1,0 +1,71 @@
+paper:
+  key: touzard2018_coherent
+  title: Coherent Oscillations inside a Quantum Manifold Stabilized by Dissipation
+  authors:
+  - S. Touzard
+  - A. Grimm
+  - Z. Leghtas
+  - S. O. Mundhada
+  - P. Reinhold
+  - C. Axline
+  - M. Reagor
+  - K. Chou
+  - J. Blumoff
+  - K. M. Sliwa
+  - S. Shankar
+  - L. Frunzio
+  - R. J. Schoelkopf
+  - M. Mirrahimi
+  - M. H. Devoret
+  year: 2018
+  journal: Physical Review X
+  publication_date: 2018-04-04
+  arxiv: '1705.02401'
+  arxiv_date: 2017-05-05
+  doi: 10.1103/physrevx.8.021005
+  institutions:
+  - Yale University
+  purpose:
+  - error_correction
+  - novel_qubit
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Al post-cavity storage mode with two-photon dissipation (reservoir mode) stabilizing cat manifold;
+    transmon for parity readout
+  materials: {substrate: sapphire}
+  environment: {architecture: coaxial}
+  qubits:
+  - id: transmon
+    type: transmon
+    frequency_GHz: 5.89064
+    anharmonicity_MHz: -268
+    excited_population: 0.05
+    source: {kind: table, location: Table I (mode frequencies and coherence)}
+    coherence:
+    - quantity: T1
+      value_us: 70
+      stat: single
+      source: {kind: table, location: Table I (mode frequencies and coherence)}
+    - quantity: T2_star
+      value_us: 30
+      stat: single
+      source: {kind: table, location: Table I (mode frequencies and coherence)}
+    notes: anharmonicity from chi_qq/2pi = 268 MHz (Table II); thermal population 5% (main text)
+  - id: storage
+    type: bosonic_cat
+    frequency_GHz: 8.10451
+    source: {kind: table, location: Table I (mode frequencies and coherence)}
+    coherence:
+    - quantity: T1
+      value_us: 92
+      stat: single
+      source: {kind: table, location: Table I (mode frequencies and coherence)}
+    - quantity: T2_star
+      value_us: 40
+      stat: single
+      source: {kind: table, location: Table I (mode frequencies and coherence)}
+    notes: storage cavity mode (Fock-basis) T1/T2
+  gates: []
+  readout: []
+  resonators: []

@@ -632,10 +632,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1711.07508'
   kind: experiment
   priority: 4
+  record: vool2018_driving
 - id: 10.1103/brdj-ggfj
   title: Impact of Josephson junction array modes on fluxonium readout
   year: 2025
@@ -1239,10 +1240,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1609.07057'
   kind: experiment
   priority: 4
+  reason: photon generation circuit; no benchmark
 - id: 10.1063/5.0233167
   title: Comparative S/TEM study of superconducting Ta quantum resonators by wet and dry etching types
   year: 2024
@@ -1488,10 +1490,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1210.1605'
   kind: experiment
   priority: 4
+  reason: theory
 - id: 10.1063/5.0017378
   title: Materials loss measurements using superconducting microwave resonators
   year: 2020
@@ -1938,10 +1941,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1305.3965'
   kind: experiment
   priority: 4
+  reason: theory
 - id: 10.1103/physrevb.76.014524
   title: 'Microwave bifurcation of a Josephson junction: Embedding-circuit requirements'
   year: 2007
@@ -1986,10 +1990,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1810.09542'
   kind: experiment
   priority: 4
+  reason: fluxon-transfer device; no qubit coherence
 - id: 10.1088/0957-4484/21/44/445202
   title: Tunable superconducting nanoinductors
   year: 2010
@@ -2376,10 +2381,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1305.4281'
   kind: experiment
   priority: 4
+  reason: resonator/detector physics without low-power Qi benchmark
 - id: 10.1063/5.0068255
   title: Vacuum-gap transmon qubits realized using flip-chip technology
   year: 2021
@@ -2401,10 +2407,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1807.07377'
   kind: experiment
   priority: 4
+  reason: theory
 - id: '2601.20091'
   title: Krypton-sputtered tantalum films for scalable high-performance quantum devices
   year: 2026
@@ -2568,10 +2575,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1307.7959'
   kind: experiment
   priority: 4
+  reason: resonator/detector physics without low-power Qi benchmark
 - id: 10.1109/tasc.2017.2659225
   title: Superconductive Ultracompact Magnetically Coupled Resonator With Twin-Spiral Structure
   year: 2017
@@ -2697,10 +2705,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1310.1504'
   kind: experiment
   priority: 4
+  reason: resonator/detector physics without low-power Qi benchmark
 - id: 10.1103/physrevlett.132.017001
   title: Quasiparticle Poisoning of Superconducting Qubits from Resonant Absorption of Pair-Breaking Photons
   year: 2024
@@ -2897,9 +2906,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: cryogenic setup engineering; no qubit benchmarks
 - id: '2603.03157'
   title: Achieving speedup in Dark Matter search experiments with a transmon-based NISQ algorithm
   year: 2026
@@ -4156,10 +4166,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1511.01127'
   kind: experiment
   priority: 4
+  reason: semiconductor-superconductor materials growth; no qubit
 - id: 10.1103/physrevapplied.21.034027
   title: Using the inductive-energy participation ratio to characterize a superconducting quantum chip
   year: 2024
@@ -4279,10 +4290,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1411.6254'
   kind: experiment
   priority: 4
+  reason: semiconductor-superconductor materials growth; no qubit
 - id: 10.1038/s41565-018-0207-y
   title: Superconducting gatemon qubit based on a proximitized two-dimensional electron gas
   year: 2018
@@ -4853,10 +4865,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1411.6255'
   kind: experiment
   priority: 4
+  reason: semiconductor-superconductor materials growth; no qubit
 - id: 10.1103/physrevlett.131.097001
   title: Spectroscopy of spin-split Andreev levels in a quantum dot with superconducting leads
   year: 2023
@@ -5666,10 +5679,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   arxiv: '2007.05030'
   kind: experiment
   priority: 4
+  reason: readout spectroscopy of circuits; no coherence
 - id: '2505.00773'
   title: Theory of Quasiparticle Generation by Microwave Drives in Superconducting Qubits
   year: 2025
@@ -6034,10 +6048,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1705.02401'
   kind: experiment
   priority: 4
+  record: touzard2018_coherent
 - id: 10.1103/physrevx.8.021073
   title: Programmable interference between two microwave quantum memories
   year: 2018
@@ -6046,10 +6061,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1802.08510'
   kind: experiment
   priority: 4
+  record: gao2018_programmable
 - id: 10.1103/physrevapplied.12.014052
   title: Direct Dispersive Monitoring of Charge Parity in Offset-Charge-Sensitive Transmons
   year: 2019
@@ -6715,9 +6731,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: TWPA
 - id: 10.1038/s41586-024-07275-6
   title: Probing single electrons across 300-mm spin qubit wafers
   year: 2024
@@ -7660,10 +7677,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1801.07689'
   kind: experiment
   priority: 4
+  record: magnard2018_fast
 - id: '2512.03853'
   title: Modelling the Impact of Device Imperfections on Electron Shuttling in SiMOS devices
   year: 2025

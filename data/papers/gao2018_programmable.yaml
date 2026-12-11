@@ -1,0 +1,114 @@
+paper:
+  key: gao2018_programmable
+  title: Programmable Interference between Two Microwave Quantum Memories
+  authors:
+  - Yvonne Y. Gao
+  - Brian J. Lester
+  - Yaxing Zhang
+  - Chen Wang
+  - Serge Rosenblum
+  - Luigi Frunzio
+  - Liang Jiang
+  - S. M. Girvin
+  - Robert J. Schoelkopf
+  year: 2018
+  journal: Physical Review X
+  publication_date: 2018-06-21
+  arxiv: '1802.08510'
+  arxiv_date: 2018-02-23
+  doi: 10.1103/physrevx.8.021073
+  institutions:
+  - Yale University
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Two high-Q 3D cavity memories (Alice, Bob) bridged by transmon qA, with readout transmon qC; single
+    4N Al block
+  materials: {substrate: sapphire, junction_material: Al/AlOx/Al, fab_notes: e-beam lithography + shadow-mask evaporation}
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: Alice
+    type: other:3D cavity mode (Fock 0/1)
+    frequency_GHz: 5.554
+    source: {kind: supplement, location: Supp. Table (frequencies and nonlinear interactions)}
+    coherence:
+    - quantity: T1
+      range_us:
+      - 400
+      - 500
+      stat: typical
+      source: {kind: supplement, location: Supp. Table (coherence properties)}
+    - quantity: T2_star
+      range_us:
+      - 400
+      - 600
+      stat: typical
+      source: {kind: supplement, location: Supp. Table (coherence properties)}
+  - id: Bob
+    type: other:3D cavity mode (Fock 0/1)
+    frequency_GHz: 6.543
+    source: {kind: supplement, location: Supp. Table (frequencies and nonlinear interactions)}
+    coherence:
+    - quantity: T1
+      range_us:
+      - 400
+      - 500
+      stat: typical
+      source: {kind: supplement, location: Supp. Table (coherence properties)}
+    - quantity: T2_star
+      range_us:
+      - 400
+      - 600
+      stat: typical
+      source: {kind: supplement, location: Supp. Table (coherence properties)}
+  - id: qA
+    type: transmon
+    frequency_GHz: 4.989
+    anharmonicity_MHz: -185
+    source: {kind: supplement, location: Supp. Table (frequencies and nonlinear interactions)}
+    coherence:
+    - quantity: T1
+      value_us: 70
+      stat: single
+      source: {kind: supplement, location: Supp. Table (coherence properties)}
+    - quantity: T2_star
+      range_us:
+      - 15
+      - 20
+      stat: typical
+      source: {kind: supplement, location: Supp. Table (coherence properties)}
+    - quantity: T2_echo
+      range_us:
+      - 30
+      - 40
+      stat: typical
+      source: {kind: supplement, location: Supp. Table (coherence properties)}
+    notes: anharmonicity from self-Kerr in Supp. table; excited population 2-3%
+  - id: qC
+    type: transmon
+    frequency_GHz: 5.901
+    anharmonicity_MHz: -74
+    source: {kind: supplement, location: Supp. Table (frequencies and nonlinear interactions)}
+    coherence:
+    - quantity: T1
+      value_us: 50
+      stat: single
+      source: {kind: supplement, location: Supp. Table (coherence properties)}
+    - quantity: T2_star
+      range_us:
+      - 10
+      - 15
+      stat: typical
+      source: {kind: supplement, location: Supp. Table (coherence properties)}
+    - quantity: T2_echo
+      range_us:
+      - 25
+      - 40
+      stat: typical
+      source: {kind: supplement, location: Supp. Table (coherence properties)}
+    notes: anharmonicity from self-Kerr in Supp. table; excited population 2-3%
+  gates: []
+  readout: []
+  resonators: []

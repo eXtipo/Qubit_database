@@ -1,0 +1,52 @@
+paper:
+  key: vool2018_driving
+  title: Driving Forbidden Transitions in the Fluxonium Artificial Atom
+  authors:
+  - U. Vool
+  - A. Kou
+  - W. C. Smith
+  - N. E. Frattini
+  - K. Serniak
+  - P. Reinhold
+  - I. M. Pop
+  - S. Shankar
+  - L. Frunzio
+  - S. M. Girvin
+  - M. H. Devoret
+  year: 2018
+  journal: Physical Review Applied
+  publication_date: 2018-05-30
+  arxiv: '1711.07508'
+  arxiv_date: 2017-11-20
+  doi: 10.1103/physrevapplied.9.054046
+  institutions:
+  - Yale University
+  - Karlsruhe Institute of Technology
+  purpose:
+  - novel_qubit
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Fluxonium inductively coupled to antenna resonator via SNAIL (Al/AlOx/Al, bridge-free junctions)
+    for forbidden-transition driving; WR-102 waveguide
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al, junction_style: bridge_free, superinductor: jj_array}
+  environment: {architecture: 3d_cavity, notes: WR-102 waveguide sample holder}
+  qubits:
+  - id: fluxonium
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.5
+    operating_point: Phi_0/2 sweet spot
+    source: {kind: text, location: Main text}
+    coherence:
+    - quantity: T1
+      value_us: 5.7
+      stat: single
+      source: {kind: text, location: Main text}
+    - quantity: T2_star
+      value_us: 6
+      stat: single
+      source: {kind: text, location: Main text}
+  gates: []
+  readout: []
+  resonators: []

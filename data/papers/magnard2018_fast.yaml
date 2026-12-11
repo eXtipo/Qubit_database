@@ -1,0 +1,61 @@
+paper:
+  key: magnard2018_fast
+  title: Fast and Unconditional All-Microwave Reset of a Superconducting Qubit
+  authors:
+  - P. Magnard
+  - P. Kurpiers
+  - B. Royer
+  - T. Walter
+  - J.-C. Besse
+  - S. Gasparinetti
+  - M. Pechal
+  - J. Heinsoo
+  - S. Storz
+  - A. Blais
+  - A. Wallraff
+  year: 2018
+  journal: Physical Review Letters
+  publication_date: 2018-08-07
+  arxiv: '1801.07689'
+  arxiv_date: 2018-01-23
+  doi: 10.1103/physrevlett.121.060502
+  institutions:
+  - ETH Zurich
+  purpose:
+  - readout
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Transmon with Purcell-filtered readout resonator and reset (m) resonator; all-microwave reset via
+    f0-g1 transition
+  materials:
+    substrate: sapphire
+    base_metal: Nb
+    junction_material: Al/AlOx/Al
+    fab_notes: Nb CPW resonators by photolithography; Al shadow-evaporated JJ and capacitor pads
+  environment: {architecture: 2d_planar, purcell_filter: true}
+  qubits:
+  - id: Q
+    type: transmon
+    frequency_GHz: 6.343
+    anharmonicity_MHz: -265
+    excited_population: 0.17
+    source: {kind: table, location: Table I (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 5.5
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 7.6
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+      notes: table lists T2 separately from T2*; interpreted as echo (sequence not stated)
+    - quantity: T2_star
+      value_us: 3.5
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    notes: 'ef transition: T1 2.1 us, T2 4.2 us, T2* 2.0 us; n_th = 17% before reset'
+  gates: []
+  readout: []
+  resonators: []
