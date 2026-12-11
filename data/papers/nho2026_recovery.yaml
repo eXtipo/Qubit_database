@@ -1,0 +1,159 @@
+paper:
+  key: nho2026_recovery
+  title: Recovery Dynamics of a Gap-Engineered Transmon after a Quasiparticle Burst
+  authors:
+  - Heekun Nho
+  - Thomas Connolly
+  - Pavel D. Kurilovich
+  - Spencer Diamond
+  - Charlotte G. L. Bøttcher
+  - Leonid I. Glazman
+  - Michel H. Devoret
+  year: 2026
+  journal: Physical Review Letters
+  publication_date: 2026-02-04
+  arxiv: '2505.08104'
+  arxiv_date: 2025-05-12
+  doi: 10.1103/ql6q-wfpn
+  institutions:
+  - Yale University
+  purpose:
+  - noise_study
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Gap-engineered 3D Al transmons (different Al film thicknesses on the two junction electrodes) with
+    stripline readout resonators and Purcell filters; QP-burst monitoring over several cooldowns
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    fab_notes: process follows Serniak 2019, with film thickness varied during double-angle deposition
+  environment:
+    purcell_filter: true
+    ir_shielding: true
+    notes: shield can inner wall coated with carbon-loaded Stycast; Eccosorb CR-112, XMA IR or HERD filters depending
+      on cooldown
+  qubits:
+  - id: B1
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 3.68
+    EJ_GHz: 5.89
+    EC_GHz: 0.35
+    coherence:
+    - quantity: T1
+      value_us: 197.0
+      stat: single
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: Al film thicknesses 16 / 94 nm; gap difference dDelta/h = 10.8 GHz; values from cooldown 2022.10
+  - id: B2
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 4.12
+    EJ_GHz: 7.26
+    EC_GHz: 0.35
+    coherence:
+    - quantity: T1
+      value_us: 150.0
+      stat: best
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: 'Al film thicknesses 17 / 91 nm; gap difference dDelta/h = 8.6 GHz; values from cooldown 2022.12; T1
+      in other cooldowns: 2023.01: 124 us'
+  - id: B3
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 4.23
+    EJ_GHz: 7.44
+    EC_GHz: 0.36
+    coherence:
+    - quantity: T1
+      value_us: 127.0
+      stat: single
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: Al film thicknesses 18 / 92 nm (wafer average); gap difference dDelta/h = 10.8 GHz; values from cooldown
+      2023.02
+  - id: B4
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 3.57
+    EJ_GHz: 5.78
+    EC_GHz: 0.34
+    coherence:
+    - quantity: T1
+      value_us: 115.0
+      stat: single
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: Al film thicknesses 19 / 99 nm; gap difference dDelta/h = 8.2 GHz; values from cooldown 2024.04
+  - id: M2
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 3.62
+    EJ_GHz: 5.7
+    EC_GHz: 0.35
+    coherence:
+    - quantity: T1
+      value_us: 237.0
+      stat: best
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: 'Al film thicknesses 51 / 57 nm; gap difference dDelta/h = 3.1 GHz; values from cooldown 2022.11; T1
+      in other cooldowns: 2022.12: 222 us'
+  - id: M3
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 4.84
+    EJ_GHz: 9.77
+    EC_GHz: 0.35
+    coherence:
+    - quantity: T1
+      value_us: 142.0
+      stat: best
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: 'Al film thicknesses 23 / 122 nm; gap difference dDelta/h = 5.8 GHz; values from cooldown 2023.03; T1
+      in other cooldowns: 2023.04: 94 us, 2023.06: 118 us, 2024.03: 89 us, 2024.04: 82 us'
+  - id: S1
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 4.34
+    EJ_GHz: 7.9
+    EC_GHz: 0.35
+    coherence:
+    - quantity: T1
+      value_us: 134.0
+      stat: best
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: 'Al film thicknesses 87 / 108 nm (wafer average); gap difference dDelta/h = 0 GHz; values from cooldown
+      2023.05; T1 in other cooldowns: 2023.02: 118 us, 2023.04: 107 us'
+  - id: S2
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 4.27
+    EJ_GHz: 7.69
+    EC_GHz: 0.35
+    coherence:
+    - quantity: T1
+      value_us: 92.0
+      stat: best
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: 'Al film thicknesses 88 / 108 nm; gap difference dDelta/h = 0 GHz; values from cooldown 2024.03; T1 in
+      other cooldowns: 2024.04: 88 us'
+  gates: []
+  readout: []
+  resonators: []

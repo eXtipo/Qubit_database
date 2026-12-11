@@ -1,0 +1,64 @@
+paper:
+  key: abdisatarov2025_demonstrating
+  title: Demonstrating magnetic field robustness and reducing temporal T1 noise in transmon qubits through magnetic
+    field engineering
+  authors:
+  - Bektur Abdisatarov
+  - Tanay Roy
+  - Daniel Bafia
+  - Roman Pilipenko
+  - Matthew Julian Dubiel
+  - David van Zanten
+  - Shaojiang Zhu
+  - Mustafa Bal
+  - Grigory Eremeev
+  - Hani Elsayed-Ali
+  - Akshay Murty
+  - Alexander Romanenko
+  - Anna Grassellino
+  year: 2025
+  arxiv: '2506.02187'
+  arxiv_date: 2025-06-02
+  institutions:
+  - Fermi National Accelerator Laboratory (SQMS)
+  - Old Dominion University
+  purpose:
+  - noise_study
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Nb transmons capped with Ta (chip sets from Bal 2024) with Al-based JJs; T1 fluctuations vs trapped/applied
+    static magnetic field (3-axis Helmholtz coil)
+  materials:
+    substrate: sapphire
+    substrate_detail: annealed HEMEX
+    base_metal: Nb
+    encapsulation: Ta cap
+    junction_detail: aluminum-based JJs
+  environment: {mxc_temperature_mK: 8.0}
+  qubits:
+  - id: q1
+    type: transmon
+    coherence:
+    - quantity: T1
+      value_us: 142.7
+      stat: median
+      time_averaged: true
+      duration_h: 12.0
+      notes: zero trapped field; MAD 10.1 us; 140.2 us (MAD 5.2) with 600 mG trapped
+      source: {kind: table, location: Table I (trapped-field T1 statistics)}
+    source: {kind: table, location: Table I (trapped-field T1 statistics)}
+  - id: q2
+    type: transmon
+    coherence:
+    - quantity: T1
+      value_us: 326.9
+      stat: median
+      time_averaged: true
+      duration_h: 24.0
+      notes: zero trapped field; MAD 38.0 us; 291.3 us (MAD 13.7) with 600 mG trapped
+      source: {kind: table, location: Table I (trapped-field T1 statistics)}
+    source: {kind: table, location: Table I (trapped-field T1 statistics)}
+  gates: []
+  readout: []
+  resonators: []

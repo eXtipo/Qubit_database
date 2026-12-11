@@ -9249,10 +9249,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2505.08104'
   kind: experiment
   priority: 3
+  record: nho2026_recovery
 - id: '2505.23641'
   title: Fluxonium as a control qubit for bosonic quantum information
   year: 2025
@@ -9260,10 +9261,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2505.23641'
   kind: experiment
   priority: 3
+  record: nie2025_fluxonium
 - id: '2506.02187'
   title: Demonstrating magnetic field robustness and reducing temporal T1 noise in transmon qubits through
     magnetic field engineering
@@ -9272,10 +9274,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2506.02187'
   kind: experiment
   priority: 3
+  record: abdisatarov2025_demonstrating
 - id: '2508.17105'
   title: A fluxonium qubit-based hybrid electromechanical system
   year: 2025
@@ -9283,10 +9286,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2508.17105'
   kind: experiment
   priority: 3
+  reason: theory proposal (fluxonium electromechanics), no device data
 - id: '2512.08059'
   title: Coherent and compact van der Waals transmon qubits
   year: 2025

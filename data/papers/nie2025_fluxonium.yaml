@@ -1,0 +1,93 @@
+paper:
+  key: nie2025_fluxonium
+  title: Fluxonium as a control qubit for bosonic quantum information
+  authors:
+  - Ke Nie
+  - J. Nofear Bradford
+  - Supriya Mandal
+  - Aayam Bista
+  - Wolfgang Pfaff
+  - Angela Kou
+  year: 2025
+  arxiv: '2505.23641'
+  arxiv_date: 2025-05-29
+  institutions:
+  - University of Illinois Urbana-Champaign
+  purpose:
+  - novel_qubit
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Fluxonium ancillas dispersively coupled to 2D CPW storage resonators (bosonic control with SNAP gates,
+    suppressed inherited Kerr); devices A and B on one chip
+  materials:
+    substrate: sapphire
+    base_metal: Ta
+    etch: wet
+    junction_material: Al/AlOx/Al
+    junction_style: bridge_free
+    superinductor: jj_array
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10.0}
+  qubits:
+  - id: A
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.42488
+    EC_GHz: 1.142
+    EL_GHz: 0.559
+    EJ_GHz: 3.645
+    operating_point: half flux quantum
+    coherence:
+    - quantity: T1
+      value_us: 123
+      uncertainty_us: 4
+      stat: single
+      source: {kind: table, location: Supplementary Table (system parameters)}
+    - quantity: T2_star
+      value_us: 16
+      uncertainty_us: 1
+      stat: single
+      source: {kind: table, location: Supplementary Table (system parameters)}
+    - quantity: T2_echo
+      value_us: 90
+      uncertainty_us: 4
+      stat: single
+      source: {kind: table, location: Supplementary Table (system parameters)}
+    source: {kind: table, location: Supplementary Table (system parameters)}
+    notes: 116-junction array inductor; coupled to a 2D CPW storage resonator with single-photon T1 12.0 +/- 0.4
+      us (storage mode at 5.3575 GHz). Coherence measured during the SNAP experiment.
+  - id: B
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.35872
+    EC_GHz: 1.101
+    EL_GHz: 0.564
+    EJ_GHz: 3.89
+    operating_point: half flux quantum
+    coherence:
+    - quantity: T1
+      value_us: 85
+      uncertainty_us: 6
+      stat: mean
+      source: {kind: table, location: Supplementary Table (system parameters)}
+      time_averaged: true
+      duration_h: 24.0
+    - quantity: T2_star
+      value_us: 17
+      uncertainty_us: 4
+      stat: mean
+      source: {kind: table, location: Supplementary Table (system parameters)}
+      time_averaged: true
+      duration_h: 24.0
+    - quantity: T2_echo
+      value_us: 62
+      uncertainty_us: 4
+      stat: mean
+      source: {kind: table, location: Supplementary Table (system parameters)}
+      time_averaged: true
+      duration_h: 24.0
+    source: {kind: table, location: Supplementary Table (system parameters)}
+    notes: '116-junction array inductor; coupled to a 2D CPW storage resonator with single-photon T1 ~350 ns. '
+  readout: []
+  gates: []
+  resonators: []
