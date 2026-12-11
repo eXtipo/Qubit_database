@@ -9629,10 +9629,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2109.05680'
   kind: experiment
   priority: 3
+  record: ye2021_realization
 - id: '2111.00736'
   title: Improved superconducting qubit state readout by path interference
   year: 2021
@@ -9640,10 +9641,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2111.00736'
   kind: experiment
   priority: 3
+  record: wang2021_improved
 - id: '2202.06616'
   title: Realization of fast all-microwave CZ gates with a tunable coupler
   year: 2022
@@ -9651,10 +9653,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2202.06616'
   kind: experiment
   priority: 3
+  record: li2022_realization
 - id: '2203.07445'
   title: Fluctuation Spectroscopy of Two-Level Systems in Superconducting Resonators
   year: 2022
@@ -9662,10 +9665,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2203.07445'
   kind: experiment
   priority: 3
+  record: bejanin2022_fluctuation
 - id: '2206.12392'
   title: Controlled-Controlled-Phase Gates for Superconducting Qubits Mediated by a Shared Tunable Coupler
   year: 2022

@@ -1,0 +1,96 @@
+paper:
+  key: wang2021_improved
+  title: Improved Superconducting Qubit State Readout by Path Interference
+  authors:
+  - Zhiling Wang
+  - Zenghui Bao
+  - Yukai Wu
+  - Yan Li
+  - Cheng Ma
+  - Tianqi Cai
+  - Yipu Song
+  - Hongyi Zhang
+  - Luming Duan
+  year: 2021
+  journal: Chinese Physics Letters
+  publication_date: 2021-12-01
+  arxiv: '2111.00736'
+  arxiv_date: 2021-11-01
+  doi: 10.1088/0256-307x/38/11/110303
+  institutions:
+  - Tsinghua University
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 5 qubit entries (T1); 1 readout entry. Sources: Supplementary
+      table (device parameters); Sec. Experimental results (Fig. 4). Interpretations and values not entered are
+      noted in the field-level notes.'
+devices:
+- id: D1
+  description: Five transmons each read out via a hanger CPW cavity; readout using interference of transmitted and
+    reflected signals (T+R)
+  materials: {substrate: sapphire, base_metal: Al, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 14.0}
+  qubits:
+  - id: Q1
+    type: transmon
+    frequency_GHz: 5.938
+    coherence:
+    - quantity: T1
+      value_us: 2.4
+      stat: single
+      source: {kind: table, location: Supplementary table (device parameters)}
+    source: {kind: table, location: Supplementary table (device parameters)}
+  - id: Q2
+    type: transmon
+    frequency_GHz: 5.642
+    coherence:
+    - quantity: T1
+      value_us: 1.82
+      stat: single
+      source: {kind: table, location: Supplementary table (device parameters)}
+    source: {kind: table, location: Supplementary table (device parameters)}
+  - id: Q3
+    type: transmon
+    frequency_GHz: 6.067
+    coherence:
+    - quantity: T1
+      value_us: 1.19
+      stat: single
+      source: {kind: table, location: Supplementary table (device parameters)}
+    source: {kind: table, location: Supplementary table (device parameters)}
+  - id: Q4
+    type: transmon
+    frequency_GHz: 5.933
+    coherence:
+    - quantity: T1
+      value_us: 3.24
+      stat: single
+      source: {kind: table, location: Supplementary table (device parameters)}
+    source: {kind: table, location: Supplementary table (device parameters)}
+  - id: Q5
+    type: transmon
+    frequency_GHz: 5.313
+    coherence:
+    - quantity: T1
+      value_us: 8.92
+      stat: single
+      source: {kind: table, location: Supplementary table (device parameters)}
+    source: {kind: table, location: Supplementary table (device parameters)}
+  readout:
+  - qubits:
+    - Q2
+    fidelity: 0.99
+    definition: separation
+    stat: single
+    duration_ns: 900.0
+    method: dispersive
+    multiplexed: false
+    source: {kind: text, location: Sec. Experimental results (Fig. 4)}
+    notes: measurement error = overlap of the two pointer-state Gaussians, 1% with T+R path vs 4.8% with transmission
+      only; readout cavity with theta_RT=0.11 (Q2)
+  gates: []
+  resonators: []

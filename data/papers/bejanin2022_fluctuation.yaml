@@ -1,0 +1,50 @@
+paper:
+  key: bejanin2022_fluctuation
+  title: Fluctuation Spectroscopy of Two-Level Systems in Superconducting Resonators
+  authors:
+  - J.H. Béjanin
+  - Y. Ayadi
+  - X. Xu
+  - C. Zhu
+  - H.R. Mohebbi
+  - M. Mariantoni
+  year: 2022
+  journal: Physical Review Applied
+  publication_date: 2022-09-06
+  arxiv: '2203.07445'
+  arxiv_date: 2022-03-14
+  doi: 10.1103/physrevapplied.18.034009
+  institutions:
+  - University of Waterloo
+  purpose:
+  - resonators
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: Sec. Introduction; Sec. Methods.
+      Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Two quasilumped-element Al resonators (R1 5.58 GHz, R2 6.08 GHz) on Si used as TLS sensors; long
+    time-series (up to 1000 h) with off-resonant pump
+  materials:
+    substrate: silicon
+    base_metal: Al
+    base_thickness_nm: 100.0
+    deposition: ebeam_evaporation
+    fab_notes: fabrication and substrate cleaning as Earnest et al. 2018 but without thermal annealing
+  environment: {mxc_temperature_mK: 10.0}
+  resonators:
+  - id: R1,R2
+    geometry: lumped
+    Qi_low_power: 350000.0
+    stat: typical
+    temperature_mK: 10.0
+    source: {kind: text, location: Sec. Introduction; Sec. Methods}
+    notes: '"Qi on the order of 350000 at low power"; per-resonator S-curve fit parameters in appendix table (not
+      converted)'
+  qubits: []
+  gates: []
+  readout: []

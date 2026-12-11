@@ -1,0 +1,136 @@
+paper:
+  key: ye2021_realization
+  title: Realization of High-Fidelity Controlled-Phase Gates in Extensible Superconducting Qubits Design with a
+    Tunable Coupler
+  authors:
+  - Yangsen Ye
+  - Sirui Cao
+  - Yulin Wu
+  - Xiawei Chen
+  - Qingling Zhu
+  - Shaowei Li
+  - Fusheng Chen
+  - Ming Gong
+  - Chen Zha
+  - He-Liang Huang
+  - Youwei Zhao
+  - Shiyu Wang
+  - Shaojun Guo
+  - Haoran Qian
+  - Futian Liang
+  - Jin Lin
+  - Yu Xu
+  - Cheng Guo
+  - Lihua Sun
+  - Na Li
+  - Hui Deng
+  - Xiaobo Zhu
+  - Jian-Wei Pan
+  year: 2021
+  journal: Chinese Physics Letters
+  publication_date: 2021-11-01
+  arxiv: '2109.05680'
+  arxiv_date: 2021-09-13
+  doi: 10.1088/0256-307x/38/10/100301
+  institutions:
+  - University of Science and Technology of China
+  - Shanghai Research Center for Quantum Sciences
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star); 3 gate entries (CZ, X/2);
+      2 readout entries. Sources: Table I (device parameters); Sec. XEB (Fig. all_xeb b); Abstract; Sec. XEB. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: 'Extensible 5-qubit flip-chip design: center transmon coupled to four neighbours via capacitive tunable
+    couplers; CZ between center qubit and one neighbour'
+  materials: {fab_notes: 'flip-chip: qubit chip and control/readout chip'}
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.077
+    anharmonicity_MHz: -235.0
+    coherence:
+    - quantity: T1
+      value_us: 20.56
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 2.52
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    source: {kind: table, location: Table I (device parameters)}
+    notes: idle frequency (max 5.299 GHz); coherence at idle point
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.889
+    anharmonicity_MHz: -235.0
+    coherence:
+    - quantity: T1
+      value_us: 26.32
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 2.16
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    source: {kind: table, location: Table I (device parameters)}
+    notes: idle frequency (max 5.211 GHz); coherence at idle point
+  gates:
+  - kind: single
+    name: X/2
+    qubits:
+    - Q1
+    fidelity: 0.99893
+    stat: single
+    method: xeb
+    source: {kind: text, location: Sec. XEB (Fig. all_xeb b)}
+    notes: converted from XEB Pauli fidelity 99.84(1)% via F_avg = 1 - (1-F_P)*d/(d+1), d=2; purity 99.88(2)%
+  - kind: single
+    name: X/2
+    qubits:
+    - Q2
+    fidelity: 0.99873
+    stat: single
+    method: xeb
+    source: {kind: text, location: Sec. XEB (Fig. all_xeb b)}
+    notes: converted from XEB Pauli fidelity 99.81(2)% via F_avg = 1 - (1-F_P)*d/(d+1), d=2; purity 99.84(2)%
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9965
+    uncertainty: 0.0004
+    stat: single
+    method: xeb
+    mechanism: tunable_coupler
+    coupler: capacitive tunable coupler
+    source: {kind: text, location: Abstract; Sec. XEB}
+    notes: paper calls it "average fidelity" from XEB with fitted single-qubit phases; entered without conversion;
+      SPB purity fidelity 99.69(4)%
+  readout:
+  - qubits:
+    - Q1
+    fidelity: 0.9795
+    definition: assignment
+    stat: single
+    method: dispersive
+    source: {kind: table, location: Table I (device parameters)}
+    notes: computed as (f00+f11)/2 from table f00=0.993, f11=0.966
+  - qubits:
+    - Q2
+    fidelity: 0.985
+    definition: assignment
+    stat: single
+    method: dispersive
+    source: {kind: table, location: Table I (device parameters)}
+    notes: computed as (f00+f11)/2 from table f00=0.996, f11=0.974
+  resonators: []

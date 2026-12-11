@@ -1,0 +1,127 @@
+paper:
+  key: li2022_realization
+  title: Realization of Fast All-Microwave Controlled-Z Gates with a Tunable Coupler
+  authors:
+  - Shaowei Li
+  - Daojin Fan
+  - Ming Gong
+  - Yangsen Ye
+  - Xiawei Chen
+  - Yulin Wu
+  - Huijie Guan
+  - Hui Deng
+  - Hao Rong
+  - He-Liang Huang
+  - Chen Zha
+  - Kai Yan
+  - Shaojun Guo
+  - Haoran Qian
+  - Haibin Zhang
+  - Fusheng Chen
+  - Qingling Zhu
+  - Youwei Zhao
+  - Shiyu Wang
+  - Chong Ying
+  - Sirui Cao
+  - Jiale Yu
+  - Futian Liang
+  - Yu Xu
+  - Jin Lin
+  - Cheng Guo
+  - Lihua Sun
+  - Na Li
+  - Lianchen Han
+  - Cheng-Zhi Peng
+  - Xiaobo Zhu
+  - Jian-Wei Pan
+  year: 2022
+  journal: Chinese Physics Letters
+  publication_date: 2022-02-01
+  arxiv: '2202.06616'
+  arxiv_date: 2022-02-14
+  doi: 10.1088/0256-307x/39/3/030302
+  institutions:
+  - University of Science and Technology of China
+  - Shanghai Research Center for Quantum Sciences
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star); 1 gate entry (CZ); 2 readout
+      entries. Sources: Table I (qubit performance at working points); Abstract; Sec. XEB; Supplementary (readout
+      fidelity matrices). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Two transmons with a flux-tunable coupler; all-microwave parametric CZ by modulating the coupler
+    (microwave drive on coupler line)
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.77
+    anharmonicity_MHz: -232.0
+    coherence:
+    - quantity: T1
+      value_us: 32.2
+      stat: single
+      source: {kind: table, location: Table I (qubit performance at working points)}
+    - quantity: T2_star
+      value_us: 13.5
+      stat: single
+      source: {kind: table, location: Table I (qubit performance at working points)}
+    source: {kind: table, location: Table I (qubit performance at working points)}
+    notes: idle frequency (max 4.77 GHz); T1 averaged near CZ working point = 36.0 us
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.839
+    anharmonicity_MHz: -230.0
+    coherence:
+    - quantity: T1
+      value_us: 58.5
+      stat: single
+      source: {kind: table, location: Table I (qubit performance at working points)}
+    - quantity: T2_star
+      value_us: 13.3
+      stat: single
+      source: {kind: table, location: Table I (qubit performance at working points)}
+    source: {kind: table, location: Table I (qubit performance at working points)}
+    notes: idle frequency (max 4.847 GHz); T1 averaged near CZ working point = 45.6 us
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9938
+    uncertainty: 0.0034
+    stat: single
+    method: xeb
+    duration_ns: 100.0
+    mechanism: parametric_flux
+    coupler: flux-tunable coupler driven by microwave
+    source: {kind: text, location: Abstract; Sec. XEB}
+    notes: XEB cycle Pauli error converted by the authors via F = 1 - r_p 2^N/(2^N+1); uncertainty is 95% confidence
+      interval; control error 0.1% from SPB
+  readout:
+  - qubits:
+    - Q1
+    fidelity: 0.8985
+    definition: assignment
+    stat: single
+    method: dispersive
+    source: {kind: text, location: Supplementary (readout fidelity matrices)}
+    notes: computed as (F00+F11)/2 from matrix F00=0.9551, F11=0.8419
+  - qubits:
+    - Q2
+    fidelity: 0.8979
+    definition: assignment
+    stat: single
+    method: dispersive
+    source: {kind: text, location: Supplementary (readout fidelity matrices)}
+    notes: computed as (F00+F11)/2 from matrix F00=0.9475, F11=0.8483
+  resonators: []
