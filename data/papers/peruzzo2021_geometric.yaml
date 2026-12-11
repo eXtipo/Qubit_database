@@ -1,0 +1,200 @@
+paper:
+  key: peruzzo2021_geometric
+  title: 'Geometric Superinductance Qubits: Controlling Phase Delocalization across a Single Josephson Junction'
+  authors:
+  - Matilda Peruzzo
+  - Farid Hassani
+  - Gregory Szep
+  - Andrea Trioni
+  - Elena Redchenko
+  - Martin Žemlička
+  - Johannes M. Fink
+  year: 2021
+  journal: PRX Quantum
+  publication_date: 2021-11-24
+  arxiv: '2106.05882'
+  arxiv_date: 2021-06-10
+  doi: 10.1103/prxquantum.2.040341
+  institutions:
+  - IST Austria
+  purpose:
+  - novel_qubit
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: A
+  description: 2D design; planar Al coil superinductor (74 turns, pitch 0.4 um)
+  materials: {substrate: soi, substrate_detail: coil suspended on 220 nm Si membrane (SOI device layer), base_metal: Al,
+    superinductor: geometric}
+  environment: {}
+  qubits:
+  - id: A
+    type: other:geometric-superinductance rf-SQUID
+    tunable: true
+    EL_GHz: 0.618
+    EC_GHz: 2.75
+    EJ_GHz: 8.55
+    operating_point: half flux
+    source: {kind: table, location: Table I (qubit circuit parameters), note: T1 at half flux}
+    coherence:
+    - quantity: T1
+      value_us: 1.5
+      stat: single
+      source: {kind: table, location: Table I (qubit circuit parameters), note: T1 at half flux}
+  gates: []
+  readout: []
+  resonators: []
+- id: B
+  description: 2D design; planar Al coil superinductor (74 turns, pitch 0.4 um)
+  materials: {substrate: soi, substrate_detail: coil suspended on 220 nm Si membrane (SOI device layer), base_metal: Al,
+    superinductor: geometric}
+  environment: {}
+  qubits:
+  - id: B
+    type: other:geometric-superinductance rf-SQUID
+    tunable: true
+    EL_GHz: 0.62
+    EC_GHz: 3.15
+    EJ_GHz: 5.92
+    operating_point: half flux
+    source: {kind: table, location: Table I (qubit circuit parameters), note: T1 at half flux}
+    coherence:
+    - quantity: T1
+      value_us: 2.38
+      stat: single
+      source: {kind: table, location: Table I (qubit circuit parameters), note: T1 at half flux}
+  gates: []
+  readout: []
+  resonators: []
+- id: C
+  description: 2D design; planar Al coil superinductor (74 turns, pitch 0.4 um)
+  materials: {substrate: soi, substrate_detail: coil suspended on 220 nm Si membrane (SOI device layer), base_metal: Al,
+    superinductor: geometric}
+  environment: {}
+  qubits:
+  - id: C
+    type: other:geometric-superinductance rf-SQUID
+    tunable: true
+    EL_GHz: 0.619
+    EC_GHz: 3.25
+    EJ_GHz: 5.41
+    operating_point: half flux
+    source: {kind: table, location: Table I (qubit circuit parameters), note: T1 at half flux}
+    coherence:
+    - quantity: T1
+      value_us: 3.29
+      stat: single
+      source: {kind: table, location: Table I (qubit circuit parameters), note: T1 at half flux}
+  gates: []
+  readout: []
+  resonators: []
+- id: D
+  description: 2D design; planar Al coil superinductor (74 turns, pitch 0.4 um)
+  materials: {substrate: soi, substrate_detail: coil suspended on 220 nm Si membrane (SOI device layer), base_metal: Al,
+    superinductor: geometric}
+  environment: {}
+  qubits:
+  - id: D
+    type: other:geometric-superinductance rf-SQUID
+    tunable: true
+    EL_GHz: 0.62
+    EC_GHz: 3.83
+    EJ_GHz: 3.05
+    operating_point: half flux
+    source: {kind: table, location: Table I (qubit circuit parameters), note: T1 at half flux}
+    coherence:
+    - quantity: T1
+      value_us: 1.81
+      stat: single
+      source: {kind: table, location: Table I (qubit circuit parameters), note: T1 at half flux}
+  gates: []
+  readout: []
+  resonators: []
+- id: E
+  description: 2D design; planar Al coil superinductor (125 turns, pitch 0.3 um)
+  materials: {substrate: soi, substrate_detail: coil suspended on 220 nm Si membrane (SOI device layer), base_metal: Al,
+    superinductor: geometric}
+  environment: {}
+  qubits:
+  - id: E
+    type: fluxonium
+    tunable: true
+    EL_GHz: 0.205
+    EC_GHz: 2.97
+    EJ_GHz: 4.89
+    operating_point: half flux
+    source: {kind: table, location: Table I (qubit circuit parameters), note: T1 at half flux}
+    coherence:
+    - quantity: T1
+      value_us: 9.62
+      stat: single
+      source: {kind: table, location: Table I (qubit circuit parameters), note: T1 at half flux}
+  gates: []
+  readout: []
+  resonators: []
+- id: F
+  description: 2D design; planar Al coil superinductor (125 turns, pitch 0.3 um)
+  materials: {substrate: soi, substrate_detail: coil suspended on 220 nm Si membrane (SOI device layer), base_metal: Al,
+    superinductor: geometric}
+  environment: {}
+  qubits:
+  - id: F
+    type: blochnium
+    tunable: true
+    EL_GHz: 0.215
+    EC_GHz: 3.4
+    EJ_GHz: 1.99
+    operating_point: half flux
+    source: {kind: table, location: Table I (qubit circuit parameters), note: T1 at half flux}
+    coherence:
+    - quantity: T1
+      value_us: 2.25
+      stat: single
+      source: {kind: table, location: Table I (qubit circuit parameters), note: T1 at half flux}
+    notes: described as quasi-charge qubit; T2 limited only by T1 and calculated shot noise
+  gates: []
+  readout: []
+  resonators: []
+- id: G
+  description: 3D design; planar Al coil superinductor (70 turns, pitch 0.3 um); capacitively coupled to 3D cavity
+  materials:
+    substrate: silicon
+    substrate_detail: high resistivity
+    base_metal: Al
+    superinductor: geometric
+    airbridges: true
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: G
+    type: other:geometric-superinductance rf-SQUID (flux qubit regime)
+    tunable: true
+    EL_GHz: 0.78
+    EC_GHz: 0.5
+    EJ_GHz: 3.15
+    operating_point: half flux
+    source: {kind: table, location: Table I (qubit circuit parameters), note: T1 at half flux}
+    coherence: []
+  gates: []
+  readout: []
+  resonators: []
+- id: H
+  description: 3D design; planar Al coil superinductor (25 turns, pitch 0.25 um); capacitively coupled to 3D cavity
+  materials:
+    substrate: silicon
+    substrate_detail: high resistivity
+    base_metal: Al
+    superinductor: geometric
+    airbridges: true
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: H
+    type: other:geometric-superinductance rf-SQUID (flux qubit regime)
+    tunable: true
+    EL_GHz: 10.7
+    EC_GHz: 0.54
+    EJ_GHz: 9.0
+    operating_point: half flux
+    source: {kind: table, location: Table I (qubit circuit parameters), note: T1 at half flux}
+    coherence: []
+  gates: []
+  readout: []
+  resonators: []

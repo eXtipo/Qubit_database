@@ -934,9 +934,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: TLS dipole/defect spectroscopy; no coherence benchmark
 - id: 10.1140/epjqt/s40507-026-00465-3
   title: Low crosstalk in a scalable superconducting quantum lattice
   year: 2026
@@ -970,9 +971,10 @@
   collections:
   - Misc
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: parametric amplifier
 - id: 10.1063/5.0035945
   title: Flux-pumped impedance-engineered broadband Josephson parametric amplifier
   year: 2021
@@ -981,9 +983,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: parametric amplifier
 - id: '2410.00768'
   title: High Mobility SiGe/Ge 2DHG Heterostructure Quantum Wells for Semiconductor Hole Spin Qubits
   year: 2024
@@ -1090,10 +1093,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2102.01682'
   kind: experiment
   priority: 4
+  record: corcoles2021_exploiting
 - id: '2607.22138'
   title: Capacitive Loading in Two-dimensional Fluxonium Quantum Processors
   year: 2026
@@ -1921,10 +1925,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2106.05882'
   kind: experiment
   priority: 4
+  record: peruzzo2021_geometric
 - id: 10.1103/physrevb.87.144518
   title: Asymptotic expressions for charge-matrix elements of the fluxonium circuit
   year: 2013
@@ -2005,10 +2010,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2007.01644'
   kind: experiment
   priority: 4
+  record: peruzzo2020_surpassing
 - id: 10.1103/1rbn-c4xf
   title: Energy-participation-ratio analysis for very anharmonic superconducting circuits
   year: 2026
@@ -2938,10 +2944,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2201.09779'
   kind: experiment
   priority: 4
+  record: gusenkova2022_operating
 - id: 10.1038/s43246-024-00659-1
   title: Superconducting flux qubit with ferromagnetic Josephson π-junction operating at zero magnetic
     field
@@ -4057,10 +4064,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2010.00620'
   kind: experiment
   priority: 4
+  reason: modeling/simulation method
 - id: 10.1038/s41467-025-56245-7
   title: Gate- and flux-tunable sin(2φ) Josephson element with planar-Ge junctions
   year: 2025
@@ -4451,10 +4459,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1911.00460'
   kind: experiment
   priority: 4
+  reason: semiconductor/superconductor growth; no qubit
 - id: 10.1038/s41467-024-54520-7
   title: Strong hole-photon coupling in planar Ge for probing charge degree and strongly correlated states
   year: 2024
@@ -5269,10 +5278,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1911.08246'
   kind: experiment
   priority: 4
+  reason: TLS dipole/defect spectroscopy; no coherence benchmark
 - id: 10.1109/tasc.2016.2629670
   title: Investigating surface loss effects in superconducting transmon qubits
   year: 2017
@@ -5616,10 +5626,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2010.00430'
   kind: experiment
   priority: 4
+  reason: weak-link / phase-slip physics; not qubit benchmark
 - id: 10.1103/physrevlett.90.087003
   title: Andreev Level Qubit
   year: 2003
@@ -5832,10 +5843,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2010.02099'
   kind: experiment
   priority: 4
+  reason: weak-link / phase-slip physics; not qubit benchmark
 - id: 10.1103/physrevlett.126.137701
   title: Photon-instanton collider implemented by a superconducting circuit
   year: 2021
@@ -6623,10 +6635,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2001.11451'
   kind: experiment
   priority: 4
+  reason: modeling/simulation method
 - id: zotero:G44UYC3B
   title: 'Supplementary Information: Surpassing millisecond coherence in on chip superconducting quantum
     memories by optimizing materials and circuit design'
@@ -7419,9 +7432,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: TLS dipole/defect spectroscopy; no coherence benchmark
 - id: 10.1038/s41567-023-02321-y
   title: Emergence of highly coherent two-level systems in a noisy and dense quantum network
   year: 2024
@@ -7442,10 +7456,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2110.10747'
   kind: experiment
   priority: 4
+  reason: TLS dipole/defect spectroscopy; no coherence benchmark
 - id: 10.1038/s43246-024-00596-z
   title: Alternating-bias assisted annealing of amorphous oxide tunnel junctions
   year: 2024

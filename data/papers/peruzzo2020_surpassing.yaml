@@ -1,0 +1,136 @@
+paper:
+  key: peruzzo2020_surpassing
+  title: Surpassing the Resistance Quantum with a Geometric Superinductor
+  authors:
+  - M. Peruzzo
+  - A. Trioni
+  - F. Hassani
+  - M. Zemlicka
+  - J. M. Fink
+  year: 2020
+  journal: Physical Review Applied
+  publication_date: 2020-10-29
+  arxiv: '2007.01644'
+  arxiv_date: 2020-07-03
+  doi: 10.1103/physrevapplied.14.044055
+  institutions:
+  - IST Austria
+  purpose:
+  - resonators
+  - materials
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: high-resistivity_Si
+  description: Planar Al coil (geometric superinductor) resonators on high-resistivity Si
+  materials: {substrate: silicon, substrate_detail: high-resistivity Si, base_metal: Al, superinductor: geometric}
+  environment: {}
+  qubits: []
+  gates: []
+  readout: []
+  resonators:
+  - id: p1um
+    geometry: other:planar coil (lumped)
+    Qi_low_power: 170000
+    Qi_high_power: 1540000
+    stat: best
+    source: {kind: table, location: Table I (parameter summary), note: value = upper end of range over coils of
+        this pitch}
+    notes: coil wire pitch 1 um
+  - id: p0.5um
+    geometry: other:planar coil (lumped)
+    Qi_low_power: 144000
+    Qi_high_power: 1750000
+    stat: best
+    source: {kind: table, location: Table I (parameter summary), note: value = upper end of range over coils of
+        this pitch}
+    notes: coil wire pitch 0.5 um
+  - id: p0.3um
+    geometry: other:planar coil (lumped)
+    Qi_low_power: 606000
+    Qi_high_power: 5000000
+    stat: best
+    source: {kind: table, location: Table I (parameter summary), note: value = upper end of range over coils of
+        this pitch}
+    notes: coil wire pitch 0.3 um
+- id: SOI
+  description: 'Planar Al coil (geometric superinductor) resonators on SOI: 220 nm Si membrane suspended over 3
+    um vacuum'
+  materials: {substrate: soi, substrate_detail: 'SOI: 220 nm Si membrane suspended over 3 um vacuum', base_metal: Al,
+    superinductor: geometric}
+  environment: {}
+  qubits: []
+  gates: []
+  readout: []
+  resonators:
+  - id: p1um
+    geometry: other:planar coil (lumped)
+    Qi_low_power: 108000
+    Qi_high_power: 3020000
+    stat: best
+    source: {kind: table, location: Table I (parameter summary), note: value = upper end of range over coils of
+        this pitch}
+    notes: coil wire pitch 1 um
+  - id: p0.5um
+    geometry: other:planar coil (lumped)
+    Qi_low_power: 115000
+    Qi_high_power: 551000
+    stat: best
+    source: {kind: table, location: Table I (parameter summary), note: value = upper end of range over coils of
+        this pitch}
+    notes: coil wire pitch 0.5 um
+  - id: p0.3um
+    geometry: other:planar coil (lumped)
+    Qi_low_power: 37000
+    Qi_high_power: 82000
+    stat: best
+    source: {kind: table, location: Table I (parameter summary), note: value = upper end of range over coils of
+        this pitch}
+    notes: coil wire pitch 0.3 um
+- id: SOI-BE
+  description: Planar Al coil (geometric superinductor) resonators on SOI-BE (backside etched membrane)
+  materials: {substrate: soi, substrate_detail: SOI-BE (backside etched membrane), base_metal: Al, superinductor: geometric}
+  environment: {}
+  qubits: []
+  gates: []
+  readout: []
+  resonators:
+  - id: p1um
+    geometry: other:planar coil (lumped)
+    Qi_low_power: 51000
+    Qi_high_power: 92000
+    stat: best
+    source: {kind: table, location: Table I (parameter summary), note: value = upper end of range over coils of
+        this pitch}
+    notes: coil wire pitch 1 um
+  - id: p0.5um
+    geometry: other:planar coil (lumped)
+    Qi_low_power: 71000
+    Qi_high_power: 173000
+    stat: best
+    source: {kind: table, location: Table I (parameter summary), note: value = upper end of range over coils of
+        this pitch}
+    notes: coil wire pitch 0.5 um
+  - id: p0.3um
+    geometry: other:planar coil (lumped)
+    Qi_low_power: 17000
+    Qi_high_power: 35000
+    stat: best
+    source: {kind: table, location: Table I (parameter summary), note: value = upper end of range over coils of
+        this pitch}
+    notes: coil wire pitch 0.3 um
+  - id: p0.3um_shielded
+    geometry: other:planar coil (lumped)
+    Qi_low_power: 166000
+    Qi_high_power: 1090000
+    stat: best
+    source: {kind: table, location: Table I (parameter summary), note: value = upper end of range over coils of
+        this pitch}
+    notes: coil wire pitch 0.3 um; measured with extra radiation shielding, higher Qe, optimized VHF release
+  - id: p0.2um_shielded
+    geometry: other:planar coil (lumped)
+    Qi_low_power: 751000
+    Qi_high_power: 2140000
+    stat: best
+    source: {kind: table, location: Table I (parameter summary), note: value = upper end of range over coils of
+        this pitch}
+    notes: coil wire pitch 0.2 um; measured with extra radiation shielding, higher Qe, optimized VHF release

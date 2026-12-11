@@ -1,0 +1,108 @@
+paper:
+  key: gusenkova2022_operating
+  title: Operating in a deep underground facility improves the locking of gradiometric fluxonium qubits at the sweet
+    spots
+  authors:
+  - Daria Gusenkova
+  - Francesco Valenti
+  - Martin Spiecker
+  - Simon Günzler
+  - Patrick Paluch
+  - Dennis Rieger
+  - Larisa-Milena Pioraş-Ţimbolmaş
+  - Liviu P. Zârbo
+  - Nicola Casali
+  - Ivan Colantoni
+  - Angelo Cruciani
+  - Stefano Pirro
+  - Laura Cardani
+  - Alexandru Petrescu
+  - Wolfgang Wernsdorfer
+  - Patrick Winkel
+  - Ioan M. Pop
+  year: 2022
+  journal: Applied Physics Letters
+  publication_date: 2022-02-02
+  arxiv: '2201.09779'
+  arxiv_date: 2022-01-24
+  doi: 10.1063/5.0075909
+  institutions:
+  - Karlsruhe Institute of Technology
+  - INFN Laboratori Nazionali del Gran Sasso
+  - INFN Roma
+  purpose:
+  - novel_qubit
+  - noise_study
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: gradiometric
+  description: Gradiometric fluxonium with two symmetric grAl loops; flux-bias locked at effective half flux
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    superinductor: granular_al
+    fab_notes: three-angle shadow evaporation (as Grunhaupt 2019); grAl superinductor loops
+  environment: {notes: operated in deep-underground Gran Sasso facility}
+  qubits:
+  - id: grad
+    type: fluxonium
+    subtype: gradiometric
+    tunable: true
+    operating_point: effective half-flux bias
+    source: {kind: text, location: Main text (coherence paragraph)}
+    coherence:
+    - quantity: T1
+      value_us: 10.0
+      uncertainty_us: 0.3
+      stat: mean
+      source: {kind: text, location: Main text (coherence paragraph)}
+    - quantity: T2_star
+      value_us: 0.59
+      uncertainty_us: 0.02
+      stat: single
+      source: {kind: text, location: Main text (coherence paragraph)}
+    - quantity: T2_echo
+      value_us: 5.3
+      uncertainty_us: 0.3
+      stat: single
+      source: {kind: text, location: Main text (coherence paragraph)}
+  gates: []
+  readout: []
+  resonators: []
+- id: reference
+  description: Non-gradiometric grAl fluxonium on the same chip
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    superinductor: granular_al
+    fab_notes: three-angle shadow evaporation (as Grunhaupt 2019); grAl superinductor loops
+  environment: {notes: operated in deep-underground Gran Sasso facility}
+  qubits:
+  - id: ref
+    type: fluxonium
+    tunable: true
+    source: {kind: text, location: Main text (coherence paragraph)}
+    coherence:
+    - quantity: T1
+      value_us: 2.5
+      uncertainty_us: 0.3
+      stat: single
+      source: {kind: text, location: Main text (coherence paragraph)}
+    - quantity: T2_star
+      value_us: 0.76
+      uncertainty_us: 0.04
+      stat: single
+      source: {kind: text, location: Main text (coherence paragraph)}
+    - quantity: T2_echo
+      value_us: 2.6
+      stat: single
+      source: {kind: text, location: Main text (coherence paragraph)}
+  gates: []
+  readout: []
+  resonators: []
