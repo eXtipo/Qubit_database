@@ -26,7 +26,13 @@ paper:
   purpose:
   - readout
   - noise_study
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 2 qubit entries (T1). Sources: Sec. II (device A); Sec.
+      II (device B); Fig. 4 caption; Sec. II (device B). Interpretations and values not entered are noted in the
+      field-level notes.'
 devices:
 - id: A
   description: Shallow flux-tunable transmon, EJ/EC ~ 18.5 (charge dispersion ~9 MHz)

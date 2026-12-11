@@ -18,7 +18,12 @@ paper:
   - IST Austria
   purpose:
   - novel_qubit
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 3 device(s): 3 qubit entries (T1, T2_star). Sources: Table 1 (extracted
+      qubit parameters). Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: A
   description: Inductively shunted transmon (IST) device A

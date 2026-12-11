@@ -36,7 +36,12 @@ paper:
   purpose:
   - resonators
   - materials
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv PDF (no LaTeX source). Transcribed 2 device(s): 3 resonator entries. Sources: Discussion; Results (resonator
+      measurements, Fig. 4). Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: HF
   description: alpha-Ta CPW resonators on Si, post-fab HF clean (6 chips)

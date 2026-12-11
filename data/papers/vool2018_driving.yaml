@@ -24,7 +24,12 @@ paper:
   - Karlsruhe Institute of Technology
   purpose:
   - novel_qubit
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star). Sources: Main text. Interpretations
+      and values not entered are noted in the field-level notes.'
 devices:
 - id: D1
   description: Fluxonium inductively coupled to antenna resonator via SNAIL (Al/AlOx/Al, bridge-free junctions)

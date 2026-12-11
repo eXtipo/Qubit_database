@@ -19,7 +19,13 @@ paper:
   - University of Maryland
   purpose:
   - gates
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_echo, T2_star); 6 gate entries
+      (CPHASE, CZ, clifford). Sources: main text (device); Supplementary Note 2; Supplementary Note 4; main text,
+      benchmarking; .... Interpretations and values not entered are noted in the field-level notes.'
   notes: 'Off-resonant drive on non-computational transitions of two capacitively coupled fluxoniums gives differential
     ac-Stark ZZ: arbitrary CP gates (XEB, ~8e-3 phase-averaged error); CZ 99.1%.'
   tags:

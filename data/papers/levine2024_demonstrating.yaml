@@ -126,7 +126,13 @@ paper:
   purpose:
   - novel_qubit
   - error_correction
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 4 qubit entries (T1, T2_CPMG, T2_echo, T2_star); 1 gate
+      entry (X90). Sources: Table (device properties, App.); main text, Fig. 2; main text, Fig. 3. Interpretations
+      and values not entered are noted in the field-level notes.'
   notes: 'Dual-rail erasure qubit from two resonantly coupled tunable transmons: within-subspace T2_CPMG up to 1.25
     ms, T1 ~0.9 ms; X90 erasure prob. 2.19e-3, residual (postselected) error 5.06e-5; erasure check false negative
     1.54%.'

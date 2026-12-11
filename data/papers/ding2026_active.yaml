@@ -18,7 +18,13 @@ paper:
   - Yale University
   purpose:
   - readout
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo); 1 readout entry. Sources:
+      Appendix A; Sec. Results; Sec. Results; Appendix (single shot). Interpretations and values not entered are
+      noted in the field-level notes.'
 devices:
 - id: D1
   description: MIT Lincoln Lab "standard candle" chip (six fixed-frequency transmons on a feedline, hanger lambda/2

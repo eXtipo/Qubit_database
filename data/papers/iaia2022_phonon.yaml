@@ -22,7 +22,12 @@ paper:
   - University of Wisconsin-Madison
   purpose:
   - noise_study
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 6 qubit entries (T1). Sources: Methods table "Qubit Parameters".
+      Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: non-Cu
   description: Three charge-sensitive Nb transmons, 55 nm Nb, no backside Cu

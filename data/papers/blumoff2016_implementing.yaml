@@ -27,7 +27,12 @@ paper:
   - Yale University
   purpose:
   - error_correction
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 4 qubit entries (T1, T2_echo, T2_star). Sources: Coherence
+      Details table. Interpretations and values not entered are noted in the field-level notes.'
   notes: Four 3D transmons collectively coupled to a high-Q 6061-Al cavity (T1 72 us); arbitrary register-wide Pauli
     parity measurements characterized by detector and process tomography.
   tags:

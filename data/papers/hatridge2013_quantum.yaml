@@ -24,7 +24,12 @@ paper:
   - Yale University
   purpose:
   - readout
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star); 1 readout entry. Sources:
+      Main text. Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: D1
   description: Transmon in cavity read out with Josephson parametric converter (phase-preserving) for variable-strength

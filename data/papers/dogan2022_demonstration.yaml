@@ -21,7 +21,13 @@ paper:
   - University of Wisconsin-Madison
   purpose:
   - gates
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_echo, T2_star); 1 gate entry (CNOT).
+      Sources: Table I (device parameters); Abstract. Interpretations and values not entered are noted in the field-level
+      notes.'
 devices:
 - id: D1
   description: Two heavy fluxonium qubits with extended dipole antennas on a sapphire chip in a 3D cavity; ZZ-cancelled

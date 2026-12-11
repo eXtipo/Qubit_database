@@ -17,7 +17,13 @@ paper:
   purpose:
   - novel_qubit
   - error_correction
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo, T2_star); 1 gate entry (clifford).
+      Sources: Supplementary Table (device parameters); Sec. Gate operations; Fig. 4. Interpretations and values
+      not entered are noted in the field-level notes.'
 devices:
 - id: D1
   description: Single transmon in a rectangular Al 3D cavity; gain-engineered transmon encoding |g>,|f> with a frequency-selective

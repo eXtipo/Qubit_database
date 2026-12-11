@@ -20,7 +20,12 @@ paper:
   - QuTech / TU Delft
   purpose:
   - readout
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo). Sources: Device section. Interpretations
+      and values not entered are noted in the field-level notes.'
   notes: Three-step method to extract readout quantum efficiency with active photon depletion and optimal weights;
     used to bias a JTWPA. Single flux-tunable transmon at sweet spot.
   tags:

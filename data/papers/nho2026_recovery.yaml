@@ -19,7 +19,12 @@ paper:
   - Yale University
   purpose:
   - noise_study
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 17 qubit entries (T1). Sources: Supplementary Table (device
+      and cooldown summary). Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: D1
   description: Gap-engineered 3D Al transmons (different Al film thicknesses on the two junction electrodes) with
@@ -50,7 +55,7 @@ devices:
       source: {kind: table, location: Supplementary Table (device and cooldown summary)}
     source: {kind: table, location: Supplementary Table (device and cooldown summary)}
     notes: Al film thicknesses 16 / 94 nm; gap difference dDelta/h = 10.8 GHz; values from cooldown 2022.10
-  - id: B2
+  - id: B2a
     type: transmon
     subtype: 3d transmon
     tunable: false
@@ -60,11 +65,24 @@ devices:
     coherence:
     - quantity: T1
       value_us: 150.0
-      stat: best
+      stat: single
       source: {kind: table, location: Supplementary Table (device and cooldown summary)}
     source: {kind: table, location: Supplementary Table (device and cooldown summary)}
-    notes: 'Al film thicknesses 17 / 91 nm; gap difference dDelta/h = 8.6 GHz; values from cooldown 2022.12; T1
-      in other cooldowns: 2023.01: 124 us'
+    notes: Al film thicknesses 17 / 91 nm; dDelta/h = 8.6 GHz; cooldown 2022.12
+  - id: B2b
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 4.1
+    EJ_GHz: 7.22
+    EC_GHz: 0.35
+    coherence:
+    - quantity: T1
+      value_us: 124.0
+      stat: single
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: Al film thicknesses 17 / 91 nm; dDelta/h = 7.9 GHz; cooldown 2023.01
   - id: B3
     type: transmon
     subtype: 3d transmon
@@ -94,7 +112,7 @@ devices:
       source: {kind: table, location: Supplementary Table (device and cooldown summary)}
     source: {kind: table, location: Supplementary Table (device and cooldown summary)}
     notes: Al film thicknesses 19 / 99 nm; gap difference dDelta/h = 8.2 GHz; values from cooldown 2024.04
-  - id: M2
+  - id: M2a
     type: transmon
     subtype: 3d transmon
     tunable: false
@@ -104,12 +122,25 @@ devices:
     coherence:
     - quantity: T1
       value_us: 237.0
-      stat: best
+      stat: single
       source: {kind: table, location: Supplementary Table (device and cooldown summary)}
     source: {kind: table, location: Supplementary Table (device and cooldown summary)}
-    notes: 'Al film thicknesses 51 / 57 nm; gap difference dDelta/h = 3.1 GHz; values from cooldown 2022.11; T1
-      in other cooldowns: 2022.12: 222 us'
-  - id: M3
+    notes: Al film thicknesses 51 / 57 nm; dDelta/h = 3.1 GHz; cooldown 2022.11
+  - id: M2b
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 3.64
+    EJ_GHz: 5.75
+    EC_GHz: 0.35
+    coherence:
+    - quantity: T1
+      value_us: 222.0
+      stat: single
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: Al film thicknesses 51 / 57 nm; dDelta/h = 2.9 GHz; cooldown 2022.12
+  - id: M3a
     type: transmon
     subtype: 3d transmon
     tunable: false
@@ -119,12 +150,95 @@ devices:
     coherence:
     - quantity: T1
       value_us: 142.0
-      stat: best
+      stat: single
       source: {kind: table, location: Supplementary Table (device and cooldown summary)}
     source: {kind: table, location: Supplementary Table (device and cooldown summary)}
-    notes: 'Al film thicknesses 23 / 122 nm; gap difference dDelta/h = 5.8 GHz; values from cooldown 2023.03; T1
-      in other cooldowns: 2023.04: 94 us, 2023.06: 118 us, 2024.03: 89 us, 2024.04: 82 us'
-  - id: S1
+    notes: Al film thicknesses 23 / 122 nm; dDelta/h = 5.8 GHz; cooldown 2023.03
+  - id: M3b
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 4.84
+    EJ_GHz: 9.75
+    EC_GHz: 0.35
+    coherence:
+    - quantity: T1
+      value_us: 94.0
+      stat: single
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: Al film thicknesses 23 / 122 nm; dDelta/h = 5.1 GHz; cooldown 2023.04
+  - id: M3c
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 4.84
+    EJ_GHz: 9.77
+    EC_GHz: 0.35
+    coherence:
+    - quantity: T1
+      value_us: 118.0
+      stat: single
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: Al film thicknesses 23 / 122 nm; dDelta/h = 5.7 GHz; cooldown 2023.06
+  - id: M3d
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 4.79
+    EJ_GHz: 9.56
+    EC_GHz: 0.35
+    coherence:
+    - quantity: T1
+      value_us: 89.0
+      stat: single
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: Al film thicknesses 23 / 122 nm; dDelta/h = 5.8 GHz; cooldown 2024.03
+  - id: M3e
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 4.78
+    EJ_GHz: 9.55
+    EC_GHz: 0.35
+    coherence:
+    - quantity: T1
+      value_us: 82.0
+      stat: single
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: Al film thicknesses 23 / 122 nm; dDelta/h = 5.8 GHz; cooldown 2024.04
+  - id: S1a
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 4.4
+    EJ_GHz: 8.14
+    EC_GHz: 0.35
+    coherence:
+    - quantity: T1
+      value_us: 118.0
+      stat: single
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: Al film thicknesses 87 / 108 nm (wafer average); dDelta/h = 0 GHz; cooldown 2023.02
+  - id: S1b
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 4.35
+    EJ_GHz: 7.98
+    EC_GHz: 0.35
+    coherence:
+    - quantity: T1
+      value_us: 107.0
+      stat: single
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: Al film thicknesses 87 / 108 nm (wafer average); dDelta/h = 0 GHz; cooldown 2023.04
+  - id: S1c
     type: transmon
     subtype: 3d transmon
     tunable: false
@@ -134,12 +248,11 @@ devices:
     coherence:
     - quantity: T1
       value_us: 134.0
-      stat: best
+      stat: single
       source: {kind: table, location: Supplementary Table (device and cooldown summary)}
     source: {kind: table, location: Supplementary Table (device and cooldown summary)}
-    notes: 'Al film thicknesses 87 / 108 nm (wafer average); gap difference dDelta/h = 0 GHz; values from cooldown
-      2023.05; T1 in other cooldowns: 2023.02: 118 us, 2023.04: 107 us'
-  - id: S2
+    notes: Al film thicknesses 87 / 108 nm (wafer average); dDelta/h = 0 GHz; cooldown 2023.05
+  - id: S2a
     type: transmon
     subtype: 3d transmon
     tunable: false
@@ -149,11 +262,24 @@ devices:
     coherence:
     - quantity: T1
       value_us: 92.0
-      stat: best
+      stat: single
       source: {kind: table, location: Supplementary Table (device and cooldown summary)}
     source: {kind: table, location: Supplementary Table (device and cooldown summary)}
-    notes: 'Al film thicknesses 88 / 108 nm; gap difference dDelta/h = 0 GHz; values from cooldown 2024.03; T1 in
-      other cooldowns: 2024.04: 88 us'
+    notes: Al film thicknesses 88 / 108 nm; dDelta/h = 0 GHz; cooldown 2024.03
+  - id: S2b
+    type: transmon
+    subtype: 3d transmon
+    tunable: false
+    frequency_GHz: 4.27
+    EJ_GHz: 7.71
+    EC_GHz: 0.35
+    coherence:
+    - quantity: T1
+      value_us: 88.0
+      stat: single
+      source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    source: {kind: table, location: Supplementary Table (device and cooldown summary)}
+    notes: Al film thicknesses 88 / 108 nm; dDelta/h = 0 GHz; cooldown 2024.04
   gates: []
   readout: []
   resonators: []

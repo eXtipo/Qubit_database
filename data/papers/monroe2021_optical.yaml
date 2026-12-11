@@ -19,7 +19,12 @@ paper:
   - Washington University in St. Louis
   purpose:
   - fabrication
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 14 qubit entries (T1, T2_echo). Sources: Table I (device
+      summary). Interpretations and values not entered are noted in the field-level notes.'
   notes: Transmons with Dolan-bridge junctions from optical direct-write lithography; multilayer oxidation tunes
     Jc; best T1 > 80 us (up to 104 us) after BOE + piranha cleaning. Only first cooldown (v1) per device recorded.
   tags:

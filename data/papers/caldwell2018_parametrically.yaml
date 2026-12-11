@@ -74,7 +74,13 @@ paper:
   - Rigetti Computing
   purpose:
   - gates
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star); 3 gate entries (CZ, iSWAP);
+      2 readout entries. Sources: Sec. III; Table I. Interpretations and values not entered are noted in the field-level
+      notes.'
   notes: 'Parametric (RF flux-modulation) entangling gates between tunable and fixed transmon: iSWAP 0.94, CZ 0.92/0.91
     by IRB.'
   tags:

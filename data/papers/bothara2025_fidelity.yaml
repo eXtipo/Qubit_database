@@ -16,7 +16,12 @@ paper:
   - TIFR Mumbai
   purpose:
   - readout
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo, T2_star); 1 readout entry.
+      Sources: Table I; Sec. II. Interpretations and values not entered are noted in the field-level notes.'
   notes: 'Ta-pad fluxonium (Al overlap-JJ array superinductor): assignment fidelity 96.2% without / 97.8% with JPA;
     QND repeatability 99.6%.'
   tags:

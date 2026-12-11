@@ -32,7 +32,12 @@ paper:
   - coherence
   - materials
   - novel_qubit
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo). Sources: Results, coherence
+      measurement paragraph. Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: best
   description: Fluxonium with spinodal TiAlN superinductor; best of ~30 devices (Fig. 1c-d), at flux frustration

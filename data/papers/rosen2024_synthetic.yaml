@@ -30,7 +30,12 @@ paper:
   - MIT Lincoln Laboratory
   purpose:
   - processor
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star, Tphi). Sources: Supp. "Coherence
+      times" section. Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: 4x4
   description: 4x4 lattice of capacitively coupled flux-tunable transmons; flip-chip control/readout chip

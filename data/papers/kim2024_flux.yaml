@@ -24,7 +24,13 @@ paper:
   purpose:
   - novel_qubit
   - materials
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv PDF (no LaTeX source). Transcribed 2 device(s): 2 qubit entries (T1, T2_echo, Tphi). Sources: Results (spectroscopy,
+      Eq. 3 parameters); Results, "Energy relaxation time T1 and dephasing time T2"; Results (spectroscopy). Interpretations
+      and values not entered are noted in the field-level notes.'
 devices:
 - id: conventional
   description: NbN C-shunt flux qubit (3 NbN/AlN/NbN JJs, alpha = 0.458)

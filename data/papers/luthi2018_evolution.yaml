@@ -25,7 +25,12 @@ paper:
   purpose:
   - novel_qubit
   - noise_study
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 8 qubit entries (T1, T2_echo). Sources: Supplementary Table
+      (device overview). Interpretations and values not entered are noted in the field-level notes.'
   notes: 'InAs nanowire transmons/gatemons in NbTiN circuits: coherence up to T1 ~20 us, T2 echo ~30 us at zero
     field; operation up to ~70 mT in-plane field. Zero-field (shielded) devices recorded; ranges are fluctuation
     ranges.'

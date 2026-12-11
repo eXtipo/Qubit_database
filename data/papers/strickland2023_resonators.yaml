@@ -24,7 +24,12 @@ paper:
   purpose:
   - resonators
   - materials
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: Sec. III (resonator characterization).
+      Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: S2
   description: 'Reference CPW resonator: 100 nm sputtered Al on InP (no InAs junction)'

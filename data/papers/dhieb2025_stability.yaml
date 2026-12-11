@@ -27,7 +27,12 @@ paper:
   purpose:
   - noise_study
   - fabrication
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 8 qubit entries (T2_star). Sources: Table I (qubit parameters);
+      Ramsey parameters table (appendix). Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: A
   description: 'Chip A: four fixed-frequency transmons on a common feedline, CMOS-compatible subtractive (etch-based)

@@ -23,7 +23,13 @@ paper:
   purpose:
   - gates
   - error_correction
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_echo, T2_star). Sources: Main text
+      (device description); Supp. table (system parameters). Interpretations and values not entered are noted in
+      the field-level notes.'
 devices:
 - id: D1
   description: 3D Al cavity (5.26 GHz) weakly dispersively coupled to transmon; echoed-conditional-displacement

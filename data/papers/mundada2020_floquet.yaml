@@ -18,7 +18,12 @@ paper:
   purpose:
   - coherence
   - novel_qubit
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star). Sources: Table I. Interpretations
+      and values not entered are noted in the field-level notes.'
   notes: 'Floquet-engineered dynamical sweet spot in a flux-modulated fluxonium: 40x Ramsey enhancement at Phi=0.451
     (0.63 -> 23 us) at the cost of 3.5x lower T1.'
   tags:

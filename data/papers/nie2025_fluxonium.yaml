@@ -15,7 +15,12 @@ paper:
   - University of Illinois Urbana-Champaign
   purpose:
   - novel_qubit
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_echo, T2_star). Sources: Supplementary
+      Table (system parameters). Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: D1
   description: Fluxonium ancillas dispersively coupled to 2D CPW storage resonators (bosonic control with SNAP gates,

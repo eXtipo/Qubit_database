@@ -22,7 +22,12 @@ paper:
   purpose:
   - materials
   - resonators
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv PDF (no LaTeX source). Transcribed 1 device(s): 1 resonator entry. Sources: Sec. III; Abstract. Interpretations
+      and values not entered are noted in the field-level notes.'
 devices:
 - id: D1
   description: Quarter-wave CPW resonators (w=10 um, g=6 um) in alpha-Ta(110) with piranha-grown Ta2O5 surface oxide,

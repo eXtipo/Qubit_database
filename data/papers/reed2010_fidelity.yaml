@@ -19,7 +19,13 @@ paper:
   - Yale University
   purpose:
   - readout
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 4 qubit entries; 1 readout entry. Sources: Supplement:
+      Device fabrication and parameters; Main text, Fig. 2. Interpretations and values not entered are noted in
+      the field-level notes.'
 devices:
 - id: D1
   description: Four flux-tunable transmons in a Nb CPW cavity (cQED); high-power "bright state" Jaynes-Cummings
@@ -61,13 +67,13 @@ devices:
   readout:
   - qubits: []
     fidelity: 0.87
-    definition: other
+    definition: total
     stat: best
     duration_ns: 240.0
     method: other:Jaynes-Cummings bright-state (high-power) readout
     amplifier: hemt
     source: {kind: text, location: 'Main text, Fig. 2'}
-    notes: qubit at 8 GHz (which of Q1-Q4 not stated); fidelity = maximal separation of cumulative histograms; 80%
-      at 120 ns integration; 61% joint 3-qubit fidelity
+    notes: qubit at 8 GHz (which of Q1-Q4 not stated); fidelity = maximal separation of the cumulative histograms
+      (= 1 - P(0|1) - P(1|0)); 80% at 120 ns integration; 61% joint 3-qubit fidelity
   gates: []
   resonators: []

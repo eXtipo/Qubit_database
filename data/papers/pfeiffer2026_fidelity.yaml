@@ -27,7 +27,14 @@ paper:
   purpose:
   - gates
   - novel_qubit
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1); 5 gate entries (CZ, average_1q).
+      Sources: Appendix table (mode parameters at gate point); Appendix table (time-averaged T1, T2 at gate operation
+      point); Sec. Device; Abstract; Sec. Benchmarking. Interpretations and values not entered are noted in the
+      field-level notes.'
 devices:
 - id: D1
   description: Two P-mons (multimode circuits with protected qubit mode A and flux-tunable mediator mode B) coupled
@@ -73,7 +80,19 @@ devices:
     stat: single
     method: rb
     source: {kind: text, location: Sec. Device}
-    notes: individual; simultaneous 99.963(1)%
+    notes: individual operation (simultaneous RB protocol, Appendix)
+    simultaneous: false
+  - kind: single
+    name: average_1q
+    qubits:
+    - A1
+    fidelity: 0.99963
+    uncertainty: 1.0e-05
+    stat: single
+    method: simultaneous_rb
+    source: {kind: text, location: Sec. Device}
+    notes: simultaneous operation
+    simultaneous: true
   - kind: single
     name: average_1q
     qubits:
@@ -83,7 +102,19 @@ devices:
     stat: single
     method: rb
     source: {kind: text, location: Sec. Device}
-    notes: individual; simultaneous 99.944(1)%
+    notes: individual operation (simultaneous RB protocol, Appendix)
+    simultaneous: false
+  - kind: single
+    name: average_1q
+    qubits:
+    - A2
+    fidelity: 0.99944
+    uncertainty: 1.0e-05
+    stat: single
+    method: simultaneous_rb
+    source: {kind: text, location: Sec. Device}
+    notes: simultaneous operation
+    simultaneous: true
   - kind: two
     name: CZ
     qubits:

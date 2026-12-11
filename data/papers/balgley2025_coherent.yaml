@@ -26,7 +26,12 @@ paper:
   purpose:
   - novel_qubit
   - materials
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 4 qubit entries (T1, T2_echo, T2_star). Sources: Table
+      I. Interpretations and values not entered are noted in the field-level notes.'
   notes: 'Fully crystalline van der Waals merged-element transmons: NbSe2/WSe2/NbSe2 vertical junction serves as
     both JJ and capacitor; T1 up to 2.46 us; T1 vs temperature consistent with TLS-limited dielectric loss.'
   tags:

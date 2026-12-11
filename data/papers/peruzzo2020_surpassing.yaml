@@ -18,7 +18,12 @@ paper:
   purpose:
   - resonators
   - materials
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 3 device(s): 11 resonator entries. Sources: Table I (parameter summary).
+      Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: high-resistivity_Si
   description: Planar Al coil (geometric superinductor) resonators on high-resistivity Si

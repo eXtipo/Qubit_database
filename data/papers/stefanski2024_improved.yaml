@@ -18,7 +18,13 @@ paper:
   - University of Bristol
   purpose:
   - readout
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1); 1 readout entry. Sources: Sec. Device;
+      Table I; Sec. Results; Table I; Abstract. Interpretations and values not entered are noted in the field-level
+      notes.'
 devices:
 - id: D1
   description: Single fluxonium (100-JJ array inductor) with flux-pulse-assisted dispersive readout, no parametric

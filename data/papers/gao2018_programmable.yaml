@@ -21,7 +21,13 @@ paper:
   - Yale University
   purpose:
   - gates
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 4 qubit entries (T1, T2_echo, T2_star). Sources: Supp.
+      Table (frequencies and nonlinear interactions); Supp. Table (coherence properties). Interpretations and values
+      not entered are noted in the field-level notes.'
 devices:
 - id: D1
   description: Two high-Q 3D cavity memories (Alice, Bob) bridged by transmon qA, with readout transmon qC; single

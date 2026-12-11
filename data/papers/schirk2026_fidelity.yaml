@@ -23,7 +23,13 @@ paper:
   purpose:
   - processor
   - gates
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 5 qubit entries (T1, T2_echo, T2_star); 9 gate entries
+      (CZ, clifford). Sources: Table I (single-qubit parameters); Table II (couplers). Interpretations and values
+      not entered are noted in the field-level notes.'
   notes: 'Connectivity-four fluxonium unit cell with lumped-element resonator couplers (FRF): simultaneous 1Q >99.95%,
     RIP CZ up to 99.44%, static ZZ < 1 kHz, 5-qubit GHZ 90%.'
   tags:

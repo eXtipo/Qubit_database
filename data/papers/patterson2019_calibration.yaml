@@ -23,7 +23,13 @@ paper:
   - University of Oxford
   purpose:
   - gates
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1); 1 gate entry (other:ZX(-pi/2) (CNOT-equivalent)).
+      Sources: Table I; Sec. V Final Results. Interpretations and values not entered are noted in the field-level
+      notes.'
   notes: Cross-resonance calibration between directly coupled coaxmons (control-line crosstalk dominated); ZX(-pi/2)
     97.0(7)% by IRB.
   tags:

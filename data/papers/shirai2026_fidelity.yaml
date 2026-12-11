@@ -19,7 +19,13 @@ paper:
   - University of Tokyo
   purpose:
   - gates
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 3 qubit entries (T1, T2_echo); 1 gate entry (CZ); 2 readout
+      entries. Sources: Table I (device parameters); Sec. IV / Fig. 3; readout table (App.). Interpretations and
+      values not entered are noted in the field-level notes.'
   notes: All-microwave CZ via fixed-frequency transmon coupler (transition-induced phase); CZ 99.7(1)% in 140 ns;
     partial erasure detection on coupler.
   tags:

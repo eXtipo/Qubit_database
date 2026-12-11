@@ -23,7 +23,12 @@ paper:
   - ETH Zurich
   purpose:
   - readout
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo, T2_star). Sources: Table I
+      (device parameters). Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: D1
   description: Transmon with Purcell-filtered readout resonator and reset (m) resonator; all-microwave reset via

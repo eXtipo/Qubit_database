@@ -24,7 +24,12 @@ paper:
   - University of Oxford
   purpose:
   - coherence
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo, T2_star). Sources: Table I;
+      Supplement (different cooldown). Interpretations and values not entered are noted in the field-level notes.'
   notes: 'Coherence and sequential decay of transmon levels up to |4>: decay times 84/41/30/22 us, Ramsey T2 72/32/12/<2
     us for 01..34 transitions.'
   tags:

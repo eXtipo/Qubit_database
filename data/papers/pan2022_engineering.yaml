@@ -28,7 +28,12 @@ paper:
   purpose:
   - noise_study
   - coherence
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 5 device(s): 17 qubit entries (T1, Tphi). Sources: Supp. Table 1 (device
+      parameters and setup). Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: S1
   description: single-sided sapphire die; charge-sensitive qubits with varied pad geometry for parity-switching

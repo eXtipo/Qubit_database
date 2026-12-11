@@ -24,7 +24,12 @@ paper:
   - Microsoft Quantum Lab Copenhagen
   purpose:
   - novel_qubit
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1). Sources: main text. Interpretations
+      and values not entered are noted in the field-level notes.'
   notes: InAs/Al nanowire gatemon in thin NbTiN circuit remains coherent up to 1 T in-plane field; T1 0.57 us at
     1 T.
   tags:

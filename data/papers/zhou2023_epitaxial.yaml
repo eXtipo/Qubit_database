@@ -22,7 +22,12 @@ paper:
   purpose:
   - materials
   - coherence
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv PDF (no LaTeX source). Transcribed 1 device(s): 6 qubit entries (T1, T2_echo). Sources: Table I. Interpretations
+      and values not entered are noted in the field-level notes.'
 devices:
 - id: D1
   description: Six transmons with epitaxial alpha-Ta(110) on a-plane sapphire, wet-etched, Al/AlOx/Al Dolan junctions

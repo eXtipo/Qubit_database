@@ -18,7 +18,12 @@ paper:
   - Michigan State University
   purpose:
   - novel_qubit
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo). Sources: Abstract. Interpretations
+      and values not entered are noted in the field-level notes.'
   notes: 'Meissner transmon: split-junction transmon tuned by Meissner screening currents in adjacent film electrodes;
     best T1 ~50 us, T2 ~40 us.'
   tags:

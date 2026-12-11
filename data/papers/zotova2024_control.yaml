@@ -22,7 +22,13 @@ paper:
   purpose:
   - readout
   - resonators
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo, T2_star). Sources: Sec. Spectroscopy;
+      Sec. Time-domain measurements (Fig. 4b-d). Interpretations and values not entered are noted in the field-level
+      notes.'
 devices:
 - id: D1
   description: 'Flux-tunable transmons read out via compact (~200x200 um) lumped resonators: Al/AlOx/Al parallel-plate
@@ -63,7 +69,9 @@ devices:
       stat: single
       source: {kind: text, location: Sec. Time-domain measurements (Fig. 4b-d)}
     source: {kind: text, location: Sec. Spectroscopy}
-    notes: 'EJ is the combined (SQUID) value; spectroscopy parameters are for transmon 1A, the text does not explicitly name the transmon used for the time-domain T1/T2 data; compact resonator Qi ~1e3-1e4 at single-photon level (text)'
+    notes: EJ is the combined (SQUID) value; spectroscopy parameters are for transmon 1A, the text does not explicitly
+      name the transmon used for the time-domain T1/T2 data; compact resonator Qi ~1e3-1e4 at single-photon level
+      (text)
   gates: []
   readout: []
   resonators: []

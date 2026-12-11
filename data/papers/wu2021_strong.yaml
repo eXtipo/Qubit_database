@@ -66,7 +66,13 @@ paper:
   - University of Science and Technology of China
   purpose:
   - processor
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star); 4 gate entries (average_1q,
+      other:iSWAP-like); 2 readout entries. Sources: Supp. Table (device parameters summary). Interpretations and
+      values not entered are noted in the field-level notes.'
 devices:
 - id: Zuchongzhi
   description: '66-qubit Zuchongzhi processor (56 used for random circuit sampling): tunable transmons with 110

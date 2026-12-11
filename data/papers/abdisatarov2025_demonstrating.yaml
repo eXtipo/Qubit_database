@@ -24,7 +24,12 @@ paper:
   - Old Dominion University
   purpose:
   - noise_study
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1). Sources: Table I (trapped-field T1
+      statistics). Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: D1
   description: Nb transmons capped with Ta (chip sets from Bal 2024) with Al-based JJs; T1 fluctuations vs trapped/applied

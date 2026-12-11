@@ -9480,10 +9480,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1203.4442'
   kind: experiment
   priority: 3
+  reason: reports loaded Q only (2.4e5), not internal Q
 - id: '1206.1296'
   title: Improved qubit bifurcation readout in the straddling regime of circuit QED
   year: 2012
@@ -9491,10 +9492,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1206.1296'
   kind: experiment
   priority: 3
+  reason: numerical study of bifurcation readout; no new device data
 - id: '1407.0985'
   title: Probing the TLS Density of States in SiO Films using Superconducting Lumped Element Resonators
   year: 2014
@@ -9502,10 +9504,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1407.0985'
   kind: experiment
   priority: 3
+  reason: SiO dielectric loss tangents only; no Qi of a qubit-relevant resonator
 - id: '1510.05957'
   title: Loss mechanisms in superconducting thin film microwave resonators
   year: 2015
@@ -9513,10 +9516,12 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1510.05957'
   kind: experiment
   priority: 3
+  reason: Qi only via fitted loss parameters (delta_TLS, delta_c in Table I image); no directly reported
+    Qi
 - id: '1512.02553'
   title: 'Analysis of high quality superconducting resonators: consequences for TLS properties in amorphous
     oxides'

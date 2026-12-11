@@ -14,7 +14,13 @@ paper:
   - RIKEN RQC
   purpose:
   - readout
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_echo, T2_star, Tphi); 1 readout
+      entry. Sources: Table (App. A, qubit parameters); App. A; Abstract / Sec. IV. Interpretations and values not
+      entered are noted in the field-level notes.'
   notes: 'Fast low-leakage readout: assignment error 0.17(1)% with 58-ns pulse, total measurement duration 97(1)
     ns, filter resonator with kappa_eff/2pi = 30.8 MHz.'
   tags:

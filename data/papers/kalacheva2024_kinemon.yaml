@@ -20,7 +20,12 @@ paper:
   - Moscow Institute of Physics and Technology
   purpose:
   - novel_qubit
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 8 qubit entries (T1, T2_echo, T2_star). Sources: Table
+      I (measured parameters). Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: D1
   description: 'Eight kinemons: SQUIDs of an Al/AlOx/Al junction and an ultrathin (8 nm) Al kinetic-inductance wire,

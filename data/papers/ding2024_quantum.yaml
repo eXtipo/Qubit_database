@@ -22,7 +22,12 @@ paper:
   - Yale University
   purpose:
   - error_correction
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_echo, T2_star). Sources: Table
+      of parameters (SI). Interpretations and values not entered are noted in the field-level notes.'
   notes: Kerr-cat qubit (SNAIL) parametrically coupled to high-Q storage cavity; universal oscillator control; frequency-selective
     dissipation removes KCQ-induced cavity dephasing (cavity T2 up to 433 us ~ 2T1).
   tags:

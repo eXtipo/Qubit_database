@@ -23,7 +23,13 @@ paper:
   - Russian Quantum Center
   purpose:
   - gates
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 3 qubit entries (T1, T2_echo, T2_star); 6 gate entries
+      (CZ, clifford, fSim). Sources: Table I (device parameters); main text. Interpretations and values not entered
+      are noted in the field-level notes.'
   notes: 'Two fluxoniums with tunable capacitive coupler: fSim 99.55% (60 ns, XEB), CZ 99.23% (183 ns); 1Q >99.97%
     simultaneous.'
   tags:

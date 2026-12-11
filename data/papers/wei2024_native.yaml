@@ -18,7 +18,13 @@ paper:
   - IBM Quantum
   purpose:
   - gates
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 3 qubit entries (T1, T2_echo); 11 gate entries (CZ, bSWAP,
+      clifford, iSWAP, other:B, other:SWAP, sqrt_iSWAP). Sources: Table I (qubit parameters); Table III (EPG summary).
+      Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: D1
   description: IBM fixed-frequency, fixed-coupling transmon processor (J ~2 MHz); native iSWAP/SWAP/bSWAP/B gates

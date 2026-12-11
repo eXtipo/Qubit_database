@@ -25,7 +25,12 @@ paper:
   - Yale University
   purpose:
   - error_correction
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_echo, T2_star). Sources: Supp.
+      Table (system parameters). Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: D1
   description: GKP qubit in Al coaxial stub cavity with Ta transmon ancilla; QEC gain G = 2.27 +- 0.07 over best

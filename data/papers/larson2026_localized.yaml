@@ -29,7 +29,12 @@ paper:
   - materials
   - novel_qubit
   - resonators
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 4 device(s): 2 qubit entries; 2 resonator entries. Sources: Fig. 3 caption
+      (fit results); Sec. Resonators. Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: R300
   description: WSi kinetic-inductance resonators (distributed and lumped), L_K ~300 pH/sq film

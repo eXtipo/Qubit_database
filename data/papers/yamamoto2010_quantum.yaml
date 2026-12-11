@@ -29,7 +29,13 @@ paper:
   - NEC
   purpose:
   - gates
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star); 2 gate entries (CNOT, CZ).
+      Sources: Device paragraph; Abstract; Fig. S1. Interpretations and values not entered are noted in the field-level
+      notes.'
 devices:
 - id: D1
   description: Two capacitively coupled phase qubits; CZ via the |2> state (non-adiabatic Z pulse) characterized

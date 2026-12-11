@@ -19,7 +19,12 @@ paper:
   - IST Austria
   purpose:
   - novel_qubit
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 8 device(s): 8 qubit entries (T1). Sources: Table I (qubit circuit parameters).
+      Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: A
   description: 2D design; planar Al coil superinductor (74 turns, pitch 0.4 um)

@@ -22,7 +22,12 @@ paper:
   - Karlsruhe Institute of Technology
   purpose:
   - novel_qubit
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo). Sources: main text; Abstract.
+      Interpretations and values not entered are noted in the field-level notes.'
   notes: 'Gralmonium: fluxonium whose junction is a self-structured granular-aluminum nano-junction in a single
     20 nm grAl layer; average T1 10 us, T2 echo 9 us.'
   tags:

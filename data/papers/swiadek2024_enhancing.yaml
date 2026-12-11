@@ -25,7 +25,13 @@ paper:
   - ETH Zurich
   purpose:
   - readout
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo, T2_star); 1 readout entry.
+      Sources: App. (device characterization); Abstract / Fig. 3. Interpretations and values not entered are noted
+      in the field-level notes.'
   notes: 'Dynamic flux pulse reduces qubit-resonator detuning during readout: two-state assignment error 0.25% in
     100 ns integration.'
   tags:

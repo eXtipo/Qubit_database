@@ -25,7 +25,13 @@ paper:
   purpose:
   - gates
   - noise_study
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 3 qubit entries (T1, T2_echo, T2_star); 2 gate entries
+      (CZ, iSWAP). Sources: Table I (device parameters); Abstract. Interpretations and values not entered are noted
+      in the field-level notes.'
   notes: 'Parametric CZ and iSWAP via flux-modulated tunable coupler on one device: error per gate 0.9(0.03)% (CZ)
     and 1.3(0.4)% (iSWAP); errors traced to coupler flux noise and amplitude-dependent frequency fluctuations.'
   tags:

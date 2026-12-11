@@ -26,7 +26,13 @@ paper:
   - University of Colorado Boulder
   purpose:
   - gates
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star); 3 gate entries (CNOT, other:SWAP,
+      other:sqrt_SWAP). Sources: Sec. Experimental setup; Sec. Results. Interpretations and values not entered are
+      noted in the field-level notes.'
 devices:
 - id: D1
   description: Two fixed-frequency transmons with static capacitive (Ising) coupling g/2pi ~1.75 MHz, hanger readout;

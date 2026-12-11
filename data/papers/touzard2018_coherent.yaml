@@ -28,7 +28,12 @@ paper:
   purpose:
   - error_correction
   - novel_qubit
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star). Sources: Table I (mode frequencies
+      and coherence). Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: D1
   description: Al post-cavity storage mode with two-photon dissipation (reservoir mode) stabilizing cat manifold;

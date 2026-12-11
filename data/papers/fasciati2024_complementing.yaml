@@ -18,7 +18,13 @@ paper:
   purpose:
   - novel_qubit
   - gates
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 3 qubit entries (T1, T2_echo, T2_star); 1 gate entry (CZ).
+      Sources: Supplementary Table (device overview); Sec. Sideband transitions; Fig. 4d. Interpretations and values
+      not entered are noted in the field-level notes.'
 devices:
 - id: A
   description: 'Single inductively-shunted transmon (IST): single JJ shunted by a geometric meander inductor, coaxial

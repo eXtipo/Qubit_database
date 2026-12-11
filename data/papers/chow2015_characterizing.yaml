@@ -19,7 +19,13 @@ paper:
   - IBM T.J. Watson
   purpose:
   - processor
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 4 qubit entries (T1, T2_echo); 8 gate entries (2q_clifford,
+      clifford). Sources: Table 1; Sec. 3; Sec. 4; Sec. 4 / Fig. 3. Interpretations and values not entered are noted
+      in the field-level notes.'
   notes: '2x2 transmon lattice (IBM) for arbitrary error detection: fixed-frequency transmons, CR gates via bus
     resonators; 1Q RB ~0.9987, 2Q Clifford RB 0.937-0.965.'
   tags:

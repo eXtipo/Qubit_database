@@ -51,7 +51,13 @@ paper:
   purpose:
   - coherence
   - fabrication
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 14 qubit entries (T1, T2_echo). Sources: Table I (coherence
+      metrics, overlap-junction JJA); Introduction / Sec. III; App. table (Manhattan-style JJA). Interpretations
+      and values not entered are noted in the field-level notes.'
 devices:
 - id: overlap
   description: Fluxonium qubits with overlap-junction JJ and 100-junction JJA superinductor, Ta circuits on 2-inch

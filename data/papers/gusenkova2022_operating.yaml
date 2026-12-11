@@ -33,7 +33,12 @@ paper:
   purpose:
   - novel_qubit
   - noise_study
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 2 qubit entries (T1, T2_echo, T2_star). Sources: Main text
+      (coherence paragraph). Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: gradiometric
   description: Gradiometric fluxonium with two symmetric grAl loops; flux-bias locked at effective half flux

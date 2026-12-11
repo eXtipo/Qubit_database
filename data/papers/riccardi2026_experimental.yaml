@@ -25,7 +25,12 @@ paper:
   - Planckian
   purpose:
   - noise_study
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 4 qubit entries (T1, T2_echo, T2_star). Sources: Table
+      I (Chip 1); SI table (Chip 2). Interpretations and values not entered are noted in the field-level notes.'
   notes: Strong capacitive ZZ (10-350 MHz) between two tunable transmons; dynamical blockade at 19 MHz ZZ.
   tags:
   - ZZ coupling

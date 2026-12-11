@@ -30,7 +30,13 @@ paper:
   purpose:
   - fabrication
   - coherence
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 3 device(s): 3 qubit entries (T1, T2_star, Tphi). Sources: Supp. Table
+      (coherence times for qubits in this study). Interpretations and values not entered are noted in the field-level
+      notes.'
 devices:
 - id: ABAA
   description: Qubits with alternating-bias-assisted-annealed junctions (+-0.8 V, 1 s, 80 C)

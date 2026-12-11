@@ -20,7 +20,12 @@ paper:
   purpose:
   - materials
   - coherence
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1). Sources: Introduction / Results. Interpretations
+      and values not entered are noted in the field-level notes.'
   notes: 'Five transmon capacitor footprints (MOD A-E) on Si: small footprints surface-loss limited (SA interface);
     large footprints saturate near T1 ~ 50 us (Q ~ 1.5M). Per-design Q only in figure.'
   tags:

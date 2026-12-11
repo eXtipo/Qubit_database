@@ -24,7 +24,12 @@ paper:
   purpose:
   - error_correction
   - novel_qubit
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 3 qubit entries (T1, T2_echo, T2_star). Sources: App. table
+      (device parameters). Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: transmon
   description: Single-junction transmon ancilla coupled to Kerr-cat qubit

@@ -18,7 +18,12 @@ paper:
   purpose:
   - materials
   - resonators
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 16 device(s): 16 resonator entries. Sources: Table (ellipsoidal cavities);
+      Table (FWGMRs). Interpretations and values not entered are noted in the field-level notes.'
   notes: Multimode 3D Al resonators separate conductor, surface-dielectric and seam losses; etching 5N5 Al improves
     surface resistance 44x; ellipsoidal cavity Qint up to 1.2e9 (etched 5N5Al TE011). Only best mode per device
     recorded.

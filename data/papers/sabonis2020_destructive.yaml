@@ -22,7 +22,12 @@ paper:
   - Microsoft Quantum Lab Copenhagen
   purpose:
   - novel_qubit
-  extraction: {by: claude, date: 2026-12-11, verified: false}
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1). Sources: main text. Interpretations
+      and values not entered are noted in the field-level notes.'
   notes: Full-shell InAs/Al nanowire transmon in low EJ/EC regime; destructive Little-Parks lobes; T1 2.5 us at
     B=0, 0.5 us in first lobe (B=100 mT).
   tags:
