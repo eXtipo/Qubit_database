@@ -1,0 +1,59 @@
+paper:
+  key: sabonis2020_destructive
+  title: Destructive Little-Parks Effect in a Full-Shell Nanowire-Based Transmon
+  authors:
+  - Deividas Sabonis
+  - Oscar Erlandsson
+  - Anders Kringhøj
+  - Bernard van Heck
+  - Thorvald W. Larsen
+  - Ivana Petkovic
+  - Peter Krogstrup
+  - Karl D. Petersson
+  - Charles M. Marcus
+  year: 2020
+  journal: Physical Review Letters
+  publication_date: 2020-10-09
+  arxiv: '2005.01748'
+  arxiv_date: 2020-05-04
+  doi: 10.1103/physrevlett.125.156804
+  institutions:
+  - Niels Bohr Institute
+  - Microsoft Quantum Lab Copenhagen
+  purpose:
+  - novel_qubit
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: Full-shell InAs/Al nanowire transmon in low EJ/EC regime; destructive Little-Parks lobes; T1 2.5 us at
+    B=0, 0.5 us in first lobe (B=100 mT).
+  tags:
+  - full-shell nanowire
+  - Little-Parks
+  - gatemon
+devices:
+- id: D1
+  description: Full-shell InAs/Al nanowire transmon in NbTiN circuit on Si with HfO2 gate dielectric
+  materials:
+    substrate: silicon
+    substrate_detail: high resistivity
+    base_metal: NbTiN
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: InAs_nanowire
+    junction_style: nanowire
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: gatemon
+    subtype: full-shell nanowire
+    frequency_GHz: 4.53
+    operating_point: zeroth Little-Parks lobe (B=0)
+    source: {kind: text, location: main text}
+    notes: 'first lobe B=100 mT: f 3.75 GHz, T1 0.5 us'
+    coherence:
+    - quantity: T1
+      value_us: 2.5
+      stat: single
+      source: {kind: text, location: main text}
+  gates: []
+  readout: []
+  resonators: []

@@ -1,0 +1,64 @@
+paper:
+  key: rieger2022_granular
+  title: Granular aluminium nanojunction fluxonium qubit
+  authors:
+  - D. Rieger
+  - S. Günzler
+  - M. Spiecker
+  - P. Paluch
+  - P. Winkel
+  - L. Hahn
+  - J. K. Hohmann
+  - A. Bacher
+  - W. Wernsdorfer
+  - I. M. Pop
+  year: 2022
+  journal: Nature Materials
+  publication_date: 2022-12-08
+  arxiv: '2202.01776'
+  arxiv_date: 2022-02-03
+  doi: 10.1038/s41563-022-01417-9
+  institutions:
+  - Karlsruhe Institute of Technology
+  purpose:
+  - novel_qubit
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Gralmonium: fluxonium whose junction is a self-structured granular-aluminum nano-junction in a single
+    20 nm grAl layer; average T1 10 us, T2 echo 9 us.'
+  tags:
+  - granular aluminum
+  - nano-junction
+  - fluxonium
+devices:
+- id: D1
+  description: 'Gralmonium: grAl superinductor + grAl nano-junction, stripline antenna resonator, single grAl layer
+    on c-plane sapphire'
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    surface_treatment:
+    - ion_mill
+    base_metal: other:granular Al
+    junction_material: other:grAl nano-junction
+    superinductor: granular_al
+    fab_notes: 20 nm grAl (1.5 kOhm/sq) deposited at zero angle in dynamic O2; Ar/O2 Kaufmann descum before deposition
+  environment: {}
+  qubits:
+  - id: Q
+    type: fluxonium
+    subtype: gralmonium
+    tunable: true
+    operating_point: half flux
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 10
+      stat: mean
+      source: {kind: abstract, location: Abstract}
+    - quantity: T2_echo
+      value_us: 9
+      stat: mean
+      source: {kind: abstract, location: Abstract}
+  gates: []
+  readout: []
+  resonators: []

@@ -1,0 +1,77 @@
+paper:
+  key: patterson2019_calibration
+  title: Calibration of a Cross-Resonance Two-Qubit Gate Between Directly Coupled Transmons
+  authors:
+  - A.D. Patterson
+  - J. Rahamim
+  - T. Tsunoda
+  - P.A. Spring
+  - S. Jebari
+  - K. Ratter
+  - M. Mergenthaler
+  - G. Tancredi
+  - B. Vlastakis
+  - M. Esposito
+  - P.J. Leek
+  year: 2019
+  journal: Physical Review Applied
+  publication_date: 2019-12-05
+  arxiv: '1905.05670'
+  arxiv_date: 2019-05-14
+  doi: 10.1103/physrevapplied.12.064013
+  institutions:
+  - University of Oxford
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: Cross-resonance calibration between directly coupled coaxmons (control-line crosstalk dominated); ZX(-pi/2)
+    97.0(7)% by IRB.
+  tags:
+  - cross-resonance
+  - coaxmon
+devices:
+- id: D1
+  description: Two statically coupled coaxial transmons (coaxmons)
+  n_qubits_on_chip: 2
+  environment: {architecture: coaxial}
+  qubits:
+  - id: Q1
+    type: transmon
+    subtype: coaxmon
+    tunable: false
+    frequency_GHz: 6.509
+    anharmonicity_MHz: -300
+    source: {kind: table, location: Table I}
+    notes: T2 25.1 us (type not specified)
+    coherence:
+    - quantity: T1
+      value_us: 16.2
+      stat: single
+      source: {kind: table, location: Table I}
+  - id: Q2
+    type: transmon
+    subtype: coaxmon
+    tunable: false
+    frequency_GHz: 5.963
+    anharmonicity_MHz: -314
+    source: {kind: table, location: Table I}
+    notes: T2 35.2 us (type not specified)
+    coherence:
+    - quantity: T1
+      value_us: 23.9
+      stat: single
+      source: {kind: table, location: Table I}
+  gates:
+  - kind: two
+    name: other:ZX(-pi/2) (CNOT-equivalent)
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.97
+    uncertainty: 0.007
+    method: irb
+    mechanism: cross_resonance
+    coupler: direct capacitive
+    source: {kind: text, location: Sec. V Final Results}
+  readout: []
+  resonators: []

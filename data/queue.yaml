@@ -8932,10 +8932,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1711.07961'
   kind: experiment
   priority: 3
+  record: luthi2018_evolution
 - id: '1901.05352'
   title: 'Correlating decoherence in transmon qubits: Low frequency noise by single fluctuators'
   year: 2019
@@ -8943,10 +8944,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1901.05352'
   kind: experiment
   priority: 3
+  record: schlor2019_correlating
 - id: '1905.05670'
   title: Calibration of the cross-resonance two-qubit gate between directly-coupled transmons
   year: 2019
@@ -8954,10 +8956,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1905.05670'
   kind: experiment
   priority: 3
+  record: patterson2019_calibration
 - id: '2005.01748'
   title: Destructive Little-Parks Effect in a Full-Shell Nanowire-based Transmon
   year: 2020
@@ -8965,10 +8968,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2005.01748'
   kind: experiment
   priority: 3
+  record: sabonis2020_destructive
 - id: '2005.02630'
   title: Fast parametric two-qubit gates with suppressed residual interaction using a parity-violated
     superconducting qubit
@@ -8977,10 +8981,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2005.02630'
   kind: experiment
   priority: 3
+  record: noguchi2020_fast
 - id: '2005.05696'
   title: Benchmarking the noise sensitivity of different parametric two-qubit gates in a single superconducting
     quantum computing platform
@@ -8989,10 +8994,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2005.05696'
   kind: experiment
   priority: 3
+  record: ganzhorn2020_benchmarking
 - id: '2007.13756'
   title: Floquet-engineered enhancement of coherence times in a driven fluxonium qubit
   year: 2020
@@ -9000,10 +9006,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2007.13756'
   kind: experiment
   priority: 3
+  record: mundada2020_floquet
 - id: '2101.05194'
   title: Magnetic-Field-Compatible Superconducting Transmon Qubit
   year: 2021
@@ -9011,10 +9018,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2101.05194'
   kind: experiment
   priority: 3
+  record: kringhj2021_magnetic
 - id: '2103.07970'
   title: Effects of surface treatments on flux tunable transmon qubits
   year: 2021
@@ -9022,10 +9030,12 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2103.07970'
   kind: experiment
   priority: 3
+  reason: surface-treatment comparison; coherence changes reported relative/in figures, no absolute headline
+    values in text
 - id: '2106.09034'
   title: Optical Direct Write of Dolan--Niemeyer-Bridge Junctions for Transmon Qubits
   year: 2021
@@ -9033,10 +9043,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2106.09034'
   kind: experiment
   priority: 3
+  record: monroe2021_optical
 - id: '2202.01776'
   title: 'Gralmonium: Granular Aluminum Nano-Junction Fluxonium Qubit'
   year: 2022
@@ -9044,10 +9055,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2202.01776'
   kind: experiment
   priority: 3
+  record: rieger2022_granular
 - id: '2203.16302'
   title: High fidelity two-qubit gates on fluxoniums using a tunable coupler
   year: 2022
@@ -9055,10 +9067,11 @@
   collections:
   - arxiv-search
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2203.16302'
   kind: experiment
   priority: 3
+  record: moskalenko2022_fidelity
 - id: '2204.11829'
   title: Demonstration of the Two-Fluxonium Cross-Resonance Gate
   year: 2022

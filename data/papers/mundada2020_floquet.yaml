@@ -1,0 +1,53 @@
+paper:
+  key: mundada2020_floquet
+  title: Floquet-Engineered Enhancement of Coherence Times in a Driven Fluxonium Qubit
+  authors:
+  - Pranav S. Mundada
+  - András Gyenis
+  - Ziwen Huang
+  - Jens Koch
+  - Andrew A. Houck
+  year: 2020
+  journal: Physical Review Applied
+  publication_date: 2020-11-16
+  arxiv: '2007.13756'
+  arxiv_date: 2020-07-27
+  doi: 10.1103/physrevapplied.14.054033
+  institutions:
+  - Princeton University
+  purpose:
+  - coherence
+  - novel_qubit
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Floquet-engineered dynamical sweet spot in a flux-modulated fluxonium: 40x Ramsey enhancement at Phi=0.451
+    (0.63 -> 23 us) at the cost of 3.5x lower T1.'
+  tags:
+  - Floquet
+  - dynamical sweet spot
+  - fluxonium
+devices:
+- id: D1
+  description: Fluxonium with Ta-based coplanar readout resonator (7.30 GHz)
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: fluxonium
+    tunable: true
+    operating_point: half flux (undriven)
+    source: {kind: table, location: Table I}
+    notes: 'at Phi=0.451 Phi0: undriven T1 91, T2R 0.63 us; driven (dynamical sweet spot) T1 26, T2R 23 us'
+    coherence:
+    - quantity: T1
+      value_us: 162
+      uncertainty_us: 15
+      stat: single
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 76
+      uncertainty_us: 5
+      stat: single
+      source: {kind: table, location: Table I}
+  gates: []
+  readout: []
+  resonators: []

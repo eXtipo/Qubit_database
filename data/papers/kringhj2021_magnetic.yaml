@@ -1,0 +1,60 @@
+paper:
+  key: kringhj2021_magnetic
+  title: Magnetic-Field-Compatible Superconducting Transmon Qubit
+  authors:
+  - A. Kringhøj
+  - T. W. Larsen
+  - O. Erlandsson
+  - W. Uilhoorn
+  - J.G. Kroll
+  - M. Hesselberg
+  - R.P.G. McNeil
+  - P. Krogstrup
+  - L. Casparis
+  - C.M. Marcus
+  - K.D. Petersson
+  year: 2021
+  journal: Physical Review Applied
+  publication_date: 2021-05-03
+  arxiv: '2101.05194'
+  arxiv_date: 2021-01-13
+  doi: 10.1103/physrevapplied.15.054001
+  institutions:
+  - Niels Bohr Institute
+  - Microsoft Quantum Lab Copenhagen
+  purpose:
+  - novel_qubit
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: InAs/Al nanowire gatemon in thin NbTiN circuit remains coherent up to 1 T in-plane field; T1 0.57 us at
+    1 T.
+  tags:
+  - gatemon
+  - magnetic field
+  - nanowire
+devices:
+- id: D1
+  description: Gatemon with InAs nanowire (two-facet Al shell) in 20 nm NbTiN circuit on Si with local HfO2
+  materials:
+    substrate: silicon
+    substrate_detail: high resistivity
+    base_metal: NbTiN
+    etch: dry_rie
+    junction_material: InAs_nanowire
+    junction_style: nanowire
+    fab_notes: 20 nm NbTiN, Cl-based dry etch; 5 nm ALD HfO2; ~100 nm Al shell segment wet-etched for junction;
+      RF mill + 200 nm sputtered NbTiN contacts
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: gatemon
+    tunable: true
+    operating_point: B = 1 T in-plane
+    source: {kind: text, location: main text}
+    coherence:
+    - quantity: T1
+      value_us: 0.57
+      stat: single
+      source: {kind: text, location: main text}
+  gates: []
+  readout: []
+  resonators: []

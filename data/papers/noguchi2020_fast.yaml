@@ -1,0 +1,119 @@
+paper:
+  key: noguchi2020_fast
+  title: Fast parametric two-qubit gates with suppressed residual interaction using the second-order nonlinearity
+    of a cubic transmon
+  authors:
+  - Atsushi Noguchi
+  - Alto Osada
+  - Shumpei Masuda
+  - Shingo Kono
+  - Kentaro Heya
+  - Samuel Piotr Wolski
+  - Hiroki Takahashi
+  - Takanori Sugiyama
+  - Dany Lachance-Quirion
+  - Yasunobu Nakamura
+  year: 2020
+  journal: Physical Review A
+  publication_date: 2020-12-11
+  arxiv: '2005.02630'
+  arxiv_date: 2020-05-06
+  doi: 10.1103/physreva.102.062408
+  institutions:
+  - University of Tokyo
+  purpose:
+  - gates
+  - novel_qubit
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Parity-violated "cubic transmon" (capacitively shunted asymmetric JJ loop under flux) enables first-order
+    sideband two-qubit gates with a transmon: CZ 0.971, iSWAP 0.958, SWAP 0.962 (IRB), residual ZZ cancelled by
+    CW drive.'
+  tags:
+  - cubic transmon
+  - sideband gates
+  - ZZ cancellation
+devices:
+- id: D1
+  description: Cubic transmon (asymmetric three-junction loop) coupled to single-junction transmon
+  n_qubits_on_chip: 2
+  materials: {substrate: silicon, base_metal: Nb, junction_material: Al/AlOx/Al, airbridges: true}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: C
+    type: other:cubic transmon (parity-violated csfq-like)
+    tunable: true
+    coherence:
+    - quantity: T1
+      value_us: 3.9
+      stat: single
+      source: {kind: text, location: main text}
+    - quantity: T2_star
+      value_us: 0.6
+      stat: single
+      source: {kind: text, location: main text}
+    - quantity: T2_echo
+      value_us: 1.5
+      stat: single
+      source: {kind: text, location: main text}
+  - id: T
+    type: transmon
+    tunable: false
+    coherence:
+    - quantity: T1
+      value_us: 4.0
+      stat: single
+      source: {kind: text, location: main text}
+    - quantity: T2_star
+      value_us: 2.3
+      stat: single
+      source: {kind: text, location: main text}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - C
+    fidelity: 0.963
+    uncertainty: 0.001
+    method: rb
+    source: {kind: text, location: main text}
+  - kind: single
+    name: clifford
+    qubits:
+    - T
+    fidelity: 0.977
+    uncertainty: 0.001
+    method: rb
+    source: {kind: text, location: main text}
+  - kind: two
+    name: CZ
+    qubits:
+    - C
+    - T
+    fidelity: 0.971
+    uncertainty: 0.002
+    method: irb
+    mechanism: microwave_activated
+    source: {kind: text, location: main text}
+    notes: first-order inter-qubit sideband via flux-biased parity-violated qubit
+  - kind: two
+    name: iSWAP
+    qubits:
+    - C
+    - T
+    fidelity: 0.958
+    uncertainty: 0.001
+    method: irb
+    mechanism: microwave_activated
+    source: {kind: text, location: main text}
+  - kind: two
+    name: other:SWAP
+    qubits:
+    - C
+    - T
+    fidelity: 0.962
+    uncertainty: 0.001
+    method: irb
+    mechanism: microwave_activated
+    source: {kind: text, location: main text}
+  readout: []
+  resonators: []

@@ -1,0 +1,58 @@
+paper:
+  key: schlor2019_correlating
+  title: 'Correlating Decoherence in Transmon Qubits: Low Frequency Noise by Single Fluctuators'
+  authors:
+  - Steffen Schlör
+  - Jürgen Lisenfeld
+  - Clemens Müller
+  - Alexander Bilmes
+  - Andre Schneider
+  - David P. Pappas
+  - Alexey V. Ustinov
+  - Martin Weides
+  year: 2019
+  journal: Physical Review Letters
+  publication_date: 2019-11-08
+  arxiv: '1901.05352'
+  arxiv_date: 2019-01-16
+  doi: 10.1103/physrevlett.123.190502
+  institutions:
+  - Karlsruhe Institute of Technology
+  - IBM Research Zurich
+  purpose:
+  - noise_study
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Long-term simultaneous monitoring of T1, T2R, T2E and frequency of a fixed-frequency transmon: burst noise
+    from single TLS fluctuators coupled to thermally activated TLS; T1 12-80 us and T2R 4-90 us over all cooldowns.'
+  tags:
+  - TLS
+  - fluctuations
+  - burst noise
+devices:
+- id: D1
+  description: Non-tunable transmon (EJ/EC = 78)
+  environment: {}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.75
+    source: {kind: text, location: Results}
+    coherence:
+    - quantity: T1
+      range_us:
+      - 12
+      - 80
+      stat: typical
+      source: {kind: text, location: Results}
+      notes: range over all cooldowns
+    - quantity: T2_star
+      range_us:
+      - 4
+      - 90
+      stat: typical
+      source: {kind: text, location: Results}
+      notes: Ramsey, range over all cooldowns
+  gates: []
+  readout: []
+  resonators: []

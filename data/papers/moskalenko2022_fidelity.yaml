@@ -1,0 +1,165 @@
+paper:
+  key: moskalenko2022_fidelity
+  title: High fidelity two-qubit gates on fluxoniums using a tunable coupler
+  authors:
+  - Ilya N. Moskalenko
+  - Ilya A. Simakov
+  - Nikolay N. Abramov
+  - Alexander A. Grigorev
+  - Dmitry O. Moskalev
+  - Anastasiya A. Pishchimova
+  - Nikita S. Smirnov
+  - Evgeniy V. Zikiy
+  - Ilya A. Rodionov
+  - Ilya S. Besedin
+  year: 2022
+  journal: npj Quantum Information
+  publication_date: 2022-11-08
+  arxiv: '2203.16302'
+  arxiv_date: 2022-03-30
+  doi: 10.1038/s41534-022-00644-x
+  institutions:
+  - NUST MISIS
+  - Russian Quantum Center
+  purpose:
+  - gates
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'Two fluxoniums with tunable capacitive coupler: fSim 99.55% (60 ns, XEB), CZ 99.23% (183 ns); 1Q >99.97%
+    simultaneous.'
+  tags:
+  - fluxonium
+  - tunable coupler
+  - fSim
+devices:
+- id: D1
+  description: Three capacitively coupled fluxonium-like circuits on silicon (A, B computational; S coupler)
+  n_qubits_on_chip: 3
+  materials: {substrate: silicon}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.688224
+    EL_GHz: 0.835
+    EJ_GHz: 2.052
+    operating_point: flux degeneracy point
+    source: {kind: table, location: Table I (device parameters)}
+    notes: computational fluxonium
+    coherence:
+    - quantity: T1
+      value_us: 87
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 51
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 107
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+  - id: B
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.664763
+    EL_GHz: 0.835
+    EJ_GHz: 2.061
+    operating_point: flux degeneracy point
+    source: {kind: table, location: Table I (device parameters)}
+    notes: computational fluxonium
+    coherence:
+    - quantity: T1
+      value_us: 86
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 76
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 93
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+  - id: S
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.750123
+    EL_GHz: 0.858
+    EJ_GHz: 1.989
+    operating_point: flux degeneracy point
+    source: {kind: table, location: Table I (device parameters)}
+    notes: third fluxonium-like circuit (S) on chip
+    coherence:
+    - quantity: T1
+      value_us: 172
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 113
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 146
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - A
+    fidelity: 0.9998
+    method: rb
+    duration_ns: 13.3
+    simultaneous: false
+    source: {kind: text, location: main text}
+  - kind: single
+    name: clifford
+    qubits:
+    - B
+    fidelity: 0.99977
+    method: rb
+    duration_ns: 13.3
+    simultaneous: false
+    source: {kind: text, location: main text}
+  - kind: single
+    name: clifford
+    qubits:
+    - A
+    fidelity: 0.99969
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: text, location: main text}
+  - kind: single
+    name: clifford
+    qubits:
+    - B
+    fidelity: 0.9997
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: text, location: main text}
+  - kind: two
+    name: fSim
+    qubits:
+    - A
+    - B
+    fidelity: 0.9955
+    uncertainty: 0.0004
+    method: xeb
+    duration_ns: 60
+    mechanism: tunable_coupler
+    coupler: tunable capacitive coupler
+    source: {kind: text, location: main text}
+  - kind: two
+    name: CZ
+    qubits:
+    - A
+    - B
+    fidelity: 0.9923
+    uncertainty: 0.0004
+    duration_ns: 183.3
+    mechanism: tunable_coupler
+    coupler: tunable capacitive coupler
+    source: {kind: text, location: main text}
+  readout: []
+  resonators: []

@@ -1,0 +1,191 @@
+paper:
+  key: luthi2018_evolution
+  title: Evolution of Nanowire Transmon Qubits and Their Coherence in a Magnetic Field
+  authors:
+  - F. Luthi
+  - T. Stavenga
+  - O. W. Enzing
+  - A. Bruno
+  - C. Dickel
+  - N. K. Langford
+  - M. A. Rol
+  - T. S. Jespersen
+  - J. Nygård
+  - P. Krogstrup
+  - L. DiCarlo
+  year: 2018
+  journal: Physical Review Letters
+  publication_date: 2018-03-09
+  arxiv: '1711.07961'
+  arxiv_date: 2017-11-21
+  doi: 10.1103/physrevlett.120.100502
+  institutions:
+  - QuTech / TU Delft
+  - Niels Bohr Institute
+  purpose:
+  - novel_qubit
+  - noise_study
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+  notes: 'InAs nanowire transmons/gatemons in NbTiN circuits: coherence up to T1 ~20 us, T2 echo ~30 us at zero
+    field; operation up to ~70 mT in-plane field. Zero-field (shielded) devices recorded; ranges are fluctuation
+    ranges.'
+  tags:
+  - nanowire transmon
+  - gatemon
+  - magnetic field
+devices:
+- id: D1
+  description: InAs-nanowire Josephson junction transmons (some gate-tunable, some flux-tunable) in NbTiN cQED circuits,
+    measured in magnetic shields
+  materials:
+    substrate: silicon
+    substrate_detail: high resistivity
+    base_metal: NbTiN
+    etch: dry_rie
+    junction_material: InAs_nanowire
+    junction_style: nanowire
+  environment: {architecture: 2d_planar, magnetic_shielding: true, ir_shielding: true, notes: 'two Cryophy layers,
+      Al shield, SiC/Stycast-coated Cu cup'}
+  qubits:
+  - id: QC
+    type: gatemon
+    subtype: nanowire transmon (single junction)
+    coherence:
+    - quantity: T1
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      range_us:
+      - 15.0
+      - 20.0
+    - quantity: T2_echo
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      range_us:
+      - 15.0
+      - 20.0
+    source: {kind: table, location: Supplementary Table (device overview)}
+    frequency_GHz: 7.08
+    notes: 2 frequencies; T2* 10-15 us
+  - id: QH
+    type: gatemon
+    subtype: single-junction, ungated
+    coherence:
+    - quantity: T1
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      range_us:
+      - 7.0
+      - 10.0
+    - quantity: T2_echo
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      range_us:
+      - 6.0
+      - 8.0
+    source: {kind: table, location: Supplementary Table (device overview)}
+    frequency_GHz: 6.815
+  - id: QJ
+    type: gatemon
+    subtype: flux-tunable (nanowire SQUID), at sweet spot
+    coherence:
+    - quantity: T1
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      range_us:
+      - 10.0
+      - 20.0
+    - quantity: T2_echo
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      value_us: 30.0
+    source: {kind: table, location: Supplementary Table (device overview)}
+    frequency_GHz: 4.9
+    notes: main-text device
+  - id: QK
+    type: gatemon
+    subtype: single-junction, ungated
+    coherence:
+    - quantity: T1
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      range_us:
+      - 2.5
+      - 3.0
+    - quantity: T2_echo
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      range_us:
+      - 1.7
+      - 2.1
+    source: {kind: table, location: Supplementary Table (device overview)}
+    frequency_GHz: 5.68
+  - id: Q1
+    type: gatemon
+    subtype: gatemon
+    coherence:
+    - quantity: T1
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      value_us: 5.0
+    - quantity: T2_echo
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      value_us: 1.0
+    source: {kind: table, location: Supplementary Table (device overview)}
+    frequency_GHz: 7.62
+    notes: T2 ~1 us
+  - id: Q4
+    type: gatemon
+    subtype: single-junction, ungated
+    coherence:
+    - quantity: T1
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      range_us:
+      - 7.0
+      - 10.0
+    - quantity: T2_echo
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      value_us: 4.0
+    source: {kind: table, location: Supplementary Table (device overview)}
+    frequency_GHz: 4.48
+    notes: T2 ~4 us
+  - id: Q5
+    type: gatemon
+    subtype: gatemon
+    coherence:
+    - quantity: T1
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      range_us:
+      - 4.0
+      - 7.0
+    - quantity: T2_echo
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      range_us:
+      - 1.0
+      - 2.0
+    source: {kind: table, location: Supplementary Table (device overview)}
+    notes: f 5.4-5.8 GHz
+  - id: Q6
+    type: gatemon
+    subtype: flux tunable, at sweet spot
+    coherence:
+    - quantity: T1
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      range_us:
+      - 4.0
+      - 5.0
+    - quantity: T2_echo
+      stat: typical
+      source: {kind: table, location: Supplementary Table (device overview)}
+      value_us: 1.0
+    source: {kind: table, location: Supplementary Table (device overview)}
+    frequency_GHz: 7.62
+    notes: T2 ~1 us
+  gates: []
+  readout: []
+  resonators: []
