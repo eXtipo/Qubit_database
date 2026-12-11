@@ -1,0 +1,214 @@
+paper:
+  key: bakr2024_multiplexed
+  title: Multiplexed Readout of Superconducting Qubits Using a 3D Re-entrant Cavity Filter
+  authors:
+  - Mustafa Bakr
+  - Simone D. Fasciati
+  - Shuxiang Cao
+  - Giulio Campanaro
+  - James Wills
+  - Mohammed Alghadeer
+  - Michele Piscitelli
+  - Boris Shteynas
+  - Vivek Chidambaram
+  - Peter J. Leek
+  year: 2024
+  arxiv: '2412.14853'
+  arxiv_date: 2024-12-19
+  institutions:
+  - University of Oxford
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 4 qubit entries (T1, T2_echo, T2_star); 4 gate entries
+      (average_1q); 4 readout entries. Sources: Table I (device parameters); Table II (readout properties). Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Four flux-tunable coaxial transmons with on-chip readout resonators capacitively coupled to an out-of-plane
+    3D re-entrant cavity filter (multiplexed Purcell filter)
+  materials: {substrate: silicon, fab_notes: 'double-sided: qubits and resonators on opposing sides of the substrate'}
+  environment: {architecture: coaxial, purcell_filter: true}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 6.034
+    anharmonicity_MHz: -221.0
+    coherence:
+    - quantity: T1
+      value_us: 49.0
+      uncertainty_us: 8.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 23.0
+      uncertainty_us: 3.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 33.0
+      uncertainty_us: 3.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    source: {kind: table, location: Table I (device parameters)}
+    notes: coaxmon at flux sweet spot
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.658
+    anharmonicity_MHz: -218.0
+    coherence:
+    - quantity: T1
+      value_us: 50.0
+      uncertainty_us: 7.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 37.0
+      uncertainty_us: 5.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 45.0
+      uncertainty_us: 5.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    source: {kind: table, location: Table I (device parameters)}
+    notes: coaxmon at flux sweet spot
+  - id: Q3
+    type: transmon
+    tunable: true
+    frequency_GHz: 6.025
+    anharmonicity_MHz: -221.0
+    coherence:
+    - quantity: T1
+      value_us: 52.0
+      uncertainty_us: 7.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 33.0
+      uncertainty_us: 4.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 38.0
+      uncertainty_us: 3.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    source: {kind: table, location: Table I (device parameters)}
+    notes: coaxmon at flux sweet spot
+  - id: Q4
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.69
+    anharmonicity_MHz: -217.0
+    coherence:
+    - quantity: T1
+      value_us: 47.0
+      uncertainty_us: 7.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 39.0
+      uncertainty_us: 6.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 46.0
+      uncertainty_us: 5.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    source: {kind: table, location: Table I (device parameters)}
+    notes: coaxmon at flux sweet spot
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q1
+    fidelity: 0.9992
+    stat: single
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table I (device parameters)}
+    notes: RB separately on each qubit, gate set {I, +-X/2, +-Y/2}
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q2
+    fidelity: 0.9996
+    stat: single
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table I (device parameters)}
+    notes: RB separately on each qubit, gate set {I, +-X/2, +-Y/2}
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q3
+    fidelity: 0.9996
+    stat: single
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table I (device parameters)}
+    notes: RB separately on each qubit, gate set {I, +-X/2, +-Y/2}
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q4
+    fidelity: 0.9977
+    stat: single
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table I (device parameters)}
+    notes: RB separately on each qubit, gate set {I, +-X/2, +-Y/2}
+  readout:
+  - qubits:
+    - Q1
+    fidelity: 0.984
+    definition: assignment
+    stat: single
+    duration_ns: 1000.0
+    method: dispersive
+    multiplexed: true
+    source: {kind: table, location: Table II (readout properties)}
+    notes: Pc = [P(g|0)+P(e|pi)]/2 = (99.2+97.5)/2 %, simultaneous readout with heralding; 1 us integration; no
+      parametric amplifier; 3D re-entrant cavity multiplexed Purcell filter
+  - qubits:
+    - Q2
+    fidelity: 0.986
+    definition: assignment
+    stat: single
+    duration_ns: 1000.0
+    method: dispersive
+    multiplexed: true
+    source: {kind: table, location: Table II (readout properties)}
+    notes: Pc = [P(g|0)+P(e|pi)]/2 = (99.4+97.8)/2 %, simultaneous readout with heralding; 1 us integration; no
+      parametric amplifier; 3D re-entrant cavity multiplexed Purcell filter
+  - qubits:
+    - Q3
+    fidelity: 0.986
+    definition: assignment
+    stat: single
+    duration_ns: 1000.0
+    method: dispersive
+    multiplexed: true
+    source: {kind: table, location: Table II (readout properties)}
+    notes: Pc = [P(g|0)+P(e|pi)]/2 = (99.5+97.7)/2 %, simultaneous readout with heralding; 1 us integration; no
+      parametric amplifier; 3D re-entrant cavity multiplexed Purcell filter
+  - qubits:
+    - Q4
+    fidelity: 0.987
+    definition: assignment
+    stat: single
+    duration_ns: 1000.0
+    method: dispersive
+    multiplexed: true
+    source: {kind: table, location: Table II (readout properties)}
+    notes: Pc = [P(g|0)+P(e|pi)]/2 = (99.4+98.0)/2 %, simultaneous readout with heralding; 1 us integration; no
+      parametric amplifier; 3D re-entrant cavity multiplexed Purcell filter
+  resonators: []

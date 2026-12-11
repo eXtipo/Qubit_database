@@ -9834,10 +9834,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2412.14853'
   kind: experiment
   priority: 3
+  record: bakr2024_multiplexed
 - id: '2412.17454'
   title: Sensitivity-Adapted Closed-Loop Optimization for High-Fidelity Controlled-Z Gates in Superconducting
     Qubits
@@ -9846,10 +9847,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2412.17454'
   kind: experiment
   priority: 3
+  record: glaser2024_sensitivity
 - id: '2501.18319'
   title: Direct Implementation of High-Fidelity Three-Qubit Gates for Superconducting Processor with Tunable
     Couplers

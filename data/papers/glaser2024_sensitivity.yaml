@@ -1,0 +1,124 @@
+paper:
+  key: glaser2024_sensitivity
+  title: Sensitivity-Adapted Closed-Loop Optimization for High-Fidelity Controlled-Z Gates in Superconducting Qubits
+  authors:
+  - Niklas J. Glaser
+  - Federico A. Roy
+  - Ivan Tsitsilin
+  - Leon Koch
+  - Niklas Bruckmoser
+  - Johannes Schirk
+  - João H. Romeiro
+  - Gerhard B. P. Huber
+  - Florian Wallner
+  - Malay Singh
+  - Gleb Krylov
+  - Achim Marx
+  - Lasse Södergren
+  - Christian M. F. Schneider
+  - Max Werninghaus
+  - Stefan Filipp
+  year: 2024
+  arxiv: '2412.17454'
+  arxiv_date: 2024-12-23
+  institutions:
+  - Technical University of Munich
+  - Walther-Meissner-Institut
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_echo, T2_star); 3 gate entries
+      (CZ, average_1q). Sources: Table I (device parameters); Table II (optimized gate performance). Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Two fixed-frequency transmons coupled via a strongly interacting flux-tunable coupler; closed-loop
+    CMA-ES optimized CZ pulses with flux pre-distortion
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.115
+    anharmonicity_MHz: -261.0
+    coherence:
+    - quantity: T1
+      value_us: 51.0
+      uncertainty_us: 6.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 90.0
+      uncertainty_us: 30.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 23.0
+      uncertainty_us: 3.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    source: {kind: table, location: Table I (device parameters)}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.651
+    anharmonicity_MHz: -275.0
+    coherence:
+    - quantity: T1
+      value_us: 125.0
+      uncertainty_us: 25.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 30.0
+      uncertainty_us: 4.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 6.6
+      uncertainty_us: 1.4
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    source: {kind: table, location: Table I (device parameters)}
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q1
+    fidelity: 0.9993
+    uncertainty: 0.0001
+    stat: single
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Table I (device parameters)}
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q2
+    fidelity: 0.997
+    uncertainty: 0.001
+    stat: single
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Table I (device parameters)}
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9991
+    uncertainty: 0.001
+    stat: best
+    method: irb
+    duration_ns: 64.0
+    mechanism: tunable_coupler
+    coupler: flux-tunable transmon coupler (3.7-6.3 GHz)
+    source: {kind: table, location: Table II (optimized gate performance)}
+    notes: PiCoS pulse with flux pre-compensation, error 0.09(10)%; Fourier-series with pre-compensation 0.21(9)%,
+      Fourier 60 ns 0.25(9)%, Gaussian-square 4.79(19)%
+  readout: []
+  resonators: []
