@@ -1,0 +1,367 @@
+paper:
+  key: wang2025_coherence
+  title: High-coherence fluxonium qubits manufactured with a wafer-scale-uniformity process
+  authors:
+  - Fei Wang
+  - Kannan Lu
+  - Huijuan Zhan
+  - Lu Ma
+  - Feng Wu
+  - Hantao Sun
+  - Hao Deng
+  - Yang Bai
+  - Feng Bao
+  - Xu Chang
+  - Ran Gao
+  - Xun Gao
+  - Guicheng Gong
+  - Lijuan Hu
+  - Ruizi Hu
+  - Honghong Ji
+  - Xizheng Ma
+  - Liyong Mao
+  - Zhijun Song
+  - Chengchun Tang
+  - Hongcheng Wang
+  - Tenghui Wang
+  - Ziang Wang
+  - Tian Xia
+  - Hongxin Xu
+  - Ze Zhan
+  - Gengyan Zhang
+  - Tao Zhou
+  - Mengyu Zhu
+  - Qingbin Zhu
+  - Shasha Zhu
+  - Xing Zhu
+  - Yaoyun Shi
+  - Hui-Hai Zhao
+  - Chunqing Deng
+  year: 2025
+  journal: Physical Review Applied
+  publication_date: 2025-04-29
+  arxiv: '2405.05481'
+  arxiv_date: 2024-05-09
+  doi: 10.1103/physrevapplied.23.044064
+  institutions:
+  - Zhejiang University
+  - Zhejiang Laboratory
+  - Z-Axis Quantum
+  - Peking University
+  purpose:
+  - coherence
+  - fabrication
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: overlap
+  description: Fluxonium qubits with overlap-junction JJ and 100-junction JJA superinductor, Ta circuits on 2-inch
+    sapphire
+  materials:
+    substrate: sapphire
+    substrate_detail: c-cut, 2-inch
+    base_metal: Ta
+    base_thickness_nm: 180
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: overlap
+    superinductor: jj_array
+    fab_notes: Ta patterned by laser writing + BCl3/Ar RIE; JJ and 100-JJ array by two-step overlap process (bottom
+      Al lift-off, Ar ion mill, static oxidation, top Al)
+  environment: {}
+  qubits:
+  - id: A
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.921
+    EC_GHz: 1.369
+    EJ_GHz: 2.758
+    EL_GHz: 0.585
+    operating_point: flux frustration
+    source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    coherence:
+    - quantity: T1
+      value_us: 72.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+      notes: non-exponential T1 decay (asterisk in table)
+    - quantity: T2_echo
+      value_us: 98.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    effective_temperature_mK: 16.2
+  - id: B
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.867
+    EC_GHz: 1.358
+    EJ_GHz: 2.836
+    EL_GHz: 0.573
+    operating_point: flux frustration
+    source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    coherence:
+    - quantity: T1
+      value_us: 59.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+      notes: non-exponential T1 decay (asterisk in table)
+    - quantity: T2_echo
+      value_us: 95.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    effective_temperature_mK: 18.6
+  - id: C
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.461
+    EC_GHz: 1.263
+    EJ_GHz: 6.654
+    EL_GHz: 1.406
+    operating_point: flux frustration
+    source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    coherence:
+    - quantity: T1
+      value_us: 76.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+      notes: non-exponential T1 decay (asterisk in table)
+    - quantity: T2_echo
+      value_us: 15.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    effective_temperature_mK: 17.6
+  - id: D
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.44
+    EC_GHz: 1.31
+    EJ_GHz: 4.175
+    EL_GHz: 0.572
+    operating_point: flux frustration
+    source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    coherence:
+    - quantity: T1
+      value_us: 129.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    - quantity: T2_echo
+      value_us: 217.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    effective_temperature_mK: 12.4
+  - id: E
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.439
+    EC_GHz: 1.317
+    EJ_GHz: 4.168
+    EL_GHz: 0.552
+    operating_point: flux frustration
+    source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    coherence:
+    - quantity: T1
+      value_us: 413.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    - quantity: T2_echo
+      value_us: 345.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    effective_temperature_mK: 11.8
+  - id: F
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.304
+    EC_GHz: 1.205
+    EJ_GHz: 7.604
+    EL_GHz: 1.497
+    operating_point: flux frustration
+    source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    coherence:
+    - quantity: T1
+      value_us: 204.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+      notes: non-exponential T1 decay (asterisk in table)
+    - quantity: T2_echo
+      value_us: 111.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    effective_temperature_mK: 17.5
+  - id: G
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.197
+    EC_GHz: 1.212
+    EJ_GHz: 5.315
+    EL_GHz: 0.547
+    operating_point: flux frustration
+    source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    coherence:
+    - quantity: T1
+      value_us: 1070.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    - quantity: T2_echo
+      value_us: 943.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    - quantity: T1
+      value_us: 1168
+      stat: best
+      source: {kind: text, location: Introduction / Sec. III}
+      notes: 'best device: T1 = 1.168 ms, T2echo = 0.943 ms at flux frustration, f01 = 197 MHz'
+    effective_temperature_mK: 18.7
+  - id: H
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.153
+    EC_GHz: 1.441
+    EJ_GHz: 7.072
+    EL_GHz: 0.535
+    operating_point: flux frustration
+    source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    coherence:
+    - quantity: T1
+      value_us: 873.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+    - quantity: T2_echo
+      value_us: 355.0
+      stat: single
+      source: {kind: table, location: 'Table I (coherence metrics, overlap-junction JJA)'}
+  gates: []
+  readout: []
+  resonators: []
+- id: manhattan
+  description: Comparison fluxoniums with Manhattan-style JJ array
+  materials:
+    substrate: sapphire
+    substrate_detail: c-cut, 2-inch
+    base_metal: Ta
+    base_thickness_nm: 180
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    superinductor: jj_array
+    fab_notes: Ta base as above; JJ array Manhattan-style
+  environment: {}
+  qubits:
+  - id: S_A
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.609
+    EC_GHz: 1.403
+    EJ_GHz: 3.716
+    EL_GHz: 0.57
+    operating_point: flux frustration
+    source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    coherence:
+    - quantity: T1
+      value_us: 60.0
+      stat: single
+      source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    - quantity: T2_echo
+      value_us: 96.0
+      stat: single
+      source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    effective_temperature_mK: 10.3
+  - id: S_B
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.593
+    EC_GHz: 1.391
+    EJ_GHz: 3.792
+    EL_GHz: 0.583
+    operating_point: flux frustration
+    source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    coherence:
+    - quantity: T1
+      value_us: 107.0
+      stat: single
+      source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    - quantity: T2_echo
+      value_us: 122.0
+      stat: single
+      source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    effective_temperature_mK: 14.3
+  - id: S_C
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.592
+    EC_GHz: 1.391
+    EJ_GHz: 3.877
+    EL_GHz: 0.603
+    operating_point: flux frustration
+    source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    coherence:
+    - quantity: T1
+      value_us: 129.0
+      stat: single
+      source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    - quantity: T2_echo
+      value_us: 167.0
+      stat: single
+      source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    effective_temperature_mK: 12.8
+  - id: S_D
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.558
+    EC_GHz: 1.384
+    EJ_GHz: 3.938
+    EL_GHz: 0.591
+    operating_point: flux frustration
+    source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    coherence:
+    - quantity: T1
+      value_us: 112.0
+      stat: single
+      source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    - quantity: T2_echo
+      value_us: 196.0
+      stat: single
+      source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    effective_temperature_mK: 19.3
+  - id: S_E
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.55
+    EC_GHz: 1.385
+    EJ_GHz: 3.949
+    EL_GHz: 0.574
+    operating_point: flux frustration
+    source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    coherence:
+    - quantity: T1
+      value_us: 209.0
+      stat: single
+      source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    - quantity: T2_echo
+      value_us: 99.0
+      stat: single
+      source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    effective_temperature_mK: 16.7
+  - id: S_F
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.477
+    EC_GHz: 1.37
+    EJ_GHz: 4.274
+    EL_GHz: 0.598
+    operating_point: flux frustration
+    source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    coherence:
+    - quantity: T1
+      value_us: 138.0
+      stat: single
+      source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    - quantity: T2_echo
+      value_us: 166.0
+      stat: single
+      source: {kind: supplement, location: App. table (Manhattan-style JJA)}
+    effective_temperature_mK: 50.6
+  gates: []
+  readout: []
+  resonators: []

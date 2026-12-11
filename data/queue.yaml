@@ -211,9 +211,10 @@
   collections:
   - Thesis
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: 10.1103/physrevlett.120.150504
   title: Realization of a $Λ$ system with metastable states of a capacitively-shunted fluxonium
   year: 2018
@@ -248,9 +249,10 @@
   collections:
   - Textbooks
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: zotero:4BZHLIUQ
   title: Legendre Transform for Dummies
   year: null
@@ -259,9 +261,10 @@
   collections:
   - Textbooks
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: 10.1016/j.patter.2025.101372
   title: Automating quantum computing laboratory experiments with an agent-based AI framework
   year: 2025
@@ -657,9 +660,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: '2606.03815'
   title: A Tutorial for Characterizing Transmon Qubits
   year: 2026
@@ -691,9 +695,11 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  arxiv: '2610.24077'
+  reason: trapped-ion (Quantinuum) color code
 - id: 10.1103/jszm-48h7
   title: Erasure Conversion in Integer Fluxonium Qubits
   year: 2026
@@ -1278,9 +1284,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: 10.1109/tasc.2026.3665269
   title: Study on Etching Methods for Highly Vertical Sidewall Profiles in Niobium Films
   year: 2026
@@ -1301,9 +1308,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: review/theory/lecture notes
 - id: 10.1103/physrevb.106.214506
   title: Scattering coefficients of superconducting microwave resonators. II. System-bath approach
   year: 2022
@@ -1589,9 +1597,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  arxiv: '2407.10617'
+  reason: waveguide QED; T1 waveguide-limited by design, figures only
 - id: '2607.21329'
   title: Quasiparticle-induced transitions in a fluxonium qubit
   year: 2026
@@ -1779,9 +1789,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: '2607.02238'
   title: Interfacial Strain and Structural Defects Govern the Performance of Tantalum Superconducting
     Waveguide Resonators
@@ -1970,9 +1981,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: review/theory/lecture notes
 - id: '2603.17214'
   title: A Dayem Loop Qubit Based on Interfering Superconducting Nanowires
   year: 2026
@@ -2031,9 +2043,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: review/theory/lecture notes
 - id: zotero:I6FL7JY3
   title: SU(2) to SO(3) homomorphism
   year: 2022
@@ -2042,9 +2055,10 @@
   collections:
   - Textbooks
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: 10.1103/physrevlett.108.240502
   title: Black-Box Superconducting Circuit Quantization
   year: 2012
@@ -2066,9 +2080,10 @@
   collections:
   - Textbooks
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: '2607.00809'
   title: Vanadium superconducting microwave resonators on silicon wafers
   year: 2026
@@ -2089,9 +2104,10 @@
   collections:
   - Textbooks
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: zotero:ZBSA6VMG
   title: Mathematical Methods in Quantum Mechanics
   year: null
@@ -2100,9 +2116,10 @@
   collections:
   - Textbooks
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: 10.1088/0256-307x/30/8/088401
   title: Microwave Transmissions through Superconducting Coplanar Waveguide Resonators with Different
     Coupling Configurations
@@ -2112,9 +2129,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: no arXiv version / no benchmark (pre-2010 or fab only)
 - id: 10.1103/physrevapplied.21.024047
   title: Improved coherence in optically defined niobium trilayer-junction qubits
   year: 2024
@@ -2261,9 +2279,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: no arXiv version / no benchmark (pre-2010 or fab only)
 - id: 10.1007/s11434-013-5882-3
   title: Experimental demonstrations of high-Q superconducting coplanar waveguide resonators
   year: 2013
@@ -2374,9 +2393,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: no arXiv version / no benchmark (pre-2010 or fab only)
 - id: 10.1063/1.4794808
   title: Operation of a titanium nitride superconducting microresonator detector in the nonlinear regime
   year: 2013
@@ -2460,9 +2480,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: 10.1103/physrevapplied.21.024058
   title: 'Kinemon: An inductively shunted transmon artificial atom'
   year: 2024
@@ -2470,9 +2491,11 @@
   type: journalArticle
   collections: []
   relevance: likely
-  status: todo
+  status: done
   kind: unknown
   priority: 1
+  arxiv: '2306.05830'
+  record: kalacheva2024_kinemon
 - id: '2603.16494'
   title: Distinguishing types of correlated errors in superconducting qubits
   year: 2026
@@ -2615,9 +2638,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: review/theory/lecture notes
 - id: 10.1103/physrevapplied.23.014070
   title: Magnetic-field-tolerant superconducting spiral resonators for circuit quantum electrodynamics
   year: 2025
@@ -2673,9 +2697,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  arxiv: '2503.03168'
+  reason: 'Ta vortex loss: Q only in figures'
 - id: 10.1002/qute.202200145
   title: Anomalous Loss Reduction Below Two‐Level System Saturation in Aluminum Superconducting Resonators
   year: 2024
@@ -3087,9 +3113,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: no arXiv version found by title; publisher PDF not reachable
 - id: 10.1063/1.2898887
   title: Microwave Dielectric Loss at Single Photon Energies and milliKelvin Temperatures
   year: 2008
@@ -3146,9 +3173,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: 10.1038/s41467-025-67066-z
   title: Observation of interface piezoelectricity in superconducting devices on silicon
   year: 2025
@@ -3296,9 +3324,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: 10.1088/1367-2630/ab7d7d
   title: 'Pseudo-2D superconducting quantum computing circuit for the surface code: the proposal and preliminary
     tests'
@@ -3346,9 +3375,10 @@
   collections:
   - Misc
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: '2407.06425'
   title: Precision frequency tuning of tunable transmon qubits using alternating-bias assisted annealing
   year: 2024
@@ -3407,9 +3437,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: 10.1088/1367-2630/15/4/045001
   title: Gradiometric flux qubits with tunable gap
   year: 2013
@@ -3431,9 +3462,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: no arXiv version found by title; publisher PDF not reachable
 - id: '2602.07522'
   title: Systematic Characterization of Transmon Qubit Stability with Thermal Cycling
   year: 2026
@@ -3674,9 +3706,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: unknown
   priority: 1
+  arxiv: '2405.05481'
+  record: wang2025_coherence
 - id: 10.1126/science.adz8659
   title: Challenges and opportunities for quantum information hardware
   year: 2025
@@ -5127,9 +5161,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: '2508.16437'
   title: Above 99.9% Fidelity Single-Qubit Gates, Two-Qubit Gates, and Readout in a Single Superconducting
     Quantum Device
@@ -5163,9 +5198,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: review/theory/lecture notes
 - id: 10.1038/s41467-024-47857-6
   title: Surpassing millisecond coherence in on chip superconducting quantum memories by optimizing materials
     and circuit design
@@ -5252,9 +5288,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: 10.1134/s0021364024602410
   title: Effect of Etching Methods on Dielectric Losses in Transmons
   year: 2024
@@ -5367,9 +5404,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: unknown
   priority: 1
+  arxiv: '2507.08089'
+  record: gingras2025_improving
 - id: 10.1103/prxquantum.4.030336
   title: Superconducting Cavity Qubit with Tens of Milliseconds Single-Photon Coherence Time
   year: 2023
@@ -5516,9 +5555,10 @@
   collections:
   - Papers
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: 10.1007/978-3-031-55657-9_3
   title: 'Subgap states in semiconductor-superconductor devices for quantum technologies: Andreev qubits
     and minimal Majorana chains'
@@ -6266,9 +6306,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: unknown
   priority: 1
+  arxiv: '2211.16437'
+  record: lozano2024_low
 - id: '2505.20458'
   title: Parasitic RF-SQUIDs in superconducting qubits due to wirebonds
   year: 2025
@@ -6302,9 +6344,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: no arXiv version / no benchmark (pre-2010 or fab only)
 - id: 10.1063/1.5006888
   title: Analysis and mitigation of interface losses in trenched superconducting coplanar waveguide resonators
   year: 2018
@@ -6680,9 +6723,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: supplement of Ganjam 2024 (already recorded)
 - id: '2506.00193'
   title: Statistics of Strongly Coupled Defects in Superconducting Qubits
   year: 2025
@@ -6815,9 +6859,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: no arXiv version found by title; publisher PDF not reachable
 - id: cond-mat/0411174
   title: 'Superconducting Qubits: A Short Review'
   year: 2004
@@ -6826,9 +6871,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: review/theory/lecture notes
 - id: '2508.09577'
   title: High-$Q$ superconducting resonators fabricated in an industry-scale semiconductor-fabrication
     facility
@@ -7609,9 +7655,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: no arXiv version found by title; publisher PDF not reachable
 - id: 10.1088/2058-9565/ad199c
   title: Wafer-scale uniformity of Dolan-bridge and bridgeless Manhattan-style Josephson junctions for
     superconducting quantum processors
@@ -7972,9 +8019,10 @@
   collections:
   - Misc
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: review/theory/lecture notes
 - id: zotero:I8UBDW8U
   title: Learn to Control Transmon Qubits Through Optimization
   year: 2023
@@ -8182,9 +8230,10 @@
   collections:
   - Textbooks
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: review/theory/lecture notes
 - id: '2507.23169'
   title: Effect of quasiparticles on the parameters of a gap-engineered transmon
   year: 2025
@@ -8271,9 +8320,10 @@
   collections:
   - Textbooks
   relevance: unclear
-  status: todo
+  status: skip
   kind: unknown
   priority: 0
+  reason: not a superconducting-qubit benchmark paper
 - id: zotero:AK2CFL67
   title: Superconducting Qubits and the Physics of Josephson Junctions
   year: null
@@ -8282,9 +8332,10 @@
   collections:
   - Textbooks
   relevance: likely
-  status: todo
+  status: skip
   kind: unknown
   priority: 1
+  reason: review/theory/lecture notes
 - id: zotero:IZXU8M4C
   title: Superinductance
   year: 2012

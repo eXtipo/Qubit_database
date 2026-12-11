@@ -1,0 +1,94 @@
+paper:
+  key: lozano2024_low
+  title: 'Low-loss α-tantalum coplanar waveguide resonators on silicon wafers: fabrication, characterization and
+    surface modification'
+  authors:
+  - D P Lozano
+  - M Mongillo
+  - X Piao
+  - S Couet
+  - D Wan
+  - Y Canvel
+  - A M Vadiraj
+  - Ts Ivanov
+  - J Verjauw
+  - R Acharya
+  - J Van Damme
+  - F A Mohiyaddin
+  - J Jussot
+  - P P Gowda
+  - A Pacco
+  - B Raes
+  - J Van de Vondel
+  - I P Radu
+  - B Govoreanu
+  - J Swerts
+  - A Potočnik
+  - K De Greve
+  year: 2024
+  journal: Materials for Quantum Technology
+  publication_date: 2024-05-31
+  arxiv: '2211.16437'
+  arxiv_date: 2022-11-29
+  doi: 10.1088/2633-4356/ad4b8c
+  institutions:
+  - imec
+  purpose:
+  - resonators
+  - materials
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: HF
+  description: alpha-Ta CPW resonators on Si, post-fab HF clean (6 chips)
+  materials:
+    substrate: silicon
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    deposition_temperature_C: 400
+    fab_notes: alpha-Ta sputtered directly on Si at 400/450/500 C; CPW resonators in 300 mm imec fab; no significant
+      difference between deposition temperatures
+    surface_treatment:
+    - hf_dip
+  environment: {magnetic_shielding: true, notes: sample holder B has improved magnetic shielding}
+  qubits: []
+  gates: []
+  readout: []
+  resonators:
+  - id: best
+    geometry: cpw
+    Qi_low_power: 4400000.0
+    stat: best
+    source: {kind: text, location: Discussion}
+    notes: best Qi,low in work (HF-treated chip)
+  - id: HF_chips
+    geometry: cpw
+    Qi_low_power: 2500000.0
+    Qi_high_power: 34000000.0
+    stat: best
+    source: {kind: text, location: 'Results (resonator measurements, Fig. 4)'}
+    notes: chip-mean Qi,low ranges 1.0e6-2.5e6; chip-mean Qi,high 1.6-1.8e6 (holder A), 18-34e6 (holder B); values
+      here are upper ends of chip-mean ranges
+- id: reference
+  description: alpha-Ta CPW resonators on Si, as fabricated (6 chips)
+  materials:
+    substrate: silicon
+    base_metal: Ta
+    base_thickness_nm: 100
+    deposition: sputtering
+    deposition_temperature_C: 400
+    fab_notes: alpha-Ta sputtered directly on Si at 400/450/500 C; CPW resonators in 300 mm imec fab; no significant
+      difference between deposition temperatures
+  environment: {}
+  qubits: []
+  gates: []
+  readout: []
+  resonators:
+  - id: ref_chips
+    geometry: cpw
+    Qi_low_power: 800000.0
+    Qi_high_power: 28000000.0
+    stat: best
+    source: {kind: text, location: 'Results (resonator measurements, Fig. 4)'}
+    notes: chip-mean Qi,low ranges 0.4e6-0.8e6; chip-mean Qi,high 0.8-2.0e6 (holder A), 24-28e6 (holder B); upper
+      ends recorded
