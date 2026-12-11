@@ -1,0 +1,141 @@
+paper:
+  key: liu2025_direct
+  title: Direct Implementation of High-Fidelity Three-Qubit Gates for Superconducting Processor with Tunable Couplers
+  authors:
+  - Hao-Tian Liu
+  - Bing-Jie Chen
+  - Jia-Chi Zhang
+  - Yong-Xi Xiao
+  - Tian-Ming Li
+  - Kaixuan Huang
+  - Ziting Wang
+  - Hao Li
+  - Kui Zhao
+  - Yueshan Xu
+  - Cheng-Lin Deng
+  - Gui-Han Liang
+  - Zheng-He Liu
+  - Si-Yun Zhou
+  - Cai-Ping Fang
+  - Xiaohui Song
+  - Zhongcheng Xiang
+  - Dongning Zheng
+  - Yun-Hao Shi
+  - Kai Xu
+  - Heng Fan
+  year: 2025
+  journal: Physical Review Letters
+  publication_date: 2025-07-29
+  arxiv: '2501.18319'
+  arxiv_date: 2025-01-30
+  doi: 10.1103/lvb9-pfr3
+  institutions:
+  - Institute of Physics, Chinese Academy of Sciences
+  - University of Chinese Academy of Sciences
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 3 qubit entries (T1); 2 gate entries (CZ); 3 readout entries.
+      Sources: Supplementary Table S1 (device parameters); Supplement (RB of CZ gates). Interpretations and values
+      not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Three qubits of a 21-qubit flip-chip processor (1D chain with legs, tunable couplers between neighbours);
+    direct CCZ via simultaneous activation of two couplers
+  materials: {}
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.0
+    anharmonicity_MHz: -198.0
+    coherence:
+    - quantity: T1
+      value_us: 37.76
+      stat: single
+      source: {kind: table, location: Supplementary Table S1 (device parameters)}
+    source: {kind: table, location: Supplementary Table S1 (device parameters)}
+    notes: a separate decoherence-parameter table used for simulation lists different T1 values and T2 ~20 us (not
+      entered)
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.896
+    anharmonicity_MHz: -200.0
+    coherence:
+    - quantity: T1
+      value_us: 43.34
+      stat: single
+      source: {kind: table, location: Supplementary Table S1 (device parameters)}
+    source: {kind: table, location: Supplementary Table S1 (device parameters)}
+    notes: a separate decoherence-parameter table used for simulation lists different T1 values and T2 ~20 us (not
+      entered)
+  - id: Q3
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.04
+    anharmonicity_MHz: -206.0
+    coherence:
+    - quantity: T1
+      value_us: 59.13
+      stat: single
+      source: {kind: table, location: Supplementary Table S1 (device parameters)}
+    source: {kind: table, location: Supplementary Table S1 (device parameters)}
+    notes: a separate decoherence-parameter table used for simulation lists different T1 values and T2 ~20 us (not
+      entered)
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9946
+    stat: single
+    method: irb
+    mechanism: tunable_coupler
+    coupler: tunable transmon coupler
+    source: {kind: supplement, location: Supplement (RB of CZ gates)}
+    notes: F = 1 - (1 - p_CZ/p_ref)(1 - 1/d), p_ref 99.47%, p_CZ 98.76%
+  - kind: two
+    name: CZ
+    qubits:
+    - Q2
+    - Q3
+    fidelity: 0.9959
+    stat: single
+    method: irb
+    mechanism: tunable_coupler
+    coupler: tunable transmon coupler
+    source: {kind: supplement, location: Supplement (RB of CZ gates)}
+    notes: 'p_ref 99.58%, p_CZ 99.03%; direct CCZ: QPT process fidelity 93.54% (64 states), average final state
+      fidelity 97.94% (three-qubit gate not representable in schema)'
+  readout:
+  - qubits:
+    - Q1
+    fidelity: 0.96585
+    definition: assignment
+    stat: single
+    method: dispersive
+    source: {kind: table, location: Supplementary Table S1 (device parameters)}
+    notes: computed as (F0+F1)/2 from F0=98.14%, F1=95.03%
+  - qubits:
+    - Q2
+    fidelity: 0.9389
+    definition: assignment
+    stat: single
+    method: dispersive
+    source: {kind: table, location: Supplementary Table S1 (device parameters)}
+    notes: computed as (F0+F1)/2 from F0=97.68%, F1=90.1%
+  - qubits:
+    - Q3
+    fidelity: 0.9539
+    definition: assignment
+    stat: single
+    method: dispersive
+    source: {kind: table, location: Supplementary Table S1 (device parameters)}
+    notes: computed as (F0+F1)/2 from F0=98.61%, F1=92.17%
+  resonators: []

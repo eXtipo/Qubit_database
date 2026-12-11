@@ -1,0 +1,114 @@
+paper:
+  key: giovanni2025_benchmarking
+  title: Benchmarking the quality of multiplexed qubit readout beyond assignment fidelity
+  authors:
+  - Andras Di Giovanni
+  - Adrian Skasberg Aasen
+  - Jürgen Lisenfeld
+  - Martin Gärttner
+  - Hannes Rotzinger
+  - Alexey V. Ustinov
+  year: 2025
+  journal: Physical Review Applied
+  publication_date: 2025-10-15
+  arxiv: '2502.08589'
+  arxiv_date: 2025-02-12
+  doi: 10.1103/dpft-lxtx
+  institutions:
+  - Karlsruhe Institute of Technology
+  - Heidelberg University
+  - Friedrich Schiller University Jena
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 4 qubit entries (T1); 4 readout entries. Sources: Appendix
+      Table (qubit and resonator frequencies); Appendix Table (typical coherence and assignment fidelity). Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Four-transmon device with multiplexed dispersive readout characterized by quantum detector tomography
+  materials: {}
+  environment: {}
+  qubits:
+  - id: q0
+    type: transmon
+    frequency_GHz: 4.455
+    coherence:
+    - quantity: T1
+      value_us: 118.0
+      stat: typical
+      source: {kind: table, location: Appendix Table (typical coherence and assignment fidelity)}
+    source: {kind: table, location: Appendix Table (qubit and resonator frequencies)}
+    notes: typical T2 = 67 us (Ramsey vs echo not specified, not entered)
+  - id: q1
+    type: transmon
+    frequency_GHz: 5.409
+    coherence:
+    - quantity: T1
+      value_us: 22.0
+      stat: typical
+      source: {kind: table, location: Appendix Table (typical coherence and assignment fidelity)}
+    source: {kind: table, location: Appendix Table (qubit and resonator frequencies)}
+    notes: typical T2 = 30 us (Ramsey vs echo not specified, not entered)
+  - id: q2
+    type: transmon
+    frequency_GHz: 4.127
+    coherence:
+    - quantity: T1
+      value_us: 27.0
+      stat: typical
+      source: {kind: table, location: Appendix Table (typical coherence and assignment fidelity)}
+    source: {kind: table, location: Appendix Table (qubit and resonator frequencies)}
+    notes: typical T2 = 56 us (Ramsey vs echo not specified, not entered)
+  - id: q3
+    type: transmon
+    frequency_GHz: 4.926
+    coherence:
+    - quantity: T1
+      value_us: 23.0
+      stat: typical
+      source: {kind: table, location: Appendix Table (typical coherence and assignment fidelity)}
+    source: {kind: table, location: Appendix Table (qubit and resonator frequencies)}
+    notes: typical T2 = ca. 15 us (Ramsey vs echo not specified, not entered)
+  readout:
+  - qubits:
+    - q0
+    fidelity: 0.96
+    definition: assignment
+    stat: best
+    method: dispersive
+    multiplexed: true
+    source: {kind: table, location: Appendix Table (typical coherence and assignment fidelity)}
+    notes: best single-qubit assignment fidelity; multiqubit assignment fidelities were lower in some experiments
+  - qubits:
+    - q1
+    fidelity: 0.93
+    definition: assignment
+    stat: best
+    method: dispersive
+    multiplexed: true
+    source: {kind: table, location: Appendix Table (typical coherence and assignment fidelity)}
+    notes: best single-qubit assignment fidelity; multiqubit assignment fidelities were lower in some experiments
+  - qubits:
+    - q2
+    fidelity: 0.92
+    definition: assignment
+    stat: best
+    method: dispersive
+    multiplexed: true
+    source: {kind: table, location: Appendix Table (typical coherence and assignment fidelity)}
+    notes: best single-qubit assignment fidelity; multiqubit assignment fidelities were lower in some experiments
+  - qubits:
+    - q3
+    fidelity: 0.8
+    definition: assignment
+    stat: best
+    method: dispersive
+    multiplexed: true
+    source: {kind: table, location: Appendix Table (typical coherence and assignment fidelity)}
+    notes: best single-qubit assignment fidelity; multiqubit assignment fidelities were lower in some experiments
+  gates: []
+  resonators: []

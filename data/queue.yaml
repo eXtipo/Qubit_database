@@ -9860,10 +9860,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2501.18319'
   kind: experiment
   priority: 3
+  record: liu2025_direct
 - id: '2502.08589'
   title: Benchmarking the quality of multiplexed qubit readout beyond assignment fidelity
   year: 2025
@@ -9871,10 +9872,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2502.08589'
   kind: experiment
   priority: 3
+  record: giovanni2025_benchmarking
 - id: '2502.19818'
   title: Low Tc Hafnium Kinetic Inductance Device with High Internal Quality Factor
   year: 2025
