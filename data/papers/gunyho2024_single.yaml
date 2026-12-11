@@ -1,0 +1,82 @@
+paper:
+  key: gunyho2024_single
+  title: Single-shot readout of a superconducting qubit using a thermal detector
+  authors:
+  - András M. Gunyhó
+  - Suman Kundu
+  - Jian Ma
+  - Wei Liu
+  - Sakari Niemelä
+  - Giacomo Catto
+  - Vasilii Vadimov
+  - Visa Vesterinen
+  - Priyank Singh
+  - Qiming Chen
+  - Mikko Möttönen
+  year: 2024
+  journal: Nature Electronics
+  publication_date: 2024-04-10
+  arxiv: '2303.03668'
+  arxiv_date: 2023-03-07
+  doi: 10.1038/s41928-024-01147-7
+  institutions:
+  - Aalto University
+  - IQM
+  - VTT Technical Research Centre of Finland
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star); 1 readout entry. Sources:
+      Sec. Qubit and bolometer characterization; Abstract; Fig. singleshot_histogram. Interpretations and values
+      not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Flux-tunable Xmon read out via a nanobolometer (no parametric amplifier)
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Nb
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    surface_treatment:
+    - ion_mill
+    fab_notes: Ar milling of Nb oxide before Al junction deposition for galvanic contact
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: true
+    frequency_GHz: 7.655
+    anharmonicity_MHz: -273.0
+    coherence:
+    - quantity: T1
+      value_us: 28.0
+      stat: single
+      source: {kind: text, location: Sec. Qubit and bolometer characterization}
+    - quantity: T2_star
+      value_us: 7.6
+      stat: single
+      notes: Ramsey
+      source: {kind: text, location: Sec. Qubit and bolometer characterization}
+    source: {kind: text, location: Sec. Qubit and bolometer characterization}
+    notes: xmon at flux sweet spot
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.618
+    definition: total
+    stat: best
+    duration_ns: 13900.0
+    method: other:bolometer
+    multiplexed: false
+    source: {kind: text, location: Abstract; Fig. singleshot_histogram}
+    notes: F = 1 - P(g|e) - P(e|g); bolometric readout, no parametric amplifier; 0.927 without T1 errors (not entered);
+      0.49 with standard 20 us pulse
+  gates: []
+  resonators: []

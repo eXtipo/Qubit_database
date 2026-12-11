@@ -1,0 +1,59 @@
+paper:
+  key: zhu2022_quality
+  title: High quality superconducting Nb co-planar resonators on sapphire substrate
+  authors:
+  - S. Zhu
+  - F. Crisa
+  - M. Bal
+  - A. A. Murthy
+  - J. Lee
+  - Z. Sung
+  - A. Lunin
+  - D. Frolov
+  - R. Pilipenko
+  - D. Bafia
+  - A. Mitra
+  - A. Romanenko
+  - A. Grassellino
+  year: 2022
+  arxiv: '2207.13024'
+  arxiv_date: 2022-07-26
+  institutions:
+  - Fermilab (SQMS)
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: Sec. Results (Fig. 4). Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Quarter-wave Nb CPW resonators (10 um trace, 6 um gap; nine per chip) on c-axis sapphire, measured
+    40 mK to above 1 K
+  materials:
+    substrate: sapphire
+    substrate_detail: c-axis
+    substrate_treatment:
+    - anneal
+    base_metal: Nb
+    base_thickness_nm: 150.0
+    deposition: sputtering
+    etch: dry_icp
+    fab_notes: DC magnetron sputtered Nb; substrate annealed at 200 C for ~30 min in the sputtering chamber before
+      deposition; fluorine-based ICP RIE
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_high_power: 5000000.0
+    stat: typical
+    source: {kind: text, location: Sec. Results (Fig. 4)}
+    notes: '"below 1.0 K the resonator quality reaches its upper limit and remains constant at Qi ~ 5e6" from temperature
+      sweep; readout power for this sweep not stated, entered as high-power since low-power TLS loss F*delta_TLS
+      ~ 2.8e-6 at 100 mK (power sweep) and 1.1e-6 (frequency shift); Qc = 5e4'
+  qubits: []
+  gates: []
+  readout: []

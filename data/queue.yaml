@@ -9677,10 +9677,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2206.12392'
   kind: experiment
   priority: 3
+  reason: simulation only (proposed CCPHASE protocol)
 - id: '2207.06607'
   title: Modular tunable coupler for superconducting qubits
   year: 2022
@@ -9688,10 +9689,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2207.06607'
   kind: experiment
   priority: 3
+  reason: theory proposal (double-transmon coupler)
 - id: '2207.13024'
   title: High quality superconducting Nb co-planar resonators on sapphire substrate
   year: 2022
@@ -9699,10 +9701,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2207.13024'
   kind: experiment
   priority: 3
+  record: zhu2022_quality
 - id: '2303.03668'
   title: Single-Shot Readout of a Superconducting Qubit Using a Thermal Detector
   year: 2023
@@ -9710,10 +9713,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2303.03668'
   kind: experiment
   priority: 3
+  record: gunyho2024_single
 - id: '2306.17007'
   title: Tunable coupler to fully decouple and maximally localize superconducting qubits
   year: 2023
