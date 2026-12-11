@@ -9725,10 +9725,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2306.17007'
   kind: experiment
   priority: 3
+  reason: theory/simulation (coupler proposal)
 - id: '2308.09240'
   title: Modular Superconducting Qubit Architecture with a Multi-chip Tunable Coupler
   year: 2023
@@ -9736,10 +9737,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2308.09240'
   kind: experiment
   priority: 3
+  record: field2024_modular
 - id: '2402.04238'
   title: Error budget of parametric resonance entangling gate with a tunable coupler
   year: 2024
@@ -9747,10 +9749,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2402.04238'
   kind: experiment
   priority: 3
+  record: sete2024_error
 - id: '2402.10775'
   title: Intermodulation spectroscopy and the nonlinear response of two-level systems in superconducting
     coplanar waveguide resonators
@@ -9759,10 +9762,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2402.10775'
   kind: experiment
   priority: 3
+  record: biznarova2024_intermodulation
 - id: '2402.15664'
   title: Ultrafast Superconducting Qubit Readout with the Quarton Coupler
   year: 2024

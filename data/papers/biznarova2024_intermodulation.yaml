@@ -1,0 +1,58 @@
+paper:
+  key: biznarova2024_intermodulation
+  title: Intermodulation spectroscopy and the nonlinear response of two-level systems in superconducting coplanar-waveguide
+    resonators
+  authors:
+  - Janka Biznárová
+  - J.C. Rivera Hernández
+  - Daniel Forchheimer
+  - Jonas Bylander
+  - David B. Haviland
+  - Gustav Andersson
+  year: 2024
+  journal: Physical Review Applied
+  publication_date: 2024-07-24
+  arxiv: '2402.10775'
+  arxiv_date: 2024-02-16
+  doi: 10.1103/physrevapplied.22.014063
+  institutions:
+  - Chalmers University of Technology
+  - KTH Royal Institute of Technology
+  - Intermodulation Products AB
+  purpose:
+  - resonators
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: Appendix (resonator characterization).
+      Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Al quarter-wave CPW resonator (4.11 GHz) in notch configuration; TLS nonlinearity probed via two-tone
+    intermodulation spectroscopy
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity intrinsic, 280 um
+    substrate_treatment:
+    - hf_dip
+    base_metal: Al
+    base_thickness_nm: 150.0
+    deposition: sputtering
+    etch: wet
+    fab_notes: 2% HF 60 s, substrate heated 300 C in chamber before deposition; Al sputtered at 0.9 nm/s, in-situ
+      static oxidation; wet etch H3PO4:HNO3:CH2O2
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 1000000.0
+    Qi_high_power: 5000000.0
+    stat: typical
+    source: {kind: text, location: Appendix (resonator characterization)}
+    notes: '"Qi in the range of 1-5e6 depending on applied drive power" (|Qc| = 6e5); endpoints entered as low/high
+      power'
+  qubits: []
+  gates: []
+  readout: []

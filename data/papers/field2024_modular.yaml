@@ -1,0 +1,91 @@
+paper:
+  key: field2024_modular
+  title: Modular superconducting-qubit architecture with a multichip tunable coupler
+  authors:
+  - Mark Field
+  - Angela Q. Chen
+  - Ben Scharmann
+  - Eyob A. Sete
+  - Feyza Oruc
+  - Kim Vu
+  - Valentin Kosenko
+  - Joshua Y. Mutus
+  - Stefano Poletto
+  - Andrew Bestwick
+  year: 2024
+  journal: Physical Review Applied
+  publication_date: 2024-05-30
+  arxiv: '2308.09240'
+  arxiv_date: 2023-08-18
+  doi: 10.1103/physrevapplied.21.054063
+  institutions:
+  - Rigetti Computing
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star); 1 gate entry (CZ). Sources:
+      Sec. Two-qubit gate performance; Abstract; Sec. Two-qubit gate performance; Fig. 6. Interpretations and values
+      not entered are noted in the field-level notes.'
+devices:
+- id: C
+  description: 'Device C (Four-Bump design): two transmons on separate chips coupled by a floating multi-chip tunable
+    coupler that bridges four chips via four indium bumps'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Nb
+    etch: liftoff
+    junction_material: Al/AlOx/Al
+    fab_notes: Nb circuitry by deposition, optical lithography, etch and liftoff; double-angle evaporated Al junctions;
+      qubit chips thermo-compression bump-bonded to carrier chip with In bumps (6.5 um tall, 40 um diameter)
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    coherence:
+    - quantity: T1
+      value_us: 16.4
+      stat: single
+      source: {kind: text, location: Sec. Two-qubit gate performance}
+    - quantity: T2_star
+      value_us: 8.4
+      stat: single
+      source: {kind: text, location: Sec. Two-qubit gate performance}
+    source: {kind: text, location: Sec. Two-qubit gate performance}
+    notes: coherence quoted for coherence-limited CZ estimate
+  - id: Q2
+    type: transmon
+    tunable: true
+    coherence:
+    - quantity: T1
+      value_us: 11.5
+      stat: single
+      source: {kind: text, location: Sec. Two-qubit gate performance}
+    - quantity: T2_star
+      value_us: 5.7
+      stat: single
+      source: {kind: text, location: Sec. Two-qubit gate performance}
+    source: {kind: text, location: Sec. Two-qubit gate performance}
+    notes: modulated qubit; values are the tilde (modulated-bias) coherence times used in the CZ error estimate
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9913
+    uncertainty: 0.0015
+    stat: best
+    method: irb
+    duration_ns: 56.0
+    mechanism: parametric_flux
+    coupler: floating multi-chip tunable coupler (four indium bumps)
+    source: {kind: text, location: Abstract; Sec. Two-qubit gate performance; Fig. 6}
+    notes: 'qubits on separate chips; 7 h repeated iRB without recalibration: mean 98.61 +/- 0.18% (median error
+      1.39%); simultaneous 1q RB fidelities "exceeding 99.7%" (not entered)'
+  readout: []
+  resonators: []

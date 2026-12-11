@@ -1,0 +1,97 @@
+paper:
+  key: sete2024_error
+  title: Error budget of parametric resonance entangling gate with a tunable coupler
+  authors:
+  - Eyob A. Sete
+  - Vinay Tripathi
+  - Joseph A. Valery
+  - Daniel Lidar
+  - Josh Y. Mutus
+  year: 2024
+  arxiv: '2402.04238'
+  arxiv_date: 2024-02-06
+  institutions:
+  - Rigetti Computing
+  purpose:
+  - gates
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_echo, T2_star); 1 gate entry (CZ).
+      Sources: Table I (qubit characteristics); Sec. Coherent errors; Fig. three-state-cal (d). Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Two flux-tunable transmons with a flux-tunable coupler; parametric-resonance CZ and iSWAP with error
+    budget vs gate time
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.576
+    anharmonicity_MHz: -203.0
+    coherence:
+    - quantity: T1
+      value_us: 22
+      uncertainty_us: 1.9
+      stat: single
+      source: {kind: table, location: Table I (qubit characteristics)}
+    - quantity: T2_star
+      value_us: 13
+      uncertainty_us: 1.1
+      stat: single
+      source: {kind: table, location: Table I (qubit characteristics)}
+    - quantity: T2_echo
+      value_us: 22
+      uncertainty_us: 1.8
+      stat: single
+      source: {kind: table, location: Table I (qubit characteristics)}
+    source: {kind: table, location: Table I (qubit characteristics)}
+    notes: max frequency; min 3.989 GHz; readout resonator 7.408 GHz; gate-condition coherence in separate table
+      (not entered)
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.415
+    anharmonicity_MHz: -203.0
+    coherence:
+    - quantity: T1
+      value_us: 25
+      uncertainty_us: 1.2
+      stat: single
+      source: {kind: table, location: Table I (qubit characteristics)}
+    - quantity: T2_star
+      value_us: 22
+      uncertainty_us: 1.3
+      stat: single
+      source: {kind: table, location: Table I (qubit characteristics)}
+    - quantity: T2_echo
+      value_us: 32
+      uncertainty_us: 1.5
+      stat: single
+      source: {kind: table, location: Table I (qubit characteristics)}
+    source: {kind: table, location: Table I (qubit characteristics)}
+    notes: max frequency; min 3.773 GHz; readout resonator 7.359 GHz; gate-condition coherence in separate table
+      (not entered)
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9934
+    uncertainty: 0.0008
+    stat: best
+    method: irb
+    duration_ns: 64.0
+    mechanism: parametric_flux
+    coupler: flux-tunable transmon coupler
+    source: {kind: text, location: Sec. Coherent errors; Fig. three-state-cal (d)}
+    notes: maximum iRB fidelity; total gate time 64 ns (48 ns flux pulse + 16 ns padding); mean error over four
+      repeats 0.71(8)%; QPT average process fidelity 90.73% (not entered)
+  readout: []
+  resonators: []
