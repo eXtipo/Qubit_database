@@ -22,15 +22,114 @@ paper:
   arxiv: '2504.07950'
   arxiv_date: 2025-04-10
   doi: 10.1038/s41467-026-69709-1
-  institutions: []
-  purpose: []
+  institutions:
+  - University of Colorado Boulder
+  - Budapest University of Technology and Economics
+  purpose:
+  - materials
+  - novel_qubit
+  - resonators
   extraction: {by: claude, date: 2026-12-11, verified: false}
 devices:
-- id: D1
-  description: TODO
-  materials: {}
+- id: R300
+  description: WSi kinetic-inductance resonators (distributed and lumped), L_K ~300 pH/sq film
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    superinductor: nanowire_kinetic
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    fab_notes: co-sputtered WSi film (3 nm, L_K ~300 pH/sq) capped with ~2 nm Si, RIE-patterned; ground plane/capacitor
+      pads from liftoff evaporated Al (or sputtered Nb for some resonator chips)
   environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 10000.0
+    stat: typical
+    source: {kind: text, location: Sec. Resonators}
+    notes: '"In the thinner film ... the quality factors are around Qint ~ 1e4"; per-resonator delta_0 in appendix
+      table'
   qubits: []
+  gates: []
+  readout: []
+- id: R100
+  description: WSi kinetic-inductance resonators (distributed and lumped), L_K ~100 pH/sq film
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    superinductor: nanowire_kinetic
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    fab_notes: co-sputtered WSi film (10 nm, L_K ~100 pH/sq) capped with ~2 nm Si, RIE-patterned; ground plane/capacitor
+      pads from liftoff evaporated Al (or sputtered Nb for some resonator chips)
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 100000.0
+    stat: typical
+    source: {kind: text, location: Sec. Resonators}
+    notes: '"In the thicker film, we obtain quality factors closer to Qint ~ 1e5"; appendix lists delta_0 ~1.4-1.7e-5
+      for distributed resonators at 4.4-7.6 GHz'
+  qubits: []
+  gates: []
+  readout: []
+- id: F300
+  description: Fluxonium with WSi nanowire superinductor (L_K ~300 pH/sq)
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    superinductor: nanowire_kinetic
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    fab_notes: co-sputtered WSi film (3 nm, L_K ~300 pH/sq) capped with ~2 nm Si, RIE-patterned; ground plane/capacitor
+      pads from liftoff evaporated Al (or sputtered Nb for some resonator chips)
+  environment: {}
+  qubits:
+  - id: F
+    type: fluxonium
+    tunable: true
+    EC_GHz: 0.88
+    EJ_GHz: 2.65
+    EL_GHz: 0.72
+    source: {kind: figure, location: Fig. 3 caption (fit results)}
+    notes: T1 vs frequency shown only in Fig. 4a (quasiparticle-limited); no tabulated values
+  gates: []
+  readout: []
+  resonators: []
+- id: F100
+  description: Fluxonium with WSi nanowire superinductor (L_K ~100 pH/sq)
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    superinductor: nanowire_kinetic
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    fab_notes: co-sputtered WSi film (10 nm, L_K ~100 pH/sq) capped with ~2 nm Si, RIE-patterned; ground plane/capacitor
+      pads from liftoff evaporated Al (or sputtered Nb for some resonator chips)
+  environment: {}
+  qubits:
+  - id: F
+    type: fluxonium
+    tunable: true
+    EC_GHz: 0.96
+    EJ_GHz: 3.95
+    EL_GHz: 0.74
+    source: {kind: figure, location: Fig. 3 caption (fit results)}
+    notes: T1 vs frequency shown only in Fig. 4b; no tabulated values
   gates: []
   readout: []
   resonators: []
