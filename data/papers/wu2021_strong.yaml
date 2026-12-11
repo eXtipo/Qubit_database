@@ -1,0 +1,165 @@
+paper:
+  key: wu2021_strong
+  title: Strong Quantum Computational Advantage Using a Superconducting Quantum Processor
+  authors:
+  - Yulin Wu
+  - Wan-Su Bao
+  - Sirui Cao
+  - Fusheng Chen
+  - Ming-Cheng Chen
+  - Xiawei Chen
+  - Tung-Hsun Chung
+  - Hui Deng
+  - Yajie Du
+  - Daojin Fan
+  - Ming Gong
+  - Cheng Guo
+  - Chu Guo
+  - Shaojun Guo
+  - Lianchen Han
+  - Linyin Hong
+  - He-Liang Huang
+  - Yong-Heng Huo
+  - Liping Li
+  - Na Li
+  - Shaowei Li
+  - Yuan Li
+  - Futian Liang
+  - Chun Lin
+  - Jin Lin
+  - Haoran Qian
+  - Dan Qiao
+  - Hao Rong
+  - Hong Su
+  - Lihua Sun
+  - Liangyuan Wang
+  - Shiyu Wang
+  - Dachao Wu
+  - Yu Xu
+  - Kai Yan
+  - Weifeng Yang
+  - Yang Yang
+  - Yangsen Ye
+  - Jianghan Yin
+  - Chong Ying
+  - Jiale Yu
+  - Chen Zha
+  - Cha Zhang
+  - Haibin Zhang
+  - Kaili Zhang
+  - Yiming Zhang
+  - Han Zhao
+  - Youwei Zhao
+  - Liang Zhou
+  - Qingling Zhu
+  - Chao-Yang Lu
+  - Cheng-Zhi Peng
+  - Xiaobo Zhu
+  - Jian-Wei Pan
+  year: 2021
+  journal: Physical Review Letters
+  publication_date: 2021-10-25
+  arxiv: '2106.14734'
+  arxiv_date: 2021-06-28
+  doi: 10.1103/physrevlett.127.180501
+  institutions:
+  - University of Science and Technology of China
+  purpose:
+  - processor
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: Zuchongzhi
+  description: '66-qubit Zuchongzhi processor (56 used for random circuit sampling): tunable transmons with 110
+    tunable couplers, two-chip indium-bump flip-chip'
+  n_qubits_on_chip: 66
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    deposition: mbe
+    airbridges: true
+    fab_notes: MBE-grown high-purity Al on sapphire for both chips; qubits/couplers on top chip by Al evaporation
+      + lift-off
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: all66
+    type: transmon
+    tunable: true
+    n_qubits: 66
+    frequency_GHz: 4.653
+    anharmonicity_MHz: -246.5
+    operating_point: idle frequency
+    source: {kind: supplement, location: Supp. Table (device parameters summary)}
+    coherence:
+    - quantity: T1
+      value_us: 30.8
+      stat: median
+      source: {kind: supplement, location: Supp. Table (device parameters summary)}
+    - quantity: T1
+      value_us: 30.6
+      stat: mean
+      source: {kind: supplement, location: Supp. Table (device parameters summary)}
+    - quantity: T2_star
+      value_us: 5.1
+      stat: median
+      source: {kind: supplement, location: Supp. Table (device parameters summary)}
+    - quantity: T2_star
+      value_us: 5.3
+      stat: mean
+      source: {kind: supplement, location: Supp. Table (device parameters summary)}
+  gates:
+  - kind: single
+    name: average_1q
+    fidelity: 0.999133
+    stat: median
+    n_gates: 56
+    method: xeb
+    simultaneous: true
+    source: {kind: supplement, location: Supp. Table (device parameters summary)}
+    notes: 56-qubit XEB Pauli error e1 = 0.13% (mean 0.14%)
+  - kind: single
+    name: average_1q
+    fidelity: 0.999067
+    stat: median
+    n_gates: 66
+    method: xeb
+    simultaneous: true
+    source: {kind: supplement, location: Supp. Table (device parameters summary)}
+    notes: 66-qubit XEB Pauli error e1 = 0.14% (mean 0.14%)
+  - kind: two
+    name: other:iSWAP-like
+    fidelity: 0.99576
+    stat: median
+    method: xeb
+    simultaneous: true
+    mechanism: tunable_coupler
+    source: {kind: supplement, location: Supp. Table (device parameters summary)}
+    notes: 56-qubit XEB Pauli error e2 = 0.53% (mean 0.59%)
+  - kind: two
+    name: other:iSWAP-like
+    fidelity: 0.99464
+    stat: median
+    method: xeb
+    simultaneous: true
+    mechanism: tunable_coupler
+    source: {kind: supplement, location: Supp. Table (device parameters summary)}
+    notes: 66-qubit XEB Pauli error e2 = 0.67% (mean 0.76%)
+  readout:
+  - qubits:
+    - all66
+    fidelity: 0.955
+    definition: assignment
+    stat: median
+    n_qubits: 56
+    multiplexed: true
+    source: {kind: supplement, location: Supp. Table (device parameters summary)}
+    notes: simultaneous readout error 4.50% median (mean 4.52%)
+  - qubits:
+    - all66
+    fidelity: 0.9548
+    definition: assignment
+    stat: median
+    n_qubits: 66
+    multiplexed: true
+    source: {kind: supplement, location: Supp. Table (device parameters summary)}
+    notes: simultaneous readout error 4.52% median (mean 4.77%); P(1|0)=3.46%, P(0|1)=6.08%
+  resonators: []

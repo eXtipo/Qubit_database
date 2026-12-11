@@ -2227,9 +2227,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: theory/roadmap
 - id: 10.1103/prxquantum.6.010349
   title: 24 Days-Stable CNOT Gate on Fluxonium Qubits with Over 99.9% Fidelity
   year: 2025
@@ -3217,10 +3218,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2106.14734'
   kind: experiment
   priority: 4
+  record: wu2021_strong
 - id: '2602.18103'
   title: Polariton-polariton coherent coupling in a molecular spin-superconductor chip
   year: 2026
@@ -4264,10 +4266,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1910.07978'
   kind: experiment
   priority: 4
+  reason: nanowire fluxonium spectroscopy; no time-domain coherence
 - id: 10.1038/nmat4176
   title: Epitaxy of semiconductor–superconductor nanowires
   year: 2015
@@ -6307,10 +6310,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2008.07652'
   kind: experiment
   priority: 4
+  reason: 'mergemon: spectroscopy only; T1 only simulated'
 - id: '2510.20145'
   title: Efficient Floating-Point Arithmetic on Fault-Tolerant Quantum Computers
   year: 2025
