@@ -1,0 +1,109 @@
+paper:
+  key: hazra2025_benchmarking
+  title: Benchmarking the Readout of a Superconducting Qubit for Repeated Measurements
+  authors:
+  - S. Hazra
+  - W. Dai
+  - T. Connolly
+  - P. D. Kurilovich
+  - Z. Wang
+  - L. Frunzio
+  - M. H. Devoret
+  year: 2025
+  journal: Physical Review Letters
+  publication_date: 2025-03-13
+  arxiv: '2407.10934'
+  arxiv_date: 2024-07-15
+  doi: 10.1103/physrevlett.134.100601
+  institutions:
+  - Yale University
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo, T2_star); 4 readout entries.
+      Sources: Supplementary table (dimon device parameters); Table I (binary readout performance). Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Intrinsically Purcell-protected dimon (two-junction, two-mode Josephson device) in a 3D Al rectangular
+    readout cavity with waveguide filter mode
+  materials:
+    substrate: sapphire
+    substrate_detail: HEM
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    junction_style: bridge_free
+    fab_notes: readout cavity and waveguide machined from 6061 Al alloy
+  environment: {architecture: 3d_cavity, purcell_filter: true}
+  qubits:
+  - id: Q
+    type: other:dimon
+    tunable: false
+    frequency_GHz: 6.271
+    anharmonicity_MHz: -183.0
+    coherence:
+    - quantity: T1
+      value_us: 50.0
+      stat: single
+      source: {kind: table, location: Supplementary table (dimon device parameters)}
+    - quantity: T2_star
+      value_us: 36.0
+      stat: single
+      source: {kind: table, location: Supplementary table (dimon device parameters)}
+    - quantity: T2_echo
+      value_us: 42.0
+      stat: single
+      source: {kind: table, location: Supplementary table (dimon device parameters)}
+    source: {kind: table, location: Supplementary table (dimon device parameters)}
+    notes: qubit (odd) mode; mediator mode 4.633 GHz with T1 71, T2R 18, T2E 61 us; chi_qr = -6.4 MHz, kappa_r =
+      11.6 MHz
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.9963
+    definition: assignment
+    stat: single
+    duration_ns: 240.0
+    method: dispersive
+    multiplexed: false
+    source: {kind: table, location: Table I (binary readout performance)}
+    notes: F = [P(0|g)+P(1|e)]/2 with pre-selection; n_r = 1.2; repeatability 99.12%; readout-induced leakage 0.12%
+      per readout
+  - qubits:
+    - Q
+    fidelity: 0.9963
+    definition: assignment
+    stat: single
+    duration_ns: 160.0
+    method: dispersive
+    multiplexed: false
+    source: {kind: table, location: Table I (binary readout performance)}
+    notes: F = [P(0|g)+P(1|e)]/2 with pre-selection; n_r = 2.8; repeatability 99.11%; readout-induced leakage 0.48%
+      per readout
+  - qubits:
+    - Q
+    fidelity: 0.9961
+    definition: assignment
+    stat: single
+    duration_ns: 120.0
+    method: dispersive
+    multiplexed: false
+    source: {kind: table, location: Table I (binary readout performance)}
+    notes: F = [P(0|g)+P(1|e)]/2 with pre-selection; n_r = 4.9; repeatability 99.04%; readout-induced leakage 2.14%
+      per readout
+  - qubits:
+    - Q
+    fidelity: 0.9954
+    definition: assignment
+    stat: single
+    duration_ns: 100.0
+    method: dispersive
+    multiplexed: false
+    source: {kind: table, location: Table I (binary readout performance)}
+    notes: F = [P(0|g)+P(1|e)]/2 with pre-selection; n_r = 7.6; repeatability 99.01%; readout-induced leakage 7.76%
+      per readout
+  gates: []
+  resonators: []

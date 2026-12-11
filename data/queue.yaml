@@ -9774,10 +9774,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2402.15664'
   kind: experiment
   priority: 3
+  reason: simulation-only readout proposal
 - id: '2405.10886'
   title: Three-mode tunable coupler for superconducting two-qubit gates
   year: 2024
@@ -9797,10 +9798,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2407.10934'
   kind: experiment
   priority: 3
+  record: hazra2025_benchmarking
 - id: '2409.04967'
   title: Fast multiplexed superconducting qubit readout with intrinsic Purcell filtering
   year: 2024
