@@ -1,0 +1,47 @@
+paper:
+  key: martinez2023_noise
+  title: Noise-specific beating in the higher-level Ramsey curves of a transmon qubit
+  authors:
+  - L. A. Martinez
+  - Z. Peng
+  - D. Appelö
+  - D. M. Tennant
+  - N. Anders Petersson
+  - J. L DuBois
+  - Y. J. Rosen
+  year: 2023
+  journal: Applied Physics Letters
+  publication_date: 2023-03-15
+  arxiv: '2211.06531'
+  arxiv_date: 2022-11-12
+  doi: 10.1063/5.0138811
+  institutions:
+  - Lawrence Livermore National Laboratory
+  purpose:
+  - noise_study
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: Q
+  description: 3D Al-on-Si transmon in Al clamshell cavity; multilevel (qudit) Ramsey study
+  materials: {substrate: silicon, base_metal: Al}
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: Q
+    type: transmon
+    frequency_GHz: 4.0108
+    anharmonicity_MHz: -127.8
+    source: {kind: supplement, location: Supp. table (measured parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 45
+      stat: single
+      source: {kind: supplement, location: Supp. table (measured parameters)}
+    - quantity: T2_star
+      value_us: 24
+      stat: single
+      source: {kind: supplement, location: Supp. table (measured parameters)}
+    notes: 'higher levels: T1(2->1) 21 us, T1(3->2) 22 us; T2*(1-2) 14.5+-4 us, T2*(2-3) 4.3+-2.4 us; anharmonicity
+      from f12 - f01 = 3.8830 - 4.0108 GHz'
+  gates: []
+  readout: []
+  resonators: []

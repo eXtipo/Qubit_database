@@ -1,0 +1,90 @@
+paper:
+  key: sivak2023_real
+  title: Real-time quantum error correction beyond break-even
+  authors:
+  - V. V. Sivak
+  - A. Eickbusch
+  - B. Royer
+  - S. Singh
+  - I. Tsioutsios
+  - S. Ganjam
+  - A. Miano
+  - B. L. Brock
+  - A. Z. Ding
+  - L. Frunzio
+  - S. M. Girvin
+  - R. J. Schoelkopf
+  - M. H. Devoret
+  year: 2023
+  journal: Nature
+  publication_date: 2023-03-22
+  arxiv: '2211.09116'
+  arxiv_date: 2022-11-16
+  doi: 10.1038/s41586-023-05782-6
+  institutions:
+  - Yale University
+  purpose:
+  - error_correction
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: GKP qubit in Al coaxial stub cavity with Ta transmon ancilla; QEC gain G = 2.27 +- 0.07 over best
+    physical qubit
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane, HEM-grown
+    substrate_treatment:
+    - piranha
+    - anneal
+    base_metal: Ta
+    base_thickness_nm: 150
+    deposition: sputtering
+    deposition_temperature_C: 800
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    fab_notes: piranha 20 min; anneal 1200 C in O2 1 h; 150 nm Ta DC sputtered at 800 C; Al Dolan junction, double-angle
+      e-beam evaporation, NMP liftoff at 90 C; storage = high-purity Al coaxial stub cavity, chemically etched
+  environment: {architecture: coaxial, purcell_filter: true}
+  qubits:
+  - id: storage
+    type: bosonic_gkp
+    frequency_GHz: 4.479
+    source: {kind: supplement, location: Supp. Table (system parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 606
+      uncertainty_us: 10
+      stat: mean
+      source: {kind: supplement, location: Supp. Table (system parameters)}
+    - quantity: T2_star
+      value_us: 980
+      uncertainty_us: 30
+      stat: mean
+      source: {kind: supplement, location: Supp. Table (system parameters)}
+    notes: cavity-mode T1/T2 (Fock 0/1); best physical qubit Gamma_01 = (800 us)^-1; GKP logical gain G_max = 2.27
+      +- 0.07
+  - id: ancilla
+    type: transmon
+    frequency_GHz: 5.921
+    anharmonicity_MHz: -222
+    excited_population: 0.043
+    source: {kind: supplement, location: Supp. Table (system parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 280
+      uncertainty_us: 30
+      stat: mean
+      source: {kind: supplement, location: Supp. Table (system parameters)}
+    - quantity: T2_star
+      value_us: 62
+      uncertainty_us: 5
+      stat: mean
+      source: {kind: supplement, location: Supp. Table (system parameters)}
+    - quantity: T2_echo
+      value_us: 238
+      uncertainty_us: 8
+      stat: mean
+      source: {kind: supplement, location: Supp. Table (system parameters)}
+  gates: []
+  readout: []
+  resonators: []

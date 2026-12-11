@@ -1,0 +1,130 @@
+paper:
+  key: hassani2023_inductively
+  title: Inductively shunted transmons exhibit noise insensitive plasmon states and a fluxon decay exceeding 3 hours
+  authors:
+  - F. Hassani
+  - M. Peruzzo
+  - L. N. Kapoor
+  - A. Trioni
+  - M. Zemlicka
+  - J. M. Fink
+  year: 2023
+  journal: Nature Communications
+  publication_date: 2023-07-05
+  arxiv: '2202.13917'
+  arxiv_date: 2022-02-28
+  doi: 10.1038/s41467-023-39656-2
+  institutions:
+  - IST Austria
+  purpose:
+  - novel_qubit
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: A
+  description: Inductively shunted transmon (IST) device A
+  materials:
+    substrate: silicon
+    substrate_detail: high resistivity
+    base_metal: Al
+    etch: dry_icp
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    superinductor: geometric
+    fab_notes: Al capacitor pads ICP-etched; planar geometric-coil superinductor with reflowed-resist bridge crossovers;
+      in-situ Ar ion mill before Dolan-bridge shadow evaporation
+  environment: {architecture: 3d_cavity, notes: 'OFHC copper rectangular cavity, nu_r ~ 10.48 GHz'}
+  qubits:
+  - id: A
+    type: other:inductively shunted transmon
+    tunable: true
+    frequency_GHz: 6.122
+    EJ_GHz: 29.93
+    EC_GHz: 0.164
+    EL_GHz: 0.56
+    operating_point: phi_ext = 0
+    source: {kind: table, location: Table 1 (extracted qubit parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 15.5
+      stat: single
+      source: {kind: table, location: Table 1 (extracted qubit parameters)}
+    - quantity: T2_star
+      value_us: 13.0
+      stat: single
+      source: {kind: table, location: Table 1 (extracted qubit parameters)}
+      notes: Ramsey (Fig. 6 caption)
+  gates: []
+  readout: []
+  resonators: []
+- id: B
+  description: Inductively shunted transmon (IST) device B
+  materials:
+    substrate: silicon
+    substrate_detail: high resistivity
+    base_metal: Al
+    etch: dry_icp
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    superinductor: geometric
+    fab_notes: Al capacitor pads ICP-etched; planar geometric-coil superinductor with reflowed-resist bridge crossovers;
+      in-situ Ar ion mill before Dolan-bridge shadow evaporation
+  environment: {architecture: 3d_cavity, notes: 'OFHC copper rectangular cavity, nu_r ~ 10.48 GHz'}
+  qubits:
+  - id: B
+    type: other:inductively shunted transmon
+    tunable: true
+    frequency_GHz: 6.296
+    EJ_GHz: 31.13
+    EC_GHz: 0.165
+    EL_GHz: 0.56
+    operating_point: phi_ext = 0
+    source: {kind: table, location: Table 1 (extracted qubit parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 21.0
+      stat: single
+      source: {kind: table, location: Table 1 (extracted qubit parameters)}
+    - quantity: T2_star
+      value_us: 27.8
+      stat: single
+      source: {kind: table, location: Table 1 (extracted qubit parameters)}
+      notes: Ramsey (Fig. 6 caption)
+  gates: []
+  readout: []
+  resonators: []
+- id: C
+  description: Inductively shunted transmon (IST) device C
+  materials:
+    substrate: silicon
+    substrate_detail: high resistivity
+    base_metal: Al
+    etch: dry_icp
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    superinductor: geometric
+    fab_notes: Al capacitor pads ICP-etched; planar geometric-coil superinductor with reflowed-resist bridge crossovers;
+      in-situ Ar ion mill before Dolan-bridge shadow evaporation
+  environment: {architecture: 3d_cavity, notes: 'OFHC copper rectangular cavity, nu_r ~ 10.48 GHz'}
+  qubits:
+  - id: C
+    type: other:inductively shunted transmon
+    tunable: true
+    frequency_GHz: 6.72
+    EJ_GHz: 33.34
+    EC_GHz: 0.17
+    EL_GHz: 1.6
+    operating_point: phi_ext = 0
+    source: {kind: table, location: Table 1 (extracted qubit parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 17.4
+      stat: single
+      source: {kind: table, location: Table 1 (extracted qubit parameters)}
+    - quantity: T2_star
+      value_us: 22.6
+      stat: single
+      source: {kind: table, location: Table 1 (extracted qubit parameters)}
+      notes: Ramsey (Fig. 6 caption)
+  gates: []
+  readout: []
+  resonators: []

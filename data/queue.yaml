@@ -1196,10 +1196,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2208.02520'
   kind: experiment
   priority: 4
+  reason: review
 - id: 10.1103/m348-gy75
   title: Fast, High-Fidelity Transmon Readout with Intrinsic Purcell Protection via Nonperturbative Cross-Kerr
     Coupling
@@ -1869,10 +1870,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2202.13917'
   kind: experiment
   priority: 4
+  record: hassani2023_inductively
 - id: '2010.00620'
   title: Energy-participation quantization of Josephson circuits
   year: 2021
@@ -2629,9 +2631,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: not a quantum device
 - id: 10.3390/mi13112000
   title: Novel Design Techniques for the Fermat Spiral in Antenna Arrays, for Maximum SLL Reduction
   year: 2022
@@ -3304,10 +3307,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2506.14565'
   kind: experiment
   priority: 4
+  reason: airbridge fabrication; no coherence
 - id: zotero:FEPTJ2X4
   title: Analog Dialogue 51-07, July 2017
   year: 2017
@@ -3460,10 +3464,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2108.01206'
   kind: experiment
   priority: 4
+  reason: spin/quantum-dot/Andreev-bound-state physics, not SC qubit benchmark
 - id: 10.1038/nature25769
   title: A coherent spin–photon interface in silicon
   year: 2018
@@ -4113,10 +4118,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2202.12754'
   kind: experiment
   priority: 4
+  reason: spin/quantum-dot/Andreev-bound-state physics, not SC qubit benchmark
 - id: 10.1103/prxquantum.6.010326
   title: 'Gatemonium: A Voltage-Tunable Fluxonium'
   year: 2025
@@ -4482,10 +4488,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2210.02491'
   kind: experiment
   priority: 4
+  record: strickland2023_resonators
 - id: 10.1063/1.5089550
   title: A Quantum Engineer's Guide to Superconducting Qubits
   year: 2019
@@ -4870,10 +4877,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2211.06531'
   kind: experiment
   priority: 4
+  record: martinez2023_noise
 - id: 10.1103/prxquantum.3.030307
   title: Low-Frequency Correlated Charge-Noise Measurements Across Multiple Energy Transitions in a Tantalum
     Transmon
@@ -4981,10 +4989,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2102.05206'
   kind: experiment
   priority: 4
+  reason: spin/quantum-dot/Andreev-bound-state physics, not SC qubit benchmark
 - id: '2408.08487'
   title: Microwave Andreev bound state spectroscopy in a semiconductor-based Planar Josephson junction
   year: 2024
@@ -5005,10 +5014,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2207.06933'
   kind: experiment
   priority: 4
+  reason: spin/quantum-dot/Andreev-bound-state physics, not SC qubit benchmark
 - id: 10.1103/prxquantum.4.030339
   title: Quasiparticle dynamics in epitaxial Al-InAs planar Josephson junctions
   year: 2023
@@ -5344,9 +5354,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: simulation/design (surface loss calculations)
 - id: 10.1103/prxquantum.6.020336
   title: Millimeter-Wave Superconducting Qubit
   year: 2025
@@ -5906,9 +5917,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   kind: experiment
   priority: 4
+  record: koottandavida2023_erasure
 - id: '2407.10940'
   title: Quantum Control of an Oscillator with a Kerr-cat Qubit
   year: 2024
@@ -5928,10 +5940,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2211.09116'
   kind: experiment
   priority: 4
+  record: sivak2023_real
 - id: '2212.11929'
   title: A high on-off ratio beamsplitter interaction for gates on bosonically encoded qubits
   year: 2023
@@ -6087,9 +6100,10 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   kind: experiment
   priority: 4
+  reason: QPT rates and Q only in figures
 - id: 10.1063/1.4934486
   title: Surface participation and dielectric loss in superconducting qubits
   year: 2015
@@ -6565,10 +6579,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2207.09290'
   kind: experiment
   priority: 4
+  reason: design study, no measurement
 - id: 10.1038/s41534-021-00510-2
   title: Transmon qubit with relaxation time exceeding 0.5 milliseconds
   year: 2022
@@ -7512,10 +7527,11 @@
   collections:
   - Papers
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2210.04780'
   kind: experiment
   priority: 4
+  reason: TLS/radiation dynamics; no coherence values in text
 - id: '2510.24615'
   title: Efficient magic state cultivation with lattice surgery
   year: 2025

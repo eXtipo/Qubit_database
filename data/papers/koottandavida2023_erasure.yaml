@@ -1,0 +1,90 @@
+paper:
+  key: koottandavida2023_erasure
+  title: Erasure detection of a dual-rail qubit encoded in a double-post superconducting cavity
+  authors:
+  - Akshay Koottandavida
+  - Ioannis Tsioutsios
+  - Aikaterini Kargioti
+  - Cassady R. Smith
+  - Vidul R. Joshi
+  - Wei Dai
+  - James D. Teoh
+  - Jacob C. Curtis
+  - Luigi Frunzio
+  - Robert J. Schoelkopf
+  - Michel H. Devoret
+  year: 2023
+  arxiv: '2311.04423'
+  arxiv_date: 2023-11-08
+  institutions:
+  - Yale University
+  purpose:
+  - error_correction
+  - novel_qubit
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: D1
+  description: Dual-rail qubit in the symmetric/antisymmetric modes (Alice, Bob) of a double-post coaxial Al cavity,
+    with Al transmon ancilla on sapphire
+  materials: {substrate: sapphire, base_metal: Al}
+  environment: {architecture: coaxial, purcell_filter: true}
+  qubits:
+  - id: Alice
+    type: other:3D cavity mode (Fock 0/1)
+    frequency_GHz: 6.216
+    source: {kind: supplement, location: Supp. Table (system parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 224.5
+      uncertainty_us: 2.2
+      stat: single
+      source: {kind: supplement, location: Supp. Table (system parameters)}
+    - quantity: T2_star
+      value_us: 452.4
+      uncertainty_us: 8.6
+      stat: single
+      source: {kind: supplement, location: Supp. Table (system parameters)}
+  - id: Bob
+    type: other:3D cavity mode (Fock 0/1)
+    frequency_GHz: 6.437
+    source: {kind: supplement, location: Supp. Table (system parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 299.4
+      uncertainty_us: 1.6
+      stat: single
+      source: {kind: supplement, location: Supp. Table (system parameters)}
+    - quantity: T2_star
+      value_us: 604.6
+      uncertainty_us: 5.2
+      stat: single
+      source: {kind: supplement, location: Supp. Table (system parameters)}
+  - id: dual_rail
+    type: dual_rail
+    source: {kind: abstract, location: Abstract}
+    coherence: []
+    notes: erasure rate 3.981 +- 0.003 /ms; residual dephasing error rate within codespace up to 0.17 /ms
+  - id: ancilla
+    type: transmon
+    frequency_GHz: 4.681
+    anharmonicity_MHz: -251
+    source: {kind: supplement, location: Supp. Table (system parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 147.3
+      uncertainty_us: 0.5
+      stat: single
+      source: {kind: supplement, location: Supp. Table (system parameters)}
+    - quantity: T2_star
+      value_us: 87.2
+      uncertainty_us: 1.3
+      stat: single
+      source: {kind: supplement, location: Supp. Table (system parameters)}
+    - quantity: T2_echo
+      value_us: 129.8
+      uncertainty_us: 1.5
+      stat: single
+      source: {kind: supplement, location: Supp. Table (system parameters)}
+  gates: []
+  readout: []
+  resonators: []

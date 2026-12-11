@@ -1,0 +1,50 @@
+paper:
+  key: strickland2023_resonators
+  title: Superconducting Resonators with Voltage-Controlled Frequency and Nonlinearity
+  authors:
+  - William M. Strickland
+  - Bassel Heiba Elfeky
+  - Joseph O’Connell Yuan
+  - William F. Schiela
+  - Peng Yu
+  - Dylan Langone
+  - Maxim G. Vavilov
+  - Vladimir E. Manucharyan
+  - Javad Shabani
+  year: 2023
+  journal: Physical Review Applied
+  publication_date: 2023-03-07
+  arxiv: '2210.02491'
+  arxiv_date: 2022-10-05
+  doi: 10.1103/physrevapplied.19.034021
+  institutions:
+  - New York University
+  - University of Wisconsin-Madison
+  - University of Maryland
+  purpose:
+  - resonators
+  - materials
+  extraction: {by: claude, date: 2026-12-11, verified: false}
+devices:
+- id: S2
+  description: 'Reference CPW resonator: 100 nm sputtered Al on InP (no InAs junction)'
+  materials:
+    substrate: inp
+    substrate_treatment:
+    - ion_mill
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: sputtering
+    fab_notes: Ar plasma clean to remove native oxide before DC magnetron sputtering
+  environment: {}
+  qubits: []
+  gates: []
+  readout: []
+  resonators:
+  - id: S2
+    geometry: cpw
+    Qi_low_power: 25800
+    n_photon_low: 21
+    stat: single
+    source: {kind: text, location: Sec. III (resonator characterization)}
+    notes: gate-tunable InAs-Al JJ resonators (S1, S3, S4) Qi reported only in appendix figures
