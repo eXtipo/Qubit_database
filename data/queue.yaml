@@ -9983,10 +9983,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2604.13363'
   kind: experiment
   priority: 3
+  record: zhan2026_scalable
 - id: '2604.22112'
   title: Enhanced Tantalum Superconducting Resonator Performance via All-Surface Organic Monolayer Passivation
   year: 2026
@@ -9994,10 +9995,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2604.22112'
   kind: experiment
   priority: 3
+  record: gupta2026_enhanced
 - id: '2605.11488'
   title: Breaking the scalability barrier via a vertical tunable coupler in 3D integrated transmon system
   year: 2026

@@ -1,0 +1,116 @@
+paper:
+  key: gupta2026_enhanced
+  title: Enhanced Tantalum Superconducting Resonator Performance via All‐Surface Organic Monolayer Passivation
+  authors:
+  - Harsh Gupta
+  - Moritz Singer
+  - Benedikt Schoof
+  - Anna Cattani‐Scholz
+  - Shreya Sharma
+  - Luca Rommeis
+  - Marc Tornow
+  year: 2026
+  journal: Advanced Functional Materials
+  publication_date: 2026-07-15
+  arxiv: '2604.22112'
+  arxiv_date: 2026-04-23
+  doi: 10.1002/adfm.77131
+  institutions:
+  - Technical University of Munich
+  - Fraunhofer EMFT
+  - IIT Roorkee
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-11
+    verified: false
+    notes: 'arXiv PDF (no LaTeX source). Transcribed 3 device(s): 3 resonator entries. Sources: Sec. 2.2 Microwave
+      characterization (Fig. 4a). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: 'NO'
+  description: Ta CPW resonators (hanger, 10 um center, 6 um gap, ~5-9 GHz), native oxide (no post-fab BOE)
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity Si(100)
+    base_metal: Ta
+    base_metal_detail: alpha-Ta on ~5 nm Nb seed layer
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    fab_notes: RF magnetron sputtered Ta at room temperature on Nb seed; native TaOx ~3.5 nm
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 780000.0
+    n_photon_low: 1.0
+    center_width_um: 10.0
+    gap_um: 6.0
+    stat: mean
+    temperature_mK: 100.0
+    source: {kind: text, location: Sec. 2.2 Microwave characterization (Fig. 4a)}
+    notes: mean single-photon Qi at 100 mK; at high power (<n> > 1e6) the native-oxide resonators show the highest
+      Qi (values not stated in text)
+  qubits: []
+  gates: []
+  readout: []
+- id: UP
+  description: Ta CPW resonators (hanger, 10 um center, 6 um gap, ~5-9 GHz), unpassivated (post-fab BOE only)
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity Si(100)
+    base_metal: Ta
+    base_metal_detail: alpha-Ta on ~5 nm Nb seed layer
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    fab_notes: RF magnetron sputtered Ta at room temperature on Nb seed; BOE after fabrication
+    surface_treatment:
+    - boe
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 1120000.0
+    n_photon_low: 1.0
+    center_width_um: 10.0
+    gap_um: 6.0
+    stat: mean
+    temperature_mK: 100.0
+    source: {kind: text, location: Sec. 2.2 Microwave characterization (Fig. 4a)}
+    notes: mean single-photon Qi at 100 mK; at high power (<n> > 1e6) the native-oxide resonators show the highest
+      Qi (values not stated in text)
+  qubits: []
+  gates: []
+  readout: []
+- id: P
+  description: Ta CPW resonators (hanger, 10 um center, 6 um gap, ~5-9 GHz), passivated (BOE then alkene SAM on
+    Ta and Si)
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity Si(100)
+    base_metal: Ta
+    base_metal_detail: alpha-Ta on ~5 nm Nb seed layer
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    fab_notes: RF magnetron sputtered Ta at room temperature on Nb seed; organic SAM passivates Ta-air and Si-air
+      interfaces
+    surface_treatment:
+    - boe
+    - other:alkene self-assembled monolayer
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 1850000.0
+    n_photon_low: 1.0
+    center_width_um: 10.0
+    gap_um: 6.0
+    stat: mean
+    temperature_mK: 100.0
+    source: {kind: text, location: Sec. 2.2 Microwave characterization (Fig. 4a)}
+    notes: mean single-photon Qi at 100 mK; at high power (<n> > 1e6) the native-oxide resonators show the highest
+      Qi (values not stated in text)
+  qubits: []
+  gates: []
+  readout: []
