@@ -1,0 +1,135 @@
+paper:
+  key: yuan2026_experimental
+  title: Experimental Realization of a C-Shunt Flux-Qubit Coupler for Controlled-Z Gates between Transmons
+  authors:
+  - Weiping Yuan
+  - Silu Zhao
+  - Li Li
+  - Chenglin Deng
+  - Zhenghe Liu
+  - Yu Liu
+  - Tianming Li
+  - Mingchuan Wang
+  - Bingjie Chen
+  - Guihan Liang
+  - Jiacheng Song
+  - Jinming Guo
+  - Shuaili Wang
+  - Mingxuan Zhou
+  - Xiaohui Song
+  - Kai Xu
+  - Heng Fan
+  - Zhongcheng Xiang
+  - Dongning Zheng
+  year: 2026
+  arxiv: '2610.18477'
+  arxiv_date: 2026-10-13
+  institutions:
+  - Institute of Physics, Chinese Academy of Sciences
+  - University of Chinese Academy of Sciences
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-12
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1); 5 gate entries (CZ, X). Sources:
+      Table I (device parameters); Sec. Gate benchmarking (Fig. cz_rb); Abstract; Sec. Gate benchmarking. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: 'Transmon-C-shunt-transmon (TCT): two flux-tunable transmons coupled via a flux-tunable three-junction
+    capacitively shunted flux-qubit coupler with ZZ-cancelling idle point'
+  materials: {junction_material: Al/AlOx/Al, fab_notes: all junctions defined in one lithography step and one double-angle
+      evaporation}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.334
+    anharmonicity_MHz: -256.0
+    coherence:
+    - quantity: T1
+      value_us: 17.5
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    source: {kind: table, location: Table I (device parameters)}
+    notes: idle point
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.43
+    anharmonicity_MHz: -254.0
+    coherence:
+    - quantity: T1
+      value_us: 25.17
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    source: {kind: table, location: Table I (device parameters)}
+    notes: idle point
+  gates:
+  - kind: single
+    name: X
+    qubits:
+    - Q1
+    fidelity: 0.99711
+    uncertainty: 0.00032
+    stat: single
+    method: irb
+    duration_ns: 20.0
+    simultaneous: true
+    source: {kind: text, location: Sec. Gate benchmarking (Fig. cz_rb)}
+    notes: simultaneous interleaved RB of X gate
+  - kind: single
+    name: X
+    qubits:
+    - Q1
+    fidelity: 0.99759
+    uncertainty: 0.00026
+    stat: single
+    method: irb
+    duration_ns: 20.0
+    simultaneous: false
+    source: {kind: text, location: Sec. Gate benchmarking (Fig. cz_rb)}
+    notes: individual interleaved RB of X gate
+  - kind: single
+    name: X
+    qubits:
+    - Q2
+    fidelity: 0.99826
+    uncertainty: 0.00056
+    stat: single
+    method: irb
+    duration_ns: 20.0
+    simultaneous: true
+    source: {kind: text, location: Sec. Gate benchmarking (Fig. cz_rb)}
+    notes: simultaneous interleaved RB of X gate
+  - kind: single
+    name: X
+    qubits:
+    - Q2
+    fidelity: 0.99836
+    uncertainty: 0.00028
+    stat: single
+    method: irb
+    duration_ns: 20.0
+    simultaneous: false
+    source: {kind: text, location: Sec. Gate benchmarking (Fig. cz_rb)}
+    notes: individual interleaved RB of X gate
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9923
+    uncertainty: 0.0015
+    stat: single
+    method: irb
+    duration_ns: 45.0
+    mechanism: tunable_coupler
+    coupler: three-junction C-shunt flux-qubit coupler (4.03 GHz, positive anharmonicity +703 MHz, T1 1.1 us)
+    source: {kind: abstract, location: Abstract; Sec. Gate benchmarking}
+    notes: nonadiabatic CZ; simulations predict ~99.8% with 5 us coupler T1
+  readout: []
+  resonators: []

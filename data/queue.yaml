@@ -10007,10 +10007,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2605.11488'
   kind: experiment
   priority: 3
+  record: liao2026_breaking
 - id: '2609.14197'
   title: Fast CZ gate in hybrid fluxonium-transmon systems with tunable couplers
   year: 2026
@@ -10018,10 +10019,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2609.14197'
   kind: experiment
   priority: 3
+  reason: simulation-only hybrid CZ proposal
 - id: '2609.18081'
   title: Remote Adiabatic Controlled-Z Gate between Distant Superconducting Qubits
   year: 2026
@@ -10029,10 +10031,11 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2609.18081'
   kind: experiment
   priority: 3
+  reason: simulation-only remote CZ proposal
 - id: '2610.18477'
   title: Experimental Realization of a C-Shunt Flux-Qubit Coupler for Controlled-Z Gates between Transmons
   year: 2026
@@ -10040,7 +10043,8 @@
   collections:
   - arxiv-search-2
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2610.18477'
   kind: experiment
   priority: 3
+  record: yuan2026_experimental

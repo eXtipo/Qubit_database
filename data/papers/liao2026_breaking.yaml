@@ -1,0 +1,89 @@
+paper:
+  key: liao2026_breaking
+  title: Breaking the scalability barrier via a vertical tunable coupler in 3D integrated transmon system
+  authors:
+  - Xudong Liao
+  - Shuyi Pan
+  - Zhenxing Zhang
+  - Sainan Huai
+  - Zhiwen Zong
+  - Xiaopei Yang
+  - Kunliang Bu
+  - Wen Zheng
+  - Xinsheng Tan
+  - Yang Yu
+  - Yuan Li
+  - Yi-Cong Zheng
+  - Tianqi Cai
+  - Shengyu Zhang
+  year: 2026
+  arxiv: '2605.11488'
+  arxiv_date: 2026-05-12
+  institutions:
+  - Nanjing University
+  - Shishan Laboratory
+  purpose:
+  - processor
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-12
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1); 3 gate entries (CZ, average_1q). Sources:
+      Sec. Benchmarking (Figs. 3-4). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: '3D-integrated transmon processor: two qubit chips flip-chip bonded on opposing sides of a double-sided
+    carrier chip; planar tunable couplers within chips, vertical tunable coupler between chips'
+  materials:
+    substrate: sapphire
+    base_metal: Ta
+    base_metal_detail: alpha-Ta
+    base_thickness_nm: 200.0
+    junction_material: Al/AlOx/Al
+    airbridges: true
+    fab_notes: double-angle evaporated junctions (EBL); Ta airbridges on both sides of 330 um carrier; 8 um In bumps,
+      multilayer flip-chip bonding
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: Qavg
+    type: transmon
+    tunable: true
+    coherence:
+    - quantity: T1
+      value_us: 20.0
+      stat: typical
+      notes: '"average T1 is approximately 20 us"'
+      source: {kind: text, location: Sec. Benchmarking (Figs. 3-4)}
+    source: {kind: text, location: Sec. Benchmarking (Figs. 3-4)}
+    notes: device-average placeholder; per-qubit parameters only in supplementary material (not available)
+  gates:
+  - kind: single
+    name: average_1q
+    fidelity: 0.9988
+    stat: mean
+    method: rb
+    simultaneous: false
+    source: {kind: text, location: Sec. Benchmarking (Figs. 3-4)}
+    notes: isolated RB, averaged over qubits
+  - kind: single
+    name: average_1q
+    fidelity: 0.9987
+    stat: mean
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: text, location: Sec. Benchmarking (Figs. 3-4)}
+    notes: simultaneous RB, averaged over qubits
+  - kind: two
+    name: CZ
+    fidelity: 0.975
+    stat: mean
+    n_gates: 2
+    method: irb
+    mechanism: tunable_coupler
+    coupler: planar tunable coupler (intrachip Q2-Q3) and vertical tunable coupler (interchip Q3-Q7)
+    source: {kind: text, location: Sec. Benchmarking (Figs. 3-4)}
+    notes: average iRB fidelity over the intrachip Q2-Q3 and interchip Q3-Q7 diabatic CZ gates ("comparable performance");
+      limited by T1 ~20 us and long gate; Bell-state QST fidelity 97%
+  readout: []
+  resonators: []
