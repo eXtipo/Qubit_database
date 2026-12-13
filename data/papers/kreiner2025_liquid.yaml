@@ -1,0 +1,78 @@
+paper:
+  key: kreiner2025_liquid
+  title: Liquid metal printing for superconducting circuits
+  authors:
+  - Alexander Kreiner
+  - Navid Hussain
+  - Ritika Dhundhwal
+  - Haoran Duan
+  - Nicolas Zapata
+  - Gabriel Cadilha Marques
+  - Tino Cubaynes
+  - Torsten Scherer
+  - Wolfgang Wernsdorfer
+  - Michael Hirtz
+  - Ioan Mihai Pop
+  - Jasmin Aghassi-Hagmann
+  - Thomas Reisinger
+  year: 2025
+  arxiv: '2511.09705'
+  arxiv_date: 2025-11-12
+  institutions:
+  - Karlsruhe Institute of Technology
+  purpose:
+  - resonators
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 2 resonator entries. Sources: Sec. Cryogenic measurement
+      (Fig. 2); Supp. Sec. 5. Interpretations and values not entered are noted in the field-level notes.'
+  notes: Lumped-element resonators printed from liquid-metal EGaInSn (Tc ~6.5 K) reach single-photon Qi ≈ 6e5 on
+    sapphire in a 3D Al waveguide.
+devices:
+- id: sapphire
+  description: Micro-capillary printed EGaInSn lumped-element resonators on sapphire, measured in a 3D Al waveguide
+  materials:
+    substrate: sapphire
+    base_metal: other:EGaInSn
+    deposition: other:micro-capillary liquid-metal printing
+    fab_notes: EGaInSn (Galinstan) liquid metal printed by micro-capillary/micropipette printing, ~10 um linewidths,
+      no lithography or post-processing; native Ga oxide skin
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: Resonator1
+    geometry: lumped
+    frequency_GHz: 5.791625
+    Qi_low_power: 600000.0
+    n_photon_low: 1.0
+    stat: typical
+    temperature_mK: 10.0
+    source: {kind: text, location: Sec. Cryogenic measurement (Fig. 2)}
+    notes: '"In the single photon regime ... we consistently find Qi ≈ 6e5"; first cool-down at ~10 mK; a later
+      cool-down was box-mode limited (Qi ≈ 2e4 lower bound)'
+  qubits: []
+  gates: []
+  readout: []
+- id: silicon
+  description: Printed EGaInSn lumped-element resonator (Resonator 6, 1.3 mm × 1.3 mm) on silicon
+  materials:
+    substrate: silicon
+    substrate_detail: intrinsic Si
+    base_metal: other:EGaInSn
+    deposition: other:micro-capillary liquid-metal printing
+    fab_notes: EGaInSn (Galinstan) liquid metal printed by micro-capillary/micropipette printing, ~10 um linewidths,
+      no lithography or post-processing; native Ga oxide skin
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: Resonator6
+    geometry: lumped
+    Qi_low_power: 150000.0
+    n_photon_low: 1.0
+    stat: typical
+    source: {kind: supplement, location: Supp. Sec. 5}
+    notes: '"internal quality factors on the order of 1.5e5 at single-photon power levels"'
+  qubits: []
+  gates: []
+  readout: []

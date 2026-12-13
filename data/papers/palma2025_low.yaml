@@ -1,0 +1,177 @@
+paper:
+  key: palma2025_low
+  title: Low-loss frequency-tunable Josephson junction array cavities on Ge/SiGe heterostructures with a tapered
+    etching approach
+  authors:
+  - Franco De Palma
+  - Elena Acinapura
+  - Wonjin Jang
+  - Fabian Oppliger
+  - Radha Krishnan
+  - Arianna Nigro
+  - Ilaria Zardo
+  - Pasquale Scarlino
+  year: 2025
+  arxiv: '2512.17812'
+  arxiv_date: 2025-12-19
+  institutions:
+  - EPFL
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 5 device(s): 5 resonator entries. Sources: Sec. 50 Ohm Nb resonators
+      (Fig. 5c); Sec. JJ array resonators (Fig. 2l); Abstract; Sec. JJ array resonators (Fig. 2l). Interpretations
+      and values not entered are noted in the field-level notes.'
+  notes: 'Tapered etching of a Ge/SiGe heterostructure down to Si recovers resonator Qi: JJ-array (3 kOhm) resonators
+    go from Qi ≈ 3-4e3 (bare) to 1-2e4 (etched, = Si reference, junction-limited); 50 Ohm Nb CPW Qi ≈ 1e5 at single
+    photon on both.'
+devices:
+- id: Nb-CPW-etched
+  description: 50 Ohm Nb lift-off CPW resonators on Ge/SiGe etched down to Si
+  materials:
+    substrate: silicon
+    substrate_detail: Ge/SiGe reverse-graded heterostructure (~1.6 um) ICP-etched (Cl2, tapered mesa) down to intrinsic
+      high-resistivity Si
+    base_metal: Nb
+    base_thickness_nm: 50.0
+    deposition: ebeam_evaporation
+    etch: liftoff
+    fab_notes: 50 nm Nb e-beam evaporated (Plassys UHV, 1 nm/s), air-oxidized, lifted off in NMP; 16 um centre /
+      10 um gap quarter-wave CPW
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: CPW
+    geometry: cpw
+    Qi_low_power: 100000.0
+    n_photon_low: 1.0
+    Qi_high_power: 400000.0
+    stat: typical
+    n_resonators: 3
+    temperature_mK: 10.0
+    center_width_um: 16.0
+    gap_um: 10.0
+    source: {kind: text, location: Sec. 50 Ohm Nb resonators (Fig. 5c)}
+    notes: '"Qi ≈ 100,000 for nph ≈ 1 for both substrates", rising to ≈ 400,000 for nph >> 1 (TLS-limited); etched
+      heterostructure'
+  qubits: []
+  gates: []
+  readout: []
+- id: Nb-CPW-Si
+  description: 50 Ohm Nb lift-off CPW resonators on intrinsic Si reference
+  materials:
+    substrate: silicon
+    substrate_detail: intrinsic Si reference wafer
+    base_metal: Nb
+    base_thickness_nm: 50.0
+    deposition: ebeam_evaporation
+    etch: liftoff
+    fab_notes: 50 nm Nb e-beam evaporated (Plassys UHV, 1 nm/s), air-oxidized, lifted off in NMP; 16 um centre /
+      10 um gap quarter-wave CPW
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: CPW
+    geometry: cpw
+    Qi_low_power: 100000.0
+    n_photon_low: 1.0
+    Qi_high_power: 400000.0
+    stat: typical
+    n_resonators: 3
+    temperature_mK: 10.0
+    center_width_um: 16.0
+    gap_um: 10.0
+    source: {kind: text, location: Sec. 50 Ohm Nb resonators (Fig. 5c)}
+    notes: '"Qi ≈ 100,000 for nph ≈ 1 for both substrates", rising to ≈ 400,000 for nph >> 1 (TLS-limited); intrinsic
+      Si reference'
+  qubits: []
+  gates: []
+  readout: []
+- id: JJA-etched
+  description: 3 kOhm Al/AlOx/Al JJ-array resonators (N = 42-50 JJs, 6-7 GHz) on etched Ge/SiGe, climbing a tapered
+    mesa
+  materials:
+    substrate: silicon
+    substrate_detail: Ge/SiGe reverse-graded heterostructure (~1.6 um) ICP-etched (Cl2, tapered mesa) down to intrinsic
+      high-resistivity Si
+    base_metal: Nb
+    base_thickness_nm: 30.0
+    deposition: ebeam_evaporation
+    etch: liftoff
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_oxidation: static
+    superinductor: jj_array
+    fab_notes: 30 nm e-beam Nb ground plane (lift-off, statically oxidized in situ); JJ array resonator body 35/130
+      nm Al ±45° Dolan evaporation, 2 torr 20 min static oxidation
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: JJA
+    geometry: other:JJ array
+    Qi_low_power: 20000.0
+    stat: best
+    n_resonators: 5
+    temperature_mK: 10.0
+    source: {kind: text, location: Sec. JJ array resonators (Fig. 2l); Abstract}
+    notes: Qi ≈ 10,000-20,000 in the low-photon regime (linear fits for nph < 1); upper endpoint entered; limited
+      by junction fabrication
+  qubits: []
+  gates: []
+  readout: []
+- id: JJA-bare
+  description: Same JJ-array resonators on the bare (unetched) Ge/SiGe heterostructure
+  materials:
+    substrate: other:Ge/SiGe heterostructure
+    substrate_detail: reverse-graded Ge/SiGe on high-resistivity Si, unetched
+    base_metal: Nb
+    base_thickness_nm: 30.0
+    deposition: ebeam_evaporation
+    etch: liftoff
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_oxidation: static
+    superinductor: jj_array
+    fab_notes: 30 nm e-beam Nb ground plane (lift-off, statically oxidized in situ); JJ array resonator body 35/130
+      nm Al ±45° Dolan evaporation, 2 torr 20 min static oxidation
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: JJA
+    geometry: other:JJ array
+    Qi_low_power: 4000.0
+    stat: best
+    temperature_mK: 10.0
+    source: {kind: text, location: Sec. JJ array resonators (Fig. 2l); Abstract}
+    notes: Qi ≈ 3,000-4,000 in the low-photon regime; upper endpoint entered
+  qubits: []
+  gates: []
+  readout: []
+- id: JJA-Si
+  description: Same JJ-array resonators on intrinsic Si reference
+  materials:
+    substrate: silicon
+    substrate_detail: intrinsic Si reference (~10 kOhm cm)
+    base_metal: Nb
+    base_thickness_nm: 30.0
+    deposition: ebeam_evaporation
+    etch: liftoff
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_oxidation: static
+    superinductor: jj_array
+    fab_notes: 30 nm e-beam Nb ground plane (lift-off, statically oxidized in situ); JJ array resonator body 35/130
+      nm Al ±45° Dolan evaporation, 2 torr 20 min static oxidation
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: JJA
+    geometry: other:JJ array
+    Qi_low_power: 20000.0
+    stat: best
+    temperature_mK: 10.0
+    source: {kind: text, location: Sec. JJ array resonators (Fig. 2l)}
+    notes: Qi on etched heterostructure "match those on the intrinsic Si reference" (≈ 10,000-20,000); upper endpoint
+      entered
+  qubits: []
+  gates: []
+  readout: []

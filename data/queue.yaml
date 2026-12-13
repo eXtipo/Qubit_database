@@ -10977,10 +10977,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2608.19602'
   kind: experiment
   priority: 3
+  record: li2026_fidelity
 - id: '2612.15901'
   title: Optimal regulation of quantum gate fidelity with linear-quadratic-Gaussian control
   type: preprint
@@ -10998,20 +10999,22 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2506.17816'
   kind: experiment
   priority: 3
+  record: foshat2025_quasiparticle
 - id: '2511.09705'
   title: Liquid metal printing for superconducting circuits
   type: preprint
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2511.09705'
   kind: experiment
   priority: 3
+  record: kreiner2025_liquid
 - id: '2510.01819'
   title: Three-Dimensional Niobium Coaxial Cavity with $\sim0.1\,$second Lifetime
   type: preprint
@@ -11087,10 +11090,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2512.17812'
   kind: experiment
   priority: 3
+  record: palma2025_low
 - id: '2603.00441'
   title: 'Optimizing CMOS-compatible, superconducting titanium nitride resonators: Deposition conditions
     and structuring processes'

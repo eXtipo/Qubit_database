@@ -1,0 +1,67 @@
+paper:
+  key: foshat2025_quasiparticle
+  title: Quasiparticle Dynamics in NbN Superconducting Microwave Resonators at Single Photon Regime
+  authors:
+  - Paniz Foshat
+  - Shima Poorgholam-khanjari
+  - Valentino Seferai
+  - Hua Feng
+  - Susan Johny
+  - Oleg A. Mukhanov
+  - Matthew Hutchings
+  - Robert H. Hadfield
+  - Martin Weides
+  - Kaveh Delfanazari
+  year: 2025
+  arxiv: '2506.17816'
+  arxiv_date: 2025-06-21
+  institutions:
+  - University of Glasgow
+  purpose:
+  - resonators
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 resonator entries. Sources: Sec. Results (Fig. 4a). Interpretations
+      and values not entered are noted in the field-level notes.'
+  notes: Temperature sweep (0.1-3 K, ADR) of single-photon Qi of 100 nm NbN CPW resonators on Si; Qi peaks at 2.571e5
+    near 1 K, attributed to saturated quasiparticle density at low T.
+devices:
+- id: D1
+  description: 100 nm reactively sputtered NbN CPW resonators on high-resistivity Si, notch-coupled to a common
+    feedline
+  materials:
+    substrate: silicon
+    substrate_detail: 525 um high-resistivity Si
+    substrate_treatment:
+    - boe
+    base_metal: NbN
+    base_thickness_nm: 100.0
+    deposition: sputtering
+    etch: dry_rie
+    fab_notes: BOE strip of SiOx then reactive DC sputtering (Ar/N2); e-beam lithography, CF4 anisotropic dry etch
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: R5.95-120mK
+    geometry: cpw
+    frequency_GHz: 5.95
+    Qi_low_power: 100000.0
+    n_photon_low: 1.0
+    stat: single
+    temperature_mK: 120.0
+    source: {kind: text, location: Sec. Results (Fig. 4a)}
+    notes: single-photon regime (Pin ≈ -135 dBm), ADR at 120 mK
+  - id: R5.95-1K
+    geometry: cpw
+    frequency_GHz: 5.95
+    Qi_low_power: 257100.0
+    n_photon_low: 1.0
+    stat: best
+    temperature_mK: 1000.0
+    source: {kind: text, location: Sec. Results (Fig. 4a)}
+    notes: single-photon regime; maximum of temperature sweep at 1 K (Qi falls to 7.421e3 at 2.9 K)
+  qubits: []
+  gates: []
+  readout: []

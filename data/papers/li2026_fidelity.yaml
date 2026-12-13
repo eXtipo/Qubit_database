@@ -1,0 +1,115 @@
+paper:
+  key: li2026_fidelity
+  title: High-fidelity control of superconducting qubits with an optically transmitted signal
+  authors:
+  - Yu-Huai Li
+  - Daojin Fan
+  - Na Li
+  - Fusheng Chen
+  - Shaowei Li
+  - Dong-Dong Li
+  - Yu Xu
+  - Jin Lin
+  - Ming Gong
+  - He-Liang Huang
+  - Hui Deng
+  - Yulin Wu
+  - Haoran Qian
+  - Shaojun Guo
+  - Futian Liang
+  - Xiaobo Zhu
+  - Cheng-Zhi Peng
+  - Jian-Wei Pan
+  year: 2026
+  journal: Physical Review A
+  publication_date: 2026-09-10
+  arxiv: '2608.19602'
+  arxiv_date: 2026-08-20
+  doi: 10.1103/m1wg-synr
+  institutions:
+  - University of Science and Technology of China
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star); 3 gate entries (CZ, X90);
+      1 readout entry. Sources: Sec. Qubit characterization (Fig. 3a,b); Sec. Gate benchmarking (Fig. 4, XEB/SPB);
+      Fig. 3 caption (readout benchmark). Interpretations and values not entered are noted in the field-level notes.'
+  notes: XY and Z control of flux-tunable transmons delivered over an optical link (photodiode at cryogenic stage).
+    Paper quotes Pauli fidelities; converted to average gate fidelity F = 1 - e_P·d/(d+1).
+devices:
+- id: D1
+  description: Two flux-tunable transmons sharing a readout cavity, XY/Z control signals transmitted optically and
+    converted by a cryogenic photodiode
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    source: {kind: text, location: 'Sec. Qubit characterization (Fig. 3a,b)'}
+    coherence:
+    - quantity: T1
+      value_us: 58.58
+      uncertainty_us: 3.39
+      stat: single
+      source: {kind: text, location: 'Sec. Qubit characterization (Fig. 3a,b)'}
+    - quantity: T2_star
+      value_us: 2.4
+      uncertainty_us: 0.23
+      stat: single
+      notes: 409 MHz away from the flux sweet spot
+      source: {kind: text, location: 'Sec. Qubit characterization (Fig. 3a,b)'}
+    notes: typical curves; which of the two qubits not stated explicitly
+  - id: Q2
+    type: transmon
+    tunable: true
+    source: {kind: text, location: 'Sec. Qubit characterization (Fig. 3a,b)'}
+    coherence: []
+  gates:
+  - kind: single
+    name: X90
+    qubits:
+    - Q1
+    fidelity: 0.999433
+    uncertainty: 3.3e-05
+    stat: single
+    method: xeb
+    duration_ns: 50.0
+    source: {kind: text, location: 'Sec. Gate benchmarking (Fig. 4, XEB/SPB)'}
+    notes: Pauli fidelity 99.915 ± 0.005% converted (×2/3 on error)
+  - kind: single
+    name: X90
+    qubits:
+    - Q2
+    fidelity: 0.999027
+    uncertainty: 9.3e-05
+    stat: single
+    method: xeb
+    duration_ns: 50.0
+    source: {kind: text, location: 'Sec. Gate benchmarking (Fig. 4, XEB/SPB)'}
+    notes: Pauli fidelity 99.854 ± 0.014% converted (×2/3 on error)
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.997408
+    uncertainty: 0.000328
+    stat: single
+    method: xeb
+    duration_ns: 38.0
+    source: {kind: text, location: 'Sec. Gate benchmarking (Fig. 4, XEB/SPB)'}
+    notes: Pauli fidelity 99.676 ± 0.041% converted (×4/5 on error); optically delivered Z pulses
+  readout:
+  - qubits:
+    - Q1
+    fidelity: 0.912
+    definition: assignment
+    stat: single
+    method: dispersive
+    source: {kind: text, location: Fig. 3 caption (readout benchmark)}
+    notes: mean of F00 = 93.04% and F11 = 89.36% with optically transmitted signals
+  resonators: []
