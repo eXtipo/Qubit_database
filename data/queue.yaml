@@ -11279,7 +11279,8 @@
   arxiv: '2603.15804'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: abdo2026_enhancing
 - id: '0808.0464'
   title: Role of relaxation in the quantum measurement of a superconducting qubit using a nonlinear oscillator
   type: preprint
@@ -11366,7 +11367,8 @@
   arxiv: '2507.06988'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: xiao2026_flexible
 - id: '2412.19477'
   title: A C-Band Cryogenic GaAs MMIC Low-Noise Amplifier for Quantum Applications
   type: preprint
@@ -11387,7 +11389,8 @@
   arxiv: '2610.00783'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: readout DSP/instrumentation study; no device-level results
 - id: '1905.09702'
   title: Optimal dispersive readout of a spin qubit with a microwave resonator
   type: preprint

@@ -1,0 +1,130 @@
+paper:
+  key: xiao2026_flexible
+  title: Flexible Readout and Unconditional Reset for Superconducting Multiqubit Processors with Tunable Purcell
+    Filters
+  authors:
+  - Yong-Xi Xiao
+  - Da’er Feng
+  - Xu-Yang Gu
+  - Gui-Han Liang
+  - Ming-Chuan Wang
+  - Zhen-Yu Peng
+  - Bing-Jie Chen
+  - Yu Yan
+  - Zheng-Yang Mei
+  - Si-Lu Zhao
+  - Yi-Zhou Bu
+  - Cheng-Lin Deng
+  - Kai Yang
+  - Ye Tian
+  - Xiaohui Song
+  - Dongning Zheng
+  - Yu-Xiang Zhang
+  - Yun-Hao Shi
+  - Zhongcheng Xiang
+  - Kai Xu
+  - Heng Fan
+  year: 2026
+  journal: Physical Review Letters
+  publication_date: 2026-02-17
+  arxiv: '2507.06988'
+  arxiv_date: 2025-07-09
+  doi: 10.1103/vwrv-x1kr
+  institutions:
+  - Beijing Academy of Quantum Information Sciences
+  - Institute of Physics, CAS
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 3 qubit entries (T1, T2_CPMG); 3 readout entries. Sources:
+      Table I (device parameters); Abstract; Sec. Readout (Fig. 2f). Interpretations and values not entered are
+      noted in the field-level notes.'
+  notes: Frequency-tunable nonlinear Purcell filters give flexible readout (99.3% without a quantum-limited amplifier)
+    and unconditional reset via a filter-coupler channel on a flip-chip transmon processor.
+devices:
+- id: D1
+  description: Flip-chip (indium bump) tunable-transmon processor with tunable couplers, readout resonators coupled
+    through flux-tunable nonlinear Purcell filters
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    fab_notes: aluminum CPW circuits on sapphire, two chips joined by indium bump bonding; top chip holds 24 qubits
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: Q6
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.83
+    anharmonicity_MHz: -188.0
+    source: {kind: table, location: Table I (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 35.6
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_CPMG
+      value_us: 19.03
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+  - id: Q9
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.02
+    anharmonicity_MHz: -193.0
+    source: {kind: table, location: Table I (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 48.3
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_CPMG
+      value_us: 46.62
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+  - id: Q1-Q9
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.55
+    source: {kind: table, location: Table I (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 45.1
+      stat: mean
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_CPMG
+      value_us: 38.11
+      stat: mean
+      source: {kind: table, location: Table I (device parameters)}
+    notes: average over Q1-Q9 at idle
+  readout:
+  - qubits:
+    - Q6
+    fidelity: 0.993
+    definition: assignment
+    stat: best
+    method: dispersive_purcell
+    amplifier: hemt_only
+    duration_ns: 1077.0
+    source: {kind: text, location: Abstract; Sec. Readout (Fig. 2f)}
+    notes: F = (P(0|0)+P(1|1))/2; |2> readout extends integration to 1077 ns; no quantum-limited amplifier
+  - qubits:
+    - Q9
+    fidelity: 0.981
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    amplifier: hemt_only
+    source: {kind: table, location: Table I (device parameters)}
+  - qubits: []
+    fidelity: 0.967
+    definition: assignment
+    stat: mean
+    method: dispersive_purcell
+    amplifier: hemt_only
+    source: {kind: table, location: Table I (device parameters)}
+    notes: average over Q1-Q9; not fully optimized
+  gates: []
+  resonators: []

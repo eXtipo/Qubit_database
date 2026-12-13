@@ -1,0 +1,50 @@
+paper:
+  key: abdo2026_enhancing
+  title: Enhancing qubit readout fidelity with two-mode squeezing of the coherent measurement signal
+  authors:
+  - Baleegh Abdo
+  - William Shanks
+  - Oblesh Jinka
+  - J. R. Rozen
+  year: 2026
+  arxiv: '2603.15804'
+  arxiv_date: 2026-03-16
+  institutions:
+  - IBM T.J. Watson Research Center
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo). Sources: Table S1 (nominal
+      parameters). Interpretations and values not entered are noted in the field-level notes.'
+  notes: Coherently combining the signal and idler outputs (two-mode squeezed) of a nondegenerate Josephson mixer
+    improves assignment fidelity over phase-preserving readout by 2-6% at low-medium gain; fidelities shown in figures
+    only.
+devices:
+- id: D1
+  description: Fixed-frequency transmon read out through a nondegenerate Josephson mixer (JPC-type) with both output
+    modes digitized
+  materials: {}
+  environment: {}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.41227
+    anharmonicity_MHz: -332.0
+    source: {kind: table, location: Table S1 (nominal parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 75.0
+      stat: typical
+      source: {kind: table, location: Table S1 (nominal parameters)}
+    - quantity: T2_echo
+      value_us: 52.0
+      stat: typical
+      source: {kind: table, location: Table S1 (nominal parameters)}
+    notes: nominal values; coherence decreases at higher mixer gain due to limited isolation
+  gates: []
+  readout: []
+  resonators: []
