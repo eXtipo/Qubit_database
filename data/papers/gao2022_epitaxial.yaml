@@ -42,7 +42,7 @@ devices:
     deposition_temperature_C: 300.0
     etch: dry_icp
     surface_treatment:
-    - other:BOE dip before packaging
+    - boe
     fab_notes: RF magnetron sputtering at 300 C (ULVAC CS-200); photoresist mask, SF6/Ar ICP; 5 min BOE before packaging
   environment: {architecture: 2d_planar, magnetic_shielding: true, mxc_temperature_mK: 10.0}
   resonators:
@@ -86,7 +86,7 @@ devices:
     deposition_temperature_C: 300.0
     etch: wet
     surface_treatment:
-    - other:BOE dip before packaging
+    - boe
     fab_notes: PECVD SiNx hardmask, ICP hardmask etch, SC-1 at 60 C TiN etch
   environment: {architecture: 2d_planar, magnetic_shielding: true, mxc_temperature_mK: 10.0}
   resonators:

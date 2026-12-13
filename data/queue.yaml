@@ -10214,10 +10214,11 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2112.08296'
   kind: experiment
   priority: 3
+  record: muller2022_magnetic
 - id: '2203.09592'
   title: Compact superconducting microwave resonators based on Al-AlOx-Al capacitor
   type: preprint

@@ -42,7 +42,8 @@ devices:
   materials:
     substrate: silicon
     substrate_detail: high-resistivity (>1e4 ohm cm) Si(001)
-    substrate_treatment: HF dip
+    substrate_treatment:
+    - hf_dip
     base_metal: NbTiN
     base_metal_detail: Nb70Ti30N, Tc up to 16.3 K
     base_thickness_nm: 150.0
