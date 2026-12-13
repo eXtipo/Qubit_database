@@ -10459,20 +10459,22 @@
   collections:
   - arxiv-search-4
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2006.10639'
   kind: experiment
   priority: 3
+  record: krinner2020_demonstration
 - id: '1905.00271'
   title: Fast high fidelity quantum non-demolition qubit readout via a non-perturbative cross-Kerr coupling
   type: preprint
   collections:
   - arxiv-search-4
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1905.00271'
   kind: experiment
   priority: 3
+  record: dassonneville2020_fast
 - id: '2602.22174'
   title: 'Beyond Single-Shot Fidelity: Chernoff-Based Throughput Optimization in Superconducting Qubit
     Readout'

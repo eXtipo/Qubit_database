@@ -1,0 +1,95 @@
+paper:
+  key: krinner2020_demonstration
+  title: Demonstration of an All-Microwave Controlled-Phase Gate between Far-Detuned Qubits
+  authors:
+  - S. Krinner
+  - P. Kurpiers
+  - B. Royer
+  - P. Magnard
+  - I. Tsitsilin
+  - J.-C. Besse
+  - A. Remm
+  - A. Blais
+  - A. Wallraff
+  year: 2020
+  journal: Physical Review Applied
+  publication_date: 2020-10-21
+  arxiv: '2006.10639'
+  arxiv_date: 2020-06-18
+  doi: 10.1103/physrevapplied.14.044039
+  institutions:
+  - ETH Zurich
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star); 1 gate entry (CZ). Sources:
+      Table I (App. A); Sec. Gate benchmarking (Fig. 5a). Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: D1
+  description: Two capacitively coupled transmons (one SQUID-tunable) with far detuning, all-microwave CPhase via
+    fg-ge drive
+  materials:
+    substrate: silicon
+    substrate_detail: high resistivity
+    base_metal: Nb
+    junction_material: Al/AlOx/Al
+    fab_notes: Nb film patterned by photolithography; junctions by e-beam lithography, shadow evaporation of Al
+      and lift-off
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A
+    type: transmon
+    tunable: true
+    frequency_GHz: 6.4961
+    source: {kind: table, location: Table I (App. A)}
+    coherence:
+    - quantity: T1
+      value_us: 7.7
+      uncertainty_us: 0.7
+      stat: single
+      source: {kind: table, location: Table I (App. A)}
+    - quantity: T2_star
+      value_us: 10.3
+      uncertainty_us: 0.6
+      stat: single
+      notes: Ramsey T2R on ge
+      source: {kind: table, location: Table I (App. A)}
+    notes: SQUID tuned by external coil
+  - id: B
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.9962
+    source: {kind: table, location: Table I (App. A)}
+    coherence:
+    - quantity: T1
+      value_us: 26.0
+      uncertainty_us: 6.0
+      stat: single
+      source: {kind: table, location: Table I (App. A)}
+    - quantity: T2_star
+      value_us: 17.0
+      uncertainty_us: 4.0
+      stat: single
+      notes: Ramsey T2R on ge
+      source: {kind: table, location: Table I (App. A)}
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - A
+    - B
+    fidelity: 0.975
+    uncertainty: 0.003
+    stat: single
+    method: irb
+    duration_ns: 126.0
+    mechanism: microwave_activated
+    source: {kind: text, location: Sec. Gate benchmarking (Fig. 5a)}
+    notes: all-microwave controlled-phase via fg-ge transition driven on qubit A, far-detuned qubits; decoherence-limited
+      per master-equation simulation
+  readout: []
+  resonators: []

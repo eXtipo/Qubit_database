@@ -1,0 +1,75 @@
+paper:
+  key: dassonneville2020_fast
+  title: Fast High-Fidelity Quantum Nondemolition Qubit Readout via a Nonperturbative Cross-Kerr Coupling
+  authors:
+  - R. Dassonneville
+  - T. Ramos
+  - V. Milchakov
+  - L. Planat
+  - É. Dumur
+  - F. Foroughi
+  - J. Puertas
+  - S. Leger
+  - K. Bharadwaj
+  - J. Delaforce
+  - C. Naud
+  - W. Hasch-Guichard
+  - J. J. García-Ripoll
+  - N. Roch
+  - O. Buisson
+  year: 2020
+  journal: Physical Review X
+  publication_date: 2020-02-25
+  arxiv: '1905.00271'
+  arxiv_date: 2019-05-01
+  doi: 10.1103/physrevx.10.011045
+  institutions:
+  - Institut Neel, CNRS Grenoble
+  - IFF-CSIC Madrid
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star); 1 readout entry. Sources:
+      App. Table (frequencies at zero flux); App. table of decay rates (zero flux, 20 mK); Sec. Single-shot readout
+      fidelity. Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Al transmon molecule on Si in a 3D copper cavity; readout via cross-Kerr coupling to ancilla-cavity
+    polaritons
+  materials: {substrate: silicon, substrate_detail: intrinsic, base_metal: Al}
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 20.0}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 6.284
+    source: {kind: table, location: App. Table (frequencies at zero flux)}
+    coherence:
+    - quantity: T1
+      value_us: 3.3
+      stat: single
+      notes: zero flux; Purcell-limited; decreases to 0.9 us at 9 flux quanta
+      source: {kind: table, location: 'App. table of decay rates (zero flux, 20 mK)'}
+    - quantity: T2_star
+      value_us: 3.2
+      stat: single
+      notes: Ramsey
+      source: {kind: table, location: 'App. table of decay rates (zero flux, 20 mK)'}
+    notes: qubit mode of a transmon molecule (cross-Kerr coupled to ancilla mode)
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.974
+    definition: assignment
+    stat: best
+    duration_ns: 50.0
+    method: other:non-perturbative cross-Kerr
+    amplifier: jpa
+    multiplexed: false
+    source: {kind: text, location: Sec. Single-shot readout fidelity}
+    notes: F = 1-(P(e|g)+P(g|e))/2 with heralding; 50 ns square pulse; QND fidelity 99% for long pulses
+  gates: []
+  resonators: []
