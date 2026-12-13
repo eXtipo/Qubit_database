@@ -11621,7 +11621,8 @@
   arxiv: '2509.01447'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: Qi only quoted at n~350-520 photons; low-power Qi only as TLS fit parameter
 - id: '1808.06009'
   title: Atomic layer deposition of titanium nitride for quantum circuits
   type: preprint
@@ -11631,7 +11632,8 @@
   arxiv: '1808.06009'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: shearrow2018_atomic
 - id: '2505.08424'
   title: CMOS-Compatible, Wafer-Scale Processed Superconducting Qubits Exceeding Energy Relaxation Times
     of 200us
@@ -11755,7 +11757,8 @@
   arxiv: '2403.00723'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: chayanun2024_characterization
 - id: '2110.00632'
   title: Fast Flux Entangling Gate for Fluxonium Circuits
   type: preprint

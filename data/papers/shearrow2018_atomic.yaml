@@ -1,0 +1,89 @@
+paper:
+  key: shearrow2018_atomic
+  title: Atomic layer deposition of titanium nitride for quantum circuits
+  authors:
+  - Abigail Shearrow
+  - Gerwin Koolstra
+  - Samuel J. Whiteley
+  - Nathan Earnest
+  - Peter S. Barry
+  - F. Joseph Heremans
+  - David D. Awschalom
+  - Erik Shirokoff
+  - David I. Schuster
+  year: 2018
+  journal: Applied Physics Letters
+  publication_date: 2018-11-19
+  arxiv: '1808.06009'
+  arxiv_date: 2018-08-17
+  doi: 10.1063/1.5053461
+  institutions:
+  - University of Chicago
+  - Argonne National Laboratory
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 2 resonator entries. Sources: Abstract; Sec. Results (Fig.
+      2c, 3b). Interpretations and values not entered are noted in the field-level notes.'
+  notes: 'ALD TiN films 9-110 nm (Lk up to 234 pH/sq): Qi(n=1) 0.4-1.0e6 for t > 14 nm (TLS-limited), ~1e5 for 8.9
+    nm; impedances up to 28 kOhm without Qi degradation.'
+devices:
+- id: t49.8
+  description: Lumped high-kinetic-inductance resonators on 49.8 nm ALD TiN
+  materials:
+    substrate: silicon
+    substrate_detail: H-terminated high-resistivity (>10 kOhm cm) Si(111)
+    substrate_treatment:
+    - solvent_clean
+    - nanostrip
+    - boe
+    base_metal: TiN
+    base_thickness_nm: 49.8
+    deposition: ald
+    etch: dry_icp
+    fab_notes: plasma-enhanced ALD TiN; Cl2/BCl3/Ar ICP etch; optical or e-beam lithography
+  environment: {architecture: 2d_planar, magnetic_shielding: true}
+  resonators:
+  - id: t49.8
+    geometry: lumped
+    Qi_low_power: 1000000.0
+    n_photon_low: 1.0
+    stat: best
+    n_resonators: 10
+    temperature_mK: 20.0
+    source: {kind: text, location: 'Abstract; Sec. Results (Fig. 2c, 3b)'}
+    notes: seven of ten resonators have Qi(n=1) > 1e6 (lower bound for those)
+  qubits: []
+  gates: []
+  readout: []
+- id: t8.9
+  description: High-impedance resonators on 8.9 nm ALD TiN (Lk 234 pH/sq)
+  materials:
+    substrate: silicon
+    substrate_detail: H-terminated high-resistivity (>10 kOhm cm) Si(111)
+    substrate_treatment:
+    - solvent_clean
+    - nanostrip
+    - boe
+    base_metal: TiN
+    base_thickness_nm: 8.9
+    deposition: ald
+    etch: dry_icp
+    fab_notes: plasma-enhanced ALD TiN; Cl2/BCl3/Ar ICP etch; optical or e-beam lithography
+  environment: {architecture: 2d_planar, magnetic_shielding: true}
+  resonators:
+  - id: t8.9
+    geometry: lumped
+    Qi_low_power: 100000.0
+    n_photon_low: 1.0
+    stat: typical
+    temperature_mK: 20.0
+    source: {kind: text, location: 'Abstract; Sec. Results (Fig. 2c, 3b)'}
+    notes: Qi(n=1) ≈ 1e5; impedance up to 28 kOhm; no increase with power
+  qubits: []
+  gates: []
+  readout: []

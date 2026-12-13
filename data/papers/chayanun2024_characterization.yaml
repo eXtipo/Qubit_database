@@ -1,0 +1,291 @@
+paper:
+  key: chayanun2024_characterization
+  title: Characterization of process-related interfacial dielectric loss in aluminum-on-silicon by resonator microwave
+    measurements, materials analysis, and imaging
+  authors:
+  - Lert Chayanun
+  - Janka Biznárová
+  - Lunjie Zeng
+  - Per Malmberg
+  - Andreas Nylander
+  - Amr Osman
+  - Marcus Rommel
+  - Pui Lam Tam
+  - Eva Olsson
+  - Per Delsing
+  - August Yurgens
+  - Jonas Bylander
+  - Anita Fadavi Roudsari
+  year: 2024
+  journal: APL Quantum
+  publication_date: 2024-06-12
+  arxiv: '2403.00723'
+  arxiv_date: 2024-03-01
+  doi: 10.1063/5.0208140
+  institutions:
+  - Chalmers University of Technology
+  purpose:
+  - resonators
+  - fabrication
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 9 device(s): 9 resonator entries. Sources: Table I (samples 1-6); Table
+      II (samples 7a-c). Interpretations and values not entered are noted in the field-level notes.'
+  notes: 'Single-step process variations of Al-on-Si CPW resonators (Qi ≈ 1e6 at n = 1): skipping HF raises TLS
+    loss 5x (Qi 2.4e5); post-fab HF dip on sputtered Al gives Qi 2.2e6; XPS/STEM/ToF-SIMS of interfaces.'
+devices:
+- id: S1
+  description: 'Al-on-Si CPW resonators, sample #1 (Standard)'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity Si
+    base_metal: Al
+    base_thickness_nm: 150.0
+    etch: wet
+    deposition: ebeam_evaporation
+    substrate_treatment:
+    - rca
+    - hf_dip
+    fab_notes: 'standard: SC1 (80 C, 10 min) + HF dip, 300 C preheat, 150 nm e-beam Al (1 nm/s), in-situ static
+      oxidation 10 mbar 10 min, overnight pumping; optical lithography + wet etch'
+    deposition_temperature_C: 300.0
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: S1
+    geometry: cpw
+    Qi_low_power: 1100000.0
+    n_photon_low: 1.0
+    tls_loss: 8.7e-07
+    stat: typical
+    temperature_mK: 10.0
+    source: {kind: table, location: Table I (samples 1-6)}
+    notes: Standard; F·δTLS = 8.7e-07
+  qubits: []
+  gates: []
+  readout: []
+- id: S2
+  description: 'Al-on-Si CPW resonators, sample #2 (No HF)'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity Si
+    base_metal: Al
+    base_thickness_nm: 150.0
+    etch: wet
+    deposition: ebeam_evaporation
+    substrate_treatment:
+    - rca
+    fab_notes: native Si oxide not removed (no HF); optical lithography + wet etch
+    deposition_temperature_C: 300.0
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: S2
+    geometry: cpw
+    Qi_low_power: 240000.0
+    n_photon_low: 1.0
+    tls_loss: 4.4e-06
+    stat: typical
+    temperature_mK: 10.0
+    source: {kind: table, location: Table I (samples 1-6)}
+    notes: No HF; F·δTLS = 4.4e-06
+  qubits: []
+  gates: []
+  readout: []
+- id: S3
+  description: 'Al-on-Si CPW resonators, sample #3 (No SC1)'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity Si
+    base_metal: Al
+    base_thickness_nm: 150.0
+    etch: wet
+    deposition: ebeam_evaporation
+    substrate_treatment:
+    - hf_dip
+    fab_notes: SC1 clean omitted; optical lithography + wet etch
+    deposition_temperature_C: 300.0
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: S3
+    geometry: cpw
+    Qi_low_power: 950000.0
+    n_photon_low: 1.0
+    tls_loss: 1.0e-06
+    stat: typical
+    temperature_mK: 10.0
+    source: {kind: table, location: Table I (samples 1-6)}
+    notes: No SC1; F·δTLS = 1e-06
+  qubits: []
+  gates: []
+  readout: []
+- id: S4
+  description: 'Al-on-Si CPW resonators, sample #4 (No preheat)'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity Si
+    base_metal: Al
+    base_thickness_nm: 150.0
+    etch: wet
+    deposition: ebeam_evaporation
+    substrate_treatment:
+    - rca
+    - hf_dip
+    fab_notes: 300 C substrate preheat omitted; optical lithography + wet etch
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: S4
+    geometry: cpw
+    Qi_low_power: 800000.0
+    n_photon_low: 1.0
+    tls_loss: 1.4e-06
+    stat: typical
+    temperature_mK: 10.0
+    source: {kind: table, location: Table I (samples 1-6)}
+    notes: No preheat; F·δTLS = 1.4e-06
+  qubits: []
+  gates: []
+  readout: []
+- id: S5
+  description: 'Al-on-Si CPW resonators, sample #5 (No in-situ oxidation)'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity Si
+    base_metal: Al
+    base_thickness_nm: 150.0
+    etch: wet
+    deposition: ebeam_evaporation
+    substrate_treatment:
+    - rca
+    - hf_dip
+    fab_notes: in-situ post-deposition oxidation omitted; optical lithography + wet etch
+    deposition_temperature_C: 300.0
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: S5
+    geometry: cpw
+    Qi_low_power: 920000.0
+    n_photon_low: 1.0
+    tls_loss: 9.7e-07
+    stat: typical
+    temperature_mK: 10.0
+    source: {kind: table, location: Table I (samples 1-6)}
+    notes: No in-situ oxidation; F·δTLS = 9.7e-07
+  qubits: []
+  gates: []
+  readout: []
+- id: S6
+  description: 'Al-on-Si CPW resonators, sample #6 (Short pumping)'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity Si
+    base_metal: Al
+    base_thickness_nm: 150.0
+    etch: wet
+    deposition: ebeam_evaporation
+    substrate_treatment:
+    - rca
+    - hf_dip
+    fab_notes: 4 h pumping before evaporation instead of overnight; optical lithography + wet etch
+    deposition_temperature_C: 300.0
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: S6
+    geometry: cpw
+    Qi_low_power: 1100000.0
+    n_photon_low: 1.0
+    tls_loss: 8.7e-07
+    stat: typical
+    temperature_mK: 10.0
+    source: {kind: table, location: Table I (samples 1-6)}
+    notes: Short pumping; F·δTLS = 8.7e-07
+  qubits: []
+  gates: []
+  readout: []
+- id: S7a
+  description: 'Sputtered Al-on-Si CPW resonators, sample #7a (Sputter reference)'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity Si
+    base_metal: Al
+    base_thickness_nm: 150.0
+    etch: wet
+    deposition: sputtering
+    substrate_treatment:
+    - hf_dip
+    fab_notes: 'wafer #7: as standard but no SC1 and Al sputtered (heated load-lock) instead of evaporated; sputtered
+      Al reference'
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: S7a
+    geometry: cpw
+    Qi_low_power: 1100000.0
+    n_photon_low: 10.0
+    tls_loss: 8.6e-07
+    stat: typical
+    temperature_mK: 10.0
+    source: {kind: table, location: Table II (samples 7a-c)}
+    notes: Sputter reference; Qi at <n> ~ 10; F·δTLS = 8.6e-07
+  qubits: []
+  gates: []
+  readout: []
+- id: S7b
+  description: 'Sputtered Al-on-Si CPW resonators, sample #7b (HF)'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity Si
+    base_metal: Al
+    base_thickness_nm: 150.0
+    etch: wet
+    deposition: sputtering
+    substrate_treatment:
+    - hf_dip
+    fab_notes: 'wafer #7: as standard but no SC1 and Al sputtered (heated load-lock) instead of evaporated; post-fabrication
+      HF dip, cooled within 2.5 h'
+    surface_treatment:
+    - hf_dip
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: S7b
+    geometry: cpw
+    Qi_low_power: 2200000.0
+    n_photon_low: 10.0
+    tls_loss: 2.7e-07
+    stat: typical
+    temperature_mK: 10.0
+    source: {kind: table, location: Table II (samples 7a-c)}
+    notes: HF; Qi at <n> ~ 10; F·δTLS = 2.7e-07
+  qubits: []
+  gates: []
+  readout: []
+- id: S7c
+  description: 'Sputtered Al-on-Si CPW resonators, sample #7c (HF + HMDS)'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity Si
+    base_metal: Al
+    base_thickness_nm: 150.0
+    etch: wet
+    deposition: sputtering
+    substrate_treatment:
+    - hf_dip
+    fab_notes: 'wafer #7: as standard but no SC1 and Al sputtered (heated load-lock) instead of evaporated; post-fabrication
+      HF dip then HMDS, cooled within 2.5 h'
+    surface_treatment:
+    - hf_dip
+    - hmds
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: S7c
+    geometry: cpw
+    Qi_low_power: 2100000.0
+    n_photon_low: 10.0
+    tls_loss: 3.9e-07
+    stat: typical
+    temperature_mK: 10.0
+    source: {kind: table, location: Table II (samples 7a-c)}
+    notes: HF + HMDS; Qi at <n> ~ 10; F·δTLS = 3.9e-07
+  qubits: []
+  gates: []
+  readout: []
