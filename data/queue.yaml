@@ -11311,7 +11311,8 @@
   arxiv: '2306.06258'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: qubit T1 only in figures; filter design paper
 - id: '1904.04635'
   title: Sequential dispersive measurement of a superconducting qubit
   type: preprint
@@ -11353,7 +11354,8 @@
   arxiv: '2309.04315'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: sunada2024_photon
 - id: '2507.06988'
   title: Flexible Readout and Unconditional Reset for Superconducting Multi-Qubit Processors with Tunable
     Purcell Filters
@@ -11505,7 +11507,8 @@
   arxiv: '2302.09819'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: simakov2023_coupler
 - id: '1912.10721'
   title: Tunable coupler for realizing a controlled-phase gate with dynamically decoupled regime in a
     superconducting circuit

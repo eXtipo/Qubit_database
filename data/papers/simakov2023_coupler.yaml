@@ -1,0 +1,113 @@
+paper:
+  key: simakov2023_coupler
+  title: Coupler Microwave-Activated Controlled-Phase Gate on Fluxonium Qubits
+  authors:
+  - Ilya A. Simakov
+  - Grigoriy S. Mazhorin
+  - Ilya N. Moskalenko
+  - Nikolay N. Abramov
+  - Alexander A. Grigorev
+  - Dmitry O. Moskalev
+  - Anastasiya A. Pishchimova
+  - Nikita S. Smirnov
+  - Evgeniy V. Zikiy
+  - Ilya A. Rodionov
+  - Ilya S. Besedin
+  year: 2023
+  journal: PRX Quantum
+  publication_date: 2023-11-03
+  arxiv: '2302.09819'
+  arxiv_date: 2023-02-20
+  doi: 10.1103/prxquantum.4.040321
+  institutions:
+  - Russian Quantum Center
+  - MISIS
+  - Bauman Moscow State Technical University
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star); 2 gate entries (CZ, clifford);
+      2 readout entries. Sources: Table I (device parameters); Sec. Cross-entropy benchmarking (Fig. 6); Abstract;
+      Sec. Cross-entropy benchmarking; Sec. Device. Interpretations and values not entered are noted in the field-level
+      notes.'
+  notes: 'Coupler microwave-activated controlled phase (CMACP): driving a fluxonium coupler transition implements
+    a 44 ns CZ between two fluxonium qubits at 97.6 ± 0.4% (XEB); 1Q Clifford 99.28%.'
+devices:
+- id: D1
+  description: Three capacitively coupled fluxoniums (two computational qubits at ~0.67-0.69 GHz plus a fluxonium
+    coupler at 3.41 GHz)
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: fluxonium
+    frequency_GHz: 0.6696
+    source: {kind: table, location: Table I (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 15.8
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 4.5
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+  - id: Q2
+    type: fluxonium
+    frequency_GHz: 0.6944
+    source: {kind: table, location: Table I (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 22.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 5.8
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+  gates:
+  - kind: single
+    name: clifford
+    qubits: []
+    fidelity: 0.9928
+    uncertainty: 0.0003
+    stat: mean
+    method: xeb
+    source: {kind: text, location: Sec. Cross-entropy benchmarking (Fig. 6)}
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.976
+    uncertainty: 0.004
+    stat: single
+    method: xeb
+    duration_ns: 44.0
+    mechanism: microwave_activated
+    coupler: fluxonium coupler
+    source: {kind: text, location: Abstract; Sec. Cross-entropy benchmarking}
+    notes: interleaved XEB; QPT gives process-derived fidelity 0.9892
+  readout:
+  - qubits:
+    - Q1
+    fidelity: 0.67
+    definition: assignment
+    stat: single
+    method: dispersive
+    multiplexed: true
+    source: {kind: text, location: Sec. Device}
+    notes: simultaneous readout
+  - qubits:
+    - Q2
+    fidelity: 0.62
+    definition: assignment
+    stat: single
+    method: dispersive
+    multiplexed: true
+    source: {kind: text, location: Sec. Device}
+    notes: simultaneous readout
+  resonators: []

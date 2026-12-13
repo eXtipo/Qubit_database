@@ -1,0 +1,82 @@
+paper:
+  key: sunada2024_photon
+  title: Photon-Noise-Tolerant Dispersive Readout of a Superconducting Qubit Using a Nonlinear Purcell Filter
+  authors:
+  - Yoshiki Sunada
+  - Kenshi Yuki
+  - Zhiling Wang
+  - Takeaki Miyamura
+  - Jesper Ilves
+  - Kohei Matsuura
+  - Peter A. Spring
+  - Shuhei Tamate
+  - Shingo Kono
+  - Yasunobu Nakamura
+  year: 2024
+  journal: PRX Quantum
+  publication_date: 2024-01-19
+  arxiv: '2309.04315'
+  arxiv_date: 2023-09-08
+  doi: 10.1103/prxquantum.5.010307
+  institutions:
+  - University of Tokyo
+  - RIKEN
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo, T2_star); 2 readout entries.
+      Sources: Table I (device parameters); Sec. Readout performance; Table II. Interpretations and values not entered
+      are noted in the field-level notes.'
+  notes: 'Nonlinear (transmon-based) Purcell filter suppresses photon-noise dephasing without slowing readout: 40
+    ns readout at 99.4% fidelity, QND 99.2%.'
+devices:
+- id: D1
+  description: Transmon (8.5 GHz) with readout resonator coupled through a flux-tunable nonlinear Purcell filter
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    frequency_GHz: 8.4969
+    anharmonicity_MHz: -346.5
+    source: {kind: table, location: Table I (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 17.0
+      uncertainty_us: 1.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 27.0
+      uncertainty_us: 2.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 29.0
+      uncertainty_us: 2.0
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.994
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    duration_ns: 40.0
+    source: {kind: text, location: Sec. Readout performance; Table II}
+    notes: QND fidelity 99.2%; nonlinear Purcell filter
+  - qubits:
+    - Q
+    fidelity: 0.983
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    duration_ns: 200.0
+    source: {kind: text, location: Sec. Readout performance; Table II}
+    notes: QND fidelity 97.8%
+  gates: []
+  resonators: []
