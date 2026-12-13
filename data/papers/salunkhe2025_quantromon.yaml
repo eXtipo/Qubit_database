@@ -1,0 +1,100 @@
+paper:
+  key: salunkhe2025_quantromon
+  title: 'The quantromon: A qubit-resonator system with orthogonal qubit and readout modes'
+  authors:
+  - Kishor V. Salunkhe
+  - Suman Kundu
+  - Srijita Das
+  - Jay Deshmukh
+  - Meghan P. Patankar
+  - R. Vijay
+  year: 2025
+  arxiv: '2501.17439'
+  arxiv_date: 2025-01-29
+  institutions:
+  - Tata Institute of Fundamental Research
+  purpose:
+  - readout
+  - novel_qubit
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 4 qubit entries; 4 readout entries. Sources: Table (readout
+      fidelity by device and material). Interpretations and values not entered are noted in the field-level notes.'
+  notes: 'Quantromon: two-mode circuit with orthogonal qubit and readout modes and intrinsic cross-Kerr coupling;
+    weak dependence of dispersive shift on detuning, Purcell protection; single-shot readout up to 98.3% without
+    a parametric amplifier (hybrid 2D-3D architecture). T1 only in figures.'
+devices:
+- id: Ta
+  description: Tantalum quantromon devices (QuantroTa01 A/B/C) in a hybrid 2D-3D waveguide architecture
+  materials: {base_metal: Ta}
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: A
+    type: other:quantromon
+    source: {kind: table, location: Table (readout fidelity by device and material)}
+    coherence: []
+  - id: B
+    type: other:quantromon
+    source: {kind: table, location: Table (readout fidelity by device and material)}
+    coherence: []
+  - id: C
+    type: other:quantromon
+    source: {kind: table, location: Table (readout fidelity by device and material)}
+    coherence: []
+  readout:
+  - qubits:
+    - A
+    fidelity: 0.983
+    definition: assignment
+    stat: best
+    method: dispersive
+    amplifier: hemt_only
+    duration_ns: 1800.0
+    source: {kind: table, location: Table (readout fidelity by device and material)}
+    notes: single-shot, no parametric amplifier
+  - qubits:
+    - B
+    fidelity: 0.975
+    definition: assignment
+    stat: single
+    method: dispersive
+    amplifier: hemt_only
+    duration_ns: 1200.0
+    source: {kind: table, location: Table (readout fidelity by device and material)}
+    notes: single-shot, no parametric amplifier
+  - qubits:
+    - C
+    fidelity: 0.976
+    definition: assignment
+    stat: single
+    method: dispersive
+    amplifier: hemt_only
+    duration_ns: 1400.0
+    source: {kind: table, location: Table (readout fidelity by device and material)}
+    notes: single-shot, no parametric amplifier
+  gates: []
+  resonators: []
+- id: Al
+  description: Aluminum quantromon device (Quantro04 B) in a hybrid 2D-3D waveguide architecture
+  materials: {base_metal: Al}
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: B
+    type: other:quantromon
+    source: {kind: table, location: Table (readout fidelity by device and material)}
+    coherence: []
+  readout:
+  - qubits:
+    - B
+    fidelity: 0.978
+    definition: assignment
+    stat: single
+    method: dispersive
+    amplifier: hemt_only
+    duration_ns: 800.0
+    source: {kind: table, location: Table (readout fidelity by device and material)}
+    notes: single-shot, no parametric amplifier
+  gates: []
+  resonators: []

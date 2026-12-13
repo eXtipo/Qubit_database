@@ -1,0 +1,270 @@
+paper:
+  key: vallessanclemente2026_optimizing
+  title: Optimizing the Frequency Positioning of Tunable Couplers in a Circuit QED Processor to Mitigate Spectator
+    Effects on Quantum Operations
+  authors:
+  - S. Vallés-Sanclemente
+  - T. H. F. Vroomans
+  - T. R. van Abswoude
+  - T. Stavenga
+  - F. Brulleman
+  - S. L. M. van der Meer
+  - Y. Xin
+  - A. Lawrence
+  - V. Singh
+  - M. A. Rol
+  - L. DiCarlo
+  year: 2026
+  journal: Physical Review Letters
+  publication_date: 2026-05-18
+  arxiv: '2503.13225'
+  arxiv_date: 2025-03-17
+  doi: 10.1103/wdfj-4nbt
+  institutions:
+  - QuTech
+  purpose:
+  - gates
+  - processor
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 5 qubit entries (T1, T2_echo, T2_star); 9 gate entries
+      (CZ, average_1q). Sources: Table I (transmon parameters); Table II (coupler parameters and CZ gates). Interpretations
+      and values not entered are noted in the field-level notes.'
+  notes: Experimental optimization of flux-tunable coupler frequency positions to mitigate spectator transmons during
+    1Q gates, CZ gates and readout on a Ta-on-Si 5-transmon/4-coupler device; coupler single-shot readout via an
+    adjacent qubit.
+devices:
+- id: D1
+  description: Five flux-tunable transmons (ancilla Q0 + four neighbours) with four flux-tunable transmon-like couplers;
+    Ta on Si with Al crossovers and shoelacing airbridges
+  materials:
+    substrate: silicon
+    base_metal: Ta
+    deposition: sputtering
+    airbridges: true
+    fab_notes: Ta base layer sputtered on Si; Al crossovers and airbridges incl. shoelacing airbridges for post-fab
+      frequency trimming of readout resonators and Purcell filters
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q0
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.295
+    anharmonicity_MHz: -275.0
+    source: {kind: table, location: Table I (transmon parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 31.5
+      uncertainty_us: 0.8
+      stat: single
+      source: {kind: table, location: Table I (transmon parameters)}
+    - quantity: T2_star
+      value_us: 12.0
+      uncertainty_us: 0.2
+      stat: single
+      source: {kind: table, location: Table I (transmon parameters)}
+    - quantity: T2_echo
+      value_us: 32.8
+      uncertainty_us: 0.6
+      stat: single
+      source: {kind: table, location: Table I (transmon parameters)}
+    notes: at sweet spot
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.218
+    anharmonicity_MHz: -285.0
+    source: {kind: table, location: Table I (transmon parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 76.2
+      uncertainty_us: 1.3
+      stat: single
+      source: {kind: table, location: Table I (transmon parameters)}
+    - quantity: T2_star
+      value_us: 29.2
+      uncertainty_us: 1.1
+      stat: single
+      source: {kind: table, location: Table I (transmon parameters)}
+    - quantity: T2_echo
+      value_us: 70.0
+      uncertainty_us: 2.2
+      stat: single
+      source: {kind: table, location: Table I (transmon parameters)}
+    notes: at sweet spot
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.181
+    anharmonicity_MHz: -286.0
+    source: {kind: table, location: Table I (transmon parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 68.2
+      uncertainty_us: 0.8
+      stat: single
+      source: {kind: table, location: Table I (transmon parameters)}
+    - quantity: T2_star
+      value_us: 33.7
+      uncertainty_us: 0.8
+      stat: single
+      source: {kind: table, location: Table I (transmon parameters)}
+    - quantity: T2_echo
+      value_us: 95.9
+      uncertainty_us: 1.3
+      stat: single
+      source: {kind: table, location: Table I (transmon parameters)}
+    notes: at sweet spot
+  - id: Q3
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.463
+    anharmonicity_MHz: -279.0
+    source: {kind: table, location: Table I (transmon parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 81.4
+      uncertainty_us: 1.2
+      stat: single
+      source: {kind: table, location: Table I (transmon parameters)}
+    - quantity: T2_star
+      value_us: 34.1
+      uncertainty_us: 0.4
+      stat: single
+      source: {kind: table, location: Table I (transmon parameters)}
+    - quantity: T2_echo
+      value_us: 80.0
+      uncertainty_us: 1.2
+      stat: single
+      source: {kind: table, location: Table I (transmon parameters)}
+    notes: at sweet spot
+  - id: Q4
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.457
+    anharmonicity_MHz: -281.0
+    source: {kind: table, location: Table I (transmon parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 34.1
+      uncertainty_us: 0.4
+      stat: single
+      source: {kind: table, location: Table I (transmon parameters)}
+    - quantity: T2_star
+      value_us: 10.2
+      uncertainty_us: 0.9
+      stat: single
+      source: {kind: table, location: Table I (transmon parameters)}
+    - quantity: T2_echo
+      value_us: 35.7
+      uncertainty_us: 2.4
+      stat: single
+      source: {kind: table, location: Table I (transmon parameters)}
+    notes: at sweet spot
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q0
+    fidelity: 0.99944
+    uncertainty: 0.00015
+    stat: single
+    method: rb
+    source: {kind: table, location: Table I (transmon parameters)}
+    notes: single-qubit gate error 0.056 ± 0.015%
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q1
+    fidelity: 0.9992
+    uncertainty: 0.0002
+    stat: single
+    method: rb
+    source: {kind: table, location: Table I (transmon parameters)}
+    notes: single-qubit gate error 0.08 ± 0.02%
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q2
+    fidelity: 0.99977
+    uncertainty: 2.0e-05
+    stat: single
+    method: rb
+    source: {kind: table, location: Table I (transmon parameters)}
+    notes: single-qubit gate error 0.023 ± 0.002%
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q3
+    fidelity: 0.99943
+    uncertainty: 0.00016
+    stat: single
+    method: rb
+    source: {kind: table, location: Table I (transmon parameters)}
+    notes: single-qubit gate error 0.057 ± 0.016%
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q4
+    fidelity: 0.99957
+    uncertainty: 1.0e-05
+    stat: single
+    method: rb
+    source: {kind: table, location: Table I (transmon parameters)}
+    notes: single-qubit gate error 0.043 ± 0.001%
+  - kind: two
+    name: CZ
+    qubits:
+    - Q0
+    - Q1
+    fidelity: 0.9951
+    uncertainty: 0.0033
+    stat: single
+    method: irb
+    mechanism: tunable_coupler
+    leakage: 5.0e-05
+    source: {kind: table, location: Table II (coupler parameters and CZ gates)}
+    notes: via coupler C01; CZ error 0.49 ± 0.33%, leakage 0.005%; fast-adiabatic coupler pulse
+  - kind: two
+    name: CZ
+    qubits:
+    - Q0
+    - Q2
+    fidelity: 0.9939
+    uncertainty: 0.001
+    stat: single
+    method: irb
+    mechanism: tunable_coupler
+    leakage: 0.00053
+    source: {kind: table, location: Table II (coupler parameters and CZ gates)}
+    notes: via coupler C02; CZ error 0.61 ± 0.1%, leakage 0.053%; fast-adiabatic coupler pulse
+  - kind: two
+    name: CZ
+    qubits:
+    - Q0
+    - Q3
+    fidelity: 0.9928
+    uncertainty: 0.0005
+    stat: single
+    method: irb
+    mechanism: tunable_coupler
+    leakage: 0.00075
+    source: {kind: table, location: Table II (coupler parameters and CZ gates)}
+    notes: via coupler C03; CZ error 0.72 ± 0.05%, leakage 0.075%; fast-adiabatic coupler pulse
+  - kind: two
+    name: CZ
+    qubits:
+    - Q0
+    - Q4
+    fidelity: 0.9912
+    uncertainty: 0.0007000000000000001
+    stat: single
+    method: irb
+    mechanism: tunable_coupler
+    leakage: 5.0e-05
+    source: {kind: table, location: Table II (coupler parameters and CZ gates)}
+    notes: via coupler C04; CZ error 0.88 ± 0.07%, leakage 0.005%; fast-adiabatic coupler pulse
+  readout: []
+  resonators: []

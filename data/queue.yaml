@@ -11207,7 +11207,8 @@
   arxiv: '2503.13225'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: vallessanclemente2026_optimizing
 - id: '2407.08318'
   title: Modeling and Suppressing Unwanted Parasitic Interactions in Superconducting Circuits
   type: preprint
@@ -11250,7 +11251,8 @@
   arxiv: '2410.07817'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: theory/simulation
 - id: '1703.03514'
   title: Robustness of error-suppressing entangling gates in cavity-coupled transmon qubits
   type: preprint
@@ -11337,7 +11339,8 @@
   arxiv: '2501.17439'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: salunkhe2025_quantromon
 - id: '2208.05713'
   title: Efficient characterization of quantum nondemolition qubit readout
   type: preprint
@@ -11347,7 +11350,8 @@
   arxiv: '2208.05713'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: theory (QND fidelity definitions)
 - id: '2309.04315'
   title: Photon-noise-tolerant dispersive readout of a superconducting qubit using a nonlinear Purcell
     filter
