@@ -10371,20 +10371,22 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2606.20317'
   kind: experiment
   priority: 3
+  record: smart2026_highly
 - id: '2607.15230'
   title: High-Q superconducting microwave resonators using MBE titanium nitride
   type: preprint
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2607.15230'
   kind: experiment
   priority: 3
+  record: ithepalli2026_q
 - id: '2310.06026'
   title: Optical readout of a superconducting qubit using a piezo-optomechanical transducer
   type: preprint

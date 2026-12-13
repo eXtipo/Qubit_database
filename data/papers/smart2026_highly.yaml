@@ -1,0 +1,251 @@
+paper:
+  key: smart2026_highly
+  title: Highly crystalline superconducting TiN resonators grown on thermally reconstructed sapphire
+  authors:
+  - Thomas J Smart
+  - Marc Neis
+  - Janine Lorenz
+  - Marcello P Guardascione
+  - Roudy Hanna
+  - Michael Schleenvoigt
+  - Yuan Gao
+  - Joscha Domnick
+  - Benjamin Bennemann
+  - Abdur Rehman Jalil
+  - Jin Hee Bae
+  - Harsh Bhardwaj
+  - F Stefan Tautz
+  - Felix Lüpke
+  - Detlev Grützmacher
+  - Rami Barends
+  - Pavel A Bushev
+  - Peter Schüffelgen
+  year: 2026
+  journal: Superconductor Science and Technology
+  publication_date: 2026-09-28
+  arxiv: '2606.20317'
+  arxiv_date: 2026-06-18
+  doi: 10.1088/1361-6668/aea939
+  institutions:
+  - Forschungszentrum Juelich
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 19 resonator entries. Sources: Table S1 (TiN on R31-Al2O3);
+      Sec. Results (resonators); Table S2 (TiN on B-Al2O3). Interpretations and values not entered are noted in
+      the field-level notes.'
+devices:
+- id: R31
+  description: TiN CPW resonators on CO2-laser thermally reconstructed (sqrt31 x sqrt31) c-sapphire (no chemical
+    cleaning)
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: TiN
+    base_metal_detail: epitaxial TiN(111), plasma-assisted MBE
+    base_thickness_nm: 106.0
+    deposition: mbe
+    deposition_temperature_C: 1150.0
+    etch: dry_rie
+    fab_notes: Ti by e-beam evaporation with N plasma (~0.4 A/s); laser-written resist, dry etch
+    substrate_treatment:
+    - solvent_clean
+    - other:CO2-laser anneal 1700 C, 200 s (R31 reconstruction)
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 20.0}
+  resonators:
+  - id: R31-4.818
+    geometry: cpw
+    frequency_GHz: 4.818
+    Qi_low_power: 1581000
+    n_photon_low: 1.63
+    Qc: 367000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S1 (TiN on R31-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=2 um, w=3 um
+  - id: R31-5.777
+    geometry: cpw
+    frequency_GHz: 5.777
+    Qi_low_power: 1149000
+    n_photon_low: 1.28
+    Qc: 106000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S1 (TiN on R31-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=6 um, w=10 um
+  - id: R31-5.872
+    geometry: cpw
+    frequency_GHz: 5.872
+    Qi_low_power: 1582000
+    n_photon_low: 0.71
+    Qc: 207000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S1 (TiN on R31-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=2 um, w=3 um
+  - id: R31-6.797
+    geometry: cpw
+    frequency_GHz: 6.797
+    Qi_low_power: 1156000
+    n_photon_low: 0.76
+    Qc: 85000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S1 (TiN on R31-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=6 um, w=10 um
+  - id: R31-6.89
+    geometry: cpw
+    frequency_GHz: 6.89
+    Qi_low_power: 618000
+    n_photon_low: 1.11
+    Qc: 185000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S1 (TiN on R31-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=8 um, w=12 um
+  - id: R31-6.941
+    geometry: cpw
+    frequency_GHz: 6.941
+    Qi_low_power: 218000
+    n_photon_low: 1.35
+    Qc: 626000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S1 (TiN on R31-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=2 um, w=3 um
+  - id: R31-7.846
+    geometry: cpw
+    frequency_GHz: 7.846
+    Qi_low_power: 1123000
+    n_photon_low: 0.89
+    Qc: 146000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S1 (TiN on R31-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=6 um, w=10 um
+  - id: R31-7.946
+    geometry: cpw
+    frequency_GHz: 7.946
+    Qi_low_power: 1125000
+    n_photon_low: 0.96
+    Qc: 167000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S1 (TiN on R31-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=8 um, w=12 um
+  - id: R31-8.083
+    geometry: cpw
+    frequency_GHz: 8.083
+    Qi_low_power: 383000
+    n_photon_low: 0.38
+    Qc: 222000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S1 (TiN on R31-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=2 um, w=3 um
+  - id: R31-median
+    geometry: cpw
+    Qi_low_power: 1130000.0
+    n_photon_low: 1.0
+    stat: median
+    source: {kind: text, location: Sec. Results (resonators)}
+    notes: median single-photon Qi over chip; several resonators > 1e7 at high power
+  qubits: []
+  gates: []
+  readout: []
+- id: B
+  description: TiN CPW resonators on chemically cleaned c-sapphire (UHV baked 900 C, no reconstruction)
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: TiN
+    base_metal_detail: epitaxial TiN(111), plasma-assisted MBE
+    base_thickness_nm: 106.0
+    deposition: mbe
+    deposition_temperature_C: 1150.0
+    etch: dry_rie
+    fab_notes: Ti by e-beam evaporation with N plasma (~0.4 A/s); laser-written resist, dry etch
+    substrate_treatment:
+    - solvent_clean
+    - piranha
+    - hf_dip
+    - other:900 C UHV bake
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 20.0}
+  resonators:
+  - id: B-4.96
+    geometry: cpw
+    frequency_GHz: 4.96
+    Qi_low_power: 1826000
+    n_photon_low: 1.21
+    Qc: 254000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S2 (TiN on B-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=8 um, w=12 um
+  - id: B-5.34
+    geometry: cpw
+    frequency_GHz: 5.34
+    Qi_low_power: 593000
+    n_photon_low: 0.71
+    Qc: 1143000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S2 (TiN on B-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=2 um, w=3 um
+  - id: B-5.762
+    geometry: cpw
+    frequency_GHz: 5.762
+    Qi_low_power: 1216000
+    n_photon_low: 1.24
+    Qc: 101000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S2 (TiN on B-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=6 um, w=10 um
+  - id: B-5.863
+    geometry: cpw
+    frequency_GHz: 5.863
+    Qi_low_power: 1953000
+    n_photon_low: 2.52
+    Qc: 207000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S2 (TiN on B-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=8 um, w=12 um
+  - id: B-6.827
+    geometry: cpw
+    frequency_GHz: 6.827
+    Qi_low_power: 1254000
+    n_photon_low: 0.76
+    Qc: 83000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S2 (TiN on B-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=6 um, w=10 um
+  - id: B-6.908
+    geometry: cpw
+    frequency_GHz: 6.908
+    Qi_low_power: 1512000
+    n_photon_low: 0.57
+    Qc: 243000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S2 (TiN on B-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=2 um, w=3 um
+  - id: B-7.845
+    geometry: cpw
+    frequency_GHz: 7.845
+    Qi_low_power: 1344000
+    n_photon_low: 0.65
+    Qc: 96000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S2 (TiN on B-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=6 um, w=10 um
+  - id: B-7.938
+    geometry: cpw
+    frequency_GHz: 7.938
+    Qi_low_power: 1198000
+    n_photon_low: 0.96
+    Qc: 164000
+    temperature_mK: 20.0
+    source: {kind: supplement, location: Table S2 (TiN on B-Al2O3)}
+    notes: lambda/4 CPW, paper dimensions s=8 um, w=12 um
+  - id: B-median
+    geometry: cpw
+    Qi_low_power: 1330000.0
+    n_photon_low: 1.0
+    stat: median
+    source: {kind: text, location: Sec. Results (resonators)}
+    notes: median single-photon Qi over chip; 5.971 GHz resonator (only measured at <n>=138) not entered
+  qubits: []
+  gates: []
+  readout: []

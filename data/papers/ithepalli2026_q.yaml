@@ -1,0 +1,115 @@
+paper:
+  key: ithepalli2026_q
+  title: High-Q superconducting microwave resonators using MBE titanium nitride
+  authors:
+  - Anand Ithepalli
+  - Haoran Lu
+  - Eegene Clara Chung
+  - Xiangqin Wang
+  - Amit Rohan Rajapurohita
+  - Keun-Yeol Park
+  - Celesta S. Chang
+  - Peter McMahon
+  - Huili Grace Xing
+  - David Muller
+  - Valla Fatemi
+  - Debdeep Jena
+  year: 2026
+  arxiv: '2607.15230'
+  arxiv_date: 2026-07-16
+  institutions:
+  - Cornell University
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 3 resonator entries. Sources: Sec. Resonator measurement.
+      Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: AZ300T
+  description: Lambda/4 hanger CPW resonators on MBE TiN/c-sapphire, resist stripped in AZ300T (70 C), which removes
+    Cl residues
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane, commercially annealed
+    base_metal: TiN
+    base_metal_detail: epitaxial TiN(111), plasma-assisted MBE; rocking-curve FWHM 18 arcsec
+    base_thickness_nm: 50.0
+    deposition: mbe
+    deposition_temperature_C: 600.0
+    etch: dry_icp
+    substrate_treatment:
+    - anneal
+    - solvent_clean
+    - piranha
+    surface_treatment:
+    - solvent_clean
+    - other:AZ300T resist strip 70 C
+    fab_notes: Ti e-beam source with RF N2 plasma, 2.5 nm/min; ICP-RIE BCl3/Cl2/Ar etch, 3-4 nm overetch into sapphire;
+      no acid oxide removal
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10.0}
+  resonators:
+  - id: AZ300T-mean
+    geometry: cpw
+    Qi_low_power: 1260000.0
+    n_photon_low: 1.0
+    Qi_high_power: 5110000.0
+    center_width_um: 6.0
+    gap_um: 3.0
+    stat: mean
+    temperature_mK: 10.0
+    source: {kind: text, location: Sec. Resonator measurement}
+    notes: average over chip; uncertainties 0.45e6 (LP), 1.13e6 (HP); high power <n>~1e6
+  - id: AZ300T-max
+    geometry: cpw
+    Qi_low_power: 2200000.0
+    n_photon_low: 1.0
+    Qi_high_power: 25000000.0
+    center_width_um: 6.0
+    gap_um: 3.0
+    stat: best
+    temperature_mK: 10.0
+    source: {kind: text, location: Sec. Resonator measurement}
+    notes: maximum on chip; uncertainties 1.12e6 (LP), 17.3e6 (HP); high power <n>~1e6
+  qubits: []
+  gates: []
+  readout: []
+- id: '1165'
+  description: Lambda/4 hanger CPW resonators on MBE TiN/c-sapphire, resist stripped in Microposit Remover 1165
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane, commercially annealed
+    base_metal: TiN
+    base_metal_detail: epitaxial TiN(111), plasma-assisted MBE; rocking-curve FWHM 18 arcsec
+    base_thickness_nm: 50.0
+    deposition: mbe
+    deposition_temperature_C: 600.0
+    etch: dry_icp
+    substrate_treatment:
+    - anneal
+    - solvent_clean
+    - piranha
+    surface_treatment:
+    - solvent_clean
+    - other:Microposit Remover 1165 strip
+    fab_notes: Ti e-beam source with RF N2 plasma, 2.5 nm/min; ICP-RIE BCl3/Cl2/Ar etch, 3-4 nm overetch into sapphire;
+      no acid oxide removal
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10.0}
+  resonators:
+  - id: 1165-mean
+    geometry: cpw
+    Qi_low_power: 400000.0
+    n_photon_low: 1.0
+    Qi_high_power: 3630000.0
+    center_width_um: 6.0
+    gap_um: 3.0
+    stat: mean
+    temperature_mK: 10.0
+    source: {kind: text, location: Sec. Resonator measurement}
+    notes: average over chip; uncertainties 0.10e6 (LP), 0.43e6 (HP); high power <n>~1e6
+  qubits: []
+  gates: []
+  readout: []
