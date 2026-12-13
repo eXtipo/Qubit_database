@@ -10281,10 +10281,11 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2402.18051'
   kind: experiment
   priority: 3
+  record: wang2026_qdisease
 - id: '2405.01784'
   title: Performance of Superconducting Resonators Suspended on SiN Membranes
   type: preprint

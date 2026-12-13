@@ -1,0 +1,296 @@
+paper:
+  key: wang2026_qdisease
+  title: Q-disease in epitaxial thin film niobium resonators from HF acid exposure
+  authors:
+  - Haozhi Wang
+  - Tathagata Banerjee
+  - Thomas G. Farinha
+  - Valla Fatemi
+  - Christopher J. K. Richardson
+  - B. S. Palmer
+  year: 2026
+  journal: Journal of Applied Physics
+  publication_date: 2026-09-28
+  arxiv: '2402.18051'
+  arxiv_date: 2024-02-28
+  doi: 10.1063/5.0342627
+  institutions:
+  - Laboratory for Physical Sciences
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 4 device(s): 20 resonator entries. Sources: Table (minimum-power Qi
+      of five resonators per treatment). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: NC
+  description: 'Five hanger lambda/4 CPW resonators (w 3-22 um) from MBE single-crystal Nb on sapphire; treatment
+    NC: no acid clean (control)'
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Nb
+    base_metal_detail: single-crystal Nb(111), MBE
+    base_thickness_nm: 400.0
+    deposition: mbe
+    deposition_temperature_C: 800.0
+    etch: dry_icp
+    fab_notes: '800 C growth then 1 h 1000 C in-situ anneal; Cl2/BCl3 ICP-RIE; solvent cleans; acid treatment: no
+      acid clean (control)'
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 20.0}
+  resonators:
+  - id: R1
+    geometry: cpw
+    frequency_GHz: 5.34
+    Qi_low_power: 150000.0
+    center_width_um: 3.0
+    gap_um: 1.5
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  - id: R2
+    geometry: cpw
+    frequency_GHz: 5.4
+    Qi_low_power: 310000.0
+    center_width_um: 6.0
+    gap_um: 3.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  - id: R3
+    geometry: cpw
+    frequency_GHz: 5.56
+    Qi_low_power: 360000.0
+    center_width_um: 10.0
+    gap_um: 5.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  - id: R4
+    geometry: cpw
+    frequency_GHz: 5.73
+    Qi_low_power: 560000.0
+    center_width_um: 16.0
+    gap_um: 8.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average; high-power Qi ~2e6 at max power, no saturation
+      (text, Fig. 7b)
+    Qi_high_power: 2000000.0
+  - id: R5
+    geometry: cpw
+    frequency_GHz: 5.93
+    Qi_low_power: 670000.0
+    center_width_um: 22.0
+    gap_um: 11.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  qubits: []
+  gates: []
+  readout: []
+- id: P
+  description: 'Five hanger lambda/4 CPW resonators (w 3-22 um) from MBE single-crystal Nb on sapphire; treatment
+    P: 15 min piranha (3:1) at 60 C'
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Nb
+    base_metal_detail: single-crystal Nb(111), MBE
+    base_thickness_nm: 400.0
+    deposition: mbe
+    deposition_temperature_C: 800.0
+    etch: dry_icp
+    fab_notes: '800 C growth then 1 h 1000 C in-situ anneal; Cl2/BCl3 ICP-RIE; solvent cleans; acid treatment: 15
+      min piranha (3:1) at 60 C'
+    surface_treatment:
+    - piranha
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 20.0}
+  resonators:
+  - id: R1
+    geometry: cpw
+    frequency_GHz: 5.34
+    Qi_low_power: 450000.0
+    center_width_um: 3.0
+    gap_um: 1.5
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  - id: R2
+    geometry: cpw
+    frequency_GHz: 5.4
+    Qi_low_power: 560000.0
+    center_width_um: 6.0
+    gap_um: 3.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  - id: R3
+    geometry: cpw
+    frequency_GHz: 5.56
+    Qi_low_power: 640000.0
+    center_width_um: 10.0
+    gap_um: 5.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  - id: R4
+    geometry: cpw
+    frequency_GHz: 5.73
+    Qi_low_power: 1520000.0
+    center_width_um: 16.0
+    gap_um: 8.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average; high-power Qi ~8e6 (text, Fig. 7b)
+    Qi_high_power: 8000000.0
+  - id: R5
+    geometry: cpw
+    frequency_GHz: 5.93
+    Qi_low_power: 1340000.0
+    center_width_um: 22.0
+    gap_um: 11.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  qubits: []
+  gates: []
+  readout: []
+- id: PSB
+  description: 'Five hanger lambda/4 CPW resonators (w 3-22 um) from MBE single-crystal Nb on sapphire; treatment
+    PSB: 15 min piranha at 60 C + 5 min 6:1 BOE'
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Nb
+    base_metal_detail: single-crystal Nb(111), MBE
+    base_thickness_nm: 400.0
+    deposition: mbe
+    deposition_temperature_C: 800.0
+    etch: dry_icp
+    fab_notes: '800 C growth then 1 h 1000 C in-situ anneal; Cl2/BCl3 ICP-RIE; solvent cleans; acid treatment: 15
+      min piranha at 60 C + 5 min 6:1 BOE'
+    surface_treatment:
+    - piranha
+    - boe
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 20.0}
+  resonators:
+  - id: R1
+    geometry: cpw
+    frequency_GHz: 5.34
+    Qi_low_power: 550000.0
+    center_width_um: 3.0
+    gap_um: 1.5
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  - id: R2
+    geometry: cpw
+    frequency_GHz: 5.4
+    Qi_low_power: 670000.0
+    center_width_um: 6.0
+    gap_um: 3.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  - id: R3
+    geometry: cpw
+    frequency_GHz: 5.56
+    Qi_low_power: 390000.0
+    center_width_um: 10.0
+    gap_um: 5.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  - id: R4
+    geometry: cpw
+    frequency_GHz: 5.73
+    Qi_low_power: 1270000.0
+    center_width_um: 16.0
+    gap_um: 8.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average; high-power Qi ~3e6 (text, Fig. 7b)
+    Qi_high_power: 3000000.0
+  - id: R5
+    geometry: cpw
+    frequency_GHz: 5.93
+    Qi_low_power: 1410000.0
+    center_width_um: 22.0
+    gap_um: 11.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  qubits: []
+  gates: []
+  readout: []
+- id: PLB
+  description: 'Five hanger lambda/4 CPW resonators (w 3-22 um) from MBE single-crystal Nb on sapphire; treatment
+    PLB: 15 min RT piranha + 90 min 6:1 BOE'
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Nb
+    base_metal_detail: single-crystal Nb(111), MBE
+    base_thickness_nm: 400.0
+    deposition: mbe
+    deposition_temperature_C: 800.0
+    etch: dry_icp
+    fab_notes: '800 C growth then 1 h 1000 C in-situ anneal; Cl2/BCl3 ICP-RIE; solvent cleans; acid treatment: 15
+      min RT piranha + 90 min 6:1 BOE'
+    surface_treatment:
+    - piranha
+    - boe
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 20.0}
+  resonators:
+  - id: R1
+    geometry: cpw
+    frequency_GHz: 5.34
+    Qi_low_power: 60000.0
+    center_width_um: 3.0
+    gap_um: 1.5
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  - id: R2
+    geometry: cpw
+    frequency_GHz: 5.4
+    Qi_low_power: 90000.0
+    center_width_um: 6.0
+    gap_um: 3.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  - id: R3
+    geometry: cpw
+    frequency_GHz: 5.56
+    Qi_low_power: 170000.0
+    center_width_um: 10.0
+    gap_um: 5.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  - id: R4
+    geometry: cpw
+    frequency_GHz: 5.73
+    Qi_low_power: 50000.0
+    center_width_um: 16.0
+    gap_um: 8.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  - id: R5
+    geometry: cpw
+    frequency_GHz: 5.93
+    Qi_low_power: 70000.0
+    center_width_um: 22.0
+    gap_um: 11.0
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (minimum-power Qi of five resonators per treatment)}
+    notes: minimum-power Qi; design frequency; Qc ~2.85e5 average
+  qubits: []
+  gates: []
+  readout: []
