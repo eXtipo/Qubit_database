@@ -1,0 +1,68 @@
+paper:
+  key: mayer2025_3d
+  title: '3D-Integrated Superconducting qubits: CMOS-Compatible, Wafer-Scale Processing for Flip-Chip Architectures'
+  authors:
+  - T. Mayer
+  - H. Bender
+  - S. J. K. Lang
+  - Z. Luo
+  - J. Weber
+  - C. Moran Guizan
+  - C. Dhieb
+  - D. Zahn
+  - L. Schwarzenbach
+  - W. Hell
+  - M. Andronic
+  - A. Drost
+  - K. Neumeier
+  - W. Lerch
+  - L. Nebrich
+  - A. Hagelauer
+  - I. Eisele
+  - R. N. Pereira
+  - C. Kutter
+  year: 2025
+  arxiv: '2505.04337'
+  arxiv_date: 2025-05-07
+  institutions:
+  - Fraunhofer EMFT
+  purpose:
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star). Sources: Sec. Qubit performance
+      (Fig. 6). Interpretations and values not entered are noted in the field-level notes.'
+  notes: Proof-of-concept flip-chip (In microbump) 3D-integrated transmon processed on 200 mm wafers under CMOS
+    contamination rules; T1 and T2* reach 15 and 17 us.
+devices:
+- id: D1
+  description: Transmon qubit chip flip-chip bonded to a Nb carrier chip with sputtered In microbumps (TiN under-bump
+    layer)
+  materials:
+    substrate: silicon
+    substrate_detail: 200 mm p-type Si(100), 3-5 kOhm cm
+    base_metal: Al
+    base_thickness_nm: 150.0
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    fab_notes: '150 nm RT-sputtered Al base; 100 nm second Al layer closes tunnel oxide; 40 nm TiN (60 C) + 2 um
+      sputtered In bumps by lift-off; carrier: 300 nm sputtered Nb, dry etched, BOE clean, 2.5 um In'
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: Q
+    type: transmon
+    source: {kind: text, location: Sec. Qubit performance (Fig. 6)}
+    coherence:
+    - quantity: T1
+      value_us: 15.0
+      stat: best
+      source: {kind: text, location: Sec. Qubit performance (Fig. 6)}
+    - quantity: T2_star
+      value_us: 17.0
+      stat: best
+      source: {kind: text, location: Sec. Qubit performance (Fig. 6)}
+  gates: []
+  readout: []
+  resonators: []

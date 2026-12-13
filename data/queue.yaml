@@ -11602,3 +11602,385 @@
   priority: 3
   status: skip
   reason: gate fidelities from simulation only
+- id: '2310.03929'
+  title: Phonon engineering of atomic-scale defects in superconducting quantum circuits
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2310.03929'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2509.01447'
+  title: Two-level system loss characterization of NbTi superconducting resonators on Si/SiO2 substrates
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2509.01447'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1808.06009'
+  title: Atomic layer deposition of titanium nitride for quantum circuits
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '1808.06009'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2505.08424'
+  title: CMOS-Compatible, Wafer-Scale Processed Superconducting Qubits Exceeding Energy Relaxation Times
+    of 200us
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2505.08424'
+  kind: experiment
+  priority: 3
+  status: done
+  record: mayer2025_cmos
+- id: '2604.09796'
+  title: Resist-free shadow deposition using silicon trenches for Josephson junctions in superconducting
+    qubits
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2604.09796'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2503.12514'
+  title: Performance Stabilization of High-Coherence Superconducting Qubits
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2503.12514'
+  kind: experiment
+  priority: 3
+  status: done
+  record: dane2025_performance
+- id: '2505.04337'
+  title: '3D-Integrated Superconducting qubits: CMOS-Compatible, Wafer-Scale Processing for Flip-Chip
+    Architectures'
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2505.04337'
+  kind: experiment
+  priority: 3
+  status: done
+  record: mayer2025_3d
+- id: '2608.02086'
+  title: Adaptive Spectroscopy of Fast Two-Level-System Dynamics in Superconducting Qubits
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2608.02086'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2607.06670'
+  title: Localized Thermometry via Dayem Bridges Integrated on Superconducting Qubit Chips
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2607.06670'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2310.05238'
+  title: Design and simulation of a transmon qubit chip for Axion detection
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2310.05238'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2307.00046'
+  title: Improved Parameter Targeting in 3D-Integrated Superconducting Circuits through a Polymer Spacer
+    Process
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2307.00046'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2508.15957'
+  title: High temporal stability of niobium superconducting resonators by surface passivation with organophosphonate
+    self-assembled monolayers
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2508.15957'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2512.05396'
+  title: An evaluation of A15 Nb3Al superconducting thin films for application in quantum circuits
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2512.05396'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2403.00723'
+  title: Characterization of process-related interfacial dielectric loss in aluminum-on-silicon by resonator
+    microwave measurements, materials analysis, and imaging
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2403.00723'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2110.00632'
+  title: Fast Flux Entangling Gate for Fluxonium Circuits
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2110.00632'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2206.06203'
+  title: Microwave-activated gates between a fluxonium and a transmon qubit
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2206.06203'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2606.07699'
+  title: Correlation-Assisted Odd-Parity Encoded Gates in Coupled Fluxonium Qubits under Non-Markovian
+    TLS Noise
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2606.07699'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2105.06074'
+  title: Quantum Instruction Set Design for Performance
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2105.06074'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2607.07999'
+  title: Optimizing LZSM protocol for high-fidelity gates in open-system fluxonium
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2607.07999'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2607.23276'
+  title: Performance of Krotov, PRONTO and PINN for optimal control of quantum gates
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2607.23276'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '0904.1769'
+  title: Mesoscopic Shelving Readout of Superconducting Qubits in Circuit QED
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '0904.1769'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2208.05879'
+  title: Transmon qubit readout fidelity at the threshold for quantum error correction without a quantum-limited
+    amplifier
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2208.05879'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2509.11822'
+  title: High-performance multiplexed readout of superconducting qubits with a tunable broadband Purcell
+    filter
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2509.11822'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1302.7020'
+  title: Catch-Disperse-Release Readout for Superconducting Qubits
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '1302.7020'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2608.23681'
+  title: Bang-bang protocol for nondispersive qubit readout
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2608.23681'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '1508.02886'
+  title: Single-shot Readout of a Superconducting Qubit using a Josephson Parametric Oscillator
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '1508.02886'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: 0510169
+  title: Generation and control of Greenberger-Horne-Zeilinger entanglement in superconducting circuits
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: 0510169
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '1407.7195'
+  title: Josephson parametric phase-locked oscillator and its application to dispersive readout of superconducting
+    qubits
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '1407.7195'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2609.07250'
+  title: 'Qubit-Based Benchmarking of InP HEMT LNAs: Readout Fidelity Versus Power Consumption'
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2609.07250'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2403.02203'
+  title: Parametric multi-element coupling architecture for coherent and dissipative control of superconducting
+    qubits
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2403.02203'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1908.02800'
+  title: Continuous monitoring of a trapped, superconducting spin
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '1908.02800'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '0908.1955'
+  title: Entanglement Metrology Using a Joint Readout of Superconducting Qubits
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '0908.1955'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2212.03895'
+  title: Scaling Qubit Readout with Hardware Efficient Machine Learning Architectures
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2212.03895'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2512.19902'
+  title: DC-powered broadband quantum-limited microwave amplifier
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2512.19902'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2205.15253'
+  title: Measurement and control of a superconducting quantum processor with a fully-integrated radio-frequency
+    system on a chip
+  type: preprint
+  collections:
+  - arxiv-search-7
+  relevance: likely
+  arxiv: '2205.15253'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)

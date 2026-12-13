@@ -1,0 +1,107 @@
+paper:
+  key: mayer2025_cmos
+  title: CMOS-Compatible, Wafer-Scale Processed Superconducting Qubits Exceeding Energy Relaxation Times of 200us
+  authors:
+  - T. Mayer
+  - J. Weber
+  - E. Music
+  - C. Moran Guizan
+  - S. J. K. Lang
+  - L. Schwarzenbach
+  - C. Dhieb
+  - B. Kiliclar
+  - A. Maiwald
+  - Z. Luo
+  - W. Lerch
+  - D. Zahn
+  - I. Eisele
+  - R. N. Pereira
+  - C. Kutter
+  year: 2025
+  arxiv: '2505.08424'
+  arxiv_date: 2025-05-13
+  institutions:
+  - Fraunhofer EMFT
+  purpose:
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 3 qubit entries (T1, T2_echo). Sources: Sec. Qubit performance
+      (Fig. 3). Interpretations and values not entered are noted in the field-level notes.'
+  notes: 'Industry-grade 200 mm CMOS-line transmons with subtractive Al junctions: 99.7% JJ yield, 1.6% frequency
+    prediction; split B median T1 ~100 us (min 20 us), hero device mean T1 196 ± 16 us over ~1000 cycles.'
+devices:
+- id: split-A
+  description: Fixed-frequency transmons (4 per chip, 4.42 GHz target) from split group A of a 200 mm CMOS-line
+    run
+  materials:
+    substrate: silicon
+    substrate_detail: 200 mm high-ohmic (3-5 kOhm cm) Si
+    substrate_treatment:
+    - hf_dip
+    base_metal: Al
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    fab_notes: CMOS pilot line, 200 mm wafers; subtractive JJ process (bottom/top Al electrodes deposited, optically
+      patterned and etched); 99.7% RT JJ yield over >10000 junctions; split-group process differences not disclosed
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A-median
+    type: transmon
+    tunable: false
+    source: {kind: text, location: Sec. Qubit performance (Fig. 3)}
+    coherence:
+    - quantity: T1
+      value_us: 40.0
+      stat: median
+      notes: ≈ 40 us; several outliers < 10 us
+      source: {kind: text, location: Sec. Qubit performance (Fig. 3)}
+  gates: []
+  readout: []
+  resonators: []
+- id: split-B
+  description: Fixed-frequency transmons from optimized split group B of the same run
+  materials:
+    substrate: silicon
+    substrate_detail: 200 mm high-ohmic (3-5 kOhm cm) Si
+    substrate_treatment:
+    - hf_dip
+    base_metal: Al
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    fab_notes: CMOS pilot line, 200 mm wafers; subtractive JJ process (bottom/top Al electrodes deposited, optically
+      patterned and etched); 99.7% RT JJ yield over >10000 junctions; split-group process differences not disclosed
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: B-median
+    type: transmon
+    tunable: false
+    source: {kind: text, location: Sec. Qubit performance (Fig. 3)}
+    coherence:
+    - quantity: T1
+      value_us: 100.0
+      stat: median
+      notes: ≈ 100 us across multiple chips/wafers; minimum ≈ 20 us
+      source: {kind: text, location: Sec. Qubit performance (Fig. 3)}
+  - id: B-hero
+    type: transmon
+    tunable: false
+    source: {kind: text, location: Sec. Qubit performance (Fig. 3)}
+    coherence:
+    - quantity: T1
+      value_us: 196.0
+      uncertainty_us: 16.0
+      stat: mean
+      time_averaged: true
+      notes: Gaussian-fit mean of ~1000 T1 measurement cycles; never below ~150 us
+      source: {kind: text, location: Sec. Qubit performance (Fig. 3)}
+    - quantity: T2_echo
+      value_us: 200.0
+      stat: worst
+      notes: 'lower bound: "T2echo times above 200 us" for best qubits'
+      source: {kind: text, location: Sec. Qubit performance (Fig. 3)}
+  gates: []
+  readout: []
+  resonators: []
