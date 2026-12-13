@@ -1,0 +1,65 @@
+paper:
+  key: lin2014_josephson
+  title: Josephson parametric phase-locked oscillator and its application to dispersive readout of superconducting
+    qubits
+  authors:
+  - Z.R. Lin
+  - K. Inomata
+  - K. Koshino
+  - W.D. Oliver
+  - Y. Nakamura
+  - J.S. Tsai
+  - T. Yamamoto
+  year: 2014
+  journal: Nature Communications
+  publication_date: 2014-07-25
+  arxiv: '1407.7195'
+  arxiv_date: 2014-07-27
+  doi: 10.1038/ncomms5480
+  institutions:
+  - NEC
+  - RIKEN
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1); 1 readout entry. Sources: Sec. Qubit
+      readout (Fig. 4c). Interpretations and values not entered are noted in the field-level notes.'
+  notes: 'Josephson parametric phase-locked oscillator (PPLO) used as a latching, low-photon (N ≈ 5.5) dispersive
+    readout of a transmon: 89% total fidelity, Rabi contrast 90.7%, limited mainly by T1 = 690 ns.'
+devices:
+- id: D1
+  description: Transmon coupled to a readout resonator whose output is demodulated by a flux-pumped Josephson parametric
+    phase-locked oscillator; Nb on SiO2/Si
+  materials:
+    substrate: silicon
+    substrate_detail: Si with 500 nm SiO2
+    base_metal: Nb
+    base_thickness_nm: 150.0
+    deposition: sputtering
+    fab_notes: resonator and pump line of 150 nm sputtered Nb
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    source: {kind: text, location: Sec. Qubit readout (Fig. 4c)}
+    coherence:
+    - quantity: T1
+      value_us: 0.69
+      stat: single
+      notes: 690 ns; 694 ns from independent ensemble measurement
+      source: {kind: text, location: Sec. Qubit readout (Fig. 4c)}
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.89
+    definition: total
+    stat: single
+    method: latching
+    source: {kind: text, location: Sec. Qubit readout (Fig. 4c)}
+    notes: 'difference of excited-state probabilities for prepared |g> and |e> (1 - P(e|g) - P(g|e)); Rabi contrast
+      90.7% after further optimization; errors: 2.6% initialization, 6.7% relaxation'
+  gates: []
+  resonators: []

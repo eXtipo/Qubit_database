@@ -1,0 +1,81 @@
+paper:
+  key: norris2024_improved
+  title: Improved parameter targeting in 3D-integrated superconducting circuits through a polymer spacer process
+  authors:
+  - Graham J. Norris
+  - Laurent Michaud
+  - David Pahl
+  - Michael Kerschbaum
+  - Christopher Eichler
+  - Jean-Claude Besse
+  - Andreas Wallraff
+  year: 2024
+  journal: EPJ Quantum Technology
+  publication_date: 2024-01-11
+  arxiv: '2307.00046'
+  arxiv_date: 2023-06-30
+  doi: 10.1140/epjqt/s40507-023-00213-x
+  institutions:
+  - ETH Zurich
+  purpose:
+  - resonators
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 2 resonator entries. Sources: Sec. Resonator quality factors
+      (Fig. 4). Interpretations and values not entered are noted in the field-level notes.'
+  notes: SU-8 polymer spacers in In-bump flip-chip modules improve inter-chip spacing control and resonator frequency
+    targeting; single-photon Qi 0.5(1)e6 (w = 5 um), ~1e6 for w = 10 um.
+devices:
+- id: design-A
+  description: Flip-chip bonded Nb CPW resonators (w = 5 um), metal- and dielectric-facing, with SU-8 spacers
+  materials:
+    substrate: silicon
+    substrate_detail: 100 mm high-resistivity (>20 kOhm cm) Si
+    base_metal: Nb
+    base_thickness_nm: 125.0
+    deposition: sputtering
+    etch: dry_rie
+    fab_notes: 125 nm sputtered Nb, SF6 RIE; 10 um thermally evaporated In bumps (lift-off); SU-8 polymer spacers
+      set inter-chip gap
+  environment: {architecture: flip_chip}
+  resonators:
+  - id: w5
+    geometry: cpw
+    Qi_low_power: 500000.0
+    n_photon_low: 1.0
+    stat: mean
+    n_resonators: 24
+    center_width_um: 5.0
+    source: {kind: text, location: Sec. Resonator quality factors (Fig. 4)}
+    notes: mean single-photon Qi 0.5(1)e6 over 24 resonators on two devices; no significant metal- vs dielectric-facing
+      difference
+  qubits: []
+  gates: []
+  readout: []
+- id: design-B
+  description: Flip-chip bonded Nb CPW resonators with w = 2.5-20 um (~50 Ohm), SU-8 spacers
+  materials:
+    substrate: silicon
+    substrate_detail: 100 mm high-resistivity (>20 kOhm cm) Si
+    base_metal: Nb
+    base_thickness_nm: 125.0
+    deposition: sputtering
+    etch: dry_rie
+    fab_notes: 125 nm sputtered Nb, SF6 RIE; 10 um thermally evaporated In bumps (lift-off); SU-8 polymer spacers
+      set inter-chip gap
+  environment: {architecture: flip_chip}
+  resonators:
+  - id: w10
+    geometry: cpw
+    Qi_low_power: 1000000.0
+    n_photon_low: 1.0
+    stat: typical
+    center_width_um: 10.0
+    source: {kind: text, location: Sec. Resonator quality factors (Fig. 4)}
+    notes: '"approx 1e6" single-photon Qi for w = 10 um'
+  qubits: []
+  gates: []
+  readout: []

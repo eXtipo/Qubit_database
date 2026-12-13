@@ -11724,7 +11724,8 @@
   arxiv: '2307.00046'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: norris2024_improved
 - id: '2508.15957'
   title: High temporal stability of niobium superconducting resonators by surface passivation with organophosphonate
     self-assembled monolayers
@@ -11835,7 +11836,8 @@
   arxiv: '0904.1769'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: theory proposal (expected fidelities)
 - id: '2208.05879'
   title: Transmon qubit readout fidelity at the threshold for quantum error correction without a quantum-limited
     amplifier
@@ -11914,7 +11916,8 @@
   arxiv: '1407.7195'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: lin2014_josephson
 - id: '2609.07250'
   title: 'Qubit-Based Benchmarking of InP HEMT LNAs: Readout Fidelity Versus Power Consumption'
   type: preprint
