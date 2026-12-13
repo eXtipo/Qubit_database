@@ -1,0 +1,162 @@
+paper:
+  key: ficheux2021_fast
+  title: 'Fast Logic with Slow Qubits: Microwave-Activated Controlled-Z Gate on Low-Frequency Fluxoniums'
+  authors:
+  - Quentin Ficheux
+  - Long B. Nguyen
+  - Aaron Somoroff
+  - Haonan Xiong
+  - Konstantin N. Nesterov
+  - Maxim G. Vavilov
+  - Vladimir E. Manucharyan
+  year: 2021
+  journal: Physical Review X
+  publication_date: 2021-05-03
+  arxiv: '2011.02634'
+  arxiv_date: 2020-11-05
+  doi: 10.1103/physrevx.11.021026
+  institutions:
+  - University of Maryland
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_echo, T2_star); 5 gate entries
+      (CZ, clifford). Sources: Table (frequencies and coherence times of transitions); main text (operating point
+      discussion); main text (Fig. 4); Table (addressability metrics). Interpretations and values not entered are
+      noted in the field-level notes.'
+devices:
+- id: D1
+  description: Two capacitively coupled fluxonium qubits (72.3 and 136.3 MHz) in a single 3D box resonator, common
+    flux coil; microwave-activated CZ via non-computational transitions
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Al
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_detail: double-angle evaporation, 20 nm + 40 nm Al; superinductances of 310 (A) and 206 (B) junctions
+    fab_notes: e-beam lithography of MAA/PMMA bilayer
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 14.0}
+  qubits:
+  - id: A
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.07233
+    source: {kind: supplement, location: Table (frequencies and coherence times of transitions)}
+    coherence:
+    - quantity: T1
+      value_us: 347.0
+      stat: single
+      notes: at gate operating point (between sweet spots)
+      source: {kind: supplement, location: Table (frequencies and coherence times of transitions)}
+    - quantity: T2_star
+      value_us: 5.6
+      stat: single
+      notes: at gate operating point
+      source: {kind: supplement, location: Table (frequencies and coherence times of transitions)}
+    - quantity: T2_echo
+      value_us: 31.0
+      stat: single
+      notes: at gate operating point (~halfway between sweet spots)
+      source: {kind: supplement, location: Table (frequencies and coherence times of transitions)}
+    - quantity: T2_echo
+      value_us: 47.0
+      stat: single
+      notes: at flux sweet spot
+      source: {kind: text, location: main text (operating point discussion)}
+    notes: frequency at sweet spot; 0-1 transition; |1>-|2> transitions near 5.18-5.20 GHz have T1 6-9 us
+  - id: B
+    type: fluxonium
+    tunable: true
+    frequency_GHz: 0.13641
+    source: {kind: supplement, location: Table (frequencies and coherence times of transitions)}
+    coherence:
+    - quantity: T1
+      value_us: 282.0
+      stat: single
+      notes: at gate operating point (between sweet spots)
+      source: {kind: supplement, location: Table (frequencies and coherence times of transitions)}
+    - quantity: T2_star
+      value_us: 25.4
+      stat: single
+      notes: at gate operating point
+      source: {kind: supplement, location: Table (frequencies and coherence times of transitions)}
+    - quantity: T2_echo
+      value_us: 64.0
+      stat: single
+      notes: at gate operating point (~halfway between sweet spots)
+      source: {kind: supplement, location: Table (frequencies and coherence times of transitions)}
+    - quantity: T2_echo
+      value_us: 67.0
+      stat: single
+      notes: at flux sweet spot
+      source: {kind: text, location: main text (operating point discussion)}
+    notes: frequency at sweet spot; 0-1 transition; |1>-|2> transitions near 5.18-5.20 GHz have T1 6-9 us
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - A
+    - B
+    fidelity: 0.992
+    uncertainty: 0.001
+    stat: best
+    method: irb
+    duration_ns: 61.6
+    mechanism: fluxonium_transition
+    coupler: fixed capacitive
+    source: {kind: text, location: main text (Fig. 4)}
+    notes: microwave pulse between |10>-|20> and |11>-|21> transitions; ORBIT/CMA-ES optimized
+  - kind: single
+    name: clifford
+    qubits:
+    - A
+    fidelity: 0.9937
+    stat: single
+    per_clifford: true
+    method: rb
+    simultaneous: false
+    duration_ns: 150.0
+    source: {kind: supplement, location: Table (addressability metrics)}
+    notes: F = 1 - r with r = 0.0063 from individual single-qubit RB; shared 3D-cavity drive port causes crosstalk
+  - kind: single
+    name: clifford
+    qubits:
+    - B
+    fidelity: 0.9893
+    stat: single
+    per_clifford: true
+    method: rb
+    simultaneous: false
+    duration_ns: 75.0
+    source: {kind: supplement, location: Table (addressability metrics)}
+    notes: F = 1 - r with r = 0.0107 from individual single-qubit RB; shared 3D-cavity drive port causes crosstalk
+  - kind: single
+    name: clifford
+    qubits:
+    - A
+    fidelity: 0.9947
+    stat: single
+    per_clifford: true
+    method: simultaneous_rb
+    simultaneous: true
+    duration_ns: 150.0
+    source: {kind: supplement, location: Table (addressability metrics)}
+    notes: F = 1 - r with r = 0.0053 from simultaneous single-qubit RB; shared 3D-cavity drive port causes crosstalk
+  - kind: single
+    name: clifford
+    qubits:
+    - B
+    fidelity: 0.986
+    stat: single
+    per_clifford: true
+    method: simultaneous_rb
+    simultaneous: true
+    duration_ns: 75.0
+    source: {kind: supplement, location: Table (addressability metrics)}
+    notes: F = 1 - r with r = 0.014 from simultaneous single-qubit RB; shared 3D-cavity drive port causes crosstalk
+  readout: []
+  resonators: []

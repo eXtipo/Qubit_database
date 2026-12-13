@@ -1,0 +1,56 @@
+paper:
+  key: yu2021_magnetic
+  title: Magnetic field resilient high kinetic inductance superconducting niobium nitride coplanar waveguide resonators
+  authors:
+  - Cécile Xinqing Yu
+  - Simon Zihlmann
+  - Gonzalo Troncoso Fernández-Bada
+  - Jean-Luc Thomassin
+  - Frédéric Gustavo
+  - Étienne Dumur
+  - Romain Maurand
+  year: 2021
+  journal: Applied Physics Letters
+  publication_date: 2021-02-02
+  arxiv: '2012.04366'
+  arxiv_date: 2020-12-08
+  doi: 10.1063/5.0039945
+  institutions:
+  - Univ. Grenoble Alpes, CEA
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: Abstract; conclusion. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Lambda/2 high-impedance CPW resonators (110 ohm, 890 ohm, 4.1 kohm) from 10 nm NbN (kinetic inductance
+    192 pH/sq) on thermal SiO2; magnetic-field resilience study
+  materials:
+    substrate: silicon
+    substrate_detail: p-type Si (1-15 ohm cm) with 400 nm thermal SiO2
+    base_metal: NbN
+    base_thickness_nm: 10.0
+    deposition: sputtering
+    deposition_temperature_C: 180.0
+    fab_notes: DC magnetron sputtering (Ar:N 60:40, 0.01 mbar) after 16 h bake at 180 C; Tc 7.4 K; single e-beam
+      lithography step
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: 4.1kohm
+    geometry: cpw
+    Qi_low_power: 10000.0
+    n_photon_low: 1.0
+    center_width_um: 0.2
+    gap_um: 2.0
+    stat: worst
+    source: {kind: abstract, location: Abstract; conclusion}
+    notes: 'lower bound: "Qi > 1e4 in the single photon regime" at zero field; Qi > 1e4 also at 6 T in-plane and
+      300 mT out-of-plane'
+  qubits: []
+  gates: []
+  readout: []

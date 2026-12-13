@@ -1,0 +1,119 @@
+paper:
+  key: gao2022_epitaxial
+  title: 'Epitaxial titanium nitride microwave resonators: Structural, chemical, electrical, and microwave properties'
+  authors:
+  - Ran Gao
+  - Wenlong Yu
+  - Hao Deng
+  - Hsiang-Sheng Ku
+  - Zhisheng Li
+  - Minghua Wang
+  - Xiaohe Miao
+  - Yue Lin
+  - Chunqing Deng
+  year: 2022
+  journal: Physical Review Materials
+  publication_date: 2022-03-24
+  arxiv: '2111.04227'
+  arxiv_date: 2021-11-08
+  doi: 10.1103/physrevmaterials.6.036202
+  institutions:
+  - Alibaba Quantum Laboratory
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 4 resonator entries. Sources: Sec. Microwave properties
+      (Fig. 6). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: dry
+  description: Hanger lambda/2 CPW resonators (10 per chip, ~6 GHz) from epitaxial TiN on c-sapphire, ICP dry etched
+    (SF6/Ar)
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: TiN
+    base_metal_detail: epitaxial (111) TiN
+    base_thickness_nm: 100.0
+    deposition: sputtering
+    deposition_temperature_C: 300.0
+    etch: dry_icp
+    surface_treatment:
+    - other:BOE dip before packaging
+    fab_notes: RF magnetron sputtering at 300 C (ULVAC CS-200); photoresist mask, SF6/Ar ICP; 5 min BOE before packaging
+  environment: {architecture: 2d_planar, magnetic_shielding: true, mxc_temperature_mK: 10.0}
+  resonators:
+  - id: dry-best
+    geometry: cpw
+    frequency_GHz: 6.0
+    Qi_low_power: 3300000.0
+    n_photon_low: 1.0
+    center_width_um: 10.0
+    gap_um: 6.0
+    stat: best
+    temperature_mK: 10.0
+    fit_method: inverse S21
+    source: {kind: text, location: Sec. Microwave properties (Fig. 6)}
+    notes: best single-photon Qi; high-power Qi "> 1e7" (lower bound)
+    Qi_high_power: 10000000.0
+  - id: dry-mean
+    geometry: cpw
+    frequency_GHz: 6.0
+    Qi_low_power: 2000000.0
+    n_photon_low: 1.0
+    center_width_um: 10.0
+    gap_um: 6.0
+    stat: mean
+    temperature_mK: 10.0
+    fit_method: inverse S21
+    source: {kind: text, location: Sec. Microwave properties (Fig. 6)}
+    notes: average +- 0.73e6 across devices/batches (10 resonators per device)
+  qubits: []
+  gates: []
+  readout: []
+- id: wet
+  description: Same resonator design, TiN patterned with SiNx hardmask and SC-1 wet etch
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: TiN
+    base_metal_detail: epitaxial (111) TiN
+    base_thickness_nm: 100.0
+    deposition: sputtering
+    deposition_temperature_C: 300.0
+    etch: wet
+    surface_treatment:
+    - other:BOE dip before packaging
+    fab_notes: PECVD SiNx hardmask, ICP hardmask etch, SC-1 at 60 C TiN etch
+  environment: {architecture: 2d_planar, magnetic_shielding: true, mxc_temperature_mK: 10.0}
+  resonators:
+  - id: wet-best
+    geometry: cpw
+    frequency_GHz: 6.0
+    Qi_low_power: 1800000.0
+    n_photon_low: 1.0
+    center_width_um: 10.0
+    gap_um: 6.0
+    stat: best
+    temperature_mK: 10.0
+    fit_method: inverse S21
+    source: {kind: text, location: Sec. Microwave properties (Fig. 6)}
+    notes: ''
+  - id: wet-mean
+    geometry: cpw
+    frequency_GHz: 6.0
+    Qi_low_power: 1400000.0
+    n_photon_low: 1.0
+    center_width_um: 10.0
+    gap_um: 6.0
+    stat: mean
+    temperature_mK: 10.0
+    fit_method: inverse S21
+    source: {kind: text, location: Sec. Microwave properties (Fig. 6)}
+    notes: average +- 0.34e6
+  qubits: []
+  gates: []
+  readout: []

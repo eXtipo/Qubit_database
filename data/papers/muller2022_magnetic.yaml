@@ -1,0 +1,68 @@
+paper:
+  key: muller2022_magnetic
+  title: Magnetic field robust high quality factor NbTiN superconducting microwave resonators
+  authors:
+  - M Müller
+  - T Luschmann
+  - A Faltermeier
+  - S Weichselbaumer
+  - L Koch
+  - G B P Huber
+  - H W Schumacher
+  - N Ubbelohde
+  - D Reifert
+  - T Scheller
+  - F Deppe
+  - A Marx
+  - S Filipp
+  - M Althammer
+  - R Gross
+  - H Huebl
+  year: 2022
+  journal: Materials for Quantum Technology
+  publication_date: 2022-02-28
+  arxiv: '2112.08296'
+  arxiv_date: 2021-12-15
+  doi: 10.1088/2633-4356/ac50f8
+  institutions:
+  - Walther-Meissner-Institut
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: Sec. mK measurements (Fig.
+      5). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Lumped-element NbTiN resonators (~5 GHz) on HF-dipped high-resistivity Si(001); resonator R1 measured
+    at 7 mK vs photon number
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (>1e4 ohm cm) Si(001)
+    substrate_treatment: HF dip
+    base_metal: NbTiN
+    base_metal_detail: Nb70Ti30N, Tc up to 16.3 K
+    base_thickness_nm: 150.0
+    deposition: sputtering
+    etch: dry_rie
+    fab_notes: reactive DC magnetron sputtering in Ar/N2; e-beam lithography and SF6/Ar RIE. Films on thermal SiO2
+      gave Qint ~1e4 at 2.2 K (not entered)
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 7.0}
+  resonators:
+  - id: R1
+    geometry: lumped
+    frequency_GHz: 4.672
+    Qi_low_power: 200000.0
+    n_photon_low: 1.0
+    Qi_high_power: 520000.0
+    tls_loss: 3.6e-06
+    temperature_mK: 7.0
+    source: {kind: text, location: Sec. mK measurements (Fig. 5)}
+    notes: Qint ~2e5 plateau at n=0.1-1 and ~5.2e5 at high photon number; F tan(delta) from TLS fit; frequency from
+      Table 1 (2.2 K characterization)
+  qubits: []
+  gates: []
+  readout: []

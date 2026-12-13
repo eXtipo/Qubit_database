@@ -1,0 +1,54 @@
+paper:
+  key: heidler2021_non
+  title: Non-Markovian Effects of Two-Level Systems in a Niobium Coaxial Resonator with a Single-Photon Lifetime
+    of 10 milliseconds
+  authors:
+  - Paul Heidler
+  - Christian M. F. Schneider
+  - Katja Kustura
+  - Carlos Gonzalez-Ballestero
+  - Oriol Romero-Isart
+  - Gerhard Kirchmair
+  year: 2021
+  journal: Physical Review Applied
+  publication_date: 2021-09-13
+  arxiv: '2102.10016'
+  arxiv_date: 2021-02-19
+  doi: 10.1103/physrevapplied.16.034024
+  institutions:
+  - University of Innsbruck
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: main text (results); Appendix
+      A. Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Coaxial quarter-wave stub cavity machined from 3N5 niobium, buffered chemical polishing; reflection
+    measurement with ring-down analysis
+  materials:
+    base_metal: Nb
+    base_metal_detail: bulk high-purity 3N5 niobium (machined)
+    surface_treatment:
+    - other:buffered chemical polishing
+    fab_notes: BCP 1:1:1 then 1:1:2 at 0-5 C to remove damaged layer and oxides
+  environment: {architecture: 3d_cavity, magnetic_shielding: true, mxc_temperature_mK: 20.0}
+  resonators:
+  - id: Nb-coax
+    geometry: 3d_cavity
+    frequency_GHz: 7.9
+    Qi_low_power: 500000000.0
+    n_photon_low: 1.0
+    Qi_high_power: 1200000000.0
+    temperature_mK: 20.0
+    fit_method: circle fit (reflection) and ring-down
+    source: {kind: text, location: main text (results); Appendix A}
+    notes: single-photon Qint = 0.5e9 (10 ms lifetime); high-power value is a lower bound ("above 1.2e9"). After
+      months in air Qint dropped to 0.26-0.38e9 (separate cycle, not entered)
+  qubits: []
+  gates: []
+  readout: []

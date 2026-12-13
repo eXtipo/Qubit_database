@@ -10144,10 +10144,11 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2011.02634'
   kind: experiment
   priority: 3
+  record: ficheux2021_fast
 - id: '2012.04366'
   title: Magnetic field resilient high kinetic inductance superconducting niobium nitride coplanar waveguide
     resonators
@@ -10155,10 +10156,11 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2012.04366'
   kind: experiment
   priority: 3
+  record: yu2021_magnetic
 - id: '2102.10016'
   title: Non-Markovian Effects of Two-Level Systems in a Niobium Coaxial Resonator with a Single-Photon
     Lifetime of 10 ms
@@ -10166,20 +10168,22 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2102.10016'
   kind: experiment
   priority: 3
+  record: heidler2021_non
 - id: '2104.03300'
   title: Excitation dynamics in inductively coupled fluxonium circuits
   type: preprint
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2104.03300'
   kind: experiment
   priority: 3
+  reason: theory proposal (fluxonium chain simulator)
 - id: '2105.13306'
   title: Implementing High-fidelity Two-Qubit Gates in Superconducting Coupler Architecture with Novel
     Parameter Regions
@@ -10187,10 +10191,11 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2105.13306'
   kind: experiment
   priority: 3
+  reason: theory (ZZ coupling in coupler architecture)
 - id: '2111.04227'
   title: 'Epitaxial titanium nitride microwave resonators: Structural, chemical, electrical, and microwave
     properties'
@@ -10198,10 +10203,11 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2111.04227'
   kind: experiment
   priority: 3
+  record: gao2022_epitaxial
 - id: '2112.08296'
   title: Magnetic field robust high quality factor NbTiN superconducting microwave resonators
   type: preprint
