@@ -1,0 +1,110 @@
+paper:
+  key: hanna2026_chip
+  title: On-chip stencil lithography for superconducting qubits
+  authors:
+  - Roudy Hanna
+  - Sören Ihssen
+  - Simon Geisert
+  - Umut Kocak
+  - Matteo Arfini
+  - Albert Hertel
+  - Thomas J. Smart
+  - Michael Schleenvoigt
+  - Tobias Schmitt
+  - Joscha Domnick
+  - Kaycee Underwood
+  - Abdur Rehman Jalil
+  - Jin Hee Bae
+  - Benjamin Bennemann
+  - Mathieu Féchant
+  - Mitchell Field
+  - Martin Spiecker
+  - Nicolas Zapata
+  - Christian Dickel
+  - Erwin Berenschot
+  - Niels Tas
+  - Gary A. Steele
+  - Detlev Grützmacher
+  - Ioan M. Pop
+  - Peter Schüffelgen
+  year: 2026
+  journal: Applied Physics Reviews
+  publication_date: 2026-04-06
+  arxiv: '2507.17005'
+  arxiv_date: 2025-07-22
+  doi: 10.1063/5.0307532
+  institutions:
+  - Forschungszentrum Juelich
+  - RWTH Aachen
+  - Karlsruhe Institute of Technology
+  purpose:
+  - fabrication
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_echo, T2_star). Sources: Table
+      I; Sec. Results (Fig. 3). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Al transmons fabricated by on-chip stencil lithography (inorganic mask, vapor-HF lift-off), measured
+    in a 3D waveguide
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    substrate_treatment:
+    - other:HNO3 clean
+    fab_notes: on-chip inorganic SiO2/Si3N4 stencil mask (LPCVD); double-angle shadow evaporation through stencil;
+      stencil lift-off by vapor HF
+  environment: {architecture: 3d_cavity, magnetic_shielding: true, mxc_temperature_mK: 20.0}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 3.112
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 75.37
+      uncertainty_us: 7.42
+      stat: mean
+      time_averaged: true
+      duration_h: 60.0
+      notes: zero flux; Q ~ 1.5e6
+      source: {kind: text, location: Sec. Results (Fig. 3)}
+    - quantity: T2_star
+      value_us: 15.0
+      stat: typical
+      notes: Ramsey, approximate; charge-dispersion beating
+      source: {kind: text, location: Sec. Results (Fig. 3)}
+    - quantity: T2_echo
+      value_us: 28.0
+      stat: typical
+      notes: approximate
+      source: {kind: text, location: Sec. Results (Fig. 3)}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.48
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 44.28
+      uncertainty_us: 8.23
+      stat: mean
+      time_averaged: true
+      duration_h: 3.5
+      source: {kind: text, location: Sec. Results (Fig. 3)}
+    - quantity: T2_star
+      value_us: 4.0
+      stat: typical
+      notes: Ramsey, approximate; limited by charge noise
+      source: {kind: text, location: Sec. Results (Fig. 3)}
+  gates: []
+  readout: []
+  resonators: []

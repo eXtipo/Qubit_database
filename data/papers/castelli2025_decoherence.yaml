@@ -1,0 +1,33 @@
+paper:
+  key: castelli2025_decoherence
+  title: Superconducting qubit decoherence correlated with detected radiation events
+  authors:
+  - A. R. Castelli
+  - K. M. Beck
+  - L. D. H. Alegria
+  - L. A. Martinez
+  - K. R. Chaves
+  - S. R. O'Kelley
+  - N. Materise
+  - J. L DuBois
+  - Y. J. Rosen
+  year: 2025
+  arxiv: '2512.18171'
+  arxiv_date: 2025-12-20
+  institutions: []
+  purpose: []
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: D1
+  description: TODO
+  materials: {}
+  environment: {}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

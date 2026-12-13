@@ -10640,10 +10640,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2512.18171'
   kind: experiment
   priority: 3
+  record: castelli2025_decoherence
 - id: '2511.12799'
   title: When does numerical pulse optimization actually help? Error budgets, robustness tradeoffs, and
     calibration guidance for transmon single-qubit gates
@@ -10674,10 +10675,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2507.17005'
   kind: experiment
   priority: 3
+  record: hanna2026_chip
 - id: '2603.13114'
   title: Experimental realization of a $\cos(2\varphi)$ transmon qubit
   type: preprint
@@ -10695,10 +10697,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2503.14616'
   kind: experiment
   priority: 3
+  record: bafia2025_quantifying
 - id: '2501.16425'
   title: Viewing protected superconducting qubits through the lens of the cat qubit
   type: preprint
