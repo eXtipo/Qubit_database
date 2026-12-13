@@ -39,7 +39,7 @@ devices:
   environment: {architecture: 3d_cavity, magnetic_shielding: true, mxc_temperature_mK: 20.0}
   resonators:
   - id: Nb-coax
-    geometry: 3d_cavity
+    geometry: coaxial_stub
     frequency_GHz: 7.9
     Qi_low_power: 500000000.0
     n_photon_low: 1.0

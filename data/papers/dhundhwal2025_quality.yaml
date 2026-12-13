@@ -1,0 +1,109 @@
+paper:
+  key: dhundhwal2025_quality
+  title: High quality superconducting tantalum resonators with beta phase defects
+  authors:
+  - Ritika Dhundhwal
+  - Haoran Duan
+  - Lucas Brauch
+  - Soroush Arabi
+  - Dirk Fuchs
+  - Amir-Abbas Haghighirad
+  - Alexander Welle
+  - Florentine Scharwaechter
+  - Sudip Pal
+  - Marc Scheffler
+  - José Palomo
+  - Zaki Leghtas
+  - Anil Murani
+  - Horst Hahn
+  - Jasmin Aghassi-Hagmann
+  - Christian Kübel
+  - Wulf Wulfhekel
+  - Ioan M. Pop
+  - Thomas Reisinger
+  year: 2025
+  arxiv: '2502.17247'
+  arxiv_date: 2025-02-24
+  institutions:
+  - Karlsruhe Institute of Technology
+  - ENS Paris
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 4 resonator entries. Sources: Abstract; conclusion; Sec.
+      microwave characterization (Fig. 4a). Interpretations and values not entered are noted in the field-level
+      notes.'
+devices:
+- id: mixed
+  description: 'S1: lumped-element horseshoe resonators (50 um capacitor gap) measured in reflection in a 3D waveguide
+    sample holder; SF6 RIE; Ta film with ~10% beta-phase inclusions near the substrate interface'
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane, double-side polished
+    base_metal: Ta
+    base_metal_detail: mixed alpha + ~10 vol% beta phase
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    deposition_temperature_C: 650.0
+    etch: dry_rie
+    fab_notes: DC magnetron sputtered at ENS Paris (500 W, 1 nm/s); e-beam lithography, O2 descum + SF6 RIE
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: S1-abstract
+    geometry: lumped
+    Qi_low_power: 5000000.0
+    n_photon_low: 1.0
+    stat: best
+    source: {kind: abstract, location: Abstract; conclusion}
+    notes: 5.0 +- 2.5e6 at single photon (headline value; treatment state not specified in abstract)
+  - id: S1-asfab
+    geometry: lumped
+    frequency_GHz: 5.4315
+    Qi_low_power: 2000000.0
+    n_photon_low: 1.0
+    stat: single
+    source: {kind: text, location: Sec. microwave characterization (Fig. 4a)}
+    notes: 2.0 +- 0.4e6 single photon before BOE; 15 min BOE gave 3-6x improvement in low-power Qi for all samples
+      (figure only)
+  qubits: []
+  gates: []
+  readout: []
+- id: single
+  description: 'S2-S4: lumped-element horseshoe resonators (50 um capacitor gap) measured in reflection in a 3D
+    waveguide sample holder; SF6 RIE; single-phase alpha-Ta(111) films'
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane, double-side polished
+    base_metal: Ta
+    base_metal_detail: single-phase alpha-Ta (111)
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    deposition_temperature_C: 530.0
+    etch: dry_rie
+    fab_notes: DC magnetron sputtered at KIT (heater 800 C, calibrated ~530 C on sapphire; 0.06 nm/s); S2 e-beam,
+      S3/S4 optical lithography; SF6 RIE
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: single-best
+    geometry: lumped
+    Qi_low_power: 1000000.0
+    n_photon_low: 1.0
+    stat: best
+    n_resonators: 3
+    source: {kind: text, location: Sec. microwave characterization (Fig. 4a)}
+    notes: single-phase Qi ranges 5e5 to 1e6 at single photon (before BOE)
+  - id: single-worst
+    geometry: lumped
+    Qi_low_power: 500000.0
+    n_photon_low: 1.0
+    stat: worst
+    n_resonators: 3
+    source: {kind: text, location: Sec. microwave characterization (Fig. 4a)}
+    notes: lower end of range, before BOE
+  qubits: []
+  gates: []
+  readout: []

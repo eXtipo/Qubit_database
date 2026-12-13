@@ -1,0 +1,90 @@
+paper:
+  key: zhang2026_investigation
+  title: Investigation of coherence of niobium-based resonators enabled by a fast-sealing microwave cavity
+  authors:
+  - Chi Zhang
+  - Richard Germond
+  - Noah Janzen
+  - Anne-Marie Valente-Feliciano
+  - Mustafa Bal
+  - Adrian Lupascu
+  year: 2026
+  arxiv: '2604.08813'
+  arxiv_date: 2026-04-09
+  institutions:
+  - University of Waterloo
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 4 resonator entries. Sources: Table (measured low-power
+      Qint, Qextr, Qintr). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Four Nb coplanar-stripline resonators (strip separation 10-100 um) on c-sapphire, HF-dipped and vacuum-sealed
+    in a fast-sealing 3D cavity within 5 min; measured in reflection
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Nb
+    base_thickness_nm: 145.0
+    deposition: sputtering
+    deposition_temperature_C: 770.0
+    etch: dry_rie
+    surface_treatment:
+    - other:HF dip (1:10, 1 min) then vacuum sealing within 5 min
+    fab_notes: UHV sputtering after 800 C bake; laser lithography, O2 ash, Cl2:BCl3:Ar RIE with immediate DI rinse.
+      After 8 days air re-exposure Qintr dropped ~30% (figure only)
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 20.0}
+  resonators:
+  - id: CPS1
+    geometry: other:coplanar stripline
+    frequency_GHz: 4.495
+    Qi_low_power: 1500000.0
+    n_photon_low: 1.0
+    center_width_um: 10.0
+    gap_um: 10.0
+    temperature_mK: 20.0
+    source: {kind: table, location: 'Table (measured low-power Qint, Qextr, Qintr)'}
+    notes: measured low-power Qint after HF etch + vacuum sealing within 5 min (first cooldown); frequency from
+      design table; strip width w=10 um, separation g
+  - id: CPS2
+    geometry: other:coplanar stripline
+    frequency_GHz: 4.986
+    Qi_low_power: 1700000.0
+    n_photon_low: 1.0
+    center_width_um: 10.0
+    gap_um: 22.0
+    temperature_mK: 20.0
+    source: {kind: table, location: 'Table (measured low-power Qint, Qextr, Qintr)'}
+    notes: measured low-power Qint after HF etch + vacuum sealing within 5 min (first cooldown); frequency from
+      design table; strip width w=10 um, separation g
+  - id: CPS3
+    geometry: other:coplanar stripline
+    frequency_GHz: 5.47
+    Qi_low_power: 2000000.0
+    n_photon_low: 1.0
+    center_width_um: 10.0
+    gap_um: 46.0
+    temperature_mK: 20.0
+    source: {kind: table, location: 'Table (measured low-power Qint, Qextr, Qintr)'}
+    notes: measured low-power Qint after HF etch + vacuum sealing within 5 min (first cooldown); frequency from
+      design table; strip width w=10 um, separation g
+  - id: CPS4
+    geometry: other:coplanar stripline
+    frequency_GHz: 5.959
+    Qi_low_power: 2000000.0
+    n_photon_low: 1.0
+    center_width_um: 10.0
+    gap_um: 100.0
+    temperature_mK: 20.0
+    source: {kind: table, location: 'Table (measured low-power Qint, Qextr, Qintr)'}
+    notes: measured low-power Qint after HF etch + vacuum sealing within 5 min (first cooldown); frequency from
+      design table; strip width w=10 um, separation g; extrinsic-loss-corrected Qintr = 2.5e6 ((2.5 +- 0.3)e6 quoted
+      as best device)
+  qubits: []
+  gates: []
+  readout: []
