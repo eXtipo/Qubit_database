@@ -1,0 +1,60 @@
+paper:
+  key: falvo2025_evaluation
+  title: An evaluation of A15 Nb3Al superconducting thin films for application in quantum circuits
+  authors:
+  - Joseph Falvo
+  - Brooke Henry
+  - Bernardo Langa
+  - Rohit Pant
+  - Ashish Alexander
+  - Jason Dong
+  - Kasra Sardashti
+  year: 2025
+  arxiv: '2512.05396'
+  arxiv_date: 2025-12-05
+  institutions:
+  - University of Maryland
+  - Laboratory for Physical Sciences
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: Abstract; Sec. Microwave loss
+      (Fig. 4b). Interpretations and values not entered are noted in the field-level notes.'
+  notes: A15 Nb3Al films by DC/RF co-sputtering + rapid thermal processing (Tc up to 16.6 K); CPW resonators from
+    film H2-AR reach median low-power Qi 2.26e5 (4.5-5.25 GHz).
+devices:
+- id: H2-AR
+  description: Nb3Al CPW resonators (6 um centre / 3 um gap) on sapphire from film H2-AR
+  materials:
+    substrate: sapphire
+    substrate_treatment:
+    - solvent_clean
+    base_metal: other:Nb3Al
+    base_thickness_nm: 210.0
+    deposition: sputtering
+    deposition_temperature_C: 700.0
+    etch: dry_icp
+    surface_treatment:
+    - anneal
+    fab_notes: DC/RF magnetron co-sputtering (25 at.% Al, 5° substrate angle, 700 C); ex-situ RTP at 1000 C in Ar
+      flow; photolithography + BCl3/Cl2 ICP-RIE
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 226000.0
+    n_photon_low: 50.0
+    stat: median
+    center_width_um: 6.0
+    gap_um: 3.0
+    temperature_mK: 15.0
+    source: {kind: text, location: Abstract; Sec. Microwave loss (Fig. 4b)}
+    notes: median over 4 resonators x 2 measurements in the low-power limit n_p < 50 ("approximating the single
+      photon limit")
+  qubits: []
+  gates: []
+  readout: []

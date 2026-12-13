@@ -1,0 +1,107 @@
+paper:
+  key: huber2025_parametric
+  title: Parametric Multielement Coupling Architecture for Coherent and Dissipative Control of Superconducting Qubits
+  authors:
+  - G.B.P. Huber
+  - F.A. Roy
+  - L. Koch
+  - I. Tsitsilin
+  - J. Schirk
+  - N.J. Glaser
+  - N. Bruckmoser
+  - C. Schweizer
+  - J. Romeiro
+  - G. Krylov
+  - M. Singh
+  - F.X. Haslbeck
+  - M. Knudsen
+  - A. Marx
+  - F. Pfeiffer
+  - C. Schneider
+  - F. Wallner
+  - D. Bunch
+  - L. Richard
+  - L. Södergren
+  - K. Liegener
+  - M. Werninghaus
+  - S. Filipp
+  year: 2025
+  journal: PRX Quantum
+  publication_date: 2025-07-24
+  arxiv: '2403.02203'
+  arxiv_date: 2024-03-04
+  doi: 10.1103/9shv-l4cx
+  institutions:
+  - Walther-Meissner-Institut
+  - Technical University of Munich
+  purpose:
+  - gates
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1); 1 gate entry (CZ); 1 readout entry.
+      Sources: Table I (system parameters); Sec. Controlled-Z gate (Fig. 6); Sec. Parametric readout (Fig. 5). Interpretations
+      and values not entered are noted in the field-level notes.'
+  notes: A single flux-tunable coupler parametrically mediates CZ (98.3%), unconditional reset (99.8%), leakage
+    recovery and parametric readout (88%) between two transmons and a readout resonator.
+devices:
+- id: D1
+  description: Two fixed-frequency transmons and a readout resonator all coupled to one flux-tunable transmon coupler
+    driven parametrically
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.83
+    anharmonicity_MHz: -205.0
+    source: {kind: table, location: Table I (system parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 37.9
+      stat: single
+      notes: converted from Γ1/2π = 4.2(1.6) kHz
+      source: {kind: table, location: Table I (system parameters)}
+    notes: pure dephasing rate Γφ/2π also tabulated (Q1 4.4(1.3) kHz, Q2 11.3(8.0) kHz); derivation not stated,
+      not entered
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.11
+    anharmonicity_MHz: -216.0
+    source: {kind: table, location: Table I (system parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 33.9
+      stat: single
+      notes: converted from Γ1/2π = 4.7(1.0) kHz
+      source: {kind: table, location: Table I (system parameters)}
+    notes: pure dephasing rate Γφ/2π also tabulated (Q1 4.4(1.3) kHz, Q2 11.3(8.0) kHz); derivation not stated,
+      not entered
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.983
+    uncertainty: 0.0023
+    stat: single
+    method: irb
+    mechanism: parametric_flux
+    coupler: flux-tunable transmon coupler
+    source: {kind: text, location: Sec. Controlled-Z gate (Fig. 6)}
+  readout:
+  - qubits: []
+    fidelity: 0.88
+    uncertainty: 0.004
+    definition: assignment
+    stat: single
+    method: other:parametric coupler-mediated readout
+    duration_ns: 10000.0
+    source: {kind: text, location: Sec. Parametric readout (Fig. 5)}
+    notes: F = [P(g|g)+P(e|e)]/2; 10 us measurement; limited by decay (93.9%) and overlap (95.0%)
+  resonators: []

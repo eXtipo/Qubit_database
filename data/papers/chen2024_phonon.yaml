@@ -1,0 +1,137 @@
+paper:
+  key: chen2024_phonon
+  title: Phonon engineering of atomic-scale defects in superconducting quantum circuits
+  authors:
+  - Mo Chen
+  - John Clai Owens
+  - Harald Putterman
+  - Max Schäfer
+  - Oskar Painter
+  year: 2024
+  journal: Science Advances
+  publication_date: 2024-09-13
+  arxiv: '2310.03929'
+  arxiv_date: 2023-10-05
+  doi: 10.1126/sciadv.ado6240
+  institutions:
+  - Caltech
+  - AWS Center for Quantum Computing
+  purpose:
+  - noise_study
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 7 qubit entries (T1). Sources: Table (transmon parameters).
+      Interpretations and values not entered are noted in the field-level notes.'
+  notes: 'Transmon junctions embedded in a phononic bandgap metamaterial on SOI: junction-region TLS show T1 up
+    to 5.4 ± 0.8 ms (0.25 us to 5.4 ms) due to suppressed phonon decay; transmon T1 1.5-6 us (Q 0.5-2e5), limited
+    by the unprotected shunt capacitor and Purcell (~10 us).'
+devices:
+- id: Chip-A
+  description: 'Chip A: SOI transmons whose junction region sits on an acoustic-bandgap phononic metamaterial'
+  materials:
+    substrate: soi
+    substrate_detail: 220 nm Si device layer (>=5 kOhm cm) on 3 um buried oxide, 750 um handle
+    base_metal: Al
+    deposition: ebeam_evaporation
+    etch: dry_icp
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    fab_notes: JJ placed on a released Si phononic-crystal (acoustic bandgap) structure; ICP-RIE Si device-layer
+      patterning; 30 nm/50 nm Manhattan double-angle evaporation; 100 keV EBL throughout; based on Keller et al.
+      2017 SOI transmon recipe
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    frequency_GHz: 6.48
+    anharmonicity_MHz: -182.5
+    source: {kind: table, location: Table (transmon parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 4.5
+      stat: single
+      source: {kind: table, location: Table (transmon parameters)}
+  - id: Q2
+    type: transmon
+    frequency_GHz: 6.29
+    anharmonicity_MHz: -166.7
+    source: {kind: table, location: Table (transmon parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 2.1
+      stat: single
+      source: {kind: table, location: Table (transmon parameters)}
+  - id: Q3
+    type: transmon
+    frequency_GHz: 6.11
+    anharmonicity_MHz: -159.3
+    source: {kind: table, location: Table (transmon parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 3.0
+      stat: single
+      source: {kind: table, location: Table (transmon parameters)}
+  - id: Q4
+    type: transmon
+    frequency_GHz: 5.98
+    anharmonicity_MHz: -152.6
+    source: {kind: table, location: Table (transmon parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 3.2
+      stat: single
+      source: {kind: table, location: Table (transmon parameters)}
+  gates: []
+  readout: []
+  resonators: []
+- id: Chip-B
+  description: 'Chip B: SOI transmons whose junction region sits on an acoustic-bandgap phononic metamaterial'
+  materials:
+    substrate: soi
+    substrate_detail: 220 nm Si device layer (>=5 kOhm cm) on 3 um buried oxide, 750 um handle
+    base_metal: Al
+    deposition: ebeam_evaporation
+    etch: dry_icp
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+    fab_notes: JJ placed on a released Si phononic-crystal (acoustic bandgap) structure; ICP-RIE Si device-layer
+      patterning; 30 nm/50 nm Manhattan double-angle evaporation; 100 keV EBL throughout; based on Keller et al.
+      2017 SOI transmon recipe
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    frequency_GHz: 5.77
+    anharmonicity_MHz: -182.1
+    source: {kind: table, location: Table (transmon parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 1.5
+      stat: single
+      source: {kind: table, location: Table (transmon parameters)}
+  - id: Q2
+    type: transmon
+    frequency_GHz: 5.57
+    anharmonicity_MHz: -171.3
+    source: {kind: table, location: Table (transmon parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 6.0
+      stat: single
+      source: {kind: table, location: Table (transmon parameters)}
+  - id: Q3
+    type: transmon
+    frequency_GHz: 5.44
+    anharmonicity_MHz: -162.7
+    source: {kind: table, location: Table (transmon parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 3.5
+      stat: single
+      source: {kind: table, location: Table (transmon parameters)}
+  gates: []
+  readout: []
+  resonators: []

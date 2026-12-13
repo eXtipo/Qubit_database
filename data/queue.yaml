@@ -11611,7 +11611,8 @@
   arxiv: '2310.03929'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: chen2024_phonon
 - id: '2509.01447'
   title: Two-level system loss characterization of NbTi superconducting resonators on Si/SiO2 substrates
   type: preprint
@@ -11747,7 +11748,8 @@
   arxiv: '2512.05396'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: falvo2025_evaluation
 - id: '2403.00723'
   title: Characterization of process-related interfacial dielectric loss in aluminum-on-silicon by resonator
     microwave measurements, materials analysis, and imaging
@@ -11939,7 +11941,8 @@
   arxiv: '2403.02203'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: huber2025_parametric
 - id: '1908.02800'
   title: Continuous monitoring of a trapped, superconducting spin
   type: preprint
