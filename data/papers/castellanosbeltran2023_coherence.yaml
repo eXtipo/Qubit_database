@@ -1,0 +1,69 @@
+paper:
+  key: castellanosbeltran2023_coherence
+  title: Coherence-limited digital control of a superconducting qubit using a Josephson pulse generator at 3 K
+  authors:
+  - M. A. Castellanos-Beltran
+  - A. J. Sirois
+  - L. Howe
+  - D. Olaya
+  - J. Biesecker
+  - S. P. Benz
+  - P. F. Hopkins
+  year: 2023
+  journal: Applied Physics Letters
+  publication_date: 2023-05-08
+  arxiv: '2512.07962'
+  arxiv_date: 2025-12-08
+  doi: 10.1063/5.0147692
+  institutions:
+  - NIST Boulder
+  - University of Colorado Boulder
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry; 2 gate entries (average_1q). Sources: Table
+      S1; Sec. Randomized benchmarking (Fig. 4). Interpretations and values not entered are noted in the field-level
+      notes.'
+devices:
+- id: D1
+  description: 2D transmon with dedicated control line driven digitally by a Josephson pulse generator at 3 K
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 6.0698
+    source: {kind: table, location: Table S1}
+    coherence: []
+    notes: T1 and T2* compared between control setups only as histograms (values not stated in text)
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q
+    fidelity: 0.9954
+    uncertainty: 0.0003
+    stat: single
+    method: rb
+    duration_ns: 62.0
+    source: {kind: text, location: Sec. Randomized benchmarking (Fig. 4)}
+    notes: qubit driven by Josephson pulse generator (SFQ-like pulses at f10/2) at 3 K; per-gate error 4.6(3)e-3
+      over primitive Pauli set; pi gate = 187 pulses (62 ns) plus 5 ns buffer
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q
+    fidelity: 0.9961
+    uncertainty: 0.0002
+    stat: single
+    method: rb
+    duration_ns: 62.0
+    source: {kind: text, location: Sec. Randomized benchmarking (Fig. 4)}
+    notes: conventional room-temperature microwave control (Gaussian sigma 15 ns) for comparison; per-gate error
+      3.9(2)e-3
+  readout: []
+  resonators: []
