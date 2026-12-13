@@ -11013,10 +11013,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2607.22294'
   kind: experiment
   priority: 3
+  record: singer2026_substrate
 - id: '2508.01232'
   title: In situ Al$_2$O$_3$ passivation of epitaxial tantalum and aluminum films enables long-term stability
     in superconducting microwave resonators

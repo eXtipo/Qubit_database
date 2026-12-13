@@ -32,7 +32,7 @@ devices:
   materials:
     substrate: silicon
     substrate_detail: (100)
-    base_metal: TaN
+    base_metal: other:TaN
     base_metal_detail: 200 nm reactively sputtered TaN
     base_thickness_nm: 200.0
     deposition: sputtering
