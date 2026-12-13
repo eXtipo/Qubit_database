@@ -1,0 +1,158 @@
+paper:
+  key: bruckmoser2026_niobium
+  title: Niobium air bridges as low-loss components for superconducting quantum hardware
+  authors:
+  - N. Bruckmoser
+  - L. Koch
+  - I. Tsitsilin
+  - M. Grammer
+  - D. Bunch
+  - L. Richard
+  - J. Schirk
+  - F. Wallner
+  - J. Feigl
+  - C.M.F. Schneider
+  - S. Geprägs
+  - V.P. Bader
+  - M. Althammer
+  - L. Södergren
+  - S. Filipp
+  year: 2026
+  journal: Physical Review Applied
+  publication_date: 2026-02-03
+  arxiv: '2503.12076'
+  arxiv_date: 2025-03-15
+  doi: 10.1103/smlq-r7x6
+  institutions:
+  - Technical University of Munich
+  - Walther-Meissner-Institut
+  purpose:
+  - fabrication
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 4 qubit entries (T1, T2_echo); 3 resonator entries. Sources:
+      Sec. Transmon qubits (Fig. 4); Abstract; Sec. Air bridge resonators (Fig. 2). Interpretations and values not
+      entered are noted in the field-level notes.'
+devices:
+- id: resonators
+  description: Nb CPW resonators on Si with Nb air bridges (grounding and in-line configurations)
+  materials:
+    substrate: silicon
+    substrate_detail: high resistivity (>10 kOhm cm), 100 mm
+    base_metal: Nb
+    base_thickness_nm: 150.0
+    deposition: sputtering
+    etch: dry_rie
+    substrate_treatment:
+    - piranha
+    - boe
+    surface_treatment:
+    - piranha
+    - boe
+    fab_notes: 'Nb air bridges: 900 nm sputtered Nb over resist with 100 nm evaporated Al hard mask; SF6 RIE; final
+      10 min piranha + 10 min BOE'
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: grounding-mean
+    geometry: cpw
+    Qi_low_power: 8230000.0
+    n_photon_low: 1.0
+    stat: mean
+    n_resonators: 19
+    source: {kind: text, location: Sec. Air bridge resonators (Fig. 2)}
+    notes: grounding air bridge chip (0-78 bridges), 4-6 GHz; uncertainty 1.84e6; loss per bridge below resolution
+  - id: grounding-best
+    geometry: cpw
+    Qi_low_power: 11500000.0
+    n_photon_low: 1.0
+    stat: best
+    source: {kind: text, location: Sec. Air bridge resonators (Fig. 2)}
+    notes: best resonator (17 grounding air bridges), +-0.4e6
+  - id: in-line-mean
+    geometry: cpw
+    Qi_low_power: 6000000.0
+    n_photon_low: 1.0
+    stat: mean
+    n_resonators: 18
+    source: {kind: text, location: Sec. Air bridge resonators (Fig. 2)}
+    notes: in-line air bridge chip (center conductor bridged, 0-27 bridges); uncertainty 0.98e6; lower Q attributed
+      to wafer-to-wafer variation
+  qubits: []
+  gates: []
+  readout: []
+- id: qubits
+  description: Transmons with Nb air-bridge vacuum-gap capacitors
+  materials:
+    substrate: silicon
+    substrate_detail: high resistivity (>10 kOhm cm), 100 mm
+    base_metal: Nb
+    base_thickness_nm: 150.0
+    deposition: sputtering
+    etch: dry_rie
+    substrate_treatment:
+    - piranha
+    - boe
+    surface_treatment:
+    - piranha
+    - boe
+    fab_notes: 'Nb air bridges: 900 nm sputtered Nb over resist with 100 nm evaporated Al hard mask; SF6 RIE; final
+      10 min piranha + 10 min BOE; Manhattan shadow-evaporated junctions with ex-situ Al bandage; air-bridge vacuum-gap
+      capacitors'
+    junction_material: Al/AlOx/Al
+    junction_style: manhattan
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    source: {kind: text, location: Sec. Transmon qubits (Fig. 4)}
+    coherence:
+    - quantity: T2_echo
+      value_us: 88.3
+      stat: median
+      time_averaged: true
+      notes: median over ~100 h, two cooldowns
+      source: {kind: text, location: Sec. Transmon qubits (Fig. 4)}
+  - id: Q2
+    type: transmon
+    tunable: false
+    source: {kind: text, location: Sec. Transmon qubits (Fig. 4)}
+    coherence:
+    - quantity: T2_echo
+      value_us: 84.3
+      stat: median
+      time_averaged: true
+      notes: median over ~100 h
+      source: {kind: text, location: Sec. Transmon qubits (Fig. 4)}
+  - id: Q3
+    type: transmon
+    tunable: false
+    source: {kind: text, location: Sec. Transmon qubits (Fig. 4)}
+    coherence:
+    - quantity: T2_echo
+      value_us: 62.0
+      stat: median
+      time_averaged: true
+      notes: measured in a setup with less filtering
+      source: {kind: text, location: Sec. Transmon qubits (Fig. 4)}
+  - id: all
+    type: transmon
+    tunable: false
+    source: {kind: text, location: Sec. Transmon qubits (Fig. 4)}
+    notes: three air-bridge (vacuum-gap capacitor) transmons, 4.3-5.3 GHz
+    coherence:
+    - quantity: T1
+      value_us: 51.6
+      stat: median
+      range_us:
+      - 49.4
+      - 53.5
+      time_averaged: true
+      notes: median T1 51.6 us (abstract); per-qubit medians 49.4-53.5 us; single traces > 75 us
+      source: {kind: text, location: Abstract}
+  gates: []
+  readout: []
+  resonators: []

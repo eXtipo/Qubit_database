@@ -11050,10 +11050,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2503.12076'
   kind: experiment
   priority: 3
+  record: bruckmoser2026_niobium
 - id: '2511.14621'
   title: Measuring Reactive-Load Impedance with Transmission-Line Resonators Beyond the Perturbative Limit
   type: preprint
