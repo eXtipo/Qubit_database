@@ -10644,7 +10644,6 @@
   arxiv: '2512.18171'
   kind: experiment
   priority: 3
-  record: castelli2025_decoherence
   reason: no baseline qubit coherence values stated (correlation study)
 - id: '2511.12799'
   title: When does numerical pulse optimization actually help? Error budgets, robustness tradeoffs, and
@@ -10702,7 +10701,6 @@
   arxiv: '2503.14616'
   kind: experiment
   priority: 3
-  record: bafia2025_quantifying
   reason: cavity Q0 values only in figures; trapped-flux sensitivity study
 - id: '2501.16425'
   title: Viewing protected superconducting qubits through the lens of the cat qubit
