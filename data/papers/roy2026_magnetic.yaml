@@ -1,0 +1,187 @@
+paper:
+  key: roy2026_magnetic
+  title: Magnetic-field-resilient high-impedance high-kinetic-inductance superconducting resonators
+  authors:
+  - C. Roy
+  - S. Frasca
+  - P. Scarlino
+  year: 2026
+  journal: Physical Review Applied
+  publication_date: 2026-01-28
+  arxiv: '2503.13321'
+  arxiv_date: 2025-03-17
+  doi: 10.1103/76rr-lx9l
+  institutions:
+  - EPFL
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 12 resonator entries. Sources: Table I (NbN resonators);
+      Table II (grAl resonators). Interpretations and values not entered are noted in the field-level notes.'
+  notes: High-kinetic-inductance nanowire resonators of 13 nm NbN (Lk 89 pH/sq; Qi ~1-3e4 at n≈1, B_c,par > 9 T)
+    vs 50 nm grAl (Lk 150 pH/sq; Qi 3.8e5-1.3e6 at n≈1, B_c,par ~2.9 T); NbN Qi rises above 1e5 at ~1 T in-plane
+    after the ESR dip.
+devices:
+- id: NbN
+  description: 13 nm bias-sputtered NbN high-impedance nanowire resonators (w = 200-700 nm) on high-resistivity
+    Si
+  materials:
+    substrate: silicon
+    substrate_detail: intrinsic high-resistivity (>=10 kOhm cm) Si(100), 4-inch
+    substrate_treatment:
+    - piranha
+    - hf_dip
+    base_metal: NbN
+    base_thickness_nm: 13.0
+    deposition: sputtering
+    etch: dry_rie
+    superinductor: nanowire_kinetic
+    fab_notes: piranha (100 C, 10 min) + 40% HF dip; RT RF bias sputtering (8% N2 in Ar, 5 ubar), Lk 89 pH/sq; ZEP
+      e-beam litho, CF4/Ar RIE
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: Res0
+    geometry: other:nanowire
+    frequency_GHz: 4.0743
+    Qi_low_power: 13805
+    n_photon_low: 1.0
+    Qc: 28241.0
+    stat: single
+    temperature_mK: 7.0
+    source: {kind: table, location: Table I (NbN resonators)}
+    notes: w = 200 nm high-impedance nanowire resonator; Qi ± 286 at <n> ≈ 1, zero field
+  - id: Res1
+    geometry: other:nanowire
+    frequency_GHz: 4.8282
+    Qi_low_power: 20344
+    n_photon_low: 1.0
+    Qc: 17156.0
+    stat: single
+    temperature_mK: 7.0
+    source: {kind: table, location: Table I (NbN resonators)}
+    notes: w = 300 nm high-impedance nanowire resonator; Qi ± 366 at <n> ≈ 1, zero field
+  - id: Res2
+    geometry: other:nanowire
+    frequency_GHz: 5.408
+    Qi_low_power: 17324
+    n_photon_low: 1.0
+    Qc: 14008.0
+    stat: single
+    temperature_mK: 7.0
+    source: {kind: table, location: Table I (NbN resonators)}
+    notes: w = 400 nm high-impedance nanowire resonator; Qi ± 248 at <n> ≈ 1, zero field
+  - id: Res3
+    geometry: other:nanowire
+    frequency_GHz: 5.7831
+    Qi_low_power: 28542
+    n_photon_low: 1.0
+    Qc: 14264.0
+    stat: single
+    temperature_mK: 7.0
+    source: {kind: table, location: Table I (NbN resonators)}
+    notes: w = 500 nm high-impedance nanowire resonator; Qi ± 627 at <n> ≈ 1, zero field
+  - id: Res4
+    geometry: other:nanowire
+    frequency_GHz: 6.2537
+    Qi_low_power: 25832
+    n_photon_low: 1.0
+    Qc: 12617.0
+    stat: single
+    temperature_mK: 7.0
+    source: {kind: table, location: Table I (NbN resonators)}
+    notes: w = 600 nm high-impedance nanowire resonator; Qi ± 431 at <n> ≈ 1, zero field
+  - id: Res5
+    geometry: other:nanowire
+    frequency_GHz: 6.6245
+    Qi_low_power: 30575
+    n_photon_low: 1.0
+    Qc: 10316.0
+    stat: single
+    temperature_mK: 7.0
+    source: {kind: table, location: Table I (NbN resonators)}
+    notes: w = 700 nm high-impedance nanowire resonator; Qi ± 692 at <n> ≈ 1, zero field
+  qubits: []
+  gates: []
+  readout: []
+- id: grAl
+  description: 50 nm granular-Al high-impedance nanowire resonators (w = 200-700 nm), suspended in etched windows,
+    on high-resistivity Si
+  materials:
+    substrate: silicon
+    substrate_detail: intrinsic high-resistivity Si(100)
+    base_metal: other:granular Al
+    base_thickness_nm: 50.0
+    deposition: sputtering
+    etch: dry_icp
+    superinductor: granular_al
+    fab_notes: Al sputtered in Ar/O2 (150 W, 5 ubar, 5 min), Lk 150 pH/sq; ZEP e-beam litho, Cl2/BCl3 ICP etch with
+      ~10 nm Si overetch
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: Res0
+    geometry: other:nanowire
+    frequency_GHz: 4.2809
+    Qi_low_power: 675000.0
+    n_photon_low: 1.0
+    Qc: 8893.0
+    stat: single
+    temperature_mK: 7.0
+    source: {kind: table, location: Table II (grAl resonators)}
+    notes: w = 200 nm high-impedance nanowire resonator; Qi ± 116000 at <n> ≈ 1, zero field
+  - id: Res1
+    geometry: other:nanowire
+    frequency_GHz: 5.0666
+    Qi_low_power: 1265000.0
+    n_photon_low: 1.0
+    Qc: 6545.0
+    stat: single
+    temperature_mK: 7.0
+    source: {kind: table, location: Table II (grAl resonators)}
+    notes: w = 300 nm high-impedance nanowire resonator; Qi ± 332000 at <n> ≈ 1, zero field
+  - id: Res2
+    geometry: other:nanowire
+    frequency_GHz: 5.5379
+    Qi_low_power: 1040000.0
+    n_photon_low: 1.0
+    Qc: 5955.0
+    stat: single
+    temperature_mK: 7.0
+    source: {kind: table, location: Table II (grAl resonators)}
+    notes: w = 400 nm high-impedance nanowire resonator; Qi ± 175000 at <n> ≈ 1, zero field
+  - id: Res3
+    geometry: other:nanowire
+    frequency_GHz: 5.9991
+    Qi_low_power: 1066000.0
+    n_photon_low: 1.0
+    Qc: 5850.0
+    stat: single
+    temperature_mK: 7.0
+    source: {kind: table, location: Table II (grAl resonators)}
+    notes: w = 500 nm high-impedance nanowire resonator; Qi ± 165000 at <n> ≈ 1, zero field
+  - id: Res4
+    geometry: other:nanowire
+    frequency_GHz: 6.4067
+    Qi_low_power: 416000.0
+    n_photon_low: 1.0
+    Qc: 4544.0
+    stat: single
+    temperature_mK: 7.0
+    source: {kind: table, location: Table II (grAl resonators)}
+    notes: w = 600 nm high-impedance nanowire resonator; Qi ± 64000 at <n> ≈ 1, zero field
+  - id: Res5
+    geometry: other:nanowire
+    frequency_GHz: 6.8399
+    Qi_low_power: 383000.0
+    n_photon_low: 1.0
+    Qc: 3421.0
+    stat: single
+    temperature_mK: 7.0
+    source: {kind: table, location: Table II (grAl resonators)}
+    notes: w = 700 nm high-impedance nanowire resonator; Qi ± 31000 at <n> ≈ 1, zero field
+  qubits: []
+  gates: []
+  readout: []

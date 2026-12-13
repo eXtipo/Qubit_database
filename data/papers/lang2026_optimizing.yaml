@@ -1,0 +1,72 @@
+paper:
+  key: lang2026_optimizing
+  title: 'Optimizing CMOS-compatible, superconducting titanium nitride resonators: Deposition conditions and structuring
+    processes'
+  authors:
+  - S. J. K. Lang
+  - A. Schewski
+  - I. Eisele
+  - J. Weber
+  - C. Moran Guizan
+  - Z. Luo
+  - M. Singer
+  - B. Schoof
+  - M. Tornow
+  - T. Mayer
+  - D. Zahn
+  - R. N. Pereira
+  - C. Kutter
+  year: 2026
+  journal: Applied Physics Reviews
+  publication_date: 2026-07-15
+  arxiv: '2603.00441'
+  arxiv_date: 2026-02-28
+  doi: 10.1063/5.0331943
+  institutions:
+  - Fraunhofer EMFT
+  purpose:
+  - resonators
+  - fabrication
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: Sec. Influence of BOE wet etching
+      and time coupling; Conclusion. Interpretations and values not entered are noted in the field-level notes.'
+  notes: 'Systematic study of 150 nm reactively sputtered TiN CPW resonators on 200 mm Si: film orientation (111/200/mixed),
+    dry-etch power (HP/LP) and resist-strip temperature (HT/LT). LP etch + LT strip best; HP/HT losses 2-3 orders
+    higher. Only the best (BOE + time-coupled) median losses are quoted numerically.'
+devices:
+- id: TiNmixed-LP-LT-BOE
+  description: Mixed-orientation TiN (Depo B) CPW resonators, low-power etch, low-temperature resist strip, BOE
+    dip and time-coupled cooldown
+  materials:
+    substrate: silicon
+    substrate_detail: 200 mm high-resistivity Si(100)
+    substrate_treatment:
+    - hf_dip
+    base_metal: TiN
+    base_thickness_nm: 150.0
+    deposition: sputtering
+    deposition_temperature_C: 400.0
+    etch: dry_rie
+    surface_treatment:
+    - boe
+    fab_notes: 180 s 1% HF clean, transfer <15 min to Evatec Clusterline 200 DC-pulsed reactive sputter (Ar 12 /
+      N2 24 sccm, 3000 W, 400 C); LP Cl2/N2 dry etch (70 W), LT in-situ resist strip; chip-level ammonium-fluoride
+      (BOE) dip then cooled down shortly after (time coupling)
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: median
+    geometry: cpw
+    Qi_low_power: 906000.0
+    tls_loss: 9.67e-07
+    stat: median
+    temperature_mK: 25.0
+    source: {kind: text, location: Sec. Influence of BOE wet etching and time coupling; Conclusion}
+    notes: median low-power loss δ_LP = 11.04e-7 (low-power limit of TLS fit), Qi = 1/δ_LP; median δ_TLS = 9.67e-7;
+      T < 25 mK
+  qubits: []
+  gates: []
+  readout: []

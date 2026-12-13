@@ -1,0 +1,334 @@
+paper:
+  key: sundaresan2026_meter
+  title: Meter-scale quantum interconnects between large quantum processors
+  authors:
+  - Neereja M. Sundaresan
+  - Nicholas Cotaj
+  - Yadav Prasad Kandel
+  - Eric Lewandowski
+  - Christian Robert Longton
+  - Yves Martin
+  - Jae-woong Nah
+  - Kathryn Pooley
+  - Martin Sandberg
+  - Michael Scanlon
+  - Chi Xiong
+  - Emanuil Sashev Yanev
+  - David Abraham
+  - Abhinandan Antony
+  - Vincent Arena
+  - Nicholas Bornman
+  - Khanh Dang
+  - Oliver Dial
+  - Christopher Guarino
+  - Gabriel Haspil
+  - Jared Hertzberg
+  - Kentaro Heya
+  - Swetha Kamlapurkar
+  - Michael Karschner
+  - George Keefe
+  - Eric Liniger
+  - Laura Luo
+  - Thomas G. McConkey
+  - David Olson
+  - Jason Orcutt
+  - Dmitry Ovchinnikov
+  - Timothy Phung
+  - Sankeerth Rajalingam
+  - Michael Selvanayagam
+  - William Shanks
+  - Dongbing Shao
+  - Abigail Shearrow
+  - Adam Stabile
+  - Jiri Stehlik
+  - Joseph Suttle
+  - Jeng-Bang Yau
+  - Eric Zhang
+  year: 2026
+  arxiv: '2610.29986'
+  arxiv_date: 2026-10-21
+  institutions:
+  - IBM T.J. Watson Research Center
+  purpose:
+  - processor
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 8 qubit entries (T1, T2_star); 10 gate entries (CZ, average_1q);
+      4 resonator entries. Sources: Ext. Data Table 1 (L-qubit properties); Sec. Distant CZ (Fig. 3b); Abstract;
+      Discussion; Ext. Data Table 2 (state transfer and cable modes); Sec. The L-coupler. Interpretations and values
+      not entered are noted in the field-level notes.'
+  notes: 'Four L-couplers (80 cm Al coax + tunable L-qubits + i2m couplers) between two 120-qubit Nighthawk R1 modules:
+    cable-mode Qi 0.86-1.09e6, mean state-transfer fidelity 99.00% (best 99.29%, network benchmarking), distant
+    CZ mean 94.75% (best 96.42%).'
+devices:
+- id: L-couplers
+  description: Two IBM Nighthawk R1 modules joined by four L-couplers, each two frequency-tunable L-qubits, two
+    RF-SQUID i2m couplers and ~80 cm superconducting Al coaxial cable
+  materials:
+    fab_notes: 'cable: superconducting aluminum coax with spring-loaded cable-to-chip join; chip materials not stated'
+  environment: {architecture: 'other:modular, coax-linked'}
+  qubits:
+  - id: Q240
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.0759
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    coherence:
+    - quantity: T1
+      value_us: 139.6
+      uncertainty_us: 12.2
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    - quantity: T2_star
+      value_us: 14.0
+      uncertainty_us: 0.78
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: L-qubit at operating frequency; transfers through cable mode at 4.996 GHz
+  - id: Q241
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.0571
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    coherence:
+    - quantity: T1
+      value_us: 99.7
+      uncertainty_us: 5.5
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    - quantity: T2_star
+      value_us: 7.1
+      uncertainty_us: 0.64
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: L-qubit at operating frequency; transfers through cable mode at 4.977 GHz
+  - id: Q242
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.1427
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    coherence:
+    - quantity: T1
+      value_us: 146.3
+      uncertainty_us: 4.5
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    - quantity: T2_star
+      value_us: 51.0
+      uncertainty_us: 1.5
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: L-qubit at operating frequency; transfers through cable mode at 4.912 GHz
+  - id: Q243
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.1442
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    coherence:
+    - quantity: T1
+      value_us: 112.0
+      uncertainty_us: 3.3
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    - quantity: T2_star
+      value_us: 14.0
+      uncertainty_us: 0.87
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: L-qubit at operating frequency; transfers through cable mode at 5.088 GHz
+  - id: Q244
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.0129
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    coherence:
+    - quantity: T1
+      value_us: 163.7
+      uncertainty_us: 7.9
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    - quantity: T2_star
+      value_us: 7.7
+      uncertainty_us: 0.72
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: L-qubit at operating frequency; transfers through cable mode at 5.088 GHz
+  - id: Q245
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.9901
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    coherence:
+    - quantity: T1
+      value_us: 159.8
+      uncertainty_us: 6.6
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    - quantity: T2_star
+      value_us: 11.0
+      uncertainty_us: 0.56
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: L-qubit at operating frequency; transfers through cable mode at 4.912 GHz
+  - id: Q246
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.087
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    coherence:
+    - quantity: T1
+      value_us: 112.6
+      uncertainty_us: 5.4
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    - quantity: T2_star
+      value_us: 60.0
+      uncertainty_us: 2.3
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: L-qubit at operating frequency; transfers through cable mode at 4.977 GHz
+  - id: Q247
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.0689
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    coherence:
+    - quantity: T1
+      value_us: 121.0
+      uncertainty_us: 4.6
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    - quantity: T2_star
+      value_us: 24.0
+      uncertainty_us: 0.61
+      stat: single
+      source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: L-qubit at operating frequency; transfers through cable mode at 4.996 GHz
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q240
+    fidelity: 0.99942
+    stat: single
+    simultaneous: true
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: EPG(simul) = 0.00058
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q241
+    fidelity: 0.99699
+    stat: single
+    simultaneous: true
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: EPG(simul) = 0.00301
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q242
+    fidelity: 0.99822
+    stat: single
+    simultaneous: true
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: EPG(simul) = 0.00178
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q243
+    fidelity: 0.9996
+    stat: single
+    simultaneous: true
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: EPG(simul) = 0.0004
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q244
+    fidelity: 0.99947
+    stat: single
+    simultaneous: true
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: EPG(simul) = 0.00053
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q245
+    fidelity: 0.9994
+    stat: single
+    simultaneous: true
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: EPG(simul) = 0.0006
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q246
+    fidelity: 0.99908
+    stat: single
+    simultaneous: true
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: EPG(simul) = 0.00092
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q247
+    fidelity: 0.99956
+    stat: single
+    simultaneous: true
+    source: {kind: table, location: Ext. Data Table 1 (L-qubit properties)}
+    notes: EPG(simul) = 0.00044
+  - kind: two
+    name: CZ
+    qubits: []
+    fidelity: 0.9642
+    uncertainty: 0.0028
+    stat: best
+    mechanism: other:relay state transfer over 80 cm Al coax
+    source: {kind: text, location: Sec. Distant CZ (Fig. 3b)}
+    notes: distant CZ_111-237 between lattice qubits on separate Nighthawk modules via the 240-247 L-coupler (3
+      local CZ + 2 state transfers + 1Q gates)
+  - kind: two
+    name: CZ
+    qubits: []
+    fidelity: 0.9475
+    stat: mean
+    mechanism: other:relay state transfer over 80 cm Al coax
+    source: {kind: text, location: Abstract; Discussion}
+    notes: mean distant CZ fidelity over the four L-couplers
+  resonators:
+  - id: cable-240-247
+    geometry: other:coaxial cable
+    Qi_low_power: 950000.0
+    n_photon_low: 1.0
+    stat: single
+    source: {kind: table, location: Ext. Data Table 2 (state transfer and cable modes); Sec. The L-coupler}
+    notes: ~80 cm superconducting Al coax standing mode near 5 GHz; Qi inferred from L-qubits (single excitation);
+      cable-mode T1 = 28.8 ± 0.8 us
+  - id: cable-241-246
+    geometry: other:coaxial cable
+    Qi_low_power: 1090000.0
+    n_photon_low: 1.0
+    stat: single
+    source: {kind: table, location: Ext. Data Table 2 (state transfer and cable modes); Sec. The L-coupler}
+    notes: ~80 cm superconducting Al coax standing mode near 5 GHz; Qi inferred from L-qubits (single excitation);
+      cable-mode T1 = 38.6 ± 0.8 us
+  - id: cable-242-245
+    geometry: other:coaxial cable
+    Qi_low_power: 860000.0
+    n_photon_low: 1.0
+    stat: single
+    source: {kind: table, location: Ext. Data Table 2 (state transfer and cable modes); Sec. The L-coupler}
+    notes: ~80 cm superconducting Al coax standing mode near 5 GHz; Qi inferred from L-qubits (single excitation);
+      cable-mode T1 = 22.7 ± 0.3 us
+  - id: cable-243-244
+    geometry: other:coaxial cable
+    Qi_low_power: 860000.0
+    n_photon_low: 1.0
+    stat: single
+    source: {kind: table, location: Ext. Data Table 2 (state transfer and cable modes); Sec. The L-coupler}
+    notes: ~80 cm superconducting Al coax standing mode near 5 GHz; Qi inferred from L-qubits (single excitation);
+      cable-mode T1 = 24.8 ± 1.2 us
+  readout: []

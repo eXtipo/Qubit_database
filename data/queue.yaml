@@ -11102,27 +11102,30 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2603.00441'
   kind: experiment
   priority: 3
+  record: lang2026_optimizing
 - id: '2610.29986'
   title: Meter-scale quantum interconnects between large quantum processors
   type: preprint
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2610.29986'
   kind: experiment
   priority: 3
+  record: sundaresan2026_meter
 - id: '2503.13321'
   title: Study of Magnetic Field Resilient High Impedance High-Kinetic Inductance Superconducting Resonators
   type: preprint
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2503.13321'
   kind: experiment
   priority: 3
+  record: roy2026_magnetic
