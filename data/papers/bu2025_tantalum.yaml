@@ -1,0 +1,144 @@
+paper:
+  key: bu2025_tantalum
+  title: Tantalum airbridges for scalable superconducting quantum processors
+  authors:
+  - Kunliang Bu
+  - Sainan Huai
+  - Zhenxing Zhang
+  - Dengfeng Li
+  - Yuan Li
+  - Jingjing Hu
+  - Xiaopei Yang
+  - Maochun Dai
+  - Tianqi Cai
+  - Yi-Cong Zheng
+  - Shengyu Zhang
+  year: 2025
+  journal: npj Quantum Information
+  publication_date: 2025-01-29
+  arxiv: '2401.03537'
+  arxiv_date: 2024-01-07
+  doi: 10.1038/s41534-025-00972-8
+  institutions:
+  - Tencent Quantum Laboratory
+  purpose:
+  - materials
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 3 device(s): 3 qubit entries (T1); 3 gate entries (CZ, clifford); 1
+      resonator entry. Sources: Fig. 4c; Fig. 4c inset; Table S1 (experimental); Fig. S5 caption; main text; ....
+      Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: RES
+  description: Seven lambda/4 Ta CPW resonators (6.04-6.64 GHz) with 0-90 Ta airbridges each
+  materials:
+    substrate: sapphire
+    base_metal: Ta
+    base_metal_detail: alpha-phase
+    base_thickness_nm: 200.0
+    airbridges: true
+    fab_notes: Ta airbridges (400 nm, magnetron sputtered) by lift-off over photoresist scaffold with 25 nm Al barrier
+      layer; 2 min in-situ Ar ion mill before bridge deposition
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 20.0}
+  resonators:
+  - id: N0
+    geometry: cpw
+    Qi_low_power: 2000000.0
+    n_photon_low: 1.0
+    Qi_high_power: 53000000.0
+    temperature_mK: 20.0
+    source: {kind: text, location: Sec. Qi measurement (Fig. 3c)}
+    notes: resonator without airbridges; added loss per Ta airbridge (3.84 +- 0.08)e-9
+  qubits: []
+  gates: []
+  readout: []
+- id: P13
+  description: Surface-13 tunable-coupler processor (13 transmons, 16 couplers) on Ta film, flip-chip, fully-capped
+    Ta airbridges over control lines
+  materials:
+    substrate: sapphire
+    base_metal: Ta
+    base_metal_detail: alpha-phase
+    base_thickness_nm: 200.0
+    airbridges: true
+    fab_notes: Ta airbridges (400 nm, magnetron sputtered) by lift-off over photoresist scaffold with 25 nm Al barrier
+      layer; 2 min in-situ Ar ion mill before bridge deposition
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: Q13
+    type: transmon
+    tunable: true
+    coherence:
+    - quantity: T1
+      value_us: 109.0
+      stat: median
+      notes: median of T1 measured vs qubit frequency (swept)
+      source: {kind: figure, location: Fig. 4c inset}
+    source: {kind: figure, location: Fig. 4c}
+    notes: most of the 13 qubits have median T1 > 100 us (Fig. 4d)
+  gates:
+  - kind: single
+    name: clifford
+    fidelity: 0.99952
+    stat: median
+    n_gates: 13
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Fig. S5 caption; main text}
+    notes: median error 0.048% (isolated RB); text quotes ~99.95%
+  - kind: single
+    name: clifford
+    fidelity: 0.99939
+    stat: median
+    n_gates: 13
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: supplement, location: Fig. S5 caption; main text}
+    notes: median error 0.061% (simultaneous RB); text quotes ~99.94%
+  readout: []
+  resonators: []
+- id: AB2Q
+  description: Two transmons coupled through a Ta airbridge coupling capacitor (non-local coupling test), J = 3.93
+    MHz
+  materials:
+    substrate: sapphire
+    base_metal: Ta
+    base_metal_detail: alpha-phase
+    base_thickness_nm: 200.0
+    airbridges: true
+    fab_notes: Ta airbridges (400 nm, magnetron sputtered) by lift-off over photoresist scaffold with 25 nm Al barrier
+      layer; 2 min in-situ Ar ion mill before bridge deposition
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.1
+    anharmonicity_MHz: -240.2
+    coherence: []
+    source: {kind: supplement, location: Table S1 (experimental)}
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.54
+    anharmonicity_MHz: -234.6
+    coherence: []
+    source: {kind: supplement, location: Table S1 (experimental)}
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.992
+    stat: single
+    method: irb
+    mechanism: flux_tuned_direct
+    coupler: fixed capacitive (airbridge)
+    source: {kind: text, location: Sec. Non-local coupling (Fig. 5d)}
+    notes: diabatic CZ; comparable to control pair with grounded capacitor
+  readout: []
+  resonators: []

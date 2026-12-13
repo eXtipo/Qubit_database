@@ -1,0 +1,95 @@
+paper:
+  key: foshat2023_characterizing
+  title: Characterizing Niobium Nitride Superconducting Microwave Coplanar Waveguide Resonator Array for Circuit
+    Quantum Electrodynamics in Extreme Conditions
+  authors:
+  - Paniz Foshat
+  - Paul Baity
+  - Sergey Danilin
+  - Valentino Seferai
+  - Shima Poorgholam-Khanjari
+  - Hua Feng
+  - Oleg A. Mukhanov
+  - Matthew Hutchings
+  - Robert H. Hadfield
+  - Muhammad Imran
+  - Martin Weides
+  - Kaveh Delfanazari
+  year: 2023
+  arxiv: '2306.02356'
+  arxiv_date: 2023-06-04
+  institutions:
+  - University of Glasgow
+  - SeeQC
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv PDF (no LaTeX source). Transcribed 2 device(s): 2 resonator entries. Sources: Table 2. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: S1
+  description: 'Sample 1: three hanger CPW resonator arrays (4 um width, 2 um gap, 4-8 GHz) on one feedline'
+  materials:
+    substrate: silicon
+    substrate_detail: 525 um Si
+    substrate_treatment:
+    - boe
+    base_metal: NbN
+    base_thickness_nm: 100.0
+    deposition: sputtering
+    etch: dry_rie
+    fab_notes: reactive sputtering (Plassys MP600S, Ar 25 sccm / N2 3 sccm) right after BOE dip; ZEP e-beam lithography;
+      CF4/Ar anisotropic dry etch
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: S1-best
+    geometry: cpw
+    frequency_GHz: 5.303
+    Qi_low_power: 136000.0
+    n_photon_low: 1.0
+    Qi_high_power: 1070000.0
+    Qc: 6378.0
+    center_width_um: 4.0
+    gap_um: 2.0
+    stat: best
+    temperature_mK: 100.0
+    source: {kind: table, location: Table 2}
+    notes: highest measured Qi of the sample; high-power value at <n> ~ 2.7e4
+  qubits: []
+  gates: []
+  readout: []
+- id: S2
+  description: 'Sample 2: three hanger CPW resonator arrays (4 um width, 2 um gap, 4-8 GHz) on one feedline'
+  materials:
+    substrate: silicon
+    substrate_detail: 525 um Si
+    substrate_treatment:
+    - boe
+    base_metal: NbN
+    base_thickness_nm: 100.0
+    deposition: sputtering
+    etch: dry_rie
+    fab_notes: reactive sputtering (Plassys MP600S, Ar 25 sccm / N2 3 sccm) right after BOE dip; ZEP e-beam lithography;
+      CF4/Ar anisotropic dry etch
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: S2-best
+    geometry: cpw
+    frequency_GHz: 5.952
+    Qi_low_power: 95700.0
+    n_photon_low: 1.0
+    Qi_high_power: 976000.0
+    Qc: 2308.0
+    center_width_um: 4.0
+    gap_um: 2.0
+    stat: best
+    temperature_mK: 26.0
+    source: {kind: table, location: Table 2}
+    notes: highest measured Qi of the sample; high-power value at <n> ~ 2e3
+  qubits: []
+  gates: []
+  readout: []

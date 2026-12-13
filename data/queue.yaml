@@ -10259,20 +10259,22 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2306.02356'
   kind: experiment
   priority: 3
+  record: foshat2023_characterizing
 - id: '2401.03537'
   title: Tantalum airbridges for scalable superconducting quantum processors
   type: preprint
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2401.03537'
   kind: experiment
   priority: 3
+  record: bu2025_tantalum
 - id: '2402.18051'
   title: Impact of etches on thin-film single-crystal niobium resonators
   type: preprint
