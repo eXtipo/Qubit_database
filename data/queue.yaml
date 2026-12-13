@@ -11150,7 +11150,8 @@
   arxiv: '2003.02775'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: two-qubit gate errors only in figures; T2 type unspecified
 - id: '1908.11370'
   title: Assessing the Influence of Broadband Instrumentation Noise on Parametrically Modulated Superconducting
     Qubits
@@ -11270,7 +11271,8 @@
   arxiv: '2105.01107'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: gate fidelities only as bound (>99.9%); T2 at unspecified flux points
 - id: '2603.15804'
   title: Enhancing qubit readout fidelity with two-mode squeezing of the coherent measurement signal
   type: preprint
@@ -11412,7 +11414,8 @@
   arxiv: '2103.03008'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: rudinger2021_characterizing
 - id: '0910.3039'
   title: Coherent oscillations between classically separable quantum states of a superconducting loop
   type: preprint

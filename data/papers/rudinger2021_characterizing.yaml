@@ -1,0 +1,85 @@
+paper:
+  key: rudinger2021_characterizing
+  title: Characterizing mid-circuit measurements on a superconducting qubit using gate set tomography
+  authors:
+  - Kenneth Rudinger
+  - Guilhem J. Ribeill
+  - Luke C. G. Govia
+  - Matthew Ware
+  - Erik Nielsen
+  - Kevin Young
+  - Thomas A. Ohki
+  - Robin Blume-Kohout
+  - Timothy Proctor
+  year: 2021
+  arxiv: '2103.03008'
+  arxiv_date: 2021-03-04
+  institutions:
+  - Raytheon BBN Technologies
+  - Sandia National Laboratories
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo, T2_star); 1 readout entry.
+      Sources: Supp. Table (device parameters); Supp. Table (coherence); Sec. Results. Interpretations and values
+      not entered are noted in the field-level notes.'
+  notes: 'Quantum-instrument linear GST characterizes mid-circuit measurement on a fixed-frequency transmon: diamond-distance
+    error 8.1 ± 1.4% (delays > 1000 ns) despite readout fidelity 97.0 ± 0.3%; JTWPA readout.'
+devices:
+- id: D1
+  description: Single fixed-frequency transmon, Nb on Si with Dolan Al junction, JTWPA-amplified dispersive readout
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity intrinsic Si
+    substrate_treatment:
+    - rca
+    base_metal: Nb
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    etch: dry_icp
+    surface_treatment:
+    - o2_ash
+    - hf_dip
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    fab_notes: HF-last RCA clean before Nb sputtering; SF6+O2 RIE-ICP etch; post-etch O2 ash + HF; Ar+ ion mill
+      before e-beam Al junction evaporation
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.76418
+    source: {kind: table, location: Supp. Table (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 70.2
+      stat: single
+      source: {kind: table, location: Supp. Table (coherence)}
+    - quantity: T2_star
+      value_us: 43.8
+      stat: single
+      source: {kind: table, location: Supp. Table (coherence)}
+    - quantity: T2_echo
+      value_us: 82.5
+      stat: single
+      notes: Hahn echo
+      source: {kind: table, location: Supp. Table (coherence)}
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.97
+    uncertainty: 0.003
+    definition: assignment
+    stat: single
+    method: dispersive
+    amplifier: jtwpa
+    duration_ns: 1000.0
+    source: {kind: text, location: Sec. Results}
+    notes: mid-circuit measurement F = (P0|0 + P1|1)/2 predicted from QILGST (directly observed 97.3 ± 0.4%); 1
+      us pulse, matched filter; total diamond error 8.1%
+  gates: []
+  resonators: []
