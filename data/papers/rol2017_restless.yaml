@@ -1,0 +1,59 @@
+paper:
+  key: rol2017_restless
+  title: Restless Tuneup of High-Fidelity Qubit Gates
+  authors:
+  - M. A. Rol
+  - C. C. Bultink
+  - T. E. O’Brien
+  - S. R. de Jong
+  - L. S. Theis
+  - X. Fu
+  - F. Luthi
+  - R. F. L. Vermeulen
+  - J. C. de Sterke
+  - A. Bruno
+  - D. Deurloo
+  - R. N. Schouten
+  - F. K. Wilhelm
+  - L. DiCarlo
+  year: 2017
+  journal: Physical Review Applied
+  publication_date: 2017-04-24
+  arxiv: '1611.04815'
+  arxiv_date: 2016-11-15
+  doi: 10.1103/physrevapplied.7.041001
+  institutions:
+  - QuTech, Delft University of Technology
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry; 1 gate entry (clifford). Sources: Sec. Restless
+      tuneup; Table I. Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Single transmon; restless Nelder-Mead tuneup of DRAG pulses
+  materials: {}
+  environment: {}
+  qubits:
+  - id: Q
+    type: transmon
+    source: {kind: text, location: Sec. Restless tuneup}
+    notes: same transmon as Bultink et al. 2016 (bultink2016_active); parameters not restated
+    coherence: []
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - Q
+    fidelity: 0.9991
+    stat: mean
+    method: rb
+    duration_ns: 37.5
+    source: {kind: table, location: Table I}
+    notes: average over tuneups from different starting conditions (restless and conventional 2-parameter DRAG tuneup);
+      std 3e-5; 20 ns DRAG pulses, 37.5 ns average per Clifford; GST gives 0.99907 +- 0.00003
+  readout: []
+  resonators: []

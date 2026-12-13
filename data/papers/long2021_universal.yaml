@@ -1,0 +1,141 @@
+paper:
+  key: long2021_universal
+  title: A universal quantum gate set for transmon qubits with strong ZZ interactions
+  authors:
+  - Junling Long
+  - Tongyu Zhao
+  - Mustafa Bal
+  - Ruichen Zhao
+  - George S. Barron
+  - Hsiang-sheng Ku
+  - Joel A. Howard
+  - Xian Wu
+  - Corey Rae H. McRae
+  - Xiu-Hao Deng
+  - Guilhem J. Ribeill
+  - Meenakshi Singh
+  - Thomas A. Ohki
+  - Edwin Barnes
+  - Sophia E. Economou
+  - David P. Pappas
+  year: 2021
+  arxiv: '2103.12305'
+  arxiv_date: 2021-03-23
+  institutions:
+  - University of Colorado Boulder
+  - NIST Boulder
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star); 6 gate entries (CNOT, CZ,
+      X90). Sources: Sec. Device (and App. decoherence); Sec. Two-axis gate (randomized benchmarking); Sec. SWIPHT
+      CNOT / QPT; Sec. CZ gate / QPT. Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Two fixed-frequency floating transmons, direct capacitive coupling with strong ZZ
+  materials:
+    base_metal: Nb
+    base_thickness_nm: 100.0
+    junction_material: Al/AlOx/Al
+    junction_style: overlap
+    fab_notes: all films Nb except Al/AlOx/Al overlap junctions
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.075
+    source: {kind: text, location: Sec. Device (and App. decoherence)}
+    coherence:
+    - quantity: T1
+      value_us: 76.98
+      stat: single
+      source: {kind: text, location: Sec. Device (and App. decoherence)}
+    - quantity: T2_star
+      value_us: 50.65
+      stat: single
+      source: {kind: text, location: Sec. Device (and App. decoherence)}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.31
+    source: {kind: text, location: Sec. Device (and App. decoherence)}
+    coherence:
+    - quantity: T1
+      value_us: 79.71
+      stat: single
+      source: {kind: text, location: Sec. Device (and App. decoherence)}
+    - quantity: T2_star
+      value_us: 17.09
+      stat: single
+      source: {kind: text, location: Sec. Device (and App. decoherence)}
+  gates:
+  - kind: single
+    name: X90
+    qubits:
+    - Q1
+    fidelity: 0.977
+    uncertainty: 0.005
+    stat: single
+    method: rb
+    source: {kind: text, location: Sec. Two-axis gate (randomized benchmarking)}
+    notes: two-axis gate (TAG) pi/2 on transition 00-10 in presence of strong ZZ; transition-selective
+  - kind: single
+    name: X90
+    qubits:
+    - Q1
+    fidelity: 0.991
+    uncertainty: 0.001
+    stat: single
+    method: rb
+    source: {kind: text, location: Sec. Two-axis gate (randomized benchmarking)}
+    notes: two-axis gate (TAG) pi/2 on transition 01-11 in presence of strong ZZ; transition-selective
+  - kind: single
+    name: X90
+    qubits:
+    - Q2
+    fidelity: 0.969
+    uncertainty: 0.007
+    stat: single
+    method: rb
+    source: {kind: text, location: Sec. Two-axis gate (randomized benchmarking)}
+    notes: two-axis gate (TAG) pi/2 on transition 00-01 in presence of strong ZZ; transition-selective
+  - kind: single
+    name: X90
+    qubits:
+    - Q2
+    fidelity: 0.983
+    uncertainty: 0.003
+    stat: single
+    method: rb
+    source: {kind: text, location: Sec. Two-axis gate (randomized benchmarking)}
+    notes: two-axis gate (TAG) pi/2 on transition 10-11 in presence of strong ZZ; transition-selective
+  - kind: two
+    name: CNOT
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.946
+    stat: single
+    method: process_tomography
+    duration_ns: 100.6
+    mechanism: microwave_activated
+    source: {kind: text, location: Sec. SWIPHT CNOT / QPT}
+    notes: SWIPHT analytic pulse; average gate fidelity from QPT (F_avg = (Tr[R_exp^T R_ideal]/4+1)/5), not SPAM-corrected
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.978
+    stat: single
+    method: process_tomography
+    duration_ns: 53.8
+    mechanism: other:free evolution under static ZZ
+    source: {kind: text, location: Sec. CZ gate / QPT}
+    notes: free evolution under always-on ZZ; average gate fidelity from QPT, not SPAM-corrected
+  readout: []
+  resonators: []

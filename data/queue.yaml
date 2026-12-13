@@ -10404,20 +10404,22 @@
   collections:
   - arxiv-search-4
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1506.08599'
   kind: experiment
   priority: 3
+  reason: theory
 - id: '2202.04583'
   title: CNOT gates for fluxonium qubits via selective darkening of transitions
   type: preprint
   collections:
   - arxiv-search-4
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2202.04583'
   kind: experiment
   priority: 3
+  reason: theory (simulated gate fidelity)
 - id: '2403.07242'
   title: Designing high-fidelity two-qubit gates between fluxonium qubits
   type: preprint
@@ -10435,20 +10437,22 @@
   collections:
   - arxiv-search-4
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1611.04815'
   kind: experiment
   priority: 3
+  record: rol2017_restless
 - id: '2103.12305'
   title: A universal quantum gate set for transmon qubits with strong ZZ interactions
   type: preprint
   collections:
   - arxiv-search-4
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2103.12305'
   kind: experiment
   priority: 3
+  record: long2021_universal
 - id: '2006.10639'
   title: Demonstration of an All-Microwave Controlled-Phase Gate between Far Detuned Qubits
   type: preprint
