@@ -10398,3 +10398,217 @@
   kind: experiment
   priority: 3
   record: thiel2025_optical
+- id: '1506.08599'
+  title: Collective modes in the fluxonium qubit
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: likely
+  status: todo
+  arxiv: '1506.08599'
+  kind: experiment
+  priority: 3
+- id: '2202.04583'
+  title: CNOT gates for fluxonium qubits via selective darkening of transitions
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: likely
+  status: todo
+  arxiv: '2202.04583'
+  kind: experiment
+  priority: 3
+- id: '2403.07242'
+  title: Designing high-fidelity two-qubit gates between fluxonium qubits
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: unlikely
+  status: skip
+  arxiv: '2403.07242'
+  kind: experiment
+  priority: 3
+  reason: theory
+- id: '1611.04815'
+  title: Restless Tuneup of High-Fidelity Qubit Gates
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: likely
+  status: todo
+  arxiv: '1611.04815'
+  kind: experiment
+  priority: 3
+- id: '2103.12305'
+  title: A universal quantum gate set for transmon qubits with strong ZZ interactions
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: likely
+  status: todo
+  arxiv: '2103.12305'
+  kind: experiment
+  priority: 3
+- id: '2006.10639'
+  title: Demonstration of an All-Microwave Controlled-Phase Gate between Far Detuned Qubits
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: likely
+  status: todo
+  arxiv: '2006.10639'
+  kind: experiment
+  priority: 3
+- id: '1905.00271'
+  title: Fast high fidelity quantum non-demolition qubit readout via a non-perturbative cross-Kerr coupling
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: likely
+  status: todo
+  arxiv: '1905.00271'
+  kind: experiment
+  priority: 3
+- id: '2602.22174'
+  title: 'Beyond Single-Shot Fidelity: Chernoff-Based Throughput Optimization in Superconducting Qubit
+    Readout'
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: unlikely
+  status: skip
+  arxiv: '2602.22174'
+  kind: experiment
+  priority: 3
+  reason: readout analysis/theory
+- id: '2403.01375'
+  title: Directional emission of a readout resonator for qubit measurement
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: likely
+  status: todo
+  arxiv: '2403.01375'
+  kind: experiment
+  priority: 3
+- id: '2501.14663'
+  title: End-to-end workflow for machine learning-based qubit readout with QICK and hls4ml
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: unlikely
+  status: skip
+  arxiv: '2501.14663'
+  kind: experiment
+  priority: 3
+  reason: readout ML software
+- id: '2610.03609'
+  title: 'The QICK Box: A Modular RF Front-End System for Quantum Control and Readout'
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: unlikely
+  status: skip
+  arxiv: '2610.03609'
+  kind: experiment
+  priority: 3
+  reason: electronics hardware
+- id: '1204.0742'
+  title: Improving the Quality Factor of Microwave Compact Resonators by Optimizing their Geometrical
+    Parameters
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: likely
+  status: todo
+  arxiv: '1204.0742'
+  kind: experiment
+  priority: 3
+- id: '1308.1743'
+  title: Planar Superconducting Whispering Gallery Mode Resonators
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: likely
+  status: todo
+  arxiv: '1308.1743'
+  kind: experiment
+  priority: 3
+- id: '2006.05171'
+  title: Superconducting granular aluminum resonators resilient to magnetic fields up to 1 Tesla
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: likely
+  status: todo
+  arxiv: '2006.05171'
+  kind: experiment
+  priority: 3
+- id: '2506.22620'
+  title: A scanning resonator for probing quantum coherent devices
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: unlikely
+  status: skip
+  arxiv: '2506.22620'
+  kind: experiment
+  priority: 3
+  reason: probe instrument
+- id: '2301.04567'
+  title: Chemical profiles of the oxides on tantalum in state of the art superconducting circuits
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: unlikely
+  status: skip
+  arxiv: '2301.04567'
+  kind: experiment
+  priority: 3
+  reason: materials spectroscopy, no device metrics
+- id: '2412.15903'
+  title: Magnetic bound states embedded in tantalum superconducting thin films
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: unlikely
+  status: skip
+  arxiv: '2412.15903'
+  kind: experiment
+  priority: 3
+  reason: STM/materials, no device metrics
+- id: '2312.01038'
+  title: Molecular beam epitaxy growth of superconducting tantalum germanide
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: unlikely
+  status: skip
+  arxiv: '2312.01038'
+  kind: experiment
+  priority: 3
+  reason: film growth only
+- id: '2510.20114'
+  title: Fabrication and Structural Analysis of Trilayers for Tantalum Josephson Junctions with Ta$_2$O$_5$
+    Barriers
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: unlikely
+  status: skip
+  arxiv: '2510.20114'
+  kind: experiment
+  priority: 3
+  reason: trilayer structural analysis only
+- id: '2306.09566'
+  title: Investigation of the deposition of $α$-tantalum (110) films on a-plane sapphire substrate by
+    molecular beam epitaxy for superconducting circuit
+  type: preprint
+  collections:
+  - arxiv-search-4
+  relevance: unlikely
+  status: skip
+  arxiv: '2306.09566'
+  kind: experiment
+  priority: 3
+  reason: film growth only
