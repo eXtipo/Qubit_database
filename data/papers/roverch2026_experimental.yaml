@@ -1,0 +1,91 @@
+paper:
+  key: roverch2026_experimental
+  title: Experimental realization of a $\cos(2\varphi)$ transmon qubit
+  authors:
+  - Erwan Roverc'h
+  - Alvise Borgognoni
+  - Marius Villiers
+  - Kyrylo Gerashchenko
+  - W. Clarke Smith
+  - Christopher Wilson
+  - Benoit Douçot
+  - Alexandru Petrescu
+  - Philippe Campagne-Ibarcq
+  - Zaki Leghtas
+  year: 2026
+  arxiv: '2603.13114'
+  arxiv_date: 2026-03-13
+  institutions:
+  - ENS-PSL Paris
+  - Inria
+  - TU Delft
+  purpose:
+  - novel_qubit
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo, T2_star); 1 readout entry.
+      Sources: Sec. Coherent control (Ramsey); Sec. Coherence (Fig. 4, Fig. 5); Abstract; Sec. Readout. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: 'cos(2phi) qubit: Nb island shunted to ground through a KITE interferometer (small junctions in series
+    with JJ-array superinductances)'
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity intrinsic, (0001) double-side polished
+    base_metal: Nb
+    base_thickness_nm: 150.0
+    deposition: sputtering
+    substrate_treatment:
+    - piranha
+    - boe
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_oxidation: static
+    superinductor: jj_array
+    fab_notes: Nb island/circuit sputtered; KITE (junctions, 150-junction arrays, leads) in single EBL step; 30/100
+      nm Al at +-30 deg, 5 mbar O2 5 min; NMP liftoff
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: cos2phi
+    tunable: true
+    frequency_GHz: 0.0136
+    source: {kind: text, location: Sec. Coherent control (Ramsey)}
+    coherence:
+    - quantity: T1
+      value_us: 70.0
+      uncertainty_us: 8.0
+      stat: single
+      notes: at phi_ext = pi; flux-noise limited; rises to 300 +- 14 us at phi_ext = pi(1 +- 0.002)
+      source: {kind: text, location: 'Sec. Coherence (Fig. 4, Fig. 5)'}
+    - quantity: T2_echo
+      value_us: 2.5
+      uncertainty_us: 0.1
+      stat: single
+      notes: limited by 1/f flux noise in KITE loop
+      source: {kind: text, location: 'Sec. Coherence (Fig. 4, Fig. 5)'}
+    - quantity: T2_star
+      value_us: 1.4
+      uncertainty_us: 0.1
+      stat: single
+      notes: Ramsey; T2 Rabi = 4 us
+      source: {kind: text, location: 'Sec. Coherence (Fig. 4, Fig. 5)'}
+    notes: cos(2phi) qubit in the soft-transmon regime (KITE shunt), doublet at 13.6 MHz; heavy-fluxonium-inspired
+      readout
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.83
+    definition: other
+    stat: single
+    duration_ns: 5000.0
+    method: dispersive
+    multiplexed: false
+    source: {kind: text, location: Abstract; Sec. Readout}
+    notes: '"83% single-shot fidelity" in 5 us integration; definition not specified; QND demonstrated'
+  gates: []
+  resonators: []

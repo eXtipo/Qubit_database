@@ -10683,10 +10683,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2603.13114'
   kind: experiment
   priority: 3
+  record: roverch2026_experimental
 - id: '2503.14616'
   title: Quantifying Trapped Magnetic Vortex Losses in Niobium Resonators at mK Temperatures
   type: preprint
