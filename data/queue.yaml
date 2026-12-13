@@ -10393,7 +10393,8 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2310.06026'
   kind: experiment
   priority: 3
+  record: thiel2025_optical

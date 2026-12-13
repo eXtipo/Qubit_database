@@ -1,0 +1,91 @@
+paper:
+  key: thiel2025_optical
+  title: Optical readout of a superconducting qubit using a piezo-optomechanical transducer
+  authors:
+  - T. C. van Thiel
+  - M. J. Weaver
+  - F. Berto
+  - P. Duivestein
+  - M. Lemang
+  - K. L. Schuurman
+  - M. Žemlička
+  - F. Hijazi
+  - A. C. Bernasconi
+  - C. Ferrer
+  - E. Cataldo
+  - E. Lachman
+  - M. Field
+  - Y. Mohan
+  - F. K. de Vries
+  - C. C. Bultink
+  - J. C. van Oven
+  - J. Y. Mutus
+  - R. Stockill
+  - S. Gröblacher
+  year: 2025
+  journal: Nature Physics
+  publication_date: 2025-02-11
+  arxiv: '2310.06026'
+  arxiv_date: 2023-10-09
+  doi: 10.1038/s41567-024-02742-3
+  institutions:
+  - QphoX
+  - Rigetti Computing
+  - Qblox
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star); 2 readout entries. Sources:
+      Table S1; Sec. Results (Fig. 4); Sec. Results (microwave benchmark, Fig. 2e); Abstract; Sec. Results (Fig.
+      3). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Fixed-frequency transmon (Rigetti foundry chip) read out optically through a MoRe/LiNbO3 piezo-optomechanical
+    transducer
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.07
+    source: {kind: table, location: Table S1}
+    coherence:
+    - quantity: T1
+      value_us: 60.2
+      uncertainty_us: 3.6
+      stat: mean
+      notes: 'optical pump off; 3.1 uW pump on: 58.9 +- 3.0 us; 60 dB isolation'
+      source: {kind: text, location: Sec. Results (Fig. 4)}
+    - quantity: T2_star
+      value_us: 9.03
+      uncertainty_us: 0.14
+      stat: mean
+      notes: 'optical pump off; pump on: 8.97 +- 0.17 us'
+      source: {kind: text, location: Sec. Results (Fig. 4)}
+    notes: fixed-frequency transmon on a Rigetti QuIC foundry test chip; readout resonator 5.194 GHz (CPW)
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.87
+    definition: assignment
+    stat: single
+    method: other:high-power demolition readout
+    amplifier: hemt_only
+    multiplexed: false
+    source: {kind: text, location: 'Sec. Results (microwave benchmark, Fig. 2e)'}
+    notes: microwave-only benchmark with 4 K HEMT; F = 1-[p(1|0)+p(0|1)]/2 incl. state prep
+  - qubits:
+    - Q
+    fidelity: 0.81
+    definition: assignment
+    stat: single
+    method: other:high-power demolition readout via piezo-optomechanical transducer
+    multiplexed: false
+    source: {kind: text, location: Abstract; Sec. Results (Fig. 3)}
+    notes: optical readout through microwave-to-optics transducer and fiber; ~82% at highest optical power
+  gates: []
+  resonators: []
