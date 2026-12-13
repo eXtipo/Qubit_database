@@ -1,0 +1,120 @@
+paper:
+  key: takenaka2025_three
+  title: Three-Dimensional Niobium Coaxial Cavity with $\sim0.1\,$second Lifetime
+  authors:
+  - Takaaki Takenaka
+  - Takayuki Kubo
+  - Imran Mahboob
+  - Kosuke Mizuno
+  - Hitoshi Inoue
+  - Takayuki Saeki
+  - Shiro Saito
+  year: 2025
+  arxiv: '2510.01819'
+  arxiv_date: 2025-10-02
+  institutions:
+  - NTT Basic Research Laboratories
+  - KEK
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 4 device(s): 4 resonator entries. Sources: Table (App. Cavity performance
+      details); Abstract; Sec. Qint at base temperatures (Fig. 1c). Interpretations and values not entered are noted
+      in the field-level notes.'
+devices:
+- id: untreated
+  description: Nb lambda/4 coaxial stub cavity, as machined (A2)
+  materials:
+    base_metal: Nb
+    base_metal_detail: bulk Nb, RRR >= 300 (Tokyo Denkai), machined
+    surface_treatment: []
+    fab_notes: no surface treatment
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 20.0}
+  resonators:
+  - id: A2-untreated
+    geometry: coaxial_stub
+    frequency_GHz: 5.5
+    Qi_low_power: 48700000.0
+    n_photon_low: 10000.0
+    stat: single
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (App. Cavity performance details)}
+    notes: 'Qint at T<20 mK from low-power Q(T) traces (n ~ 1e4); EDM-finished cavity B2 untreated: 6.31e6'
+  qubits: []
+  gates: []
+  readout: []
+- id: BCP-HT
+  description: Nb coaxial cavity A2 after 100 um BCP, 900 C 3 h bake and BCP flush
+  materials:
+    base_metal: Nb
+    base_metal_detail: bulk Nb, RRR >= 300 (Tokyo Denkai), machined
+    surface_treatment:
+    - other:buffered chemical polishing
+    - anneal
+    fab_notes: 100 um BCP; 900 C vacuum bake 3 h; BCP flush
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 20.0}
+  resonators:
+  - id: A2-BCP-HT-f
+    geometry: coaxial_stub
+    frequency_GHz: 5.5
+    Qi_low_power: 917000000.0
+    n_photon_low: 10000.0
+    stat: single
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (App. Cavity performance details)}
+    notes: Qint at T<20 mK from low-power Q(T) traces (n ~ 1e4); first cooldown; 7.84e8 in second cooldown
+  qubits: []
+  gates: []
+  readout: []
+- id: BCP-HT-460C
+  description: Nb coaxial cavity A2 after BCP, 900 C bake, BCP flush and 460 C 3 h mid-temperature anneal
+  materials:
+    base_metal: Nb
+    base_metal_detail: bulk Nb, RRR >= 300 (Tokyo Denkai), machined
+    surface_treatment:
+    - other:buffered chemical polishing
+    - anneal
+    fab_notes: 100 um BCP; 900 C bake 3 h; BCP flush; 460 C anneal 3 h
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 20.0}
+  resonators:
+  - id: A2-460C
+    geometry: coaxial_stub
+    frequency_GHz: 5.5
+    Qi_low_power: 1220000000.0
+    n_photon_low: 10000.0
+    stat: single
+    temperature_mK: 20.0
+    source: {kind: table, location: Table (App. Cavity performance details)}
+    notes: Qint at T<20 mK from low-power Q(T) traces (n ~ 1e4); stable over 4 cooldowns (1.18-1.25e9)
+  qubits: []
+  gates: []
+  readout: []
+- id: BCP-HT-600C
+  description: Nb coaxial cavity B2 (EDM-finished) after BCP, 900 C bake, BCP flush and 600 C 3 h mid-temperature
+    anneal
+  materials:
+    base_metal: Nb
+    base_metal_detail: bulk Nb, RRR >= 300 (Tokyo Denkai), machined
+    surface_treatment:
+    - other:buffered chemical polishing
+    - anneal
+    fab_notes: 100 um BCP; 900 C bake 3 h; BCP flush; 600 C anneal 3 h
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 20.0}
+  resonators:
+  - id: B2-600C
+    geometry: coaxial_stub
+    frequency_GHz: 5.5
+    Qi_low_power: 3000000000.0
+    n_photon_low: 1.0
+    stat: best
+    temperature_mK: 20.0
+    source: {kind: text, location: Abstract; Sec. Qint at base temperatures (Fig. 1c)}
+    notes: single-photon Qint ~3.0e9 (circle fit); internal lifetime ~88 ms; table value at T<20 mK 3.03e9 (cooldown
+      1), 2.64e9 (cooldown 2); F*delta_TLS 2.1e-10
+  qubits: []
+  gates: []
+  readout: []
