@@ -10048,3 +10048,322 @@
   kind: experiment
   priority: 3
   record: yuan2026_experimental
+- id: '1005.3436'
+  title: Single-shot qubit readout in circuit Quantum Electrodynamics
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '1005.3436'
+  kind: experiment
+  priority: 3
+- id: '1007.5096'
+  title: Low Loss Superconducting Titanium Nitride Coplanar Waveguide Resonators
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '1007.5096'
+  kind: experiment
+  priority: 3
+- id: '1109.6735'
+  title: Characterization of a two-transmon processor with individual single-shot qubit readout
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '1109.6735'
+  kind: experiment
+  priority: 3
+- id: '1401.5184'
+  title: High fidelity single-shot readout of a transmon qubit using a SLUG μwave amplifier
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '1401.5184'
+  kind: experiment
+  priority: 3
+- id: '1403.4565'
+  title: Coherent dynamics in long fluxonium qubits
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '1403.4565'
+  kind: experiment
+  priority: 3
+- id: '1610.02474'
+  title: High Quality Stepped-Impedance Resonators Suitable for Circuit-QED Measurement of Superconducting
+    Artificial Atoms
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '1610.02474'
+  kind: experiment
+  priority: 3
+- id: '1901.07211'
+  title: Multiplexed readout of four qubits in 3D cQED architecture using broadband JPA
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '1901.07211'
+  kind: experiment
+  priority: 3
+- id: '2008.07411'
+  title: High-fidelity controlled-Z gate with maximal intermediate leakage operating at the speed limit
+    in a superconducting quantum processor
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2008.07411'
+  kind: experiment
+  priority: 3
+- id: '2011.02634'
+  title: 'Fast logic with slow qubits: microwave-activated controlled-Z gate on low-frequency fluxoniums'
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2011.02634'
+  kind: experiment
+  priority: 3
+- id: '2012.04366'
+  title: Magnetic field resilient high kinetic inductance superconducting niobium nitride coplanar waveguide
+    resonators
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2012.04366'
+  kind: experiment
+  priority: 3
+- id: '2102.10016'
+  title: Non-Markovian Effects of Two-Level Systems in a Niobium Coaxial Resonator with a Single-Photon
+    Lifetime of 10 ms
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2102.10016'
+  kind: experiment
+  priority: 3
+- id: '2104.03300'
+  title: Excitation dynamics in inductively coupled fluxonium circuits
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2104.03300'
+  kind: experiment
+  priority: 3
+- id: '2105.13306'
+  title: Implementing High-fidelity Two-Qubit Gates in Superconducting Coupler Architecture with Novel
+    Parameter Regions
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2105.13306'
+  kind: experiment
+  priority: 3
+- id: '2111.04227'
+  title: 'Epitaxial titanium nitride microwave resonators: Structural, chemical, electrical, and microwave
+    properties'
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2111.04227'
+  kind: experiment
+  priority: 3
+- id: '2112.08296'
+  title: Magnetic field robust high quality factor NbTiN superconducting microwave resonators
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2112.08296'
+  kind: experiment
+  priority: 3
+- id: '2203.09592'
+  title: Compact superconducting microwave resonators based on Al-AlOx-Al capacitor
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2203.09592'
+  kind: experiment
+  priority: 3
+- id: '2210.04793'
+  title: Transmon-qubit readout using in-situ bifurcation amplification in the mesoscopic regime
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2210.04793'
+  kind: experiment
+  priority: 3
+- id: '2301.10306'
+  title: Two-Level Systems in Nucleated and Non-Nucleated Epitaxial alpha-Tantalum films
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2301.10306'
+  kind: experiment
+  priority: 3
+- id: '2306.02356'
+  title: Characterizing Niobium Nitride Superconducting Microwave Coplanar Waveguide Resonator Array for
+    Circuit Quantum Electrodynamics in Extreme Conditions
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2306.02356'
+  kind: experiment
+  priority: 3
+- id: '2401.03537'
+  title: Tantalum airbridges for scalable superconducting quantum processors
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2401.03537'
+  kind: experiment
+  priority: 3
+- id: '2402.18051'
+  title: Impact of etches on thin-film single-crystal niobium resonators
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2402.18051'
+  kind: experiment
+  priority: 3
+- id: '2405.01784'
+  title: Performance of Superconducting Resonators Suspended on SiN Membranes
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2405.01784'
+  kind: experiment
+  priority: 3
+- id: '2410.15041'
+  title: High-precision pulse calibration of tunable couplers for high-fidelity two-qubit gates in superconducting
+    quantum processors
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2410.15041'
+  kind: experiment
+  priority: 3
+- id: '2502.17247'
+  title: High quality superconducting tantalum resonators with beta phase defects
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2502.17247'
+  kind: experiment
+  priority: 3
+- id: '2509.07669'
+  title: On-chip microwave sensing of quasiparticles in tantalum superconducting circuits on silicon for
+    scalable quantum technologies
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2509.07669'
+  kind: experiment
+  priority: 3
+- id: '2604.08813'
+  title: Investigation of coherence of niobium-based resonators enabled by a fast-sealing microwave cavity
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2604.08813'
+  kind: experiment
+  priority: 3
+- id: '2604.16292'
+  title: Fast, High-Fidelity Erasure Detection of Dual-Rail Qubits with Symmetrically Coupled Readout
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2604.16292'
+  kind: experiment
+  priority: 3
+- id: '2604.08672'
+  title: Hardware-Efficient Erasure Qubits With Superconducting Transmon Qutrits
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2604.08672'
+  kind: experiment
+  priority: 3
+- id: '2606.20317'
+  title: Highly crystalline superconducting TiN resonators grown on thermally reconstructed sapphire
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2606.20317'
+  kind: experiment
+  priority: 3
+- id: '2607.15230'
+  title: High-Q superconducting microwave resonators using MBE titanium nitride
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2607.15230'
+  kind: experiment
+  priority: 3
+- id: '2310.06026'
+  title: Optical readout of a superconducting qubit using a piezo-optomechanical transducer
+  type: preprint
+  collections:
+  - arxiv-search-3
+  relevance: likely
+  status: todo
+  arxiv: '2310.06026'
+  kind: experiment
+  priority: 3
