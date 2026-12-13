@@ -1,0 +1,363 @@
+paper:
+  key: olszewski2026_low
+  title: Low-loss Nb on Si superconducting resonators from a dual-use spintronics deposition chamber and with acid-free
+    post-processing
+  authors:
+  - Maciej W. Olszewski
+  - Jadrien T. Paustian
+  - Tathagata Banerjee
+  - Haoran Lu
+  - Jorge L. Ramirez
+  - Nhi Nguyen
+  - Kiichi Okubo
+  - Rohit Pant
+  - Aleksandra B. Biedron
+  - Daniel C. Ralph
+  - Christopher J. K. Richardson
+  - Gregory D. Fuchs
+  - Corey Rae H. McRae
+  - Ivan V. Pechenezhskiy
+  - B. L. T. Plourde
+  - Valla Fatemi
+  year: 2026
+  journal: Applied Physics Letters
+  publication_date: 2026-05-26
+  arxiv: '2503.13285'
+  arxiv_date: 2025-03-17
+  doi: 10.1063/5.0325435
+  institutions:
+  - Cornell University
+  - Syracuse University
+  - University of Colorado Boulder
+  - NIST Boulder
+  purpose:
+  - resonators
+  - materials
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 10 device(s): 10 resonator entries. Sources: Table (Extracted LP losses,
+      App.). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: DP1-BOE-1165-N
+  description: 'Nb lambda/4 hanger CPW resonators (3 um gap, NIST BCQT design) on Si: DP1, BOE prep, 1165 strip,
+    no post-fab acid'
+  materials:
+    substrate: silicon
+    substrate_detail: float-zone (100), >=10 kOhm cm
+    base_metal: Nb
+    base_thickness_nm: 60.0
+    deposition: sputtering
+    etch: dry_icp
+    substrate_treatment:
+    - rca
+    - boe
+    surface_treatment:
+    - other:Microposit Remover 1165 strip
+    fab_notes: 'RCA clean + 1 min 10:1 BOE; Nb sputtered at 2 mTorr Ar in a chamber shared with magnetic targets
+      (DP1: only superconducting targets co-loaded); BCl3/Cl2/Ar ICP-RIE; no post-fab acid'
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: DP1-BOE-1165-N
+    geometry: cpw
+    Qi_low_power: 34000.0
+    n_photon_low: 1.0
+    gap_um: 3.0
+    stat: median
+    n_resonators: 7
+    source: {kind: table, location: 'Table (Extracted LP losses, App.)'}
+    notes: from median low-power loss 29.7e-6 (average over <n> < 1); 4-8 GHz
+  qubits: []
+  gates: []
+  readout: []
+- id: DP1-BOE-1165-HF
+  description: 'Nb lambda/4 hanger CPW resonators (3 um gap, NIST BCQT design) on Si: DP1, BOE prep, 1165 strip,
+    post-fab 60 s 2% HF'
+  materials:
+    substrate: silicon
+    substrate_detail: float-zone (100), >=10 kOhm cm
+    base_metal: Nb
+    base_thickness_nm: 60.0
+    deposition: sputtering
+    etch: dry_icp
+    substrate_treatment:
+    - rca
+    - boe
+    surface_treatment:
+    - other:Microposit Remover 1165 strip
+    - hf_dip
+    fab_notes: 'RCA clean + 1 min 10:1 BOE; Nb sputtered at 2 mTorr Ar in a chamber shared with magnetic targets
+      (DP1: only superconducting targets co-loaded); BCl3/Cl2/Ar ICP-RIE; post-fab 60 s 2% HF'
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: DP1-BOE-1165-HF
+    geometry: cpw
+    Qi_low_power: 641000.0
+    n_photon_low: 1.0
+    gap_um: 3.0
+    stat: median
+    n_resonators: 29
+    source: {kind: table, location: 'Table (Extracted LP losses, App.)'}
+    notes: from median low-power loss 1.56e-6 (average over <n> < 1); 4-8 GHz
+  qubits: []
+  gates: []
+  readout: []
+- id: DP1-Anneal-1165-HF
+  description: 'Nb lambda/4 hanger CPW resonators (3 um gap, NIST BCQT design) on Si: DP1, Anneal prep, 1165 strip,
+    post-fab 60 s 2% HF'
+  materials:
+    substrate: silicon
+    substrate_detail: float-zone (100), >=10 kOhm cm
+    base_metal: Nb
+    base_thickness_nm: 60.0
+    deposition: sputtering
+    etch: dry_icp
+    substrate_treatment:
+    - rca
+    - boe
+    - anneal
+    surface_treatment:
+    - other:Microposit Remover 1165 strip
+    - hf_dip
+    fab_notes: 'RCA + BOE + in situ >700 C flash anneal; Nb sputtered at 2 mTorr Ar in a chamber shared with magnetic
+      targets (DP1: only superconducting targets co-loaded); BCl3/Cl2/Ar ICP-RIE; post-fab 60 s 2% HF'
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: DP1-Anneal-1165-HF
+    geometry: cpw
+    Qi_low_power: 637000.0
+    n_photon_low: 1.0
+    gap_um: 3.0
+    stat: median
+    n_resonators: 31
+    source: {kind: table, location: 'Table (Extracted LP losses, App.)'}
+    notes: from median low-power loss 1.57e-6 (average over <n> < 1); 4-8 GHz
+  qubits: []
+  gates: []
+  readout: []
+- id: DP1-Thermal-1165-HF
+  description: 'Nb lambda/4 hanger CPW resonators (3 um gap, NIST BCQT design) on Si: DP1, Thermal prep, 1165 strip,
+    post-fab 60 s 2% HF'
+  materials:
+    substrate: silicon
+    substrate_detail: float-zone (100), >=10 kOhm cm
+    base_metal: Nb
+    base_thickness_nm: 60.0
+    deposition: sputtering
+    etch: dry_icp
+    substrate_treatment:
+    - rca
+    - other:thermal oxidation (160 nm) + N2 anneal 1000 C
+    - boe
+    surface_treatment:
+    - other:Microposit Remover 1165 strip
+    - hf_dip
+    fab_notes: 'RCA + dry thermal oxide (160 nm), N2 anneal 1000 C, 5 min BOE strip; Nb sputtered at 2 mTorr Ar
+      in a chamber shared with magnetic targets (DP1: only superconducting targets co-loaded); BCl3/Cl2/Ar ICP-RIE;
+      post-fab 60 s 2% HF'
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: DP1-Thermal-1165-HF
+    geometry: cpw
+    Qi_low_power: 833000.0
+    n_photon_low: 1.0
+    gap_um: 3.0
+    stat: median
+    n_resonators: 33
+    source: {kind: table, location: 'Table (Extracted LP losses, App.)'}
+    notes: from median low-power loss 1.2e-6 (average over <n> < 1); 4-8 GHz
+  qubits: []
+  gates: []
+  readout: []
+- id: DP1-BOE-AZ-N
+  description: 'Nb lambda/4 hanger CPW resonators (3 um gap, NIST BCQT design) on Si: DP1, BOE prep, AZ strip, no
+    post-fab acid'
+  materials:
+    substrate: silicon
+    substrate_detail: float-zone (100), >=10 kOhm cm
+    base_metal: Nb
+    base_thickness_nm: 60.0
+    deposition: sputtering
+    etch: dry_icp
+    substrate_treatment:
+    - rca
+    - boe
+    surface_treatment:
+    - other:AZ300T resist strip
+    fab_notes: 'RCA clean + 1 min 10:1 BOE; Nb sputtered at 2 mTorr Ar in a chamber shared with magnetic targets
+      (DP1: only superconducting targets co-loaded); BCl3/Cl2/Ar ICP-RIE; no post-fab acid'
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: DP1-BOE-AZ-N
+    geometry: cpw
+    Qi_low_power: 690000.0
+    n_photon_low: 1.0
+    gap_um: 3.0
+    stat: median
+    n_resonators: 30
+    source: {kind: table, location: 'Table (Extracted LP losses, App.)'}
+    notes: from median low-power loss 1.45e-6 (average over <n> < 1); 4-8 GHz
+  qubits: []
+  gates: []
+  readout: []
+- id: DP2-BOE-AZ-N
+  description: 'Nb lambda/4 hanger CPW resonators (3 um gap, NIST BCQT design) on Si: DP2, BOE prep, AZ strip, no
+    post-fab acid'
+  materials:
+    substrate: silicon
+    substrate_detail: float-zone (100), >=10 kOhm cm
+    base_metal: Nb
+    base_thickness_nm: 60.0
+    deposition: sputtering
+    etch: dry_icp
+    substrate_treatment:
+    - rca
+    - boe
+    surface_treatment:
+    - other:AZ300T resist strip
+    fab_notes: 'RCA clean + 1 min 10:1 BOE; Nb sputtered at 2 mTorr Ar in a chamber shared with magnetic targets
+      (DP2: co-loaded with magnetic targets); BCl3/Cl2/Ar ICP-RIE; no post-fab acid'
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: DP2-BOE-AZ-N
+    geometry: cpw
+    Qi_low_power: 568000.0
+    n_photon_low: 1.0
+    gap_um: 3.0
+    stat: median
+    n_resonators: 13
+    source: {kind: table, location: 'Table (Extracted LP losses, App.)'}
+    notes: from median low-power loss 1.76e-6 (average over <n> < 1); 4-8 GHz
+  qubits: []
+  gates: []
+  readout: []
+- id: DP1-BOE-AZ-HF
+  description: 'Nb lambda/4 hanger CPW resonators (3 um gap, NIST BCQT design) on Si: DP1, BOE prep, AZ strip, post-fab
+    60 s 2% HF'
+  materials:
+    substrate: silicon
+    substrate_detail: float-zone (100), >=10 kOhm cm
+    base_metal: Nb
+    base_thickness_nm: 60.0
+    deposition: sputtering
+    etch: dry_icp
+    substrate_treatment:
+    - rca
+    - boe
+    surface_treatment:
+    - other:AZ300T resist strip
+    - hf_dip
+    fab_notes: 'RCA clean + 1 min 10:1 BOE; Nb sputtered at 2 mTorr Ar in a chamber shared with magnetic targets
+      (DP1: only superconducting targets co-loaded); BCl3/Cl2/Ar ICP-RIE; post-fab 60 s 2% HF'
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: DP1-BOE-AZ-HF
+    geometry: cpw
+    Qi_low_power: 1189000.0
+    n_photon_low: 1.0
+    gap_um: 3.0
+    stat: median
+    n_resonators: 14
+    source: {kind: table, location: 'Table (Extracted LP losses, App.)'}
+    notes: from median low-power loss 0.841e-6 (average over <n> < 1); 4-8 GHz
+  qubits: []
+  gates: []
+  readout: []
+- id: DP2-BOE-AZ-HF
+  description: 'Nb lambda/4 hanger CPW resonators (3 um gap, NIST BCQT design) on Si: DP2, BOE prep, AZ strip, post-fab
+    60 s 2% HF'
+  materials:
+    substrate: silicon
+    substrate_detail: float-zone (100), >=10 kOhm cm
+    base_metal: Nb
+    base_thickness_nm: 60.0
+    deposition: sputtering
+    etch: dry_icp
+    substrate_treatment:
+    - rca
+    - boe
+    surface_treatment:
+    - other:AZ300T resist strip
+    - hf_dip
+    fab_notes: 'RCA clean + 1 min 10:1 BOE; Nb sputtered at 2 mTorr Ar in a chamber shared with magnetic targets
+      (DP2: co-loaded with magnetic targets); BCl3/Cl2/Ar ICP-RIE; post-fab 60 s 2% HF'
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: DP2-BOE-AZ-HF
+    geometry: cpw
+    Qi_low_power: 1312000.0
+    n_photon_low: 1.0
+    gap_um: 3.0
+    stat: median
+    n_resonators: 7
+    source: {kind: table, location: 'Table (Extracted LP losses, App.)'}
+    notes: from median low-power loss 0.762e-6 (average over <n> < 1); 4-8 GHz
+  qubits: []
+  gates: []
+  readout: []
+- id: DP1-BOE-AZ-BOE
+  description: 'Nb lambda/4 hanger CPW resonators (3 um gap, NIST BCQT design) on Si: DP1, BOE prep, AZ strip, post-fab
+    20 min 10:1 BOE'
+  materials:
+    substrate: silicon
+    substrate_detail: float-zone (100), >=10 kOhm cm
+    base_metal: Nb
+    base_thickness_nm: 60.0
+    deposition: sputtering
+    etch: dry_icp
+    substrate_treatment:
+    - rca
+    - boe
+    surface_treatment:
+    - other:AZ300T resist strip
+    - boe
+    fab_notes: 'RCA clean + 1 min 10:1 BOE; Nb sputtered at 2 mTorr Ar in a chamber shared with magnetic targets
+      (DP1: only superconducting targets co-loaded); BCl3/Cl2/Ar ICP-RIE; post-fab 20 min 10:1 BOE'
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: DP1-BOE-AZ-BOE
+    geometry: cpw
+    Qi_low_power: 1996000.0
+    n_photon_low: 1.0
+    gap_um: 3.0
+    stat: median
+    n_resonators: 7
+    source: {kind: table, location: 'Table (Extracted LP losses, App.)'}
+    notes: from median low-power loss 0.501e-6 (average over <n> < 1); 4-8 GHz
+  qubits: []
+  gates: []
+  readout: []
+- id: DP2-BOE-AZ-BOE
+  description: 'Nb lambda/4 hanger CPW resonators (3 um gap, NIST BCQT design) on Si: DP2, BOE prep, AZ strip, post-fab
+    20 min 10:1 BOE'
+  materials:
+    substrate: silicon
+    substrate_detail: float-zone (100), >=10 kOhm cm
+    base_metal: Nb
+    base_thickness_nm: 60.0
+    deposition: sputtering
+    etch: dry_icp
+    substrate_treatment:
+    - rca
+    - boe
+    surface_treatment:
+    - other:AZ300T resist strip
+    - boe
+    fab_notes: 'RCA clean + 1 min 10:1 BOE; Nb sputtered at 2 mTorr Ar in a chamber shared with magnetic targets
+      (DP2: co-loaded with magnetic targets); BCl3/Cl2/Ar ICP-RIE; post-fab 20 min 10:1 BOE'
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: DP2-BOE-AZ-BOE
+    geometry: cpw
+    Qi_low_power: 2101000.0
+    n_photon_low: 1.0
+    gap_um: 3.0
+    stat: median
+    n_resonators: 6
+    source: {kind: table, location: 'Table (Extracted LP losses, App.)'}
+    notes: from median low-power loss 0.476e-6 (average over <n> < 1); 4-8 GHz
+  qubits: []
+  gates: []
+  readout: []

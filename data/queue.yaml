@@ -11040,10 +11040,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2503.13285'
   kind: experiment
   priority: 3
+  record: olszewski2026_low
 - id: '2503.12076'
   title: Niobium Air Bridges as Low-Loss Components for Superconducting Quantum Hardware
   type: preprint
