@@ -10716,10 +10716,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2509.04762'
   kind: experiment
   priority: 3
+  reason: theory/simulation
 - id: '2603.17936'
   title: Exploration of Fluxonium Parameters for Capacitive Cross-Resonance Gates
   type: preprint
@@ -10748,10 +10749,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2504.09888'
   kind: experiment
   priority: 3
+  reason: theory/simulation
 - id: '2512.05851'
   title: Lattice field theory for superconducting circuits
   type: preprint
@@ -10769,10 +10771,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2604.08515'
   kind: experiment
   priority: 3
+  reason: theory/simulation of measurement-induced transitions
 - id: '2612.13501'
   title: Unitary Reconstruction of Distant CXs
   type: preprint
@@ -10790,10 +10793,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2508.16907'
   kind: experiment
   priority: 3
+  reason: theory/simulation
 - id: '2601.11316'
   title: Dressed-state relaxation in coupled qubits as a source of two-qubit gate errors
   type: preprint
@@ -10811,10 +10815,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2501.15218'
   kind: experiment
   priority: 3
+  reason: theory/simulation
 - id: '2505.08606'
   title: High-contrast interaction between remote superconducting qubits mediated by multimode cable coupling
   type: preprint
@@ -10932,10 +10937,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2502.03612'
   kind: experiment
   priority: 3
+  record: chen2025_efficient
 - id: '2603.05156'
   title: Constant-Depth Quantum Imaginary Time Evolution Using Dynamic Fan-out Circuits
   type: preprint

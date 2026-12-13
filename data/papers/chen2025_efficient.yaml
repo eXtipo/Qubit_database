@@ -1,0 +1,575 @@
+paper:
+  key: chen2025_efficient
+  title: Efficient Implementation of Arbitrary Two-Qubit Gates via Unified Control
+  authors:
+  - Zhen Chen
+  - Weiyang Liu
+  - Yanjun Ma
+  - Weijie Sun
+  - Ruixia Wang
+  - He Wang
+  - Huikai Xu
+  - Guangming Xue
+  - Haisheng Yan
+  - Zhen Yang
+  - Jiayu Ding
+  - Yang Gao
+  - Feiyu Li
+  - Yujia Zhang
+  - Zikang Zhang
+  - Yirong Jin
+  - Haifeng Yu
+  - Jianxin Chen
+  - Fei Yan
+  year: 2025
+  arxiv: '2502.03612'
+  arxiv_date: 2025-02-05
+  institutions:
+  - Beijing Academy of Quantum Information Sciences
+  - Institute of Physics CAS
+  - Tsinghua University
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 12 qubit entries (T1, T2_star); 23 gate entries (average_1q,
+      iSWAP, other:AshN arbitrary SU(4) gates (average)); 12 readout entries. Sources: Table I (System parameters);
+      Abstract; Sec. AshN gates. Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Flip-chip processor of flux-tunable transmons with tunable couplers (Ta on sapphire top chip)
+  materials:
+    substrate: sapphire
+    substrate_detail: pre-annealed
+    base_metal: Ta
+    base_thickness_nm: 200.0
+    substrate_treatment:
+    - anneal
+    fab_notes: top chip Ta on sapphire (qubits, couplers, resonators); carrier chip on high-resistivity Si with
+      tunnel airbridges; ~10 um In bumps, flip-chip bonded
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: Q0
+    type: transmon
+    tunable: true
+    frequency_GHz: 3.896
+    source: {kind: table, location: Table I (System parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 55.5
+      stat: single
+      notes: at idle
+      source: {kind: table, location: Table I (System parameters)}
+    - quantity: T2_star
+      value_us: 2.4
+      stat: single
+      notes: Ramsey at idle
+      source: {kind: table, location: Table I (System parameters)}
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.018
+    source: {kind: table, location: Table I (System parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 76.4
+      stat: single
+      notes: at idle
+      source: {kind: table, location: Table I (System parameters)}
+    - quantity: T2_star
+      value_us: 4.7
+      stat: single
+      notes: Ramsey at idle
+      source: {kind: table, location: Table I (System parameters)}
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.038
+    source: {kind: table, location: Table I (System parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 39.7
+      stat: single
+      notes: at idle
+      source: {kind: table, location: Table I (System parameters)}
+    - quantity: T2_star
+      value_us: 4.1
+      stat: single
+      notes: Ramsey at idle
+      source: {kind: table, location: Table I (System parameters)}
+  - id: Q3
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.052
+    source: {kind: table, location: Table I (System parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 48.7
+      stat: single
+      notes: at idle
+      source: {kind: table, location: Table I (System parameters)}
+    - quantity: T2_star
+      value_us: 3.4
+      stat: single
+      notes: Ramsey at idle
+      source: {kind: table, location: Table I (System parameters)}
+  - id: Q4
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.115
+    source: {kind: table, location: Table I (System parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 82.4
+      stat: single
+      notes: at idle
+      source: {kind: table, location: Table I (System parameters)}
+    - quantity: T2_star
+      value_us: 4.8
+      stat: single
+      notes: Ramsey at idle
+      source: {kind: table, location: Table I (System parameters)}
+  - id: Q5
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.0
+    source: {kind: table, location: Table I (System parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 60.4
+      stat: single
+      notes: at idle
+      source: {kind: table, location: Table I (System parameters)}
+    - quantity: T2_star
+      value_us: 3.0
+      stat: single
+      notes: Ramsey at idle
+      source: {kind: table, location: Table I (System parameters)}
+  - id: Q6
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.102
+    source: {kind: table, location: Table I (System parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 87.8
+      stat: single
+      notes: at idle
+      source: {kind: table, location: Table I (System parameters)}
+    - quantity: T2_star
+      value_us: 3.5
+      stat: single
+      notes: Ramsey at idle
+      source: {kind: table, location: Table I (System parameters)}
+  - id: Q7
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.044
+    source: {kind: table, location: Table I (System parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 82.1
+      stat: single
+      notes: at idle
+      source: {kind: table, location: Table I (System parameters)}
+    - quantity: T2_star
+      value_us: 2.8
+      stat: single
+      notes: Ramsey at idle
+      source: {kind: table, location: Table I (System parameters)}
+  - id: Q8
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.1
+    source: {kind: table, location: Table I (System parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 66.3
+      stat: single
+      notes: at idle
+      source: {kind: table, location: Table I (System parameters)}
+    - quantity: T2_star
+      value_us: 4.0
+      stat: single
+      notes: Ramsey at idle
+      source: {kind: table, location: Table I (System parameters)}
+  - id: Q9
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.039
+    source: {kind: table, location: Table I (System parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 65.9
+      stat: single
+      notes: at idle
+      source: {kind: table, location: Table I (System parameters)}
+    - quantity: T2_star
+      value_us: 2.6
+      stat: single
+      notes: Ramsey at idle
+      source: {kind: table, location: Table I (System parameters)}
+  - id: Q11
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.029
+    source: {kind: table, location: Table I (System parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 108.2
+      stat: single
+      notes: at idle
+      source: {kind: table, location: Table I (System parameters)}
+    - quantity: T2_star
+      value_us: 18.1
+      stat: single
+      notes: Ramsey at idle
+      source: {kind: table, location: Table I (System parameters)}
+  - id: Q12
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.092
+    source: {kind: table, location: Table I (System parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 69.9
+      stat: single
+      notes: at idle
+      source: {kind: table, location: Table I (System parameters)}
+    - quantity: T2_star
+      value_us: 11
+      stat: single
+      notes: Ramsey at idle
+      source: {kind: table, location: Table I (System parameters)}
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q0
+    fidelity: 0.9974
+    stat: single
+    method: xeb
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous single-qubit XEB
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q1
+    fidelity: 0.9968
+    stat: single
+    method: xeb
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous single-qubit XEB
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q2
+    fidelity: 0.998
+    stat: single
+    method: xeb
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous single-qubit XEB
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q3
+    fidelity: 0.9981
+    stat: single
+    method: xeb
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous single-qubit XEB
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q4
+    fidelity: 0.9982
+    stat: single
+    method: xeb
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous single-qubit XEB
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q5
+    fidelity: 0.9978
+    stat: single
+    method: xeb
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous single-qubit XEB
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q6
+    fidelity: 0.9979
+    stat: single
+    method: xeb
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous single-qubit XEB
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q7
+    fidelity: 0.9973
+    stat: single
+    method: xeb
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous single-qubit XEB
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q8
+    fidelity: 0.998
+    stat: single
+    method: xeb
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous single-qubit XEB
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q9
+    fidelity: 0.9981
+    stat: single
+    method: xeb
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous single-qubit XEB
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q11
+    fidelity: 0.9992
+    stat: single
+    method: xeb
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous single-qubit XEB
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q12
+    fidelity: 0.9985
+    stat: single
+    method: xeb
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous single-qubit XEB
+  - kind: two
+    name: iSWAP
+    qubits:
+    - Q0
+    - Q1
+    fidelity: 0.996
+    stat: single
+    method: xeb
+    mechanism: tunable_coupler
+    source: {kind: table, location: Table I (System parameters)}
+    notes: iSWAP benchmarked individually by XEB; pair assignment assumes table order along the Q0-Q9 chain
+  - kind: two
+    name: iSWAP
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9987
+    stat: single
+    method: xeb
+    mechanism: tunable_coupler
+    source: {kind: table, location: Table I (System parameters)}
+    notes: iSWAP benchmarked individually by XEB; pair assignment assumes table order along the Q0-Q9 chain
+  - kind: two
+    name: iSWAP
+    qubits:
+    - Q2
+    - Q3
+    fidelity: 0.9941
+    stat: single
+    method: xeb
+    mechanism: tunable_coupler
+    source: {kind: table, location: Table I (System parameters)}
+    notes: iSWAP benchmarked individually by XEB; pair assignment assumes table order along the Q0-Q9 chain
+  - kind: two
+    name: iSWAP
+    qubits:
+    - Q3
+    - Q4
+    fidelity: 0.9942
+    stat: single
+    method: xeb
+    mechanism: tunable_coupler
+    source: {kind: table, location: Table I (System parameters)}
+    notes: iSWAP benchmarked individually by XEB; pair assignment assumes table order along the Q0-Q9 chain
+  - kind: two
+    name: iSWAP
+    qubits:
+    - Q4
+    - Q5
+    fidelity: 0.9894
+    stat: single
+    method: xeb
+    mechanism: tunable_coupler
+    source: {kind: table, location: Table I (System parameters)}
+    notes: iSWAP benchmarked individually by XEB; pair assignment assumes table order along the Q0-Q9 chain
+  - kind: two
+    name: iSWAP
+    qubits:
+    - Q5
+    - Q6
+    fidelity: 0.9929
+    stat: single
+    method: xeb
+    mechanism: tunable_coupler
+    source: {kind: table, location: Table I (System parameters)}
+    notes: iSWAP benchmarked individually by XEB; pair assignment assumes table order along the Q0-Q9 chain
+  - kind: two
+    name: iSWAP
+    qubits:
+    - Q6
+    - Q7
+    fidelity: 0.9944
+    stat: single
+    method: xeb
+    mechanism: tunable_coupler
+    source: {kind: table, location: Table I (System parameters)}
+    notes: iSWAP benchmarked individually by XEB; pair assignment assumes table order along the Q0-Q9 chain
+  - kind: two
+    name: iSWAP
+    qubits:
+    - Q7
+    - Q8
+    fidelity: 0.9883
+    stat: single
+    method: xeb
+    mechanism: tunable_coupler
+    source: {kind: table, location: Table I (System parameters)}
+    notes: iSWAP benchmarked individually by XEB; pair assignment assumes table order along the Q0-Q9 chain
+  - kind: two
+    name: iSWAP
+    qubits:
+    - Q8
+    - Q9
+    fidelity: 0.9912
+    stat: single
+    method: xeb
+    mechanism: tunable_coupler
+    source: {kind: table, location: Table I (System parameters)}
+    notes: iSWAP benchmarked individually by XEB; pair assignment assumes table order along the Q0-Q9 chain
+  - kind: two
+    name: iSWAP
+    qubits:
+    - Q11
+    - Q12
+    fidelity: 0.9962
+    stat: single
+    method: xeb
+    mechanism: tunable_coupler
+    source: {kind: table, location: Table I (System parameters)}
+    notes: iSWAP benchmarked individually by XEB; pair assignment assumes table order along the Q0-Q9 chain
+  - kind: two
+    name: other:AshN arbitrary SU(4) gates (average)
+    qubits:
+    - Q11
+    - Q12
+    fidelity: 0.9937
+    uncertainty: 0.0007
+    stat: mean
+    method: xeb
+    mechanism: tunable_coupler
+    source: {kind: text, location: Abstract; Sec. AshN gates}
+    notes: average XEB fidelity over a set of commonly used two-qubit gates generated in one step by near-resonant
+      drive (AshN scheme)
+  readout:
+  - qubits:
+    - Q0
+    fidelity: 0.941
+    definition: assignment
+    stat: single
+    multiplexed: true
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous readout; e0=5.8%, e1=6.0%
+  - qubits:
+    - Q1
+    fidelity: 0.9325
+    definition: assignment
+    stat: single
+    multiplexed: true
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous readout; e0=4.6%, e1=8.9%
+  - qubits:
+    - Q2
+    fidelity: 0.939
+    definition: assignment
+    stat: single
+    multiplexed: true
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous readout; e0=3.9%, e1=8.3%
+  - qubits:
+    - Q3
+    fidelity: 0.947
+    definition: assignment
+    stat: single
+    multiplexed: true
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous readout; e0=4.3%, e1=6.3%
+  - qubits:
+    - Q4
+    fidelity: 0.923
+    definition: assignment
+    stat: single
+    multiplexed: true
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous readout; e0=6.0%, e1=9.4%
+  - qubits:
+    - Q5
+    fidelity: 0.939
+    definition: assignment
+    stat: single
+    multiplexed: true
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous readout; e0=5.4%, e1=6.8%
+  - qubits:
+    - Q6
+    fidelity: 0.9345
+    definition: assignment
+    stat: single
+    multiplexed: true
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous readout; e0=5.9%, e1=7.2%
+  - qubits:
+    - Q7
+    fidelity: 0.931
+    definition: assignment
+    stat: single
+    multiplexed: true
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous readout; e0=5.9%, e1=7.9%
+  - qubits:
+    - Q8
+    fidelity: 0.9275
+    definition: assignment
+    stat: single
+    multiplexed: true
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous readout; e0=4.3%, e1=10.2%
+  - qubits:
+    - Q9
+    fidelity: 0.934
+    definition: assignment
+    stat: single
+    multiplexed: true
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous readout; e0=6.6%, e1=6.6%
+  - qubits:
+    - Q11
+    fidelity: 0.934
+    definition: assignment
+    stat: single
+    multiplexed: true
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous readout; e0=4.0%, e1=9.2%
+  - qubits:
+    - Q12
+    fidelity: 0.9345
+    definition: assignment
+    stat: single
+    multiplexed: true
+    source: {kind: table, location: Table I (System parameters)}
+    notes: simultaneous readout; e0=4.5%, e1=8.6%
+  resonators: []
