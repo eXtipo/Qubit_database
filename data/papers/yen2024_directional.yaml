@@ -1,0 +1,80 @@
+paper:
+  key: yen2024_directional
+  title: Directional emission of a readout resonator for qubit measurement
+  authors:
+  - Alec Yen
+  - Yufeng Ye
+  - Kaidong Peng
+  - Jennifer Wang
+  - Gregory Cunningham
+  - Michael Gingras
+  - Bethany M. Niedzielski
+  - Hannah Stickler
+  - Kyle Serniak
+  - Mollie E. Schwartz
+  - Kevin P. O’Brien
+  year: 2024
+  journal: Physical Review Applied
+  publication_date: 2024-09-13
+  arxiv: '2403.01375'
+  arxiv_date: 2024-03-03
+  doi: 10.1103/physrevapplied.22.034035
+  institutions:
+  - MIT
+  - MIT Lincoln Laboratory
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo); 2 readout entries. Sources:
+      Table (Measured device parameters); Sec. Single-shot readout. Interpretations and values not entered are noted
+      in the field-level notes.'
+devices:
+- id: D1
+  description: Flux-tunable transmon read out through an all-pass resonator that emits preferentially toward the
+    output
+  materials: {substrate: silicon, base_metal: Al, fab_notes: thin-film Al on Si; airbridges}
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 15.0, magnetic_shielding: true}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: true
+    frequency_GHz: 6.086
+    source: {kind: table, location: Table (Measured device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 16.0
+      stat: single
+      source: {kind: table, location: Table (Measured device parameters)}
+    - quantity: T2_echo
+      value_us: 6.0
+      stat: single
+      notes: at flux bias 0.291 Phi0, away from sweet spot
+      source: {kind: table, location: Table (Measured device parameters)}
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.981
+    definition: assignment
+    stat: single
+    duration_ns: 600.0
+    method: dispersive
+    amplifier: jtwpa
+    multiplexed: false
+    source: {kind: text, location: Sec. Single-shot readout}
+    notes: all-pass (directional) readout resonator, transmission readout; F = 1-[P(0|1)+P(1|0)]/2
+  - qubits:
+    - Q
+    fidelity: 0.99
+    definition: assignment
+    stat: single
+    duration_ns: 300.0
+    method: shelving
+    amplifier: jtwpa
+    multiplexed: false
+    source: {kind: text, location: Sec. Single-shot readout}
+    notes: with shelving to |2>; all-pass readout resonator
+  gates: []
+  resonators: []

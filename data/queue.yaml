@@ -10493,10 +10493,11 @@
   collections:
   - arxiv-search-4
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2403.01375'
   kind: experiment
   priority: 3
+  record: yen2024_directional
 - id: '2501.14663'
   title: End-to-end workflow for machine learning-based qubit readout with QICK and hls4ml
   type: preprint
@@ -10526,10 +10527,11 @@
   collections:
   - arxiv-search-4
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1204.0742'
   kind: experiment
   priority: 3
+  record: geerlings2012_improving
 - id: '1308.1743'
   title: Planar Superconducting Whispering Gallery Mode Resonators
   type: preprint

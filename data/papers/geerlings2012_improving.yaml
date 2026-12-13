@@ -1,0 +1,147 @@
+paper:
+  key: geerlings2012_improving
+  title: Improving the quality factor of microwave compact resonators by optimizing their geometrical parameters
+  authors:
+  - K. Geerlings
+  - S. Shankar
+  - E. Edwards
+  - L. Frunzio
+  - R. J. Schoelkopf
+  - M. H. Devoret
+  year: 2012
+  journal: Applied Physics Letters
+  publication_date: 2012-05-07
+  arxiv: '1204.0742'
+  arxiv_date: 2012-04-03
+  doi: 10.1063/1.4710520
+  institutions:
+  - Yale University
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 10 resonator entries. Sources: Results (Design A benchmark);
+      Results (Fig. 4 discussion). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: milled
+  description: Compact (lumped interdigitated) Nb resonators on ion-milled sapphire; designs A/B/C vary gaps, widths,
+    impedance
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Nb
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    etch: dry_rie
+    fab_notes: dc magnetron sputtered Nb; Ar:SF6 (1:2) dry etch; laser photolithography; 60 s 500 eV Ar ion mill
+      of sapphire before deposition
+    substrate_treatment:
+    - ion_mill
+  environment: {architecture: 2d_planar, magnetic_shielding: true}
+  resonators:
+  - id: A-median
+    geometry: lumped
+    Qi_low_power: 160000.0
+    n_photon_low: 1.0
+    stat: median
+    temperature_mK: 200.0
+    source: {kind: text, location: Results (Design A benchmark)}
+    notes: Design A (gC=10 um, w=5 um, Z0=100 Ohm), single-photon; ~200 mK sample temperature; Qi typically ~1e6
+      at 1e8 photons
+    n_resonators: 49
+    Qi_high_power: 1000000.0
+  - id: A-max
+    geometry: lumped
+    Qi_low_power: 210000.0
+    n_photon_low: 1.0
+    stat: best
+    temperature_mK: 200.0
+    source: {kind: text, location: Results (Fig. 4 discussion)}
+    notes: Design A maximum, single photon
+  - id: B-median
+    geometry: lumped
+    Qi_low_power: 280000.0
+    n_photon_low: 1.0
+    stat: median
+    temperature_mK: 200.0
+    source: {kind: text, location: Results (Fig. 4 discussion)}
+    notes: Design B (gC=20 um, w=10 um, Z0=200 Ohm), single photon
+    n_resonators: 73
+  - id: B-max
+    geometry: lumped
+    Qi_low_power: 370000.0
+    n_photon_low: 1.0
+    stat: best
+    temperature_mK: 200.0
+    source: {kind: text, location: Results (Fig. 4 discussion)}
+    notes: Design B maximum, single photon
+  - id: C-median
+    geometry: lumped
+    Qi_low_power: 380000.0
+    n_photon_low: 1.0
+    stat: median
+    temperature_mK: 200.0
+    source: {kind: text, location: Results (Fig. 4 discussion)}
+    notes: Design C (gC=80 um, Z0=300 Ohm), single photon
+    n_resonators: 28
+  - id: C-max
+    geometry: lumped
+    Qi_low_power: 500000.0
+    n_photon_low: 1.0
+    stat: best
+    temperature_mK: 200.0
+    source: {kind: text, location: Results (Fig. 4 discussion)}
+    notes: Design C maximum, single photon
+  qubits: []
+  gates: []
+  readout: []
+- id: unmilled
+  description: Same compact Nb resonators without substrate ion-milling
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Nb
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    etch: dry_rie
+    fab_notes: dc magnetron sputtered Nb; Ar:SF6 (1:2) dry etch; laser photolithography
+  environment: {architecture: 2d_planar, magnetic_shielding: true}
+  resonators:
+  - id: A-median
+    geometry: lumped
+    Qi_low_power: 30000.0
+    n_photon_low: 1.0
+    stat: median
+    temperature_mK: 200.0
+    source: {kind: text, location: Results (Fig. 4 discussion)}
+    notes: Design A without ion milling, single photon
+  - id: A-max
+    geometry: lumped
+    Qi_low_power: 50000.0
+    n_photon_low: 1.0
+    stat: best
+    temperature_mK: 200.0
+    source: {kind: text, location: Results (Fig. 4 discussion)}
+    notes: Design A without ion milling
+  - id: B-median
+    geometry: lumped
+    Qi_low_power: 80000.0
+    n_photon_low: 1.0
+    stat: median
+    temperature_mK: 200.0
+    source: {kind: text, location: Results (Fig. 4 discussion)}
+    notes: Design B without ion milling
+  - id: B-max
+    geometry: lumped
+    Qi_low_power: 190000.0
+    n_photon_low: 1.0
+    stat: best
+    temperature_mK: 200.0
+    source: {kind: text, location: Results (Fig. 4 discussion)}
+    notes: Design B without ion milling
+  qubits: []
+  gates: []
+  readout: []
