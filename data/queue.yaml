@@ -11654,7 +11654,8 @@
   arxiv: '2604.09796'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: banerjee2026_resist
 - id: '2503.12514'
   title: Performance Stabilization of High-Coherence Superconducting Qubits
   type: preprint
@@ -11732,7 +11733,8 @@
   arxiv: '2508.15957'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: Qi values only in figures (text gives TLS fit parameters only)
 - id: '2512.05396'
   title: An evaluation of A15 Nb3Al superconducting thin films for application in quantum circuits
   type: preprint
@@ -11851,7 +11853,8 @@
   arxiv: '2509.11822'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: xiong2025_performance
 - id: '1302.7020'
   title: Catch-Disperse-Release Readout for Superconducting Qubits
   type: preprint

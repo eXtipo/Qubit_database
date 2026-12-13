@@ -1,0 +1,169 @@
+paper:
+  key: banerjee2026_resist
+  title: Resist-Free Shadow Deposition Using Silicon Trenches for Josephson Junctions in Superconducting Qubits
+  authors:
+  - Tathagata Banerjee
+  - Stephen Daniel Funni
+  - Saswata Roy
+  - Judy J. Cha
+  - Valla Fatemi
+  year: 2026
+  journal: Nano Letters
+  publication_date: 2026-10-22
+  arxiv: '2604.09796'
+  arxiv_date: 2026-04-10
+  doi: 10.1021/acs.nanolett.6c02734
+  institutions:
+  - Cornell University
+  purpose:
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 5 qubit entries (T1, T2_echo, T2_star). Sources: Table
+      III (qubit parameters, cooldown 1). Interpretations and values not entered are noted in the field-level notes.'
+  notes: Resist-free shadow evaporation through tapered Si trenches (SiO2 hard mask) forms Al/AlOx/Al junctions
+    without polymer contamination; subtractive all-Al transmons near 2.8 GHz reach T1 ~185 us (Q1 up to 3.26 million).
+devices:
+- id: D1
+  description: Five Al transmons (~2.8 GHz) with trench-defined resist-free shadow-evaporated junctions; capacitor
+    gap varied 5-150 um
+  materials:
+    substrate: silicon
+    base_metal: Al
+    deposition: ebeam_evaporation
+    etch: wet
+    junction_material: Al/AlOx/Al
+    junction_style: other:resist-free trench shadow evaporation
+    junction_oxidation: static
+    surface_treatment:
+    - o2_ash
+    - hf_dip
+    fab_notes: thermal SiO2 hard mask, HBr/Ar Si trench etch; 20/80 nm Al evaporated at ±49° (2 A/s) into variable-width
+      trenches; whole film then patterned by photolithography + Al wet etch; resist strip, O2 plasma, vapor HF
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q-5
+    type: transmon
+    tunable: false
+    frequency_GHz: 2.661
+    anharmonicity_MHz: -168.0
+    source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    coherence:
+    - quantity: T1
+      value_us: 61.24
+      uncertainty_us: 4.7
+      stat: mean
+      source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    - quantity: T2_star
+      value_us: 25.1
+      uncertainty_us: 5.74
+      stat: mean
+      source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    - quantity: T2_echo
+      value_us: 39.08
+      uncertainty_us: 1.88
+      stat: mean
+      source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    notes: 5 um gap interdigitated capacitor; values ± spread over interleaved repeated measurements (abstract describes
+      184 us as median)
+  - id: Q-7
+    type: transmon
+    tunable: false
+    frequency_GHz: 2.7142
+    anharmonicity_MHz: -190.0
+    source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    coherence:
+    - quantity: T1
+      value_us: 66.42
+      uncertainty_us: 14.9
+      stat: mean
+      source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    - quantity: T2_star
+      value_us: 24.98
+      uncertainty_us: 23.03
+      stat: mean
+      source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    - quantity: T2_echo
+      value_us: 76.06
+      uncertainty_us: 9.1
+      stat: mean
+      source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    notes: 7 um gap interdigitated capacitor; values ± spread over interleaved repeated measurements (abstract describes
+      184 us as median)
+  - id: Q-10
+    type: transmon
+    tunable: false
+    frequency_GHz: 2.8381
+    anharmonicity_MHz: -198.0
+    source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    coherence:
+    - quantity: T1
+      value_us: 14.07
+      uncertainty_us: 0.53
+      stat: mean
+      source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    - quantity: T2_star
+      value_us: 9.33
+      uncertainty_us: 3.25
+      stat: mean
+      source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    - quantity: T2_echo
+      value_us: 24.35
+      uncertainty_us: 1.1
+      stat: mean
+      source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    notes: 10 um gap interdigitated capacitor; values ± spread over interleaved repeated measurements (abstract
+      describes 184 us as median)
+  - id: Q-20
+    type: transmon
+    tunable: false
+    frequency_GHz: 2.8116
+    anharmonicity_MHz: -190.5
+    source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    coherence:
+    - quantity: T1
+      value_us: 184.79
+      uncertainty_us: 27.85
+      stat: mean
+      source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    - quantity: T2_star
+      value_us: 57.28
+      uncertainty_us: 26.54
+      stat: mean
+      source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    - quantity: T2_echo
+      value_us: 207.15
+      uncertainty_us: 24.3
+      stat: mean
+      source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    notes: 20 um gap rectangular pad capacitor; max median Q1 = 3.26 million; values ± spread over interleaved repeated
+      measurements (abstract describes 184 us as median)
+  - id: Q-150
+    type: transmon
+    tunable: false
+    frequency_GHz: 2.828
+    anharmonicity_MHz: -177.0
+    source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    coherence:
+    - quantity: T1
+      value_us: 141.18
+      uncertainty_us: 11.6
+      stat: mean
+      source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    - quantity: T2_star
+      value_us: 49.06
+      uncertainty_us: 23.03
+      stat: mean
+      source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    - quantity: T2_echo
+      value_us: 225.75
+      uncertainty_us: 18.9
+      stat: mean
+      source: {kind: table, location: 'Table III (qubit parameters, cooldown 1)'}
+    notes: 150 um gap paddle capacitor; values ± spread over interleaved repeated measurements (abstract describes
+      184 us as median)
+  gates: []
+  readout: []
+  resonators: []

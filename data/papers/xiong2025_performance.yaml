@@ -1,0 +1,138 @@
+paper:
+  key: xiong2025_performance
+  title: High-performance multiplexed readout of superconducting qubits with a tunable broadband Purcell filter
+  authors:
+  - Yuzhe Xiong
+  - Zilin Wang
+  - Jiawei Zhang
+  - Xuandong Sun
+  - Zihao Zhang
+  - Peisheng Huang
+  - Yongqi Liang
+  - Ji Jiang
+  - Jiawei Qiu
+  - Yuxuan Zhou
+  - Xiayu Linpeng
+  - Wenhui Huang
+  - Jingjing Niu
+  - Youpeng Zhong
+  - Ji Chu
+  - Song Liu
+  - Dapeng Yu
+  year: 2025
+  arxiv: '2509.11822'
+  arxiv_date: 2025-09-15
+  institutions:
+  - Southern University of Science and Technology
+  - International Quantum Academy
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 3 qubit entries (T1, T2_echo, T2_star); 3 readout entries.
+      Sources: Table I (device parameters); Table II (45 ns readout performance). Interpretations and values not
+      entered are noted in the field-level notes.'
+  notes: Tunable broadband Purcell filter enables 45 ns multiplexed readout at 99.34-99.56% with QND fidelity >
+    99.1% and Purcell protection in the read-off regime.
+devices:
+- id: D1
+  description: Three tunable transmons with readout resonators coupled to a flux-tunable broadband Purcell filter,
+    JPA amplification
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.696
+    anharmonicity_MHz: -196.0
+    source: {kind: table, location: Table I (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 47.24
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 30.63
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 49.43
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.615
+    anharmonicity_MHz: -206.0
+    source: {kind: table, location: Table I (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 47.78
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 9.39
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 68.31
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+  - id: Q3
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.681
+    anharmonicity_MHz: -193.0
+    source: {kind: table, location: Table I (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 36.11
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_star
+      value_us: 17.71
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+    - quantity: T2_echo
+      value_us: 45.74
+      stat: single
+      source: {kind: table, location: Table I (device parameters)}
+  readout:
+  - qubits:
+    - Q1
+    fidelity: 0.9956
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    amplifier: jpa
+    duration_ns: 45.0
+    multiplexed: false
+    source: {kind: table, location: Table II (45 ns readout performance)}
+    notes: individual readout; QND fidelity 99.24%
+  - qubits:
+    - Q2
+    fidelity: 0.9952
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    amplifier: jpa
+    duration_ns: 45.0
+    multiplexed: false
+    source: {kind: table, location: Table II (45 ns readout performance)}
+    notes: individual readout; QND fidelity 99.37%
+  - qubits:
+    - Q3
+    fidelity: 0.9934
+    definition: assignment
+    stat: single
+    method: dispersive_purcell
+    amplifier: jpa
+    duration_ns: 45.0
+    multiplexed: false
+    source: {kind: table, location: Table II (45 ns readout performance)}
+    notes: individual readout; QND fidelity 99.14%
+  gates: []
+  resonators: []
