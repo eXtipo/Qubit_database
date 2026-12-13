@@ -10886,10 +10886,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2607.01422'
   kind: experiment
   priority: 3
+  record: zhang2026_precision
 - id: '2607.28479'
   title: Mitigating quantum decoherence via global optimal control
   type: preprint

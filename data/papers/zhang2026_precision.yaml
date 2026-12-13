@@ -1,0 +1,119 @@
+paper:
+  key: zhang2026_precision
+  title: High-Precision Calibration Workflow Achieves Above $99.9\%$ CZ Gate Fidelity on a Scalable Superconducting
+    Processor
+  authors:
+  - Huili Zhang
+  - Meiling Li
+  - Shuang Yang
+  - Yaqing Feng
+  - Yulong Li
+  - Cheng Chen
+  - Pei Liu
+  - Guangming Xue
+  - Haifeng Yu
+  year: 2026
+  arxiv: '2607.01422'
+  arxiv_date: 2026-07-01
+  institutions:
+  - Beijing Academy of Quantum Information Sciences
+  purpose:
+  - gates
+  - processor
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 3 qubit entries (T1, T2_CPMG); 5 gate entries (CZ, clifford).
+      Sources: Sec. Calibration workflow; App. A (Fig. S2); Sec. Calibration workflow; Fig. 1b; Sec. parallel CZ
+      (Fig. 3b); .... Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: Shenglian
+  description: 84-qubit tunable-transmon processor with tunable transmon couplers (Quafu Shenglian)
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Qa
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.224
+    source: {kind: text, location: Sec. Calibration workflow}
+    coherence: []
+  - id: Qb
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.411
+    source: {kind: text, location: Sec. Calibration workflow}
+    coherence: []
+  - id: median
+    type: transmon
+    tunable: true
+    source: {kind: text, location: App. A (Fig. S2)}
+    coherence:
+    - quantity: T1
+      value_us: 50.8
+      stat: median
+      notes: median over 65 measured qubits
+      source: {kind: text, location: App. A (Fig. S2)}
+    - quantity: T2_CPMG
+      value_us: 16.9
+      stat: median
+      notes: median over 65 measured qubits
+      source: {kind: text, location: App. A (Fig. S2)}
+    notes: median over 65 characterized qubits of the 84-qubit processor
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - Qa
+    fidelity: 0.99978
+    uncertainty: 2.0e-05
+    stat: single
+    method: rb
+    duration_ns: 14.0
+    source: {kind: text, location: Sec. Calibration workflow; Fig. 1b}
+    notes: error per Clifford 0.022(2)%; 14 ns raised-cosine DRAG X/2 pulses
+  - kind: single
+    name: clifford
+    qubits:
+    - Qb
+    fidelity: 0.99955
+    uncertainty: 5.0e-05
+    stat: single
+    method: rb
+    duration_ns: 14.0
+    source: {kind: text, location: Sec. Calibration workflow; Fig. 1b}
+    notes: error per Clifford 0.045(5)%
+  - kind: single
+    name: clifford
+    qubits:
+    - median
+    fidelity: 0.9995
+    stat: median
+    source: {kind: text, location: Sec. parallel CZ (Fig. 3b)}
+    notes: median single-qubit gate error 0.05% over 65 qubits, parallel operation
+  - kind: two
+    name: CZ
+    qubits:
+    - Qa
+    - Qb
+    fidelity: 0.9992
+    uncertainty: 0.0001
+    stat: best
+    method: irb
+    duration_ns: 48.0
+    mechanism: tunable_coupler
+    coupler: transmon coupler
+    source: {kind: text, location: Sec. Benchmarking of CZ gates (Fig. 2a)}
+    notes: non-adiabatic |11>-|02> CZ; plus 16 ns total buffer; coherent error 0.007%; CAFE estimate 99.914%
+  - kind: two
+    name: CZ
+    qubits: []
+    fidelity: 0.9925
+    uncertainty: 0.0001
+    stat: median
+    mechanism: tunable_coupler
+    source: {kind: text, location: Abstract; Sec. parallel CZ (Fig. 3b)}
+    notes: median over 72 CZ gates calibrated in parallel groups
+  readout: []
+  resonators: []
