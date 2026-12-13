@@ -1,0 +1,157 @@
+paper:
+  key: cheng2026_situ
+  title: In <i>situ</i> Al2O3 passivation of epitaxial tantalum and aluminum films enables long-term stability in
+    superconducting microwave resonators
+  authors:
+  - Yi-Ting Cheng
+  - Hsien-Wen Wan
+  - Wei-Jie Yan
+  - Lawrence Boyu Young
+  - Yen-Hsun Glen Lin
+  - Kuan-Hui Lai
+  - Wan-Sin Chen
+  - Chao-Kai Cheng
+  - Ko-Hsuan Mandy Chen
+  - Tun-Wen Pi
+  - Yen-Hsiang Lin
+  - Jueinai Kwo
+  - Minghwei Hong
+  year: 2026
+  journal: APL Quantum
+  publication_date: 2026-02-27
+  arxiv: '2508.01232'
+  arxiv_date: 2025-08-02
+  doi: 10.1063/5.0301974
+  institutions:
+  - National Taiwan University
+  - National Tsing Hua University
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 4 device(s): 4 resonator entries. Sources: Table I. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: Al2O3-Ta
+  description: Epitaxial alpha-Ta(110) microstrip resonator with in situ 2 nm amorphous Al2O3 cap
+  materials:
+    substrate: sapphire
+    substrate_detail: a-plane (11-20)
+    base_metal: Ta
+    base_metal_detail: epitaxial alpha-Ta(110), DC magnetron sputtered in UHV
+    base_thickness_nm: 30.0
+    deposition: sputtering
+    etch: dry_icp
+    substrate_treatment:
+    - piranha
+    - anneal
+    fab_notes: 800 C UHV substrate anneal; CF4:O2 ICP-RIE, O2 plasma sidewall oxidation; in situ Al2O3 cap
+    deposition_temperature_C: 700.0
+    surface_treatment:
+    - encapsulation
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: Al2O3-Ta
+    geometry: microstrip
+    frequency_GHz: 5.209
+    Qi_low_power: 1080000.0
+    n_photon_low: 6.6
+    Qc: 2280000.0
+    tls_loss: 9.3e-07
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: Qi at low-photon limit (<n> ~ 7), as fabricated; 0.98e6 after 6 months and 0.92e6 after 14 months in
+      air
+  qubits: []
+  gates: []
+  readout: []
+- id: native-Ta
+  description: Epitaxial alpha-Ta(110) microstrip resonator with native Ta2O5
+  materials:
+    substrate: sapphire
+    substrate_detail: a-plane (11-20)
+    base_metal: Ta
+    base_metal_detail: epitaxial alpha-Ta(110), DC magnetron sputtered in UHV
+    base_thickness_nm: 30.0
+    deposition: sputtering
+    etch: dry_icp
+    substrate_treatment:
+    - piranha
+    - anneal
+    fab_notes: 800 C UHV substrate anneal; CF4:O2 ICP-RIE, O2 plasma sidewall oxidation; native oxide
+    deposition_temperature_C: 700.0
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: native-Ta
+    geometry: microstrip
+    frequency_GHz: 5.075
+    Qi_low_power: 1350000.0
+    n_photon_low: 6.6
+    Qc: 700000.0
+    tls_loss: 6.1e-07
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: Qi at low-photon limit (<n> ~ 7), as fabricated; dropped to 0.83e6 after 2 months in air
+  qubits: []
+  gates: []
+  readout: []
+- id: Al2O3-Al
+  description: Epitaxial Al(111) microstrip resonator with in situ 3 nm amorphous Al2O3 cap
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Al
+    base_metal_detail: epitaxial Al(111) by MBE (effusion cell), substrate below 0 C
+    base_thickness_nm: 50.0
+    deposition: mbe
+    etch: dry_icp
+    substrate_treatment:
+    - piranha
+    - anneal
+    fab_notes: 800 C UHV substrate anneal; BCl3:Cl2 ICP-RIE then CF4 AlClx removal and DI rinse; in situ Al2O3 cap
+    surface_treatment:
+    - encapsulation
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: Al2O3-Al
+    geometry: microstrip
+    frequency_GHz: 5.126
+    Qi_low_power: 1440000.0
+    n_photon_low: 6.6
+    Qc: 420000.0
+    tls_loss: 6.8e-07
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: Qi at low-photon limit (<n> ~ 7), as fabricated; 1.23e6 after 2 weeks in air
+  qubits: []
+  gates: []
+  readout: []
+- id: native-Al
+  description: Al microstrip resonator (e-beam evaporated) with native AlOx (static oxidation 7.6 Torr)
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Al
+    base_metal_detail: e-beam evaporated Al (Plassys)
+    base_thickness_nm: 100.0
+    deposition: ebeam_evaporation
+    etch: dry_icp
+    fab_notes: BCl3:Cl2 ICP-RIE then CF4 AlClx removal and DI rinse; native oxide grown in 7.6 Torr O2
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: native-Al
+    geometry: microstrip
+    frequency_GHz: 5.178
+    Qi_low_power: 1340000.0
+    n_photon_low: 6.6
+    Qc: 200000.0
+    tls_loss: 5.9e-07
+    stat: single
+    source: {kind: table, location: Table I}
+    notes: Qi at low-photon limit (<n> ~ 7), as fabricated; dropped to 0.16e6 after 2 weeks in air
+  qubits: []
+  gates: []
+  readout: []
