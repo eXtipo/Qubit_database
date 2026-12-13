@@ -1,0 +1,140 @@
+paper:
+  key: singer2026_substrate
+  title: Substrate-metal interface engineering enhances TaN/Ta thin film superconducting resonator performance
+  authors:
+  - Moritz Singer
+  - Harsh Gupta
+  - Benedikt Schoof
+  - Elena Willinger
+  - Anton Orekhov
+  - Alexandra Schewski
+  - Samuil Kostadinov
+  - Philip Constantin Schneider
+  - Marc Tornow
+  year: 2026
+  arxiv: '2607.22294'
+  arxiv_date: 2026-07-24
+  institutions:
+  - Technical University of Munich
+  - Fraunhofer EMFT
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 3 device(s): 3 resonator entries. Sources: Sec. Results (Fig. 2). Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: TaN
+  description: lambda/4 hanger CPW resonators, 200 nm reactively sputtered TaN on Si
+  materials:
+    substrate: silicon
+    substrate_detail: (100)
+    base_metal: TaN
+    base_metal_detail: 200 nm reactively sputtered TaN
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    etch: dry_rie
+    substrate_treatment:
+    - solvent_clean
+    - piranha
+    - boe
+    - other:200 C hotplate bake
+    surface_treatment:
+    - solvent_clean
+    - boe
+    fab_notes: room-temperature (reactive) sputtering, Ar 20 sccm (+N2 2 sccm for TaN), 18 ubar, 200 W; CF4 RIE
+      with 10-20 nm Si overetch; 10 min BOE after resist strip
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: TaN
+    geometry: cpw
+    Qi_low_power: 153000.0
+    n_photon_low: 1.0
+    Qi_high_power: 800000.0
+    center_width_um: 10.0
+    gap_um: 6.0
+    stat: single
+    temperature_mK: 100.0
+    fit_method: circle fit
+    source: {kind: text, location: Sec. Results (Fig. 2)}
+    notes: single-photon Qi at 100 mK; high-power Qi approximate ("approaching 8e5"); Q_TLS,0 = 1.64e5
+  qubits: []
+  gates: []
+  readout: []
+- id: TaN-Ta
+  description: lambda/4 hanger CPW resonators, 200 nm Ta on 5 nm TaN seed layer on Si
+  materials:
+    substrate: silicon
+    substrate_detail: (100)
+    base_metal: Ta
+    base_metal_detail: 200 nm Ta on 5 nm TaN seed layer
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    etch: dry_rie
+    substrate_treatment:
+    - solvent_clean
+    - piranha
+    - boe
+    - other:200 C hotplate bake
+    surface_treatment:
+    - solvent_clean
+    - boe
+    fab_notes: room-temperature (reactive) sputtering, Ar 20 sccm (+N2 2 sccm for TaN), 18 ubar, 200 W; CF4 RIE
+      with 10-20 nm Si overetch; 10 min BOE after resist strip
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: TaN-Ta
+    geometry: cpw
+    Qi_low_power: 141000.0
+    n_photon_low: 1.0
+    Qi_high_power: 800000.0
+    center_width_um: 10.0
+    gap_um: 6.0
+    stat: single
+    temperature_mK: 100.0
+    fit_method: circle fit
+    source: {kind: text, location: Sec. Results (Fig. 2)}
+    notes: single-photon Qi at 100 mK; high-power Qi approximate ("approaching 8e5"); Q_TLS,0 = 1.36e5
+  qubits: []
+  gates: []
+  readout: []
+- id: Ta-TaN-Ta
+  description: lambda/4 hanger CPW resonators, 200 nm Ta on 5 nm TaN seed on 10 nm Ta buffer on Si
+  materials:
+    substrate: silicon
+    substrate_detail: (100)
+    base_metal: Ta
+    base_metal_detail: 200 nm Ta on 5 nm TaN seed on 10 nm Ta buffer
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    etch: dry_rie
+    substrate_treatment:
+    - solvent_clean
+    - piranha
+    - boe
+    - other:200 C hotplate bake
+    surface_treatment:
+    - solvent_clean
+    - boe
+    fab_notes: room-temperature (reactive) sputtering, Ar 20 sccm (+N2 2 sccm for TaN), 18 ubar, 200 W; CF4 RIE
+      with 10-20 nm Si overetch; 10 min BOE after resist strip
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: Ta-TaN-Ta
+    geometry: cpw
+    Qi_low_power: 588000.0
+    n_photon_low: 1.0
+    Qi_high_power: 1000000.0
+    center_width_um: 10.0
+    gap_um: 6.0
+    stat: single
+    temperature_mK: 100.0
+    fit_method: circle fit
+    source: {kind: text, location: Sec. Results (Fig. 2)}
+    notes: single-photon Qi at 100 mK; high-power Qi approximate ("just above one million"); Q_TLS,0 = 9.06e5
+  qubits: []
+  gates: []
+  readout: []
