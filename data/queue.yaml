@@ -11779,7 +11779,8 @@
   arxiv: '2206.06203'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: theory/simulation
 - id: '2606.07699'
   title: Correlation-Assisted Odd-Parity Encoded Gates in Coupled Fluxonium Qubits under Non-Markovian
     TLS Noise
@@ -11845,7 +11846,8 @@
   arxiv: '2208.05879'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: chen2023_transmon
 - id: '2509.11822'
   title: High-performance multiplexed readout of superconducting qubits with a tunable broadband Purcell
     filter
@@ -11889,7 +11891,8 @@
   arxiv: '1508.02886'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: krantz2016_single
 - id: 0510169
   title: Generation and control of Greenberger-Horne-Zeilinger entanglement in superconducting circuits
   type: preprint

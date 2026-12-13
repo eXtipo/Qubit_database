@@ -1,0 +1,89 @@
+paper:
+  key: chen2023_transmon
+  title: Transmon qubit readout fidelity at the threshold for quantum error correction without a quantum-limited
+    amplifier
+  authors:
+  - Liangyu Chen
+  - Hang-Xi Li
+  - Yong Lu
+  - Christopher W. Warren
+  - Christian J. Križan
+  - Sandoko Kosen
+  - Marcus Rommel
+  - Shahnawaz Ahmed
+  - Amr Osman
+  - Janka Biznárová
+  - Anita Fadavi Roudsari
+  - Benjamin Lienhard
+  - Marco Caputo
+  - Kestutis Grigoras
+  - Leif Grönberg
+  - Joonas Govenius
+  - Anton Frisk Kockum
+  - Per Delsing
+  - Jonas Bylander
+  - Giovanna Tancredi
+  year: 2023
+  journal: npj Quantum Information
+  publication_date: 2023-03-16
+  arxiv: '2208.05879'
+  arxiv_date: 2022-08-11
+  doi: 10.1038/s41534-023-00689-6
+  institutions:
+  - Chalmers University of Technology
+  - VTT
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 3 qubit entries (T1); 1 readout entry. Sources: Abstract;
+      Sec. Results; Sec. Two-state readout. Interpretations and values not entered are noted in the field-level
+      notes.'
+  notes: Shelving to |f>/|h> plus two-tone resonator probing gives 99.5% two-state (96.9% three-state) multiplexed
+    assignment fidelity in 140 ns without a quantum-limited amplifier.
+devices:
+- id: D1
+  description: Three fixed-frequency transmons (5.36/5.40/5.46 GHz) with individual readout resonators and a common
+    Purcell filter; flip-chip integration at VTT
+  materials: {}
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.36
+    source: {kind: text, location: Abstract; Sec. Results}
+    coherence: []
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.4
+    source: {kind: text, location: Abstract; Sec. Results}
+    coherence:
+    - quantity: T1
+      value_us: 6.18
+      stat: single
+      notes: T01 used in readout error analysis
+      source: {kind: text, location: Sec. Two-state readout}
+  - id: Q3
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.46
+    source: {kind: text, location: Abstract; Sec. Results}
+    coherence: []
+  readout:
+  - qubits: []
+    fidelity: 0.995
+    definition: assignment
+    stat: best
+    method: shelving
+    amplifier: hemt_only
+    duration_ns: 140.0
+    multiplexed: true
+    source: {kind: text, location: Abstract; Sec. Results}
+    notes: two-state (|0> vs not-|0>) single-shot, frequency-multiplexed, preselected; three-state assignment fidelity
+      96.9%
+  gates: []
+  resonators: []

@@ -1,0 +1,75 @@
+paper:
+  key: krantz2016_single
+  title: Single-shot read-out of a superconducting qubit using a Josephson parametric oscillator
+  authors:
+  - Philip Krantz
+  - Andreas Bengtsson
+  - Michaël Simoen
+  - Simon Gustavsson
+  - Vitaly Shumeiko
+  - W. D. Oliver
+  - C. M. Wilson
+  - Per Delsing
+  - Jonas Bylander
+  year: 2016
+  journal: Nature Communications
+  publication_date: 2016-05-09
+  arxiv: '1508.02886'
+  arxiv_date: 2015-08-12
+  doi: 10.1038/ncomms11417
+  institutions:
+  - Chalmers University of Technology
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star); 1 readout entry. Sources:
+      Sec. Results. Interpretations and values not entered are noted in the field-level notes.'
+  notes: 'Transmon read out by mapping its state onto a flux-pumped Josephson parametric oscillator: 81.5% raw discrimination
+    at 600 ns (98.7 ± 1.2% after correcting known qubit errors).'
+devices:
+- id: D1
+  description: Transmon dispersively coupled to a flux-tunable quarter-wave resonator operated as a Josephson parametric
+    oscillator; Nb on annealed sapphire
+  materials:
+    substrate: sapphire
+    substrate_detail: 2-inch c-plane
+    substrate_treatment:
+    - anneal
+    base_metal: Nb
+    base_thickness_nm: 80.0
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    fab_notes: sapphire pre-annealed 1100 C, 10 h in N2:O2 4:1; 80 nm magnetron-sputtered Nb; Ti/Au bond pads
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    source: {kind: text, location: Sec. Results}
+    coherence:
+    - quantity: T1
+      value_us: 4.24
+      uncertainty_us: 0.21
+      stat: single
+      notes: Purcell-limited
+      source: {kind: text, location: Sec. Results}
+    - quantity: T2_star
+      value_us: 1.66
+      uncertainty_us: 0.32
+      stat: single
+      source: {kind: text, location: Sec. Results}
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.815
+    definition: assignment
+    stat: single
+    method: other:Josephson parametric oscillator
+    amplifier: hemt_only
+    duration_ns: 600.0
+    source: {kind: text, location: Sec. Results}
+    notes: measured state discrimination; inferred 98.7 ± 1.2% after correcting qubit initialisation and decay errors
+  gates: []
+  resonators: []
