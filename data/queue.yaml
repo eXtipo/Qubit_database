@@ -10622,3 +10622,481 @@
   kind: experiment
   priority: 3
   reason: film growth only
+- id: '2512.07962'
+  title: Coherence-limited digital control of a superconducting qubit using a Josephson pulse generator
+    at 3 K
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2512.07962'
+  kind: experiment
+  priority: 3
+- id: '2512.18171'
+  title: Superconducting qubit decoherence correlated with detected radiation events
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2512.18171'
+  kind: experiment
+  priority: 3
+- id: '2511.12799'
+  title: When does numerical pulse optimization actually help? Error budgets, robustness tradeoffs, and
+    calibration guidance for transmon single-qubit gates
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2511.12799'
+  kind: experiment
+  priority: 3
+  reason: theory/simulation
+- id: '2609.37270'
+  title: 'Directional transfer from coherence to longitudinal polarization and algebraic storage in a
+    transmon with Markovian dephasing and a glassy environment: A non-Markovian fractional renewal model'
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2609.37270'
+  kind: experiment
+  priority: 3
+  reason: theory
+- id: '2507.17005'
+  title: On-chip stencil lithography for superconducting qubits
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2507.17005'
+  kind: experiment
+  priority: 3
+- id: '2603.13114'
+  title: Experimental realization of a $\cos(2\varphi)$ transmon qubit
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2603.13114'
+  kind: experiment
+  priority: 3
+- id: '2503.14616'
+  title: Quantifying Trapped Magnetic Vortex Losses in Niobium Resonators at mK Temperatures
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2503.14616'
+  kind: experiment
+  priority: 3
+- id: '2501.16425'
+  title: Viewing protected superconducting qubits through the lens of the cat qubit
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2501.16425'
+  kind: experiment
+  priority: 3
+  reason: theory
+- id: '2509.04762'
+  title: Fast entangling gates on fluxoniums via parametric modulation of plasmon interaction
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2509.04762'
+  kind: experiment
+  priority: 3
+- id: '2603.17936'
+  title: Exploration of Fluxonium Parameters for Capacitive Cross-Resonance Gates
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2603.17936'
+  kind: experiment
+  priority: 3
+  reason: theory
+- id: '2604.26373'
+  title: System-Level Design of Scalable Fluxonium Quantum Processors with Double-Transmon Couplers
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2604.26373'
+  kind: experiment
+  priority: 3
+  reason: design study
+- id: '2504.09888'
+  title: Scalable fluxonium qubit architecture with tunable interactions between non-computational levels
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2504.09888'
+  kind: experiment
+  priority: 3
+- id: '2512.05851'
+  title: Lattice field theory for superconducting circuits
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2512.05851'
+  kind: experiment
+  priority: 3
+  reason: theory
+- id: '2604.08515'
+  title: Measurement-induced state transitions across the fluxonium qubit landscape
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2604.08515'
+  kind: experiment
+  priority: 3
+- id: '2612.13501'
+  title: Unitary Reconstruction of Distant CXs
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2612.13501'
+  kind: experiment
+  priority: 3
+  reason: algorithm
+- id: '2508.16907'
+  title: Tunable Superconducting Quantum Interference Device Coupler for Fluxonium Qubits
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2508.16907'
+  kind: experiment
+  priority: 3
+- id: '2601.11316'
+  title: Dressed-state relaxation in coupled qubits as a source of two-qubit gate errors
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2601.11316'
+  kind: experiment
+  priority: 3
+  reason: theory
+- id: '2501.15218'
+  title: Construction of new type of CNOT gate using cross-resonance pulse in the transmon-PPQ system
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2501.15218'
+  kind: experiment
+  priority: 3
+- id: '2505.08606'
+  title: High-contrast interaction between remote superconducting qubits mediated by multimode cable coupling
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2505.08606'
+  kind: experiment
+  priority: 3
+- id: '2604.08861'
+  title: Crosstalk-robust superconducting two-qubit geometric gates using tunable couplers
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2604.08861'
+  kind: experiment
+  priority: 3
+- id: '2606.13010'
+  title: 'QuBE/Qubex: an integrated hardware-software system for superconducting qubit experiments with
+    broadband control'
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2606.13010'
+  kind: experiment
+  priority: 3
+  reason: control hardware/software system
+- id: '2601.04645'
+  title: 'SurgeQ: A Hybrid Framework for Ultra-Fast Quantum Processor Design and Crosstalk-Aware Circuit
+    Execution'
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2601.04645'
+  kind: experiment
+  priority: 3
+  reason: software framework
+- id: '2608.24084'
+  title: Lifting connectivity bottlenecks in superconducting quantum processors via enriched native two-qubit
+    gates
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2608.24084'
+  kind: experiment
+  priority: 3
+- id: '2604.05048'
+  title: Unlocking a fast adiabatic CZ gate and exact residual $ZZ$ cancellation between fixed-frequency
+    transmons using a floating tunable coupler
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2604.05048'
+  kind: experiment
+  priority: 3
+- id: '2607.01422'
+  title: High-Precision Calibration Workflow Achieves Above $99.9\%$ CZ Gate Fidelity on a Scalable Superconducting
+    Processor
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2607.01422'
+  kind: experiment
+  priority: 3
+- id: '2607.28479'
+  title: Mitigating quantum decoherence via global optimal control
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2607.28479'
+  kind: experiment
+  priority: 3
+  reason: theory
+- id: '2512.10504'
+  title: 'Tianyan: Cloud services with quantum advantage'
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2512.10504'
+  kind: experiment
+  priority: 3
+  reason: cloud service description
+- id: '2611.22166'
+  title: Demonstration of a Qubit Control Scheme Compatible with Superconducting Digital Signals
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2611.22166'
+  kind: experiment
+  priority: 3
+- id: '2502.03612'
+  title: Efficient Implementation of Arbitrary Two-Qubit Gates via Unified Control
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2502.03612'
+  kind: experiment
+  priority: 3
+- id: '2603.05156'
+  title: Constant-Depth Quantum Imaginary Time Evolution Using Dynamic Fan-out Circuits
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2603.05156'
+  kind: experiment
+  priority: 3
+  reason: algorithm
+- id: '2604.21230'
+  title: Time-optimal Qubit Reset via Environmental Spectral Structure
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2604.21230'
+  kind: experiment
+  priority: 3
+  reason: theory
+- id: '2608.19602'
+  title: High fidelity control of superconducting qubits with optical transmitted signal
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2608.19602'
+  kind: experiment
+  priority: 3
+- id: '2612.15901'
+  title: Optimal regulation of quantum gate fidelity with linear-quadratic-Gaussian control
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2612.15901'
+  kind: experiment
+  priority: 3
+  reason: theory
+- id: '2506.17816'
+  title: Quasiparticle Dynamics in NbN Superconducting Microwave Resonators at Single Photon Regime
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2506.17816'
+  kind: experiment
+  priority: 3
+- id: '2511.09705'
+  title: Liquid metal printing for superconducting circuits
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2511.09705'
+  kind: experiment
+  priority: 3
+- id: '2510.01819'
+  title: Three-Dimensional Niobium Coaxial Cavity with $\sim0.1\,$second Lifetime
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2510.01819'
+  kind: experiment
+  priority: 3
+- id: '2607.22294'
+  title: Substrate-metal interface engineering enhances TaN/Ta thin film superconducting resonator performance
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2607.22294'
+  kind: experiment
+  priority: 3
+- id: '2508.01232'
+  title: In situ Al$_2$O$_3$ passivation of epitaxial tantalum and aluminum films enables long-term stability
+    in superconducting microwave resonators
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2508.01232'
+  kind: experiment
+  priority: 3
+- id: '2503.13285'
+  title: Low-loss Nb on Si superconducting resonators from a dual-use spintronics deposition chamber and
+    with acid-free post-processing
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2503.13285'
+  kind: experiment
+  priority: 3
+- id: '2503.12076'
+  title: Niobium Air Bridges as Low-Loss Components for Superconducting Quantum Hardware
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2503.12076'
+  kind: experiment
+  priority: 3
+- id: '2511.14621'
+  title: Measuring Reactive-Load Impedance with Transmission-Line Resonators Beyond the Perturbative Limit
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: unlikely
+  status: skip
+  arxiv: '2511.14621'
+  kind: experiment
+  priority: 3
+  reason: measurement method, no qubit/resonator metrics of interest
+- id: '2512.17812'
+  title: Low-loss frequency-tunable Josephson junction array cavities on Ge/SiGe heterostructures with
+    a tapered etching approach
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2512.17812'
+  kind: experiment
+  priority: 3
+- id: '2603.00441'
+  title: 'Optimizing CMOS-compatible, superconducting titanium nitride resonators: Deposition conditions
+    and structuring processes'
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2603.00441'
+  kind: experiment
+  priority: 3
+- id: '2610.29986'
+  title: Meter-scale quantum interconnects between large quantum processors
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2610.29986'
+  kind: experiment
+  priority: 3
+- id: '2503.13321'
+  title: Study of Magnetic Field Resilient High Impedance High-Kinetic Inductance Superconducting Resonators
+  type: preprint
+  collections:
+  - arxiv-search-5
+  relevance: likely
+  status: todo
+  arxiv: '2503.13321'
+  kind: experiment
+  priority: 3
