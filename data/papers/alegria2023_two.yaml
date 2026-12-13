@@ -1,0 +1,74 @@
+paper:
+  key: alegria2023_two
+  title: Two-level systems in nucleated and non-nucleated epitaxial alpha-tantalum films
+  authors:
+  - Loren D. Alegria
+  - Daniel M. Tennant
+  - Kevin R. Chaves
+  - Jonathan R. I. Lee
+  - Sean R. O'Kelley
+  - Yaniv J. Rosen
+  - Jonathan L. DuBois
+  year: 2023
+  journal: Applied Physics Letters
+  publication_date: 2023-08-07
+  arxiv: '2301.10306'
+  arxiv_date: 2023-01-24
+  doi: 10.1063/5.0157654
+  institutions:
+  - Lawrence Livermore National Laboratory
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv PDF (no LaTeX source). Transcribed 2 device(s): 2 resonator entries. Sources: main text (loss
+      measurements, Fig. 3); abstract. Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: S1
+  description: 'Sample 1: hanger CPW resonators (3 gap geometries, 6-8 GHz) from commercial 200 nm alpha-Ta grown
+    on sapphire at 500 C (non-nucleated)'
+  materials:
+    substrate: sapphire
+    base_metal: Ta
+    base_metal_detail: alpha-Ta (110), epitaxial
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    deposition_temperature_C: 500.0
+    fab_notes: commercially grown film (same source as Place et al. qubits)
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: S1-avg
+    geometry: cpw
+    Qi_low_power: 200000.0
+    stat: mean
+    n_resonators: 3
+    source: {kind: text, location: 'main text (loss measurements, Fig. 3); abstract'}
+    notes: converted from average low-power loss tangent tan(delta)=1/Qi = (5 +- 1)e-6 across three geometries
+  qubits: []
+  gates: []
+  readout: []
+- id: S2
+  description: 'Sample 2: same resonator designs from 200 nm alpha-Ta nucleated at room temperature on a 2 nm Nb
+    seed layer on sapphire'
+  materials:
+    substrate: sapphire
+    base_metal: Ta
+    base_metal_detail: alpha-Ta (110) on 2 nm Nb seed, epitaxial
+    base_thickness_nm: 200.0
+    deposition: sputtering
+    fab_notes: magnetron sputtered at room temperature with Nb nucleation layer
+  environment: {architecture: 2d_planar}
+  resonators:
+  - id: S2-avg
+    geometry: cpw
+    Qi_low_power: 67000.0
+    stat: mean
+    n_resonators: 3
+    source: {kind: text, location: 'main text (loss measurements, Fig. 3); abstract'}
+    notes: converted from average low-power loss tangent 1/Qi = (1.5 +- 0.1)e-5 across three geometries
+  qubits: []
+  gates: []
+  readout: []

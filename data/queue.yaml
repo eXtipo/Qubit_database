@@ -10225,30 +10225,33 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2203.09592'
   kind: experiment
   priority: 3
+  record: zotova2023_compact
 - id: '2210.04793'
   title: Transmon-qubit readout using in-situ bifurcation amplification in the mesoscopic regime
   type: preprint
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2210.04793'
   kind: experiment
   priority: 3
+  record: dassonneville2023_transmon
 - id: '2301.10306'
   title: Two-Level Systems in Nucleated and Non-Nucleated Epitaxial alpha-Tantalum films
   type: preprint
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2301.10306'
   kind: experiment
   priority: 3
+  record: alegria2023_two
 - id: '2306.02356'
   title: Characterizing Niobium Nitride Superconducting Microwave Coplanar Waveguide Resonator Array for
     Circuit Quantum Electrodynamics in Extreme Conditions

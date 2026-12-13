@@ -1,0 +1,65 @@
+paper:
+  key: dassonneville2023_transmon
+  title: Transmon-qubit readout using an <i>in situ</i> bifurcation amplification in the mesoscopic regime
+  authors:
+  - R. Dassonneville
+  - T. Ramos
+  - V. Milchakov
+  - C. Mori
+  - L. Planat
+  - F. Foroughi
+  - C. Naud
+  - W. Hasch-Guichard
+  - J.J. García-Ripoll
+  - N. Roch
+  - O. Buisson
+  year: 2023
+  journal: Physical Review Applied
+  publication_date: 2023-10-19
+  arxiv: '2210.04793'
+  arxiv_date: 2022-10-10
+  doi: 10.1103/physrevapplied.20.044050
+  institutions:
+  - Institut Neel, CNRS Grenoble
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1); 1 readout entry. Sources: Sec. Hamiltonian/system
+      description; Sec. Readout fidelity (Fig. 4). Interpretations and values not entered are noted in the field-level
+      notes.'
+devices:
+- id: D1
+  description: Transmon molecule (qubit mode + flux-tunable ancilla mode with non-perturbative cross-Kerr) on intrinsic
+    Si in a 3D copper cavity; latching readout via in-situ bifurcation of the upper polariton, no external quantum-limited
+    amplifier
+  materials: {substrate: silicon, substrate_detail: intrinsic}
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 6.283
+    coherence:
+    - quantity: T1
+      value_us: 3.0
+      stat: typical
+      notes: '"T2, T1 ~ 3 us" (approximate)'
+      source: {kind: text, location: Sec. Hamiltonian/system description}
+    source: {kind: text, location: Sec. Hamiltonian/system description}
+    notes: qubit mode of a transmon molecule; T2 also ~3 us (type not specified, not entered)
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.986
+    definition: assignment
+    stat: best
+    duration_ns: 500.0
+    method: other:polariton bifurcation
+    multiplexed: false
+    source: {kind: text, location: Sec. Readout fidelity (Fig. 4)}
+    notes: F = 1 - [P(e|g)+P(g|e)]/2 with heralding; 500 ns square pulse; no JPA
+  gates: []
+  resonators: []

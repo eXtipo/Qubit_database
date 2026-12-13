@@ -1,0 +1,69 @@
+paper:
+  key: zotova2023_compact
+  title: Compact Superconducting Microwave Resonators Based on <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"
+    display="inline" overflow="scroll"><mml:msub><mml:mtext>Al-AlO</mml:mtext><mml:mi>x</mml:mi></mml:msub></mml:math>
+    -Al Capacitors
+  authors:
+  - Julia Zotova
+  - Rui Wang
+  - Alexander Semenov
+  - Yu Zhou
+  - Ivan Khrapach
+  - Akiyoshi Tomonaga
+  - Oleg Astafiev
+  - Jaw-Shen Tsai
+  year: 2023
+  journal: Physical Review Applied
+  publication_date: 2023-04-24
+  arxiv: '2203.09592'
+  arxiv_date: 2022-03-17
+  doi: 10.1103/physrevapplied.19.044067
+  institutions:
+  - Moscow Institute of Physics and Technology
+  - Tokyo University of Science
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 resonator entries. Sources: Abstract; conclusion. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Lumped-element resonators (0.04 mm^2) with Al/AlOx/Al parallel-plate capacitors (multi-layer 1 nm
+    Al + 1 atm oxidation stack) and Nb wiring on silicon
+  materials:
+    substrate: silicon
+    base_metal: Nb
+    base_thickness_nm: 50.0
+    etch: dry_rie
+    fab_notes: 'PPC: 50 nm e-beam evaporated Al bottom electrode, AlOx dielectric built from repeated 1 nm Al evaporation
+      + pure-O2 oxidation at 1 atm (Plassys MEB550S3), Al top electrode; CPW and inductor wire RIE-etched from 50
+      nm Nb'
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 10.0}
+  resonators:
+  - id: PPC-best
+    geometry: lumped
+    Qi_low_power: 8000.0
+    n_photon_low: 1.0
+    stat: best
+    n_resonators: 10
+    temperature_mK: 10.0
+    source: {kind: text, location: Abstract; conclusion}
+    notes: 'range over 10 resonators (7.3-13.1 GHz): Qi 1e3-8e3 at single photon, 2e4-4.5e4 at ~1e5 photons; high-power
+      extremes not attributed to specific resonators'
+  - id: PPC-worst
+    geometry: lumped
+    Qi_low_power: 1000.0
+    n_photon_low: 1.0
+    stat: worst
+    n_resonators: 10
+    temperature_mK: 10.0
+    source: {kind: text, location: Abstract; conclusion}
+    notes: 'range over 10 resonators (7.3-13.1 GHz): Qi 1e3-8e3 at single photon, 2e4-4.5e4 at ~1e5 photons; high-power
+      extremes not attributed to specific resonators'
+  qubits: []
+  gates: []
+  readout: []
