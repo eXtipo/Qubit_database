@@ -1,0 +1,98 @@
+paper:
+  key: sun2026_demonstration
+  title: Demonstration of a Qubit Control Scheme Compatible with Superconducting Digital Signals
+  authors:
+  - Chenyin Sun
+  - Yu Xu
+  - Zihua Chen
+  - Dayu Li
+  - Tianzuo Sun
+  - Chen Zha
+  - Yuan Li
+  - Jin Lin
+  - Lei Jiang
+  - Tao Rong
+  - Tao Jiang
+  - Shaoyu Zhan
+  - Xueshen Wang
+  - Shijian Wang
+  - Wenhui Cao
+  - Yeru Wang
+  - Xiaomin Wang
+  - Ming Gong
+  - Yulin Wu
+  - Yuhuai Li
+  - Gang Wu
+  - Hui Deng
+  - Kai Yan
+  - Sirui Cao
+  - Futian Liang
+  - Fusheng Chen
+  - Qingling Zhu
+  - Yangsen Ye
+  - Hao Rong
+  - Shaojun Guo
+  - Haoran Qian
+  - Haibin Zhang
+  - Yisen Hu
+  - Shaowei Li
+  - Jinjin Li
+  - Cheng-Zhi Peng
+  - Xiaobo Zhu
+  - Jian-Wei Pan
+  year: 2026
+  arxiv: '2611.22166'
+  arxiv_date: 2026-11-17
+  institutions:
+  - University of Science and Technology of China
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries; 2 gate entries (CZ, X90). Sources: Sec.
+      Experiment; Abstract; Sec. Single-qubit gate; Sec. CZ gate (Fig. 3). Interpretations and values not entered
+      are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Two tunable transmons with a tunable coupler controlled by SFQ-compatible bipolar high-speed pulse
+    sequences
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    source: {kind: text, location: Sec. Experiment}
+    coherence: []
+    notes: qubit parameters not tabulated in text
+  - id: Q2
+    type: transmon
+    source: {kind: text, location: Sec. Experiment}
+    coherence: []
+  gates:
+  - kind: single
+    name: X90
+    qubits: []
+    fidelity: 0.9994
+    stat: mean
+    method: xeb
+    duration_ns: 40.0
+    source: {kind: text, location: Abstract; Sec. Single-qubit gate}
+    notes: R(phi, pi/2) gates from encoded bipolar high-speed pulse sequences (SFQ-compatible digital control emulated
+      by 25 GSa/s AWG); average XEB-derived fidelity
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9963
+    uncertainty: 0.0002
+    stat: single
+    method: xeb
+    mechanism: tunable_coupler
+    source: {kind: text, location: Sec. CZ gate (Fig. 3)}
+    notes: coupler Z pulse from encoded bipolar pulse sequence; XEB with single-qubit Pauli errors subtracted to
+      first order
+  readout: []
+  resonators: []

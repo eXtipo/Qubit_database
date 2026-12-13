@@ -10829,20 +10829,22 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2505.08606'
   kind: experiment
   priority: 3
+  reason: gate fidelities only simulated
 - id: '2604.08861'
   title: Crosstalk-robust superconducting two-qubit geometric gates using tunable couplers
   type: preprint
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2604.08861'
   kind: experiment
   priority: 3
+  reason: theory
 - id: '2606.13010'
   title: 'QuBE/Qubex: an integrated hardware-software system for superconducting qubit experiments with
     broadband control'
@@ -10874,10 +10876,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '2608.24084'
   kind: experiment
   priority: 3
+  reason: compilation/state-preparation study; device metrics deferred to another reference
 - id: '2604.05048'
   title: Unlocking a fast adiabatic CZ gate and exact residual $ZZ$ cancellation between fixed-frequency
     transmons using a floating tunable coupler
@@ -10930,10 +10933,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2611.22166'
   kind: experiment
   priority: 3
+  record: sun2026_demonstration
 - id: '2502.03612'
   title: Efficient Implementation of Arbitrary Two-Qubit Gates via Unified Control
   type: preprint
