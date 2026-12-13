@@ -10876,10 +10876,11 @@
   collections:
   - arxiv-search-5
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2604.05048'
   kind: experiment
   priority: 3
+  record: chen2026_unlocking
 - id: '2607.01422'
   title: High-Precision Calibration Workflow Achieves Above $99.9\%$ CZ Gate Fidelity on a Scalable Superconducting
     Processor

@@ -1,0 +1,168 @@
+paper:
+  key: chen2026_unlocking
+  title: Unlocking a fast adiabatic CZ gate and exact residual $ZZ$ cancellation between fixed-frequency transmons
+    using a floating tunable coupler
+  authors:
+  - Angela Q. Chen
+  - Sarah Strong
+  - Xian Wu
+  - Stefano Poletto
+  year: 2026
+  arxiv: '2604.05048'
+  arxiv_date: 2026-04-06
+  institutions:
+  - Rigetti Computing
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 2 qubit entries (T1, T2_echo, T2_star); 6 gate entries
+      (CZ, clifford); 2 readout entries. Sources: Table S1 (idling parameters); Supplement (coherence during benchmarking
+      run); Abstract; Sec. Benchmarking; Supplement Monte Carlo; Supplement Sec. 36-qubit devices (Fig. S18d). Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: 2Q
+  description: Two fixed-frequency transmons (frequencies set by alternating-bias-assisted annealing) with a symmetric
+    floating tunable coupler
+  materials: {}
+  environment: {architecture: 2d_planar, magnetic_shielding: true}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.588
+    source: {kind: table, location: Table S1 (idling parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 81.4
+      stat: median
+      time_averaged: true
+      notes: median over the benchmarking run at idle
+      source: {kind: text, location: Supplement (coherence during benchmarking run)}
+    - quantity: T2_star
+      value_us: 49.7
+      stat: median
+      time_averaged: true
+      notes: median over run
+      source: {kind: text, location: Supplement (coherence during benchmarking run)}
+    - quantity: T2_echo
+      value_us: 111.1
+      stat: median
+      time_averaged: true
+      notes: median over run
+      source: {kind: text, location: Supplement (coherence during benchmarking run)}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.686
+    source: {kind: table, location: Table S1 (idling parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 91.2
+      stat: median
+      time_averaged: true
+      notes: median over the benchmarking run at idle
+      source: {kind: text, location: Supplement (coherence during benchmarking run)}
+    - quantity: T2_star
+      value_us: 89.5
+      stat: median
+      time_averaged: true
+      notes: median over run
+      source: {kind: text, location: Supplement (coherence during benchmarking run)}
+    - quantity: T2_echo
+      value_us: 124.8
+      stat: median
+      time_averaged: true
+      notes: median over run
+      source: {kind: text, location: Supplement (coherence during benchmarking run)}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - Q1
+    fidelity: 0.9996
+    stat: single
+    method: rb
+    duration_ns: 60.0
+    source: {kind: table, location: Table S1 (idling parameters)}
+    notes: isolated 1Q RB at selected coupler bias
+  - kind: single
+    name: clifford
+    qubits:
+    - Q1
+    fidelity: 0.9995
+    stat: single
+    method: simultaneous_rb
+    duration_ns: 60.0
+    source: {kind: table, location: Table S1 (idling parameters)}
+    notes: simultaneous 1Q RB at selected coupler bias
+  - kind: single
+    name: clifford
+    qubits:
+    - Q2
+    fidelity: 0.9996
+    stat: single
+    method: rb
+    duration_ns: 36.0
+    source: {kind: table, location: Table S1 (idling parameters)}
+    notes: isolated 1Q RB at selected coupler bias
+  - kind: single
+    name: clifford
+    qubits:
+    - Q2
+    fidelity: 0.9996
+    stat: single
+    method: simultaneous_rb
+    duration_ns: 36.0
+    source: {kind: table, location: Table S1 (idling parameters)}
+    notes: simultaneous 1Q RB at selected coupler bias
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.99927
+    uncertainty: 0.00015
+    stat: best
+    method: irb
+    duration_ns: 24.0
+    mechanism: tunable_coupler
+    coupler: symmetric floating tunable coupler
+    source: {kind: text, location: Abstract; Sec. Benchmarking; Supplement Monte Carlo}
+    notes: adiabatic CZ via coupler pulse; MLE fit, 95% CI [99.897, 99.957]%
+  readout:
+  - qubits:
+    - Q1
+    fidelity: 0.85
+    definition: other
+    stat: single
+    source: {kind: table, location: Table S1 (idling parameters)}
+    notes: '"Readout fidelity" (definition not given); coupler moved off ZZ=0 to improve simultaneous readout'
+  - qubits:
+    - Q2
+    fidelity: 0.94
+    definition: other
+    stat: single
+    source: {kind: table, location: Table S1 (idling parameters)}
+    notes: '"Readout fidelity" (definition not given)'
+  resonators: []
+- id: Cepheus-1-36Q-2
+  description: 36-qubit chiplet device (four 9-qubit chiplets), adiabatic CZ with floating tunable couplers
+  materials: {}
+  environment: {architecture: 2d_planar}
+  gates:
+  - kind: two
+    name: CZ
+    qubits: []
+    fidelity: 0.9948
+    stat: median
+    method: rb
+    mechanism: tunable_coupler
+    source: {kind: text, location: Supplement Sec. 36-qubit devices (Fig. S18d)}
+    notes: median CZ fidelity over 55 edges from standard RB error per CZ; gate times 40-144 ns; Cepheus-1-36Q (first
+      device) median 2Q RB fidelity 98.42% over 56 edges
+  qubits: []
+  readout: []
+  resonators: []
