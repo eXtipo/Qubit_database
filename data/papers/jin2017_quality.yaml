@@ -1,0 +1,89 @@
+paper:
+  key: jin2017_quality
+  title: High Quality Stepped-Impedance Resonators Suitable for Circuit-QED Measurement of Superconducting Artificial
+    Atoms
+  authors:
+  - Yirong Jin
+  - Hui Deng
+  - Xueyi Guo
+  - Yarui Zheng
+  - Keqiang Huang
+  - Luhui Ning
+  - Dongning Zheng
+  year: 2017
+  journal: IEEE Transactions on Applied Superconductivity
+  arxiv: '1610.02474'
+  arxiv_date: 2016-10-08
+  doi: 10.1109/tasc.2017.2663382
+  institutions:
+  - Institute of Physics, Chinese Academy of Sciences
+  purpose:
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv PDF (no LaTeX source). Transcribed 2 device(s): 3 resonator entries. Sources: Sec. III (Fig. 5);
+      Sec. III (Fig. 6). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: 'Device I: 8 stepped-impedance CPW resonators (R=0.54) and 2 uniform CPW resonators on one chip,
+    hanger-coupled (Qc ~2e5)'
+  materials:
+    substrate: sapphire
+    substrate_detail: C-plane
+    base_metal: Al
+    base_thickness_nm: 100.0
+    deposition: ebeam_evaporation
+    etch: wet
+    fab_notes: UHV e-beam evaporation (~1e-9 Torr) at ~1 nm/s; single-step e-beam lithography of all features, wet
+      etch
+  environment: {architecture: 2d_planar, magnetic_shielding: true, mxc_temperature_mK: 10.0}
+  resonators:
+  - id: SIR
+    geometry: cpw
+    Qi_low_power: 500000.0
+    n_photon_low: 1.0
+    stat: typical
+    n_resonators: 8
+    temperature_mK: 10.0
+    source: {kind: text, location: Sec. III (Fig. 5)}
+    notes: '"keep on the level of half-million" at single-photon level; high-power Qi 6-10e5 for SIRs and UIRs'
+  - id: UIR
+    geometry: cpw
+    Qi_low_power: 200000.0
+    n_photon_low: 1.0
+    stat: typical
+    n_resonators: 2
+    temperature_mK: 10.0
+    source: {kind: text, location: Sec. III (Fig. 5)}
+    notes: UIRs degrade to about 2e5 at single-photon level; high-power 6-10e5
+  qubits: []
+  gates: []
+  readout: []
+- id: D2
+  description: 'Device II: 5 stepped-impedance readout resonators (R=0.41) coupled to a ~300 MHz bandpass filter
+    (Qc 2-10e3)'
+  materials:
+    substrate: sapphire
+    substrate_detail: C-plane
+    base_metal: Al
+    base_thickness_nm: 100.0
+    deposition: ebeam_evaporation
+    etch: wet
+    fab_notes: UHV e-beam evaporation (~1e-9 Torr) at ~1 nm/s; single-step e-beam lithography of all features, wet
+      etch
+  environment: {architecture: 2d_planar, magnetic_shielding: true, mxc_temperature_mK: 10.0}
+  resonators:
+  - id: SIR
+    geometry: cpw
+    Qi_low_power: 500000.0
+    n_photon_low: 1.0
+    stat: typical
+    n_resonators: 5
+    temperature_mK: 10.0
+    source: {kind: text, location: Sec. III (Fig. 6)}
+    notes: '"still about half million in the quantum region"; extremely high Qi at high power (not quoted)'
+  qubits: []
+  gates: []
+  readout: []

@@ -10098,10 +10098,11 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1403.4565'
   kind: experiment
   priority: 3
+  reason: theory (fluxonium dynamics analysis)
 - id: '1610.02474'
   title: High Quality Stepped-Impedance Resonators Suitable for Circuit-QED Measurement of Superconducting
     Artificial Atoms
@@ -10109,20 +10110,22 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1610.02474'
   kind: experiment
   priority: 3
+  record: jin2017_quality
 - id: '1901.07211'
   title: Multiplexed readout of four qubits in 3D cQED architecture using broadband JPA
   type: preprint
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1901.07211'
   kind: experiment
   priority: 3
+  record: kundu2019_multiplexed
 - id: '2008.07411'
   title: High-fidelity controlled-Z gate with maximal intermediate leakage operating at the speed limit
     in a superconducting quantum processor
@@ -10130,10 +10133,11 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2008.07411'
   kind: experiment
   priority: 3
+  record: negirneac2021_fidelity
 - id: '2011.02634'
   title: 'Fast logic with slow qubits: microwave-activated controlled-Z gate on low-frequency fluxoniums'
   type: preprint
