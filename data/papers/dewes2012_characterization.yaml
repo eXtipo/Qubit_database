@@ -1,0 +1,82 @@
+paper:
+  key: dewes2012_characterization
+  title: Characterization of a Two-Transmon Processor with Individual Single-Shot Qubit Readout
+  authors:
+  - A. Dewes
+  - F. R. Ong
+  - V. Schmitt
+  - R. Lauro
+  - N. Boulant
+  - P. Bertet
+  - D. Vion
+  - D. Esteve
+  year: 2012
+  journal: Physical Review Letters
+  publication_date: 2012-02-02
+  arxiv: '1109.6735'
+  arxiv_date: 2011-09-30
+  doi: 10.1103/physrevlett.108.057002
+  institutions:
+  - CEA Saclay
+  purpose:
+  - gates
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1); 1 gate entry (sqrt_iSWAP). Sources:
+      main text (Fig. 2 discussion); Abstract; QPT section (Fig. 4). Interpretations and values not entered are
+      noted in the field-level notes.'
+devices:
+- id: D1
+  description: Two capacitively coupled flux-tunable transmons, each with a nonlinear (JBA-type) readout resonator
+    for single-shot readout; sqrt(iSWAP) by resonant exchange
+  materials:
+    substrate: silicon
+    substrate_detail: oxidized (50 nm SiO2)
+    base_metal: Nb
+    base_thickness_nm: 150.0
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    fab_notes: Nb resonators and flux lines, SF6 dry etch; Al junctions with Ar-O2 oxidation
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: QI
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.247
+    coherence:
+    - quantity: T1
+      value_us: 0.436
+      stat: single
+      source: {kind: text, location: main text (Fig. 2 discussion)}
+    source: {kind: text, location: main text (Fig. 2 discussion)}
+    notes: manipulation point M_I; fitted effective pure dephasing T_phi = 2.0 us (fit parameter, not entered)
+  - id: QII
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.125
+    coherence:
+    - quantity: T1
+      value_us: 0.52
+      stat: single
+      source: {kind: text, location: main text (Fig. 2 discussion)}
+    source: {kind: text, location: main text (Fig. 2 discussion)}
+    notes: manipulation/coupling point; fitted effective T_phi = 2.0 us
+  gates:
+  - kind: two
+    name: sqrt_iSWAP
+    qubits:
+    - QI
+    - QII
+    fidelity: 0.92
+    stat: single
+    method: process_tomography
+    mechanism: flux_tuned_direct
+    coupler: fixed capacitive
+    source: {kind: text, location: Abstract; QPT section (Fig. 4)}
+    notes: converted from QPT process fidelity F_p = Tr(chi chi_id) = 0.90 via F_avg = (dF_p+1)/(d+1), d=4; readout-corrected
+  readout: []
+  resonators: []

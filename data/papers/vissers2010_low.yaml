@@ -1,0 +1,86 @@
+paper:
+  key: vissers2010_low
+  title: Low loss superconducting titanium nitride coplanar waveguide resonators
+  authors:
+  - M. R. Vissers
+  - J. Gao
+  - D. S. Wisbey
+  - D. A. Hite
+  - C. C. Tsuei
+  - A. D. Corcoles
+  - M. Steffen
+  - D. P. Pappas
+  year: 2010
+  journal: Applied Physics Letters
+  publication_date: 2010-12-09
+  arxiv: '1007.5096'
+  arxiv_date: 2010-07-29
+  doi: 10.1063/1.3517252
+  institutions:
+  - NIST
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 2 resonator entries. Sources: Abstract; main text; main
+      text (room-temperature growth). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: HT
+  description: TiN CPW resonators (3 um center, 2 um gap) from (200)-textured TiN grown at 500 C on H:i-Si (thin
+    ~2 nm SiN formed in situ)
+  materials:
+    substrate: silicon
+    substrate_detail: H-terminated intrinsic Si(100), >15 kOhm cm
+    substrate_treatment:
+    - hf_dip
+    base_metal: TiN
+    base_thickness_nm: 40.0
+    deposition: sputtering
+    deposition_temperature_C: 500.0
+    etch: dry_rie
+    fab_notes: reactive DC sputtering (Ar:N2 3:2, 5 mTorr); SF6 RIE; -100 V substrate bias; ~2 nm SiN forms on hot
+      Si before deposition
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 800000.0
+    Qi_high_power: 10000000.0
+    center_width_um: 3.0
+    gap_um: 2.0
+    stat: best
+    source: {kind: text, location: Abstract; main text}
+    notes: '"Qi higher than 1e7" at high power (lower bound, best resonators); single-photon Qi "up to 8e5"; Qc
+      5e5-5e6; thicker SiN buffers reduce low-power Qi'
+  qubits: []
+  gates: []
+  readout: []
+- id: RT
+  description: Same geometry, TiN grown at room temperature on Si (predominantly (111) texture)
+  materials:
+    substrate: silicon
+    substrate_detail: H-terminated intrinsic Si(100), >15 kOhm cm
+    substrate_treatment:
+    - hf_dip
+    base_metal: TiN
+    base_thickness_nm: 40.0
+    deposition: sputtering
+    deposition_temperature_C: 20.0
+    etch: dry_rie
+    fab_notes: reactive DC sputtering (Ar:N2 3:2, 5 mTorr); SF6 RIE; room-temperature growth
+  environment: {}
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 225000.0
+    Qi_high_power: 400000.0
+    center_width_um: 3.0
+    gap_um: 2.0
+    stat: single
+    source: {kind: text, location: main text (room-temperature growth)}
+  qubits: []
+  gates: []
+  readout: []

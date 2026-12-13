@@ -10054,40 +10054,44 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1005.3436'
   kind: experiment
   priority: 3
+  reason: same title as existing record mallet2009_single (arXiv 1005.5615); not re-extracted
 - id: '1007.5096'
   title: Low Loss Superconducting Titanium Nitride Coplanar Waveguide Resonators
   type: preprint
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1007.5096'
   kind: experiment
   priority: 3
+  record: vissers2010_low
 - id: '1109.6735'
   title: Characterization of a two-transmon processor with individual single-shot qubit readout
   type: preprint
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1109.6735'
   kind: experiment
   priority: 3
+  record: dewes2012_characterization
 - id: '1401.5184'
   title: High fidelity single-shot readout of a transmon qubit using a SLUG μwave amplifier
   type: preprint
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1401.5184'
   kind: experiment
   priority: 3
+  record: liu2014_fidelity
 - id: '1403.4565'
   title: Coherent dynamics in long fluxonium qubits
   type: preprint

@@ -1,0 +1,74 @@
+paper:
+  key: liu2014_fidelity
+  title: High fidelity readout of a transmon qubit using a superconducting low-inductance undulatory galvanometer
+    microwave amplifier
+  authors:
+  - Yanbing Liu
+  - Srikanth J Srinivasan
+  - D Hover
+  - Shaojiang Zhu
+  - R McDermott
+  - A A Houck
+  year: 2014
+  journal: New Journal of Physics
+  publication_date: 2014-11-04
+  arxiv: '1401.5184'
+  arxiv_date: 2014-01-21
+  doi: 10.1088/1367-2630/16/11/113008
+  institutions:
+  - Princeton University
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star); 2 readout entries. Sources:
+      Sec. Device; Abstract; main text; Abstract. Interpretations and values not entered are noted in the field-level
+      notes.'
+devices:
+- id: D1
+  description: Fixed-frequency transmon in a cavity (8.081 GHz, kappa/2pi 10 MHz) read out with a DC-biased SLUG
+    amplifier (no JPA)
+  materials: {}
+  environment: {}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.0353
+    anharmonicity_MHz: -233.0
+    coherence:
+    - quantity: T1
+      value_us: 2.8
+      stat: single
+      source: {kind: text, location: Sec. Device}
+    - quantity: T2_star
+      value_us: 2.0
+      stat: single
+      source: {kind: text, location: Sec. Device}
+    source: {kind: text, location: Sec. Device}
+    notes: anharmonicity quoted as alpha = 233 MHz (magnitude; sign negated for transmon)
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.919
+    definition: other
+    stat: best
+    duration_ns: 200.0
+    method: dispersive
+    multiplexed: false
+    source: {kind: abstract, location: Abstract; main text}
+    notes: '"combined preparation and readout fidelity" (exact formula not stated); SLUG amplifier, 200 ns integration'
+  - qubits:
+    - Q
+    fidelity: 0.943
+    definition: other
+    stat: best
+    duration_ns: 200.0
+    method: dispersive
+    multiplexed: false
+    source: {kind: abstract, location: Abstract}
+    notes: with post-selection removing heating-induced preparation errors
+  gates: []
+  resonators: []
