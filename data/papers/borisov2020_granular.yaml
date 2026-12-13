@@ -1,0 +1,57 @@
+paper:
+  key: borisov2020_granular
+  title: Superconducting granular aluminum resonators resilient to magnetic fields up to 1 Tesla
+  authors:
+  - K. Borisov
+  - D. Rieger
+  - P. Winkel
+  - F. Henriques
+  - F. Valenti
+  - A. Ionita
+  - M. Wessbecher
+  - M. Spiecker
+  - D. Gusenkova
+  - I. M. Pop
+  - W. Wernsdorfer
+  year: 2020
+  journal: Applied Physics Letters
+  publication_date: 2020-09-25
+  arxiv: '2006.05171'
+  arxiv_date: 2020-06-09
+  doi: 10.1063/5.0018012
+  institutions:
+  - Karlsruhe Institute of Technology
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: Abstract; Results (Fig. 2b).
+      Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Granular-aluminum lambda/2 resonators on sapphire measured in rectangular and cylindrical waveguides
+    under in-plane magnetic field
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: other:granular Al
+    deposition: ebeam_evaporation
+    superinductor: granular_al
+    fab_notes: Al e-beam evaporated in partial O2 pressure; optical lithography
+  environment: {architecture: 3d_cavity}
+  resonators:
+  - id: grAl-lambda2
+    geometry: other:lambda/2 grAl stripline in waveguide
+    Qi_low_power: 100000.0
+    n_photon_low: 1.0
+    stat: worst
+    source: {kind: text, location: Abstract; Results (Fig. 2b)}
+    n_resonators: 3
+    notes: 'lower bound: Qi > 1e5 at single photon maintained up to B_par = 0.65 T (rectangular waveguide) and 1.2
+      T (cylindrical waveguide); f_r 6.7-7.8 GHz; Lk 1.2-1.4 nH/sq'
+  qubits: []
+  gates: []
+  readout: []

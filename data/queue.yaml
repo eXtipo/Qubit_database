@@ -10538,20 +10538,22 @@
   collections:
   - arxiv-search-4
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1308.1743'
   kind: experiment
   priority: 3
+  record: minev2013_planar
 - id: '2006.05171'
   title: Superconducting granular aluminum resonators resilient to magnetic fields up to 1 Tesla
   type: preprint
   collections:
   - arxiv-search-4
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2006.05171'
   kind: experiment
   priority: 3
+  record: borisov2020_granular
 - id: '2506.22620'
   title: A scanning resonator for probing quantum coherent devices
   type: preprint

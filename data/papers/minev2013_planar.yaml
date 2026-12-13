@@ -1,0 +1,48 @@
+paper:
+  key: minev2013_planar
+  title: Planar superconducting whispering gallery mode resonators
+  authors:
+  - Z. K. Minev
+  - I. M. Pop
+  - M. H. Devoret
+  year: 2013
+  journal: Applied Physics Letters
+  publication_date: 2013-10-03
+  arxiv: '1308.1743'
+  arxiv_date: 2013-08-08
+  doi: 10.1063/1.4824201
+  institutions:
+  - Yale University
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: Abstract; Fig. 2b. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Planar whispering-gallery-mode ring resonator (two stacked Al rings on sapphire) in a 5N5 Al holder
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    base_thickness_nm: 300.0
+    deposition: ebeam_evaporation
+    etch: liftoff
+    fab_notes: two Al rings on separate sapphire wafers, separated by 200 um sapphire spacers, bonded with PMMA;
+      e-beam lithography with PMMA/MMA bilayer
+  environment: {architecture: 'other:2.5D stacked wafers in Al enclosure', mxc_temperature_mK: 15.0}
+  resonators:
+  - id: D_perp
+    geometry: other:whispering-gallery ring (2.5D)
+    Qi_low_power: 3400000.0
+    n_photon_low: 1.0
+    stat: best
+    temperature_mK: 15.0
+    source: {kind: text, location: Abstract; Fig. 2b}
+    notes: differential D-perp mode, 98% energy in vacuum; power independent; ring-down T1 = 180 us; no TLS signature
+  qubits: []
+  gates: []
+  readout: []
