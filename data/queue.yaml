@@ -11172,7 +11172,8 @@
   arxiv: '2002.07560'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: theory/simulation
 - id: '2406.14967'
   title: Magnon-mediated quantum gates for superconducting qubits
   type: preprint
@@ -11522,7 +11523,8 @@
   arxiv: '1912.10721'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: li2020_tunable
 - id: '2503.03053'
   title: Capacitively Shunted Double-Transmon Coupler Realizing Bias-Free Idling and High-Fidelity CZ
     Gate
@@ -11591,4 +11593,5 @@
   arxiv: '2611.09105'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: gate fidelities from simulation only
