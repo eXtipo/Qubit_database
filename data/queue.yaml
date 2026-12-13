@@ -10349,20 +10349,22 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2604.16292'
   kind: experiment
   priority: 3
+  record: hung2026_fast
 - id: '2604.08672'
   title: Hardware-Efficient Erasure Qubits With Superconducting Transmon Qutrits
   type: preprint
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2604.08672'
   kind: experiment
   priority: 3
+  record: liu2026_hardware
 - id: '2606.20317'
   title: Highly crystalline superconducting TiN resonators grown on thermally reconstructed sapphire
   type: preprint

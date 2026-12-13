@@ -1,0 +1,218 @@
+paper:
+  key: liu2026_hardware
+  title: Hardware-Efficient Erasure Qubits With Superconducting Transmon Qutrits
+  authors:
+  - Bao-Jie Liu
+  - Ying-Ying Wang
+  - Yu-Xin Wang
+  - Manthan Badbaria
+  - Shruti Puri
+  - Chen Wang
+  year: 2026
+  arxiv: '2604.08672'
+  arxiv_date: 2026-04-09
+  institutions:
+  - University of Massachusetts Amherst
+  - University of Maryland
+  - Yale University
+  purpose:
+  - qec
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 3 device(s): 7 qubit entries (T1, T2_echo, T2_star); 1 gate entry (clifford).
+      Sources: Table S1 (device parameters); main text (Figs. 3-4). Interpretations and values not entered are noted
+      in the field-level notes.'
+devices:
+- id: A
+  description: 'Device A: two data transmons (operated as g-f qutrit erasure qubits) coupled to a flux-tunable ancilla
+    transmon for mid-circuit erasure detection'
+  materials: {}
+  environment: {}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.239
+    anharmonicity_MHz: -180.0
+    coherence:
+    - quantity: T1
+      range_us:
+      - 30.0
+      - 70.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    - quantity: T2_star
+      range_us:
+      - 20.0
+      - 30.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    - quantity: T2_echo
+      range_us:
+      - 20.0
+      - 40.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    source: {kind: supplement, location: Table S1 (device parameters)}
+    notes: ranges of g-e coherence over time; operating-point frequency; anharmonicity quoted as magnitude
+  - id: Qa
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.472
+    anharmonicity_MHz: -183.0
+    coherence:
+    - quantity: T1
+      range_us:
+      - 15.0
+      - 20.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    - quantity: T2_star
+      range_us:
+      - 10.0
+      - 25.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    - quantity: T2_echo
+      value_us: 17.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    source: {kind: supplement, location: Table S1 (device parameters)}
+    notes: ranges of g-e coherence over time; operating-point frequency; anharmonicity quoted as magnitude
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.252
+    anharmonicity_MHz: -180.0
+    coherence:
+    - quantity: T1
+      range_us:
+      - 15.0
+      - 25.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    - quantity: T2_star
+      range_us:
+      - 10.0
+      - 25.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    - quantity: T2_echo
+      range_us:
+      - 20.0
+      - 30.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    source: {kind: supplement, location: Table S1 (device parameters)}
+    notes: ranges of g-e coherence over time; operating-point frequency; anharmonicity quoted as magnitude
+  gates: []
+  readout: []
+  resonators: []
+- id: B
+  description: 'Device B: same layout (Q1-Qa-Q2) as device A'
+  materials: {}
+  environment: {}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.182
+    anharmonicity_MHz: -180.0
+    coherence:
+    - quantity: T1
+      range_us:
+      - 40.0
+      - 80.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    - quantity: T2_star
+      range_us:
+      - 40.0
+      - 80.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    - quantity: T2_echo
+      range_us:
+      - 50.0
+      - 90.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    source: {kind: supplement, location: Table S1 (device parameters)}
+    notes: ranges of g-e coherence over time; operating-point frequency; anharmonicity quoted as magnitude
+  - id: Qa
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.41
+    anharmonicity_MHz: -183.0
+    coherence:
+    - quantity: T1
+      range_us:
+      - 10.0
+      - 15.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    - quantity: T2_echo
+      range_us:
+      - 15.0
+      - 18.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    source: {kind: supplement, location: Table S1 (device parameters)}
+    notes: ranges of g-e coherence over time; operating-point frequency; anharmonicity quoted as magnitude
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.192
+    anharmonicity_MHz: -180.0
+    coherence:
+    - quantity: T1
+      range_us:
+      - 20.0
+      - 30.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    - quantity: T2_echo
+      value_us: 25.0
+      stat: typical
+      source: {kind: supplement, location: Table S1 (device parameters)}
+    source: {kind: supplement, location: Table S1 (device parameters)}
+    notes: ranges of g-e coherence over time; operating-point frequency; anharmonicity quoted as magnitude
+  gates: []
+  readout: []
+  resonators: []
+- id: logical
+  description: 'g-f erasure-qubit results (device A or B not specified in the text): logical qubit encoded in |g>,|f>
+    of a transmon with repeated erasure checks via ancilla'
+  materials: {}
+  environment: {}
+  qubits:
+  - id: L
+    type: other:transmon g-f erasure qubit
+    tunable: true
+    coherence:
+    - quantity: T1
+      value_us: 549.0
+      uncertainty_us: 56.0
+      stat: single
+      notes: bit-flip lifetime in code subspace post-selected on no erasure, |+Z> prepared; 610(46) us for |-Z>
+      source: {kind: text, location: main text (Figs. 3-4)}
+    source: {kind: text, location: main text (Figs. 3-4)}
+    notes: bare transmon T1_ge ~55 us, T2E_ge ~75 us; logical T2 > 300 us with erasure detection + XY4; erasure
+      lifetime 45 us
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - L
+    fidelity: 0.9947
+    stat: single
+    per_clifford: true
+    method: rb
+    source: {kind: text, location: main text (Figs. 3-4)}
+    notes: raw (no erasure post-selection) average Clifford error 5.3e-3 of the g-f logical qubit; with erasure
+      post-selection 7.6e-4 (physical gate error 4.1e-4)
+  readout: []
+  resonators: []

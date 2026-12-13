@@ -1,0 +1,77 @@
+paper:
+  key: hung2026_fast
+  title: Fast, High-Fidelity Erasure Detection of Dual-Rail Qubits with Symmetrically Coupled Readout
+  authors:
+  - Jimmy Shih-Chun Hung
+  - Arbel Haim
+  - Mouktik Raha
+  - Gihwan Kim
+  - Ziwen Huang
+  - Ming-Han Chou
+  - Mitch D'Ewart
+  - Erik Davis
+  - Anurag Mishra
+  - Patricio Arrangoiz Arriola
+  - Amirhossein Khalajhedayati
+  - David Hover
+  - Fernando G. S. L. Brandão
+  - Aashish A. Clerk
+  - Alex Retzker
+  - Harry Levine
+  - Oskar Painter
+  year: 2026
+  arxiv: '2604.16292'
+  arxiv_date: 2026-04-17
+  institutions:
+  - Amazon Center for Quantum Computing
+  purpose:
+  - readout
+  - qec
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_CPMG, T2_echo). Sources: Table (device
+      parameters at chi-matched point, App.). Interpretations and values not entered are noted in the field-level
+      notes.'
+devices:
+- id: D1
+  description: Dual-rail qubit from two resonant flux-tunable transmons (2.5-5.5 GHz), symmetrically coupled to
+    one readout resonator (chi-matched at 4.5 GHz) with single-mode Purcell filter; 384 ns erasure check
+  materials: {}
+  environment: {architecture: 2d_planar, purcell_filter: true}
+  qubits:
+  - id: DR
+    type: dual_rail
+    tunable: true
+    frequency_GHz: 4.5
+    coherence:
+    - quantity: T1
+      value_us: 2176.0
+      stat: median
+      notes: dual-rail logical T1, postselected against erasure; median of 779 measurements over 5 days
+      time_averaged: true
+      duration_h: 120.0
+      source: {kind: table, location: 'Table (device parameters at chi-matched point, App.)'}
+    - quantity: T2_echo
+      value_us: 471.0
+      stat: median
+      notes: CPMG-1; median of 809 measurements over 5 days
+      time_averaged: true
+      duration_h: 120.0
+      source: {kind: table, location: 'Table (device parameters at chi-matched point, App.)'}
+    - quantity: T2_CPMG
+      value_us: 1116.0
+      stat: median
+      notes: CPMG-16; median of 810 measurements over 5 days
+      time_averaged: true
+      duration_h: 120.0
+      n_pulses: 16
+      source: {kind: table, location: 'Table (device parameters at chi-matched point, App.)'}
+    source: {kind: table, location: 'Table (device parameters at chi-matched point, App.)'}
+    notes: operating (chi-matched) point 4.5 GHz; erasure lifetimes 27 us (|0_L>) and 24 us (|1_L>). Median X90
+      residual (erasure-postselected) error 9e-5 not entered as a gate fidelity because the erasure probability
+      per X90 is not tabulated; residual error per erasure check 6.0(2)e-4
+  gates: []
+  readout: []
+  resonators: []
