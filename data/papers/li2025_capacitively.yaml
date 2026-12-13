@@ -1,0 +1,101 @@
+paper:
+  key: li2025_capacitively
+  title: Capacitively shunted double-transmon coupler realizing bias-free idling and a high-fidelity CZ gate
+  authors:
+  - Rui Li
+  - Kentaro Kubo
+  - Yinghao Ho
+  - Zhiguang Yan
+  - Shinichi Inoue
+  - Yasunobu Nakamura
+  - Hayato Goto
+  year: 2025
+  journal: Physical Review Applied
+  publication_date: 2025-06-30
+  arxiv: '2503.03053'
+  arxiv_date: 2025-03-04
+  doi: 10.1103/l8tq-7sb3
+  institutions:
+  - RIKEN
+  - Toshiba
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_echo, T2_star); 2 gate entries
+      (CZ, average_1q). Sources: Table (device parameters); Sec. Results (Fig. 2c); Abstract; Sec. Results (Fig.
+      4e). Interpretations and values not entered are noted in the field-level notes.'
+  notes: Capacitively shunted DTC idles at zero flux (ZZ -35.4 kHz) without DC bias; biased net-zero CZ pulses reach
+    99.89 ± 0.01% (IRB incl. leakage), > 99.85% across 0-0.2 flux offsets; 1Q up to 99.985%.
+devices:
+- id: D1
+  description: Two fixed-frequency transmons coupled by a capacitively shunted double-transmon coupler (CSDTC),
+    TSV chip
+  materials: {}
+  environment: {architecture: tsv}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.945
+    anharmonicity_MHz: -175.0
+    source: {kind: table, location: Table (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 232.5
+      stat: single
+      source: {kind: table, location: Table (device parameters)}
+    - quantity: T2_star
+      value_us: 299.2
+      stat: single
+      source: {kind: table, location: Table (device parameters)}
+    - quantity: T2_echo
+      value_us: 316.0
+      stat: single
+      source: {kind: table, location: Table (device parameters)}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.443
+    anharmonicity_MHz: -208.0
+    source: {kind: table, location: Table (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 161.9
+      stat: single
+      source: {kind: table, location: Table (device parameters)}
+    - quantity: T2_star
+      value_us: 171.2
+      stat: single
+      source: {kind: table, location: Table (device parameters)}
+    - quantity: T2_echo
+      value_us: 202.3
+      stat: single
+      source: {kind: table, location: Table (device parameters)}
+  gates:
+  - kind: single
+    name: average_1q
+    qubits: []
+    fidelity: 0.99985
+    stat: best
+    method: rb
+    simultaneous: true
+    source: {kind: text, location: Sec. Results (Fig. 2c)}
+    notes: '"maintained up to 99.985%" at zero flux, simultaneous RB'
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9989
+    uncertainty: 0.0001
+    stat: best
+    method: irb
+    mechanism: tunable_coupler
+    coupler: capacitively shunted double-transmon coupler
+    source: {kind: text, location: Abstract; Sec. Results (Fig. 4e)}
+    notes: biased net-zero pulse; F = 1 - r_CZ - L1/4; > 99.85% at every bias in 0-0.2 flux quanta
+  readout: []
+  resonators: []

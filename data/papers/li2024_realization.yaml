@@ -1,0 +1,155 @@
+paper:
+  key: li2024_realization
+  title: Realization of High-Fidelity CZ Gate Based on a Double-Transmon Coupler
+  authors:
+  - Rui Li
+  - Kentaro Kubo
+  - Yinghao Ho
+  - Zhiguang Yan
+  - Yasunobu Nakamura
+  - Hayato Goto
+  year: 2024
+  journal: Physical Review X
+  publication_date: 2024-11-21
+  arxiv: '2402.18926'
+  arxiv_date: 2024-02-29
+  doi: 10.1103/physrevx.14.041050
+  institutions:
+  - RIKEN
+  - Toshiba
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_echo, T2_star); 4 gate entries
+      (CZ, average_1q); 2 readout entries. Sources: Table (device parameters); Table (qubit coherence), App. Measurement;
+      Sec. Single-qubit gates; Abstract; Sec. CZ gate; .... Interpretations and values not entered are noted in
+      the field-level notes.'
+  notes: 'First experimental double-transmon coupler (DTC): ZZ on/off ratio > 1e4, residual ZZ -6.3 kHz at idle;
+    48 ns CZ at 99.90 ± 0.01% (IRB incl. leakage) after RL pulse optimization; 1Q 99.98% simultaneous RB.'
+devices:
+- id: D1
+  description: Two fixed-frequency transmons coupled by a flux-tunable double-transmon coupler, Ta on Si with TSVs
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (>10 kOhm cm) Si(100)
+    base_metal: Ta
+    base_thickness_nm: 135.0
+    deposition: sputtering
+    deposition_temperature_C: 300.0
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    fab_notes: alpha-Ta sputtered at 300 C; CF4 RIE; organic remover + O2 plasma + HF clean before Dolan Al junctions;
+      Bosch-process TSVs metallized with Al
+  environment: {architecture: tsv}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.314
+    anharmonicity_MHz: -212.0
+    source: {kind: table, location: Table (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 228.6
+      uncertainty_us: 30.4
+      stat: single
+      source: {kind: table, location: 'Table (qubit coherence), App. Measurement'}
+    - quantity: T2_star
+      value_us: 132.4
+      uncertainty_us: 59.9
+      stat: single
+      source: {kind: table, location: 'Table (qubit coherence), App. Measurement'}
+    - quantity: T2_echo
+      value_us: 358.9
+      uncertainty_us: 47.0
+      stat: single
+      source: {kind: table, location: 'Table (qubit coherence), App. Measurement'}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.778
+    anharmonicity_MHz: -199.0
+    source: {kind: table, location: Table (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 205.3
+      uncertainty_us: 26.0
+      stat: single
+      source: {kind: table, location: 'Table (qubit coherence), App. Measurement'}
+    - quantity: T2_star
+      value_us: 62.4
+      uncertainty_us: 6.1
+      stat: single
+      source: {kind: table, location: 'Table (qubit coherence), App. Measurement'}
+    - quantity: T2_echo
+      value_us: 129.8
+      uncertainty_us: 13.3
+      stat: single
+      source: {kind: table, location: 'Table (qubit coherence), App. Measurement'}
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q1
+    fidelity: 0.99985
+    stat: single
+    method: rb
+    simultaneous: false
+    source: {kind: text, location: Sec. Single-qubit gates}
+    notes: 99.985% simultaneous as well
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q2
+    fidelity: 0.99981
+    stat: single
+    method: rb
+    simultaneous: false
+    source: {kind: text, location: Sec. Single-qubit gates}
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q2
+    fidelity: 0.99983
+    stat: single
+    method: rb
+    simultaneous: true
+    source: {kind: text, location: Sec. Single-qubit gates}
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.999
+    uncertainty: 0.0001
+    stat: single
+    method: irb
+    duration_ns: 48.0
+    mechanism: tunable_coupler
+    coupler: double-transmon coupler
+    source: {kind: text, location: Abstract; Sec. CZ gate}
+    notes: F = 1 - L1/d - r_CZ (leakage included); RL-optimized Z pulse; stable over 12 h
+  readout:
+  - qubits:
+    - Q1
+    fidelity: 0.986
+    definition: assignment
+    stat: single
+    method: dispersive
+    multiplexed: false
+    source: {kind: table, location: Table (qubit assignment probability matrix)}
+    notes: mean of P(0|0) = 0.9933 and P(1|1) = 0.9787 (three-state discrimination)
+  - qubits:
+    - Q2
+    fidelity: 0.98385
+    definition: assignment
+    stat: single
+    method: dispersive
+    multiplexed: false
+    source: {kind: table, location: Table (qubit assignment probability matrix)}
+    notes: mean of P(0|0) = 0.9973 and P(1|1) = 0.9704 (three-state discrimination)
+  resonators: []

@@ -1,0 +1,83 @@
+paper:
+  key: zhang2020_fidelity
+  title: High-fidelity superconducting quantum processors via laser-annealing of transmon qubits
+  authors:
+  - Eric J. Zhang
+  - Srikanth Srinivasan
+  - Neereja Sundaresan
+  - Daniela F. Bogorin
+  - Yves Martin
+  - Jared B. Hertzberg
+  - John Timmerwilke
+  - Emily J. Pritchett
+  - Jeng-Bang Yau
+  - Cindy Wang
+  - William Landers
+  - Eric P. Lewandowski
+  - Adinath Narasgond
+  - Sami Rosenblatt
+  - George A. Keefe
+  - Isaac Lauer
+  - Mary Beth Rothwell
+  - Douglas T. McClure
+  - Oliver E. Dial
+  - Jason S. Orcutt
+  - Markus Brink
+  - Jerry M. Chow
+  year: 2020
+  arxiv: '2012.08475'
+  arxiv_date: 2020-12-15
+  institutions:
+  - IBM T.J. Watson Research Center
+  purpose:
+  - fabrication
+  - processor
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 1 qubit entry (T1); 1 gate entry (CNOT). Sources: Sec.
+      Results; Abstract; Sec. Results (Fig. 4). Interpretations and values not entered are noted in the field-level
+      notes.'
+  notes: Laser annealing (LASIQ) trims fixed-frequency transmon junctions post-fabrication (18.5 MHz precision);
+    composite processors show mean T1 79 ± 16 us and T2 69 ± 26 us with no tuned/untuned difference; tuned 65-qubit
+    Hummingbird reaches median CNOT fidelity 98.7%.
+devices:
+- id: composite
+  description: Collection of partially LASIQ-tuned composite fixed-frequency transmon processors (coherence statistics)
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: aggregate
+    type: transmon
+    tunable: false
+    source: {kind: text, location: Sec. Results}
+    coherence:
+    - quantity: T1
+      value_us: 79.0
+      uncertainty_us: 16.0
+      stat: mean
+      notes: aggregate over tuned and untuned qubits; ± is spread
+      source: {kind: text, location: Sec. Results}
+    notes: aggregate mean T2 = 69 ± 26 us also quoted (T2 type not specified, not entered)
+  gates: []
+  readout: []
+  resonators: []
+- id: Hummingbird
+  description: LASIQ-tuned 65-qubit Hummingbird processor (ibmq_manhattan), fixed-frequency transmons with cross-resonance
+    gates
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits: []
+  gates:
+  - kind: two
+    name: CNOT
+    qubits: []
+    fidelity: 0.987
+    stat: median
+    method: rb
+    mechanism: cross_resonance
+    source: {kind: text, location: Abstract; Sec. Results (Fig. 4)}
+    notes: median over CNOT pairs of the tuned 65-qubit processor
+  readout: []
+  resonators: []

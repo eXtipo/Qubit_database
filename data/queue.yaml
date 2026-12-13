@@ -11129,3 +11129,460 @@
   kind: experiment
   priority: 3
   record: roy2026_magnetic
+- id: '2203.11451'
+  title: 'Double-Transmon Coupler: Fast Two-Qubit Gate with No Residual Coupling for Highly Detuned Superconducting
+    Qubits'
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2203.11451'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2003.02775'
+  title: Suppression of Unwanted $ZZ$ Interactions in a Hybrid Two-Qubit System
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2003.02775'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1908.11370'
+  title: Assessing the Influence of Broadband Instrumentation Noise on Parametrically Modulated Superconducting
+    Qubits
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '1908.11370'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2002.07560'
+  title: High-contrast ZZ interaction using superconducting qubits with opposite-sign anharmonicity
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2002.07560'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2406.14967'
+  title: Magnon-mediated quantum gates for superconducting qubits
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2406.14967'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '1501.04676'
+  title: High-Fidelity Single-Shot Toffoli Gate via Quantum Control
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '1501.04676'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2503.13225'
+  title: Optimizing the frequency positioning of tunable couplers in a circuit QED processor to mitigate
+    spectator effects on quantum operations
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2503.13225'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2407.08318'
+  title: Modeling and Suppressing Unwanted Parasitic Interactions in Superconducting Circuits
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2407.08318'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2402.18926'
+  title: Realization of High-Fidelity CZ Gate based on a Double-Transmon Coupler
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2402.18926'
+  kind: experiment
+  priority: 3
+  status: done
+  record: li2024_realization
+- id: '2012.08475'
+  title: High-fidelity superconducting quantum processors via laser-annealing of transmon qubits
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2012.08475'
+  kind: experiment
+  priority: 3
+  status: done
+  record: zhang2020_fidelity
+- id: '2410.07817'
+  title: Microwave-activated two-qubit gates for fixed-coupling and fixed-frequency transmon qubits
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2410.07817'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1703.03514'
+  title: Robustness of error-suppressing entangling gates in cavity-coupled transmon qubits
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '1703.03514'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2105.01107'
+  title: Improving qubit coherence using closed-loop feedback
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2105.01107'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2603.15804'
+  title: Enhancing qubit readout fidelity with two-mode squeezing of the coherent measurement signal
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2603.15804'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '0808.0464'
+  title: Role of relaxation in the quantum measurement of a superconducting qubit using a nonlinear oscillator
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '0808.0464'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '1809.11048'
+  title: Kinetic Inductance Traveling Wave Amplifiers For Multiplexed Qubit Readout
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '1809.11048'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2306.06258'
+  title: Broadband Bandpass Purcell Filter for Circuit Quantum Electrodynamics
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2306.06258'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1904.04635'
+  title: Sequential dispersive measurement of a superconducting qubit
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '1904.04635'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2501.17439'
+  title: 'The quantromon: A qubit-resonator system with orthogonal qubit and readout modes'
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2501.17439'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2208.05713'
+  title: Efficient characterization of quantum nondemolition qubit readout
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2208.05713'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2309.04315'
+  title: Photon-noise-tolerant dispersive readout of a superconducting qubit using a nonlinear Purcell
+    filter
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2309.04315'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2507.06988'
+  title: Flexible Readout and Unconditional Reset for Superconducting Multi-Qubit Processors with Tunable
+    Purcell Filters
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2507.06988'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2412.19477'
+  title: A C-Band Cryogenic GaAs MMIC Low-Noise Amplifier for Quantum Applications
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2412.19477'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2610.00783'
+  title: Real-Time Adaptive Filtering and the Boxcar Limit in Superconducting Qubit Readout
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2610.00783'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1905.09702'
+  title: Optimal dispersive readout of a spin qubit with a microwave resonator
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '1905.09702'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2103.03008'
+  title: Characterizing mid-circuit measurements on a superconducting qubit using gate set tomography
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2103.03008'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '0910.3039'
+  title: Coherent oscillations between classically separable quantum states of a superconducting loop
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '0910.3039'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '1802.03095'
+  title: Microwave-Activated Controlled-Z Gate for Fixed-Frequency Fluxonium Qubits
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '1802.03095'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2212.04588'
+  title: Small logical qubit architecture based on strong interactions and many-body dynamical decoupling
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2212.04588'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2504.20205'
+  title: Parameter optimization for the unimon qubit
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2504.20205'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2511.14746'
+  title: Optimization of High-Fidelity Single-Qubit Gates for Fluxoniums Using Single-Flux Quantum Control
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2511.14746'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2601.00884'
+  title: Entanglement dynamics of multi-fluxonium-qubits under Non-Markovian TLS noise
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2601.00884'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2608.18699'
+  title: An ultracompact dilution refrigerator for fast quantum device characterization
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2608.18699'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2501.17825'
+  title: 'Optimizing Superconducting Qubit Performance: A Theoretical Framework for Design, Analysis,
+    and Calibration'
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2501.17825'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2302.09819'
+  title: Coupler microwave-activated controlled phase gate on fluxonium qubits
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2302.09819'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1912.10721'
+  title: Tunable coupler for realizing a controlled-phase gate with dynamically decoupled regime in a
+    superconducting circuit
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '1912.10721'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2503.03053'
+  title: Capacitively Shunted Double-Transmon Coupler Realizing Bias-Free Idling and High-Fidelity CZ
+    Gate
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2503.03053'
+  kind: experiment
+  priority: 3
+  status: done
+  record: li2025_capacitively
+- id: '2402.05361'
+  title: 'High-performance multiqubit system with double-transmon couplers: Toward scalable superconducting
+    quantum computers'
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2402.05361'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2212.06979'
+  title: Fast parametric two-qubit gate for highly detuned fixed-frequency superconducting qubits using
+    a double-transmon coupler
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2212.06979'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2311.01332'
+  title: Fast ZZ-Free Entangling Gates for Superconducting Qubits Assisted by a Driven Resonator
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2311.01332'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2312.16358'
+  title: Designing fast quantum gates using optimal control with a reinforcement-learning ansatz
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2312.16358'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: off-topic or theory/simulation (abstract triage)
+- id: '2611.09105'
+  title: Parametric $\mathrm{CZ}$ Gates in a Tunable Tripod Architecture with Fixed-Frequency Superconducting
+    Qubits
+  type: preprint
+  collections:
+  - arxiv-search-6
+  relevance: likely
+  arxiv: '2611.09105'
+  kind: experiment
+  priority: 3
+  status: todo
