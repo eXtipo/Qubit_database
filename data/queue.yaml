@@ -10292,10 +10292,11 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2405.01784'
   kind: experiment
   priority: 3
+  record: chistolini2024_performance
 - id: '2410.15041'
   title: High-precision pulse calibration of tunable couplers for high-fidelity two-qubit gates in superconducting
     quantum processors
@@ -10303,10 +10304,11 @@
   collections:
   - arxiv-search-3
   relevance: likely
-  status: todo
+  status: done
   arxiv: '2410.15041'
   kind: experiment
   priority: 3
+  record: li2025_precision
 - id: '2502.17247'
   title: High quality superconducting tantalum resonators with beta phase defects
   type: preprint

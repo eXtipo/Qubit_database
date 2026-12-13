@@ -1,0 +1,256 @@
+paper:
+  key: li2025_precision
+  title: High-precision pulse calibration of tunable couplers for high-fidelity two-qubit gates in superconducting
+    quantum processors
+  authors:
+  - Tian-Ming Li
+  - Jia-Chi Zhang
+  - Bing-Jie Chen
+  - Kaixuan Huang
+  - Hao-Tian Liu
+  - Yong-Xi Xiao
+  - Cheng-Lin Deng
+  - Gui-Han Liang
+  - Chi-Tong Chen
+  - Yu Liu
+  - Hao Li
+  - Zhen-Ting Bao
+  - Kui Zhao
+  - Yueshan Xu
+  - Li Li
+  - Yang He
+  - Zheng-He Liu
+  - Yi-Han Yu
+  - Si-Yun Zhou
+  - Yan-Jun Liu
+  - Xiaohui Song
+  - Dongning Zheng
+  - Zhongcheng Xiang
+  - Yun-Hao Shi
+  - Kai Xu
+  - Heng Fan
+  year: 2025
+  journal: Physical Review Applied
+  publication_date: 2025-02-21
+  arxiv: '2410.15041'
+  arxiv_date: 2024-10-19
+  doi: 10.1103/physrevapplied.23.024059
+  institutions:
+  - Institute of Physics, Chinese Academy of Sciences
+  - Beijing Academy of Quantum Information Sciences
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 5 qubit entries (T1, T2_star); 5 gate entries (CZ, iSWAP);
+      5 readout entries. Sources: Table A1 (Chip1 parameters); Table A2 (Chip2 parameters); Sec. IV (Fig. 3d); Table
+      1. Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: Chip1
+  description: 20-qubit planar tunable-coupler processor (Q19-C1920-Q20 used for distortion calibration)
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q19
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.578
+    anharmonicity_MHz: -203.0
+    source: {kind: supplement, location: Table A1 (Chip1 parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 27.9
+      stat: single
+      source: {kind: supplement, location: Table A1 (Chip1 parameters)}
+    - quantity: T2_star
+      value_us: 2.3
+      stat: single
+      source: {kind: supplement, location: Table A1 (Chip1 parameters)}
+    notes: idle point; anharmonicity quoted as magnitude eta
+  - id: Q20
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.904
+    anharmonicity_MHz: -196.0
+    source: {kind: supplement, location: Table A1 (Chip1 parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 37.4
+      stat: single
+      source: {kind: supplement, location: Table A1 (Chip1 parameters)}
+    - quantity: T2_star
+      value_us: 3.0
+      stat: single
+      source: {kind: supplement, location: Table A1 (Chip1 parameters)}
+    notes: idle point; anharmonicity quoted as magnitude eta
+  readout:
+  - qubits:
+    - Q19
+    fidelity: 0.9205
+    definition: assignment
+    stat: single
+    method: dispersive
+    source: {kind: supplement, location: Table A1 (Chip1 parameters)}
+    notes: (F0+F1)/2 from F0=94.3%, F1=89.8%
+  - qubits:
+    - Q20
+    fidelity: 0.914
+    definition: assignment
+    stat: single
+    method: dispersive
+    source: {kind: supplement, location: Table A1 (Chip1 parameters)}
+    notes: (F0+F1)/2 from F0=95.1%, F1=87.7%
+  gates: []
+  resonators: []
+- id: Chip2
+  description: 21-qubit flip-chip tunable-coupler processor on sapphire with indium bumps (Q7-C78-Q8 used for gates)
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    base_thickness_nm: 100.0
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_detail: 65 nm Al bottom electrode evaporated at 60 deg, oxidized in pure O2
+    fab_notes: two sapphire dies (11x11 and 15x15 mm, 430 um) bonded with ~7.5 um e-beam evaporated indium bumps;
+      base Al patterned photolithographically
+  environment: {architecture: flip_chip}
+  qubits:
+  - id: Q5
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.983
+    anharmonicity_MHz: -200.0
+    source: {kind: supplement, location: Table A2 (Chip2 parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 15.3
+      stat: single
+      source: {kind: supplement, location: Table A2 (Chip2 parameters)}
+    - quantity: T2_star
+      value_us: 4.5
+      stat: single
+      source: {kind: supplement, location: Table A2 (Chip2 parameters)}
+    notes: idle point; anharmonicity quoted as magnitude eta
+  - id: Q7
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.903
+    anharmonicity_MHz: -200.0
+    source: {kind: supplement, location: Table A2 (Chip2 parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 35.0
+      stat: single
+      source: {kind: supplement, location: Table A2 (Chip2 parameters)}
+    - quantity: T2_star
+      value_us: 11.6
+      stat: single
+      source: {kind: supplement, location: Table A2 (Chip2 parameters)}
+    notes: idle point; anharmonicity quoted as magnitude eta
+  - id: Q8
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.185
+    anharmonicity_MHz: -205.0
+    source: {kind: supplement, location: Table A2 (Chip2 parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 47.9
+      stat: single
+      source: {kind: supplement, location: Table A2 (Chip2 parameters)}
+    - quantity: T2_star
+      value_us: 20.1
+      stat: single
+      source: {kind: supplement, location: Table A2 (Chip2 parameters)}
+    notes: idle point; anharmonicity quoted as magnitude eta
+  readout:
+  - qubits:
+    - Q5
+    fidelity: 0.933
+    definition: assignment
+    stat: single
+    method: dispersive
+    source: {kind: supplement, location: Table A2 (Chip2 parameters)}
+    notes: (F0+F1)/2 from F0=99.1%, F1=87.5%
+  - qubits:
+    - Q7
+    fidelity: 0.8815
+    definition: assignment
+    stat: single
+    method: dispersive
+    source: {kind: supplement, location: Table A2 (Chip2 parameters)}
+    notes: (F0+F1)/2 from F0=93.3%, F1=83.0%
+  - qubits:
+    - Q8
+    fidelity: 0.954
+    definition: assignment
+    stat: single
+    method: dispersive
+    source: {kind: supplement, location: Table A2 (Chip2 parameters)}
+    notes: (F0+F1)/2 from F0=98.3%, F1=92.5%
+  gates:
+  - kind: two
+    name: CZ
+    qubits:
+    - Q7
+    - Q8
+    fidelity: 0.993
+    uncertainty: 0.0005
+    stat: single
+    method: irb
+    mechanism: tunable_coupler
+    coupler: C78
+    source: {kind: text, location: Sec. IV (Fig. 3d)}
+    notes: adiabatic CZ with predistorted coupler Z pulse
+  - kind: two
+    name: CZ
+    qubits:
+    - Q7
+    - Q8
+    fidelity: 0.9937
+    uncertainty: 0.0004
+    stat: mean
+    method: xeb
+    mechanism: tunable_coupler
+    coupler: C78
+    source: {kind: table, location: Table 1}
+    notes: adiabatic CZ; XEB average fidelity F=1-(1-p)(D-1)/D
+  - kind: two
+    name: CZ
+    qubits:
+    - Q7
+    - Q8
+    fidelity: 0.9959
+    uncertainty: 0.0003
+    stat: single
+    method: irb
+    mechanism: tunable_coupler
+    coupler: C78
+    source: {kind: text, location: Sec. IV (Fig. 3d)}
+    notes: diabatic CZ (|11>-|20>)
+  - kind: two
+    name: CZ
+    qubits:
+    - Q7
+    - Q8
+    fidelity: 0.9961
+    uncertainty: 0.0004
+    stat: mean
+    method: xeb
+    mechanism: tunable_coupler
+    coupler: C78
+    source: {kind: table, location: Table 1}
+    notes: diabatic CZ; XEB average fidelity
+  - kind: two
+    name: iSWAP
+    fidelity: 0.9982
+    uncertainty: 0.0002
+    stat: mean
+    method: xeb
+    mechanism: tunable_coupler
+    source: {kind: table, location: Table 1}
+    notes: diabatic iSWAP; qubit pair not explicitly stated (Chip2 Q7-Q8 implied by context). CPhase(pi/2, pi/4,
+      pi/8) XEB fidelities 99.71/99.81/99.94% not entered
+  resonators: []

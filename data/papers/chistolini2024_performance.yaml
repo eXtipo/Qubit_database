@@ -1,0 +1,87 @@
+paper:
+  key: chistolini2024_performance
+  title: Performance of superconducting resonators suspended on SiN membranes
+  authors:
+  - Trevor Chistolini
+  - Kyunghoon Lee
+  - Archan Banerjee
+  - Mohammed Alghadeer
+  - Christian Jünger
+  - M. Virginia P. Altoé
+  - Chengyu Song
+  - Sudi Chen
+  - Feng Wang
+  - David I. Santiago
+  - Irfan Siddiqi
+  year: 2024
+  journal: Applied Physics Letters
+  publication_date: 2024-11-11
+  arxiv: '2405.01784'
+  arxiv_date: 2024-05-02
+  doi: 10.1063/5.0222680
+  institutions:
+  - Lawrence Berkeley National Laboratory
+  - University of California, Berkeley
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-13
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 2 resonator entries. Sources: Sec. Results (low/high power
+      Qi). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: membrane
+  description: CPW resonators fully suspended on ~110 nm SiNx membranes (aspect ratio up to 2.2e4), reflection-coupled
+    to a common line
+  materials:
+    base_metal: Nb
+    base_thickness_nm: 125.0
+    deposition: sputtering
+    airbridges: true
+    fab_notes: Nb CPW on ~110 nm LPCVD Si-rich SiNx on 675 um high-resistivity Si; membranes released by backside
+      KOH etch; Al airbridges via grayscale lithography + ion mill + evaporation
+    substrate: other:SiNx membrane
+    substrate_detail: suspended ~110 nm LPCVD Si-rich SiNx (Si removed)
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 100.0}
+  resonators:
+  - id: membrane-median
+    geometry: cpw
+    Qi_low_power: 80000.0
+    n_photon_low: 1.0
+    Qi_high_power: 380000.0
+    stat: median
+    temperature_mK: 100.0
+    source: {kind: text, location: Sec. Results (low/high power Qi)}
+    notes: median over the membrane (resp. on-substrate) resonators of two chips (4 of each per chip); measured
+      in ADR at 100 mK; high-power value = 1/delta_other
+  qubits: []
+  gates: []
+  readout: []
+- id: on-substrate
+  description: Identical CPW resonators on the same chips but on SiNx-on-Si (not suspended)
+  materials:
+    base_metal: Nb
+    base_thickness_nm: 125.0
+    deposition: sputtering
+    airbridges: true
+    fab_notes: Nb CPW on ~110 nm LPCVD Si-rich SiNx on 675 um high-resistivity Si; membranes released by backside
+      KOH etch; Al airbridges via grayscale lithography + ion mill + evaporation
+    substrate: silicon
+    substrate_detail: high-resistivity Si with ~110 nm LPCVD SiNx
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 100.0}
+  resonators:
+  - id: substrate-median
+    geometry: cpw
+    Qi_low_power: 120000.0
+    n_photon_low: 1.0
+    Qi_high_power: 230000.0
+    stat: median
+    temperature_mK: 100.0
+    source: {kind: text, location: Sec. Results (low/high power Qi)}
+    notes: median over the membrane (resp. on-substrate) resonators of two chips (4 of each per chip); measured
+      in ADR at 100 mK; high-power value = 1/delta_other
+  qubits: []
+  gates: []
+  readout: []
