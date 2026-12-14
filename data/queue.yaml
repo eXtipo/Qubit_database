@@ -12539,7 +12539,8 @@
   arxiv: '1101.4692'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: kim2011_decoupling
 - id: '1206.1265'
   title: Photon Shot Noise Dephasing in the Strong-Dispersive Limit of Circuit QED
   type: preprint
@@ -12549,7 +12550,8 @@
   arxiv: '1206.1265'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: sears2012_photon
 - id: '1402.7367'
   title: Qubit architecture with high coherence and fast tunable coupling
   type: preprint
@@ -12559,7 +12561,8 @@
   arxiv: '1402.7367'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: chen2014_architecture
 - id: '1411.2613'
   title: Qubit metrology of ultralow phase noise using randomized benchmarking
   type: preprint

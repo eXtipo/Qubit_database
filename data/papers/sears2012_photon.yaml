@@ -1,0 +1,58 @@
+paper:
+  key: sears2012_photon
+  title: Photon shot noise dephasing in the strong-dispersive limit of circuit QED
+  authors:
+  - A. P. Sears
+  - A. Petrenko
+  - G. Catelani
+  - L. Sun
+  - Hanhee Paik
+  - G. Kirchmair
+  - L. Frunzio
+  - L. I. Glazman
+  - S. M. Girvin
+  - R. J. Schoelkopf
+  year: 2012
+  journal: Physical Review B
+  publication_date: 2012-11-12
+  arxiv: '1206.1265'
+  arxiv_date: 2012-06-06
+  doi: 10.1103/physrevb.86.180504
+  institutions:
+  - Yale University
+  purpose:
+  - coherence
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T2_echo, T2_star). Sources: multimode discussion;
+      Fig. 2b caption; Fig. 4 discussion. Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Single-junction transmon in a 3D rectangular waveguide cavity (TE101 at 8.01 GHz) with retractable
+    coupling pin
+  materials: {}
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 10}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: false
+    frequency_GHz: 6.65
+    anharmonicity_MHz: -340
+    source: {kind: text, location: multimode discussion}
+    coherence:
+    - quantity: T2_star
+      value_us: 26
+      stat: single
+      notes: Ramsey with no noise injected, fundamental-mode Q = 1e6
+      source: {kind: figure, location: Fig. 2b caption}
+    - quantity: T2_echo
+      value_us: 45
+      stat: best
+      notes: maximum Hahn-echo time, stated as ~1.5 T1; T1 itself only in Fig. 4
+      source: {kind: text, location: Fig. 4 discussion}
+  gates: []
+  readout: []
+  resonators: []

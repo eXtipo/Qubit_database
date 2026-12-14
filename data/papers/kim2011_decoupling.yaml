@@ -1,0 +1,114 @@
+paper:
+  key: kim2011_decoupling
+  title: Decoupling a Cooper-Pair Box to Enhance the Lifetime to 0.2 ms
+  authors:
+  - Z. Kim
+  - B. Suri
+  - V. Zaretskey
+  - S. Novikov
+  - K. D. Osborn
+  - A. Mizel
+  - F. C. Wellstood
+  - B. S. Palmer
+  year: 2011
+  journal: Physical Review Letters
+  publication_date: 2011-03-22
+  arxiv: '1101.4692'
+  arxiv_date: 2011-01-25
+  doi: 10.1103/physrevlett.106.120501
+  institutions:
+  - University of Maryland
+  - Laboratory for Physical Sciences
+  purpose:
+  - coherence
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 4 qubit entries (T1, T2_star). Sources: results; results,
+      second device. Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Al/AlOx/Al Cooper-pair box coupled to a quasi-lumped-element Al resonator (5.44 GHz) addressed through
+    a separate transmission line
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: ebeam_evaporation
+    etch: liftoff
+    junction_material: Al/AlOx/Al
+    junction_detail: e-beam lithography, double-angle evaporation with oxidation between; 30 nm Al island, 50 nm
+      Al leads
+    fab_notes: resonator patterned by photolithographic lift-off of 100 nm Al
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: CPB@4.5GHz
+    type: cpb
+    tunable: true
+    frequency_GHz: 4.5
+    operating_point: charge degeneracy
+    source: {kind: text, location: results}
+    coherence:
+    - quantity: T1
+      value_us: 200
+      stat: best
+      notes: longest T1, at f = 4.5 GHz below the resonator frequency
+      source: {kind: text, location: results}
+  - id: CPB@6.4GHz
+    type: cpb
+    tunable: true
+    frequency_GHz: 6.4
+    operating_point: charge degeneracy (E_J/h = 6.4 GHz)
+    source: {kind: text, location: results}
+    coherence:
+    - quantity: T2_star
+      value_us: 0.07
+      stat: single
+      notes: Ramsey decay at E_J/h = 6.4 GHz
+      source: {kind: text, location: results}
+  - id: CPB above f_r
+    type: cpb
+    tunable: true
+    source: {kind: text, location: results}
+    notes: T1 measured at charge degeneracy from 3.8 to 8.5 GHz; varies from 4 us at 8 GHz up to 200 us at 4.5 GHz
+    coherence:
+    - quantity: T1
+      value_us: 30
+      stat: typical
+      notes: '"T1 ~ 30 us for frequencies above f_r"'
+      source: {kind: text, location: results}
+  resonators: []
+  gates: []
+  readout: []
+- id: D2
+  description: Second CPB device of the same design
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: ebeam_evaporation
+    etch: liftoff
+    junction_material: Al/AlOx/Al
+    junction_detail: e-beam lithography, double-angle evaporation with oxidation between; 30 nm Al island, 50 nm
+      Al leads
+    fab_notes: resonator patterned by photolithographic lift-off of 100 nm Al
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: CPB
+    type: cpb
+    tunable: true
+    frequency_GHz: 7.5
+    operating_point: charge degeneracy (E_J/h = 7.5 GHz)
+    source: {kind: text, location: 'results, second device'}
+    coherence:
+    - quantity: T1
+      value_us: 8
+      stat: single
+      source: {kind: text, location: 'results, second device'}
+  gates: []
+  readout: []
+  resonators: []

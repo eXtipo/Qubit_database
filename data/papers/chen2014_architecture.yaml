@@ -1,0 +1,99 @@
+paper:
+  key: chen2014_architecture
+  title: Qubit Architecture with High Coherence and Fast Tunable Coupling
+  authors:
+  - Yu Chen
+  - C. Neill
+  - P. Roushan
+  - N. Leung
+  - M. Fang
+  - R. Barends
+  - J. Kelly
+  - B. Campbell
+  - Z. Chen
+  - B. Chiaro
+  - A. Dunsworth
+  - E. Jeffrey
+  - A. Megrant
+  - J. Y. Mutus
+  - P. J. J. O’Malley
+  - C. M. Quintana
+  - D. Sank
+  - A. Vainsencher
+  - J. Wenner
+  - T. C. White
+  - Michael R. Geller
+  - A. N. Cleland
+  - John M. Martinis
+  year: 2014
+  journal: Physical Review Letters
+  publication_date: 2014-11-26
+  arxiv: '1402.7367'
+  arxiv_date: 2014-02-28
+  doi: 10.1103/physrevlett.113.220502
+  institutions:
+  - UC Santa Barbara
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1); 2 gate entries (CZ, average_1q).
+      Sources: main text, swap spectroscopy; main text, coherence paragraph; single-qubit RB paragraph; CZ gate
+      paragraph. Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Two gmon qubits (Xmons with an extra inductance to ground) joined by a flux-tunable inductive coupler
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    deposition: ebeam_evaporation
+    fab_notes: high-vacuum e-beam evaporated Al; 8 um centre trace, 4 um gap capacitor geometry
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    subtype: gmon (Xmon with inductive tunable coupler)
+    tunable: true
+    frequency_GHz: 5.67
+    operating_point: qubits on resonance for coupling experiments
+    source: {kind: text, location: 'main text, swap spectroscopy'}
+    coherence:
+    - quantity: T1
+      value_us: 10
+      stat: best
+      notes: stated T1 ~ 7-10 us (upper endpoint of range), independent of coupling strength
+      source: {kind: text, location: 'main text, coherence paragraph'}
+  - id: Q2
+    type: transmon
+    subtype: gmon (Xmon with inductive tunable coupler)
+    tunable: true
+    frequency_GHz: 5.67
+    operating_point: qubits on resonance for coupling experiments
+    source: {kind: text, location: 'main text, swap spectroscopy'}
+    coherence: []
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q1
+    fidelity: 0.9986
+    method: rb
+    simultaneous: false
+    source: {kind: text, location: single-qubit RB paragraph}
+    notes: Q1 with Q2 far detuned; simultaneous operation on resonance with g = 0 reduces fidelity by < 0.1 %
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9907
+    method: irb
+    duration_ns: 30
+    mechanism: other:tunable inductive coupler (gmon)
+    coupler: flux-tunable inductive coupler
+    source: {kind: text, location: CZ gate paragraph}
+    notes: ~0.66 % of the error attributed to decoherence; 30 ns gate
+  readout: []
+  resonators: []
