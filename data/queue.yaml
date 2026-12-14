@@ -12506,7 +12506,8 @@
   arxiv: cond-mat/0508588
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: PDF-only on arXiv; text layer unreadable (font encoding)
 - id: cond-mat/0412485
   title: Relaxation and Dephasing in a Flux-qubit
   type: preprint
@@ -12516,7 +12517,8 @@
   arxiv: cond-mat/0412485
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: bertet2004_relaxation
 - id: cond-mat/0602432
   title: State tomography of capacitively shunted phase qubits with high fidelity
   type: preprint
@@ -12526,7 +12528,8 @@
   arxiv: cond-mat/0602432
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: steffen2006_state
 - id: '1101.4692'
   title: Decoupling a Cooper-pair box to enhance the lifetime to 0.2 ms
   type: preprint

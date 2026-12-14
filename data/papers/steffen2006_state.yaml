@@ -1,0 +1,78 @@
+paper:
+  key: steffen2006_state
+  title: State Tomography of Capacitively Shunted Phase Qubits with High Fidelity
+  authors:
+  - Matthias Steffen
+  - M. Ansmann
+  - R. McDermott
+  - N. Katz
+  - Radoslaw C. Bialczak
+  - Erik Lucero
+  - Matthew Neeley
+  - E. M. Weig
+  - A. N. Cleland
+  - John M. Martinis
+  year: 2006
+  journal: Physical Review Letters
+  publication_date: 2006-08-02
+  arxiv: cond-mat/0602432
+  arxiv_date: 2006-02-17
+  doi: 10.1103/physrevlett.97.050502
+  institutions:
+  - UC Santa Barbara
+  purpose:
+  - coherence
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo, T2_star); 1 readout entry.
+      Sources: discussion of T1 limit; Fig. 2 caption; results paragraph. Interpretations and values not entered
+      are noted in the field-level notes.'
+devices:
+- id: D1
+  description: 'Capacitively shunted phase qubit: ~1 um^2 Al/AlOx/Al junction with external SiNx shunt capacitor'
+  materials:
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    junction_oxidation: static
+    etch: dry_rie
+    junction_detail: ~1 um^2 junction; Ar ion-mill clean then thermal oxidation of the Al base electrode; junction
+      defined by optical lithography and Ar/Cl RIE
+    fab_notes: SiNx shunt capacitor, measured loss tangent ~1.5e-4
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: phase
+    tunable: true
+    frequency_GHz: 6
+    source: {kind: text, location: discussion of T1 limit}
+    notes: frequency stated as omega_10/2pi ~ 6 GHz
+    coherence:
+    - quantity: T1
+      value_us: 0.11
+      stat: single
+      notes: stated T1 ~ 110 ns
+      source: {kind: figure, location: Fig. 2 caption}
+    - quantity: T2_star
+      value_us: 0.09
+      stat: single
+      notes: Ramsey decay non-exponential; stated T2* ~ 90 ns
+      source: {kind: figure, location: Fig. 2 caption}
+    - quantity: T2_echo
+      value_us: 0.16
+      stat: single
+      notes: spin echo; stated T2 ~ 160 ns
+      source: {kind: figure, location: Fig. 2 caption}
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.9
+    definition: other
+    method: other:junction tunneling (switching) measurement
+    multiplexed: false
+    source: {kind: text, location: results paragraph}
+    notes: '"measurement fidelity close to 90 %"; about half the loss attributed to T1 during the ~5 ns measurement'
+  gates: []
+  resonators: []
