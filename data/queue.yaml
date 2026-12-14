@@ -12195,7 +12195,8 @@
   arxiv: '1210.7011'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: corcoles2013_process
 - id: '1212.5459'
   title: Millisecond charge-parity fluctuations and induced decoherence in a superconducting qubit
   type: preprint
@@ -12205,7 +12206,8 @@
   arxiv: '1212.5459'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: riste2013_millisecond
 - id: '1309.6706'
   title: Single-shot readout of a superconducting flux qubit with a flux-driven Josephson parametric amplifier
   type: preprint
@@ -12215,7 +12217,8 @@
   arxiv: '1309.6706'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: lin2013_single
 - id: '1403.0035'
   title: Optimal quantum control using randomized benchmarking
   type: preprint
@@ -12225,7 +12228,8 @@
   arxiv: '1403.0035'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: kelly2014_optimal
 - id: '1403.3871'
   title: Flux Qubits with Long Coherence Times for Hybrid Quantum Circuits
   type: preprint
@@ -12235,7 +12239,8 @@
   arxiv: '1403.3871'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: stern2014_flux
 - id: '1409.3245'
   title: Copper waveguide cavities with reduced surface loss for coupling to superconducting qubits
   type: preprint

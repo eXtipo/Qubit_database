@@ -1,0 +1,148 @@
+paper:
+  key: corcoles2013_process
+  title: Process verification of two-qubit quantum gates by randomized benchmarking
+  authors:
+  - A. D. Córcoles
+  - Jay M. Gambetta
+  - Jerry M. Chow
+  - John A. Smolin
+  - Matthew Ware
+  - Joel Strand
+  - B. L. T. Plourde
+  - M. Steffen
+  year: 2013
+  journal: Physical Review A
+  publication_date: 2013-03-19
+  arxiv: '1210.7011'
+  arxiv_date: 2012-10-25
+  doi: 10.1103/physreva.87.030301
+  institutions:
+  - IBM T.J. Watson Research Center
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star); 7 gate entries (2q_clifford,
+      CNOT, clifford). Sources: main text device paragraph; Sec. I / Fig. S1; RB results paragraph; IRB paragraph;
+      .... Interpretations and values not entered are noted in the field-level notes.'
+  notes: First full two-qubit Clifford RB and interleaved RB on superconducting qubits (cross-resonance ZX_-pi/2
+    gate).
+devices:
+- id: D1
+  description: Two fixed-frequency transmons coupled via a bus resonator, cross-resonance gate
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.2324
+    anharmonicity_MHz: -331
+    source: {kind: text, location: main text device paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 11.6
+      stat: mean
+      notes: std 1.6 us over repeated measurements
+      source: {kind: text, location: main text device paragraph}
+    - quantity: T2_star
+      value_us: 7.1
+      stat: mean
+      notes: Ramsey; std 4.7 us
+      source: {kind: text, location: main text device paragraph}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 3.2945
+    anharmonicity_MHz: -216
+    source: {kind: text, location: main text device paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 9.1
+      stat: mean
+      notes: std 0.9 us
+      source: {kind: text, location: main text device paragraph}
+    - quantity: T2_star
+      value_us: 5.6
+      stat: mean
+      notes: Ramsey
+      source: {kind: text, location: main text device paragraph}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - Q1
+    fidelity: 0.9959
+    uncertainty: 0.0001
+    per_clifford: true
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Sec. I / Fig. S1}
+  - kind: single
+    name: clifford
+    qubits:
+    - Q2
+    fidelity: 0.9952
+    uncertainty: 0.0002
+    per_clifford: true
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Sec. I / Fig. S1}
+  - kind: single
+    name: clifford
+    qubits:
+    - Q1
+    fidelity: 0.9933
+    uncertainty: 0.0002
+    per_clifford: true
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: supplement, location: Sec. I / Fig. S1}
+  - kind: single
+    name: clifford
+    qubits:
+    - Q2
+    fidelity: 0.9938
+    uncertainty: 0.0002
+    per_clifford: true
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: supplement, location: Sec. I / Fig. S1}
+  - kind: two
+    name: 2q_clifford
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9064
+    uncertainty: 0.0058
+    per_clifford: true
+    method: rb
+    mechanism: cross_resonance
+    source: {kind: text, location: RB results paragraph}
+    notes: average error per two-qubit Clifford r = 0.0936 (1.5 CNOTs per Clifford on average)
+  - kind: two
+    name: CNOT
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9347
+    uncertainty: 0.0014
+    method: irb
+    mechanism: cross_resonance
+    source: {kind: text, location: IRB paragraph}
+    notes: ZX_-pi/2 gate interleaved RB error 0.0653
+  - kind: two
+    name: CNOT
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.8799
+    method: process_tomography
+    duration_ns: 178
+    mechanism: cross_resonance
+    source: {kind: figure, location: Fig. 2 caption / text}
+    notes: ZX_-pi/2 MLE gate fidelity; raw 0.8830
+  readout: []
+  resonators: []

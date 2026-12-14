@@ -1,0 +1,160 @@
+paper:
+  key: stern2014_flux
+  title: Flux Qubits with Long Coherence Times for Hybrid Quantum Circuits
+  authors:
+  - M. Stern
+  - G. Catelani
+  - Y. Kubo
+  - C. Grezes
+  - A. Bienfait
+  - D. Vion
+  - D. Esteve
+  - P. Bertet
+  year: 2014
+  journal: Physical Review Letters
+  publication_date: 2014-09-19
+  arxiv: '1403.3871'
+  arxiv_date: 2014-03-16
+  doi: 10.1103/physrevlett.113.123601
+  institutions:
+  - CEA Saclay (Quantronics)
+  - Forschungszentrum Jülich
+  purpose:
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 6 qubit entries (T1, Tphi). Sources: Table I. Interpretations
+      and values not entered are noted in the field-level notes.'
+  notes: Six Al flux qubits on sapphire in a 3D Cu cavity, read out through an on-chip LC resonator; intrinsic T1
+    6-20 us, pure Ramsey dephasing up to 10 us.
+devices:
+- id: D1
+  description: Six Al flux qubits inductively coupled to an LC resonator on a sapphire chip in a Cu 3D cavity
+  materials: {substrate: sapphire, base_metal: Al, base_thickness_nm: 25, junction_material: Al/AlOx/Al}
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 33, packaging: copper 3D cavity}
+  qubits:
+  - id: Q1
+    type: flux
+    tunable: true
+    frequency_GHz: 2.7
+    operating_point: flux-insensitive point (frequency = gap Delta)
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 10
+      stat: best
+      notes: range 6-10 us at the optimal point; upper endpoint entered
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 2
+      stat: single
+      tphi_from: T2_star
+      notes: Ramsey pure dephasing time T_phiR
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 7
+      stat: single
+      tphi_from: T2_echo
+      notes: echo pure dephasing time T_phiE
+      source: {kind: table, location: Table I}
+  - id: Q2
+    type: flux
+    tunable: true
+    frequency_GHz: 4.91
+    operating_point: flux-insensitive point (frequency = gap Delta)
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 2
+      stat: single
+      source: {kind: table, location: Table I}
+    notes: almost Purcell-limited (T_P = 3 us)
+  - id: Q3
+    type: flux
+    tunable: true
+    frequency_GHz: 8.47
+    operating_point: flux-insensitive point (frequency = gap Delta)
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 8
+      stat: best
+      notes: range 6.5-8 us at the optimal point; upper endpoint entered
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 8
+      stat: single
+      tphi_from: T2_star
+      notes: Ramsey pure dephasing time T_phiR
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 17
+      stat: single
+      tphi_from: T2_echo
+      notes: echo pure dephasing time T_phiE
+      source: {kind: table, location: Table I}
+  - id: Q4
+    type: flux
+    tunable: true
+    frequency_GHz: 9.01
+    operating_point: flux-insensitive point (frequency = gap Delta)
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 18
+      stat: best
+      notes: range 13-18 us at the optimal point; upper endpoint entered
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 10
+      stat: single
+      tphi_from: T2_star
+      notes: Ramsey pure dephasing time T_phiR
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 16
+      stat: single
+      tphi_from: T2_echo
+      notes: echo pure dephasing time T_phiE
+      source: {kind: table, location: Table I}
+  - id: Q5
+    type: flux
+    tunable: true
+    frequency_GHz: 9.71
+    operating_point: flux-insensitive point (frequency = gap Delta)
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 12
+      stat: best
+      notes: range 5.5-12 us at the optimal point; upper endpoint entered
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 5
+      stat: single
+      tphi_from: T2_star
+      notes: Ramsey pure dephasing time T_phiR
+      source: {kind: table, location: Table I}
+    - quantity: Tphi
+      value_us: 100
+      stat: worst
+      tphi_from: T2_echo
+      notes: echo pure dephasing > 100 us (lower bound)
+      source: {kind: table, location: Table I}
+  - id: Q6
+    type: flux
+    tunable: true
+    frequency_GHz: 15.15
+    operating_point: flux-insensitive point (frequency = gap Delta)
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 4
+      stat: single
+      source: {kind: table, location: Table I}
+    notes: almost Purcell-limited (T_P = 12 us)
+  gates: []
+  readout: []
+  resonators: []

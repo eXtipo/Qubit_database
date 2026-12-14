@@ -1,0 +1,63 @@
+paper:
+  key: riste2013_millisecond
+  title: Millisecond charge-parity fluctuations and induced decoherence in a superconducting transmon qubit
+  authors:
+  - D. Ristè
+  - C. C. Bultink
+  - M. J. Tiggelman
+  - R. N. Schouten
+  - K. W. Lehnert
+  - L. DiCarlo
+  year: 2013
+  journal: Nature Communications
+  publication_date: 2013-05-28
+  arxiv: '1212.5459'
+  arxiv_date: 2012-12-21
+  doi: 10.1038/ncomms2936
+  institutions:
+  - Delft University of Technology
+  - JILA, NIST and University of Colorado
+  purpose:
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star); 1 readout entry. Sources:
+      Fig. 1 caption; QP contribution to T1 paragraph; Methods (device and setup). Interpretations and values not
+      entered are noted in the field-level notes.'
+  notes: 'Real-time charge-parity detection in a 3D transmon: parity switching time ~0.8 ms; quasiparticle tunneling
+    contributes little to T1 = 0.14 ms.'
+devices:
+- id: D1
+  description: Offset-charge-sensitive transmon on sapphire in a Cu 3D cavity, JPA readout with feedback reset
+  materials: {substrate: sapphire}
+  environment: {architecture: 3d_cavity, packaging: Cu 3D cavity (replacing an Al cavity)}
+  qubits:
+  - id: Q
+    type: transmon
+    frequency_GHz: 4.387
+    source: {kind: figure, location: Fig. 1 caption}
+    coherence:
+    - quantity: T1
+      value_us: 140
+      stat: single
+      source: {kind: text, location: QP contribution to T1 paragraph}
+    - quantity: T2_star
+      value_us: 25
+      stat: best
+      notes: T2* = 10-25 us, limited by background charge fluctuations; upper endpoint entered
+      source: {kind: text, location: Methods (device and setup)}
+    notes: parity switching time 1/Gamma = 0.794 ms
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.99
+    definition: other
+    duration_ns: 400
+    method: dispersive
+    amplifier: jpa
+    source: {kind: text, location: Methods (device and setup)}
+    notes: projective readout with 99 % fidelity, 400 ns pulse; definition not stated
+  gates: []
+  resonators: []

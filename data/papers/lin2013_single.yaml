@@ -1,0 +1,51 @@
+paper:
+  key: lin2013_single
+  title: Single-shot readout of a superconducting flux qubit with a flux-driven Josephson parametric amplifier
+  authors:
+  - Z. R. Lin
+  - K. Inomata
+  - W. D. Oliver
+  - K. Koshino
+  - Y. Nakamura
+  - J. S. Tsai
+  - T. Yamamoto
+  year: 2013
+  journal: Applied Physics Letters
+  publication_date: 2013-09-23
+  arxiv: '1309.6706'
+  arxiv_date: 2013-09-26
+  doi: 10.1063/1.4821822
+  institutions:
+  - NEC Smart Energy Research Laboratories
+  - RIKEN Center for Emergent Matter Science
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1). Sources: device paragraph; supplementary
+      note. Interpretations and values not entered are noted in the field-level notes.'
+  notes: Single-shot dispersive readout of a flux qubit with a flux-driven JPA; Rabi contrast 74 %, limited by JPA
+    bandwidth and T1 (no readout fidelity number stated).
+devices:
+- id: D1
+  description: Flux qubit dispersively read out through a resonator and a flux-driven JPA
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: flux
+    tunable: true
+    frequency_GHz: 5.461
+    operating_point: degeneracy point (0.5 Phi0)
+    source: {kind: text, location: device paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 0.61
+      stat: mean
+      notes: mean for <n> <= 1.7 readout photons; 600 ns from standard pi-pulse sequence
+      source: {kind: supplement, location: supplementary note}
+  gates: []
+  readout: []
+  resonators: []

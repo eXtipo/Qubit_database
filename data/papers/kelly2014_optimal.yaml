@@ -1,0 +1,69 @@
+paper:
+  key: kelly2014_optimal
+  title: Optimal Quantum Control Using Randomized Benchmarking
+  authors:
+  - J. Kelly
+  - R. Barends
+  - B. Campbell
+  - Y. Chen
+  - Z. Chen
+  - B. Chiaro
+  - A. Dunsworth
+  - A. G. Fowler
+  - I.-C. Hoi
+  - E. Jeffrey
+  - A. Megrant
+  - J. Mutus
+  - C. Neill
+  - P. J. J. O’Malley
+  - C. Quintana
+  - P. Roushan
+  - D. Sank
+  - A. Vainsencher
+  - J. Wenner
+  - T. C. White
+  - A. N. Cleland
+  - John M. Martinis
+  year: 2014
+  journal: Physical Review Letters
+  publication_date: 2014-06-20
+  arxiv: '1403.0035'
+  arxiv_date: 2014-03-01
+  doi: 10.1103/physrevlett.112.240504
+  institutions:
+  - University of California, Santa Barbara
+  - University of Melbourne
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 gate entries (CZ, X90). Sources: p. 2, ORBIT single-qubit
+      example; Fig. 2 caption. Interpretations and values not entered are noted in the field-level notes.'
+  notes: 'ORBIT: closed-loop gate optimization from short randomized-benchmarking sequences on a five-Xmon device
+    (same platform as Barends 2014).'
+devices:
+- id: D1
+  description: Five capacitively coupled Xmon transmons, 4-6 GHz, nonlinearity ~220 MHz
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits: []
+  gates:
+  - kind: single
+    name: X90
+    qubits: []
+    fidelity: 0.9995
+    method: irb
+    source: {kind: text, location: 'p. 2, ORBIT single-qubit example'}
+    notes: X/2 interleaved RB fidelity after ORBIT optimization (k = 40 sequences)
+  - kind: two
+    name: CZ
+    qubits: []
+    fidelity: 0.993
+    method: irb
+    mechanism: flux_tuned_direct
+    source: {kind: figure, location: Fig. 2 caption}
+    notes: improved from 0.984 by ORBIT; 2Q Clifford error reduced from 0.0361 to 0.0188
+  readout: []
+  resonators: []
