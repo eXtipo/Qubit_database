@@ -1,0 +1,106 @@
+paper:
+  key: casparis2016_gatemon
+  title: Gatemon Benchmarking and Two-Qubit Operations
+  authors:
+  - L. Casparis
+  - T. W. Larsen
+  - M. S. Olsen
+  - F. Kuemmeth
+  - P. Krogstrup
+  - J. Nygård
+  - K. D. Petersson
+  - C. M. Marcus
+  year: 2016
+  journal: Physical Review Letters
+  publication_date: 2016-04-15
+  arxiv: '1512.09195'
+  arxiv_date: 2015-12-31
+  doi: 10.1103/physrevlett.116.150505
+  institutions:
+  - University of Copenhagen (Niels Bohr Institute)
+  purpose:
+  - gates
+  - novel_qubit
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_echo, T2_star); 4 gate entries
+      (CZ, clifford, other:Z, other:Z/2). Sources: Fig. 1 caption; Fig. 1 caption / text; RB paragraph / Fig. 3;
+      CZ paragraph / Fig. 4(d). Interpretations and values not entered are noted in the field-level notes.'
+  notes: 'Two-gatemon circuit (Al-InAs-Al nanowire junctions): RB single-qubit errors < 0.7 % including voltage-pulsed
+    Z rotations; first gatemon CZ, IRB error 9 %.'
+devices:
+- id: D1
+  description: Two capacitively coupled gatemons with gated Al-InAs-Al nanowire junctions
+  materials: {substrate: silicon, substrate_detail: thermal oxide removed to reduce capacitor loss, junction_material: 'other:Al-InAs-Al
+      nanowire'}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: gatemon
+    tunable: true
+    source: {kind: figure, location: Fig. 1 caption}
+    notes: control qubit for the CZ gate; no coherence values stated
+  - id: Q2
+    type: gatemon
+    tunable: true
+    frequency_GHz: 5.225
+    source: {kind: figure, location: Fig. 1 caption / text}
+    coherence:
+    - quantity: T1
+      value_us: 5.3
+      stat: single
+      source: {kind: figure, location: Fig. 1 caption / text}
+    - quantity: T2_star
+      value_us: 3.7
+      stat: single
+      source: {kind: figure, location: Fig. 1 caption / text}
+    - quantity: T2_echo
+      value_us: 9.5
+      stat: single
+      source: {kind: figure, location: Fig. 1 caption / text}
+    notes: T1 = 3.5 us at RB operating point C
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - Q2
+    fidelity: 0.99
+    per_clifford: true
+    method: rb
+    duration_ns: 28
+    source: {kind: text, location: RB paragraph / Fig. 3}
+    notes: computed r = (1 - p_ref)/2 from reference decay p_ref = 0.98; 28 ns Gaussian microwave pulses
+  - kind: single
+    name: other:Z
+    qubits:
+    - Q2
+    fidelity: 0.9965
+    uncertainty: 0.0019
+    method: irb
+    source: {kind: text, location: RB paragraph / Fig. 3}
+    notes: gate-voltage pulsed Z rotation
+  - kind: single
+    name: other:Z/2
+    qubits:
+    - Q2
+    fidelity: 0.9982
+    uncertainty: 0.0015
+    method: irb
+    source: {kind: text, location: RB paragraph / Fig. 3}
+    notes: gate-voltage pulsed Z/2 rotation
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.91
+    uncertainty: 0.02
+    method: irb
+    mechanism: other:gate-voltage-tuned direct capacitive coupling
+    source: {kind: text, location: CZ paragraph / Fig. 4(d)}
+    notes: c_Z gate interleaved with single-qubit Cliffords on Q2 with Q1 random in |0>/|1>; tuned by gate voltage
+      (not flux)
+  readout: []
+  resonators: []

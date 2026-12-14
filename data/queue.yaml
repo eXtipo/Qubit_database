@@ -12250,7 +12250,8 @@
   arxiv: '1409.3245'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: bogorin2014_copper
 - id: '1411.4815'
   title: Molybdenum-Rhenium alloy based high-$Q$ superconducting microwave resonators
   type: preprint
@@ -12260,7 +12261,8 @@
   arxiv: '1411.4815'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: singh2014_molybdenum
 - id: '1509.05470'
   title: Measuring and Suppressing Quantum State Leakage in a Superconducting Qubit
   type: preprint
@@ -12270,7 +12272,8 @@
   arxiv: '1509.05470'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: chen2016_measuring
 - id: '1512.09195'
   title: Gatemon Benchmarking and Two-Qubit Operation
   type: preprint
@@ -12280,7 +12283,8 @@
   arxiv: '1512.09195'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: casparis2016_gatemon
 - id: '0903.2030'
   title: Demonstration of Two-Qubit Algorithms with a Superconducting Quantum Processor
   type: preprint

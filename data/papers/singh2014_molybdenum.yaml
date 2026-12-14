@@ -1,0 +1,55 @@
+paper:
+  key: singh2014_molybdenum
+  title: Molybdenum-rhenium alloy based high-<i>Q</i> superconducting microwave resonators
+  authors:
+  - Vibhor Singh
+  - Ben H. Schneider
+  - Sal J. Bosman
+  - Evert P. J. Merkx
+  - Gary A. Steele
+  year: 2014
+  journal: Applied Physics Letters
+  publication_date: 2014-12-01
+  arxiv: '1411.4815'
+  arxiv_date: 2014-11-18
+  doi: 10.1063/1.4903042
+  institutions:
+  - Delft University of Technology
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: Supplementary Fig. S1(b) text.
+      Interpretations and values not entered are noted in the field-level notes.'
+  notes: First MoRe 60-40 CPW resonators on sapphire; Qi up to 7e5 (~100 photons) and 1.1e6 at high power; Qi drops
+    to ~1e5 after CVD or H2 anneal (Table I, 300 mK).
+devices:
+- id: D1
+  description: Sputtered MoRe (60-40) quarter-wave CPW resonators on sapphire, as deposited
+  materials:
+    substrate: sapphire
+    substrate_detail: ~430 um
+    substrate_treatment:
+    - other:H3PO4 clean at 75 C for 30 min
+    base_metal: MoRe
+    base_metal_detail: Mo60Re40, Tc 9.2 K, RRR 1.2
+    base_thickness_nm: 145
+    deposition: sputtering
+  environment: {architecture: 2d_planar}
+  qubits: []
+  resonators:
+  - id: R
+    geometry: cpw
+    Qi_low_power: 700000.0
+    n_photon_low: 100
+    Qi_high_power: 1100000.0
+    stat: best
+    temperature_mK: 830
+    source: {kind: supplement, location: Supplementary Fig. S1(b) text}
+    notes: Qi as high as 700,000 at ~100 photons and 830 mK; TLS-saturated Qi up to 1.1e6 at large photon number
+      (inset); typical Qi at 300 mK 7e5 (Table I)
+  gates: []
+  readout: []

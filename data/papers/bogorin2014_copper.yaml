@@ -1,0 +1,79 @@
+paper:
+  key: bogorin2014_copper
+  title: Copper Waveguide Cavities With Reduced Surface Loss for Coupling to Superconducting Qubits
+  authors:
+  - Daniela F. Bogorin
+  - Doug T. McClure
+  - Matthew Ware
+  - B. L. T. Plourde
+  year: 2014
+  journal: IEEE Transactions on Applied Superconductivity
+  arxiv: '1409.3245'
+  arxiv_date: 2014-09-10
+  doi: 10.1109/tasc.2014.2330522
+  institutions:
+  - Syracuse University
+  - IBM T.J. Watson Research Center
+  purpose:
+  - coherence
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 2 qubit entries (T1, T2_star). Sources: Sec. IV; Fig. 5(a);
+      Fig. 5(b); Sec. IV / Fig. 6. Interpretations and values not entered are noted in the field-level notes.'
+  notes: Electropolished and Sn-plated Cu 3D cavities; transmons inside reach T1 ~31-36 us. Empty Sn-plated cavity
+    Qi 1.43e5 at 30 mK (power not stated, not entered).
+devices:
+- id: A
+  description: 'Qubit A: transmon on Si in Sn-plated Cu cavity-I (TE101 10.917 GHz)'
+  materials: {substrate: silicon}
+  environment:
+    architecture: 3d_cavity
+    packaging: Sn-electroplated OFHC copper waveguide cavity
+    ir_shielding: true
+    magnetic_shielding: true
+    mxc_temperature_mK: 30
+  qubits:
+  - id: A
+    type: transmon
+    frequency_GHz: 4.3362
+    source: {kind: text, location: Sec. IV}
+    coherence:
+    - quantity: T1
+      value_us: 33
+      stat: single
+      notes: high-power readout at IBM; 36 us on an earlier low-power cooldown
+      source: {kind: figure, location: Fig. 5(a)}
+    - quantity: T2_star
+      value_us: 41
+      stat: single
+      notes: 42 us on the earlier cooldown
+      source: {kind: figure, location: Fig. 5(b)}
+  gates: []
+  readout: []
+  resonators: []
+- id: B
+  description: 'Qubit B: transmon on sapphire in Sn-plated Cu cavity-II (12.274 GHz)'
+  materials: {substrate: sapphire}
+  environment: {architecture: 3d_cavity, packaging: Sn-electroplated OFHC copper waveguide cavity, ir_shielding: true,
+    magnetic_shielding: true}
+  qubits:
+  - id: B
+    type: transmon
+    frequency_GHz: 5.9903
+    source: {kind: text, location: Sec. IV}
+    coherence:
+    - quantity: T1
+      value_us: 31
+      stat: single
+      source: {kind: text, location: Sec. IV / Fig. 6}
+    - quantity: T2_star
+      value_us: 39
+      uncertainty_us: 7
+      stat: single
+      source: {kind: text, location: Sec. IV / Fig. 6}
+  gates: []
+  readout: []
+  resonators: []
