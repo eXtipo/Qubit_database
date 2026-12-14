@@ -1,0 +1,61 @@
+paper:
+  key: duty2004_coherent
+  title: Coherent dynamics of a Josephson charge qubit
+  authors:
+  - T. Duty
+  - D. Gunnarsson
+  - K. Bladh
+  - P. Delsing
+  year: 2004
+  journal: Physical Review B
+  publication_date: 2004-04-05
+  arxiv: cond-mat/0305433
+  arxiv_date: 2003-05-19
+  doi: 10.1103/physrevb.69.140503
+  institutions:
+  - Chalmers University of Technology
+  purpose:
+  - coherence
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star). Sources: Experiment; T1 measurement
+      (pulse-train method); Fig. 4(a) fit described in text. Interpretations and values not entered are noted in
+      the field-level notes.'
+  notes: Single-Cooper-pair box read out by a capacitively coupled RF-SET; coherent oscillations driven by fast
+    DC pulses.
+devices:
+- id: D1
+  description: Single-Cooper-pair box (split junction) capacitively coupled to an RF-SET electrometer
+  materials:
+    substrate: silicon
+    substrate_detail: oxidized silicon
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    deposition: ebeam_evaporation
+    fab_notes: electron-beam lithography and double-angle shadow evaporation of aluminum
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: cpb
+    tunable: true
+    source: {kind: text, location: Experiment}
+    coherence:
+    - quantity: T1
+      value_us: 0.108
+      uncertainty_us: 0.02
+      stat: single
+      notes: at the readout point n_g ≈ 0.25, not at charge degeneracy (extrapolated T1 ~ 10 ns at degeneracy)
+      source: {kind: text, location: T1 measurement (pulse-train method)}
+    - quantity: T2_star
+      value_us: 0.0029
+      stat: single
+      notes: decay of free-evolution charge oscillations after a DC pulse (ν0 = 3.6 GHz); paper calls it decoherence
+        time
+      source: {kind: text, location: Fig. 4(a) fit described in text}
+    notes: E_C/h 9-34 GHz and E_J/E_C 0.4-2.25 across samples
+  gates: []
+  readout: []
+  resonators: []

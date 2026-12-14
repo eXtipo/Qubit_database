@@ -1,0 +1,193 @@
+paper:
+  key: wang2009_improving
+  title: Improving the coherence time of superconducting coplanar resonators
+  authors:
+  - H. Wang
+  - M. Hofheinz
+  - J. Wenner
+  - M. Ansmann
+  - R. C. Bialczak
+  - M. Lenander
+  - Erik Lucero
+  - M. Neeley
+  - A. D. O’Connell
+  - D. Sank
+  - M. Weides
+  - A. N. Cleland
+  - John M. Martinis
+  year: 2009
+  journal: Applied Physics Letters
+  publication_date: 2009-12-11
+  arxiv: '0909.0547'
+  arxiv_date: 2009-09-03
+  doi: 10.1063/1.3273372
+  institutions:
+  - University of California, Santa Barbara
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 14 resonator entries. Sources: Table I (resonator parameters).
+      Interpretations and values not entered are noted in the field-level notes.'
+  notes: CPW resonators in MBE Re and sputtered Al on sapphire; Q_m (loaded, low power) up to 3.3e5; single-photon
+    T1 from qubit-resonator swaps for some Re resonators.
+devices:
+- id: Re
+  description: MBE-grown Re CPW resonators on sapphire
+  materials:
+    substrate: sapphire
+    base_metal: Re
+    deposition: mbe
+    deposition_temperature_C: 850
+    etch: dry_rie
+    fab_notes: e-beam evaporated in an MBE system at 850 C; SF6/O2 RIE; film thickness 110-130 nm (table caption,
+      midpoint entered)
+  environment: {architecture: 2d_planar}
+  qubits: []
+  resonators:
+  - id: Re-h-loop
+    geometry: cpw
+    frequency_GHz: 6.3
+    Qi_low_power: 100000
+    center_width_um: 5
+    gap_um: 2
+    stat: worst
+    source: {kind: table, location: Table I (resonator parameters)}
+    notes: 'measured (loaded) Q_m at low power: lower bound on Qi; lambda/2 loop; single-photon T1 2.0 us from qubit
+      swap'
+  - id: Re-h-zigzag1
+    geometry: cpw
+    frequency_GHz: 6.6
+    Qi_low_power: 40000
+    center_width_um: 5
+    gap_um: 2
+    stat: worst
+    source: {kind: table, location: Table I (resonator parameters)}
+    notes: 'measured (loaded) Q_m at low power: lower bound on Qi; lambda/2 zigzag; single-photon T1 1.0 us'
+  - id: Re-h-wrap
+    geometry: cpw
+    frequency_GHz: 6.6
+    Qi_low_power: 90000
+    center_width_um: 5
+    gap_um: 2
+    stat: worst
+    source: {kind: table, location: Table I (resonator parameters)}
+    notes: 'measured (loaded) Q_m at low power: lower bound on Qi; lambda/2 wrap; single-photon T1 3.5 us'
+  - id: Re-h-zigzag2
+    geometry: cpw
+    frequency_GHz: 6.8
+    Qi_low_power: 200000
+    center_width_um: 10
+    gap_um: 4
+    stat: worst
+    source: {kind: table, location: Table I (resonator parameters)}
+    notes: 'measured (loaded) Q_m at low power: lower bound on Qi; lambda/2 zigzag; single-photon T1 5.1 us'
+  - id: Re-q-5
+    geometry: cpw
+    frequency_GHz: 6.8
+    Qi_low_power: 150000
+    center_width_um: 5
+    gap_um: 2
+    stat: worst
+    source: {kind: table, location: Table I (resonator parameters)}
+    notes: 'measured (loaded) Q_m at low power: lower bound on Qi; lambda/4 straight'
+  - id: Re-q-8
+    geometry: cpw
+    frequency_GHz: 6.9
+    Qi_low_power: 210000
+    center_width_um: 8
+    gap_um: 3.2
+    stat: worst
+    source: {kind: table, location: Table I (resonator parameters)}
+    notes: 'measured (loaded) Q_m at low power: lower bound on Qi; lambda/4 straight'
+  - id: Re-q-16
+    geometry: cpw
+    frequency_GHz: 7.0
+    Qi_low_power: 330000
+    center_width_um: 16
+    gap_um: 6.4
+    stat: worst
+    source: {kind: table, location: Table I (resonator parameters)}
+    notes: 'measured (loaded) Q_m at low power: lower bound on Qi; lambda/4 straight'
+  - id: Re-q-16w
+    geometry: cpw
+    frequency_GHz: 7.0
+    Qi_low_power: 230000
+    center_width_um: 16
+    gap_um: 12
+    stat: worst
+    source: {kind: table, location: Table I (resonator parameters)}
+    notes: 'measured (loaded) Q_m at low power: lower bound on Qi; lambda/4 straight (non-50-ohm); single-photon
+      T1 6.4 us'
+  gates: []
+  readout: []
+- id: Al
+  description: Sputtered Al CPW resonators on sapphire
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    deposition: sputtering
+    etch: dry_rie
+    fab_notes: Cl2/BCl3 RIE; film thickness 110-130 nm (table caption)
+  environment: {architecture: 2d_planar}
+  qubits: []
+  resonators:
+  - id: Al-h-loop
+    geometry: cpw
+    frequency_GHz: 6.7
+    Qi_low_power: 60000
+    center_width_um: 5
+    gap_um: 2
+    stat: worst
+    source: {kind: table, location: Table I (resonator parameters)}
+    notes: 'measured (loaded) Q_m at low power: lower bound on Qi; lambda/2 loop'
+  - id: Al-h-wrap
+    geometry: cpw
+    frequency_GHz: 7.0
+    Qi_low_power: 60000
+    center_width_um: 5
+    gap_um: 2
+    stat: worst
+    source: {kind: table, location: Table I (resonator parameters)}
+    notes: 'measured (loaded) Q_m at low power: lower bound on Qi; lambda/2 wrap'
+  - id: Al-h-zigzag
+    geometry: cpw
+    frequency_GHz: 7.1
+    Qi_low_power: 110000
+    center_width_um: 10
+    gap_um: 4
+    stat: worst
+    source: {kind: table, location: Table I (resonator parameters)}
+    notes: 'measured (loaded) Q_m at low power: lower bound on Qi; lambda/2 zigzag'
+  - id: Al-q-5
+    geometry: cpw
+    frequency_GHz: 7.0
+    Qi_low_power: 72000
+    center_width_um: 5
+    gap_um: 2
+    stat: worst
+    source: {kind: table, location: Table I (resonator parameters)}
+    notes: 'measured (loaded) Q_m at low power: lower bound on Qi; lambda/4 straight'
+  - id: Al-q-8
+    geometry: cpw
+    frequency_GHz: 7.0
+    Qi_low_power: 110000
+    center_width_um: 8
+    gap_um: 3.2
+    stat: worst
+    source: {kind: table, location: Table I (resonator parameters)}
+    notes: 'measured (loaded) Q_m at low power: lower bound on Qi; lambda/4 straight'
+  - id: Al-q-16
+    geometry: cpw
+    frequency_GHz: 7.1
+    Qi_low_power: 170000
+    center_width_um: 16
+    gap_um: 6.4
+    stat: worst
+    source: {kind: table, location: Table I (resonator parameters)}
+    notes: 'measured (loaded) Q_m at low power: lower bound on Qi; lambda/4 straight'
+  gates: []
+  readout: []

@@ -1,0 +1,45 @@
+paper:
+  key: tanaka2004_single
+  title: Single-Shot Readout of Macroscopic Quantum Superposition State in a Superconducting Flux Qubit
+  authors:
+  - Hirotaka Tanaka
+  - Shiro Saito
+  - Hayato Nakano
+  - Kouichi Semba
+  - Masahito Ueda
+  - Hideaki Takayanagi
+  year: 2004
+  arxiv: cond-mat/0407299
+  arxiv_date: 2004-07-12
+  institutions:
+  - NTT Basic Research Laboratories
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T2_star). Sources: Experiment; final paragraph.
+      Interpretations and values not entered are noted in the field-level notes.'
+  notes: Three-junction flux qubit read out single-shot via the switching current of a surrounding dc-SQUID; no
+    readout fidelity number stated.
+devices:
+- id: D1
+  description: Three-junction Al flux qubit (alpha = 0.8) inside an under-damped dc-SQUID detector
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al, junction_style: dolan, fab_notes: suspended bridge
+      and shadow evaporation}
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 25}
+  readout: []
+  qubits:
+  - id: Q
+    type: flux
+    tunable: true
+    source: {kind: text, location: Experiment}
+    coherence:
+    - quantity: T2_star
+      value_us: 0.005
+      stat: typical
+      notes: ≈ 5 ns from the spectroscopic line width under resonant microwaves
+      source: {kind: text, location: final paragraph}
+  gates: []
+  resonators: []

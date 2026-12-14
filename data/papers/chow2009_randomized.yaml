@@ -1,0 +1,67 @@
+paper:
+  key: chow2009_randomized
+  title: Randomized Benchmarking and Process Tomography for Gate Errors in a Solid-State Qubit
+  authors:
+  - J. M. Chow
+  - J. M. Gambetta
+  - L. Tornberg
+  - Jens Koch
+  - Lev S. Bishop
+  - A. A. Houck
+  - B. R. Johnson
+  - L. Frunzio
+  - S. M. Girvin
+  - R. J. Schoelkopf
+  year: 2009
+  journal: Physical Review Letters
+  publication_date: 2009-03-05
+  arxiv: '0811.4387'
+  arxiv_date: 2008-11-26
+  doi: 10.1103/physrevlett.102.090502
+  institutions:
+  - Yale University
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star); 1 gate entry (average_1q).
+      Sources: device parameters paragraph; Table I. Interpretations and values not entered are noted in the field-level
+      notes.'
+  notes: First randomized benchmarking of a superconducting (transmon) qubit; compares double-pi, QPT and RB gate
+    errors.
+devices:
+- id: D1
+  description: Transmon in a CPW resonator (circuit QED), 6.92 GHz resonator
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.96
+    operating_point: ~1.5 GHz below flux sweet spot
+    source: {kind: text, location: device parameters paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 2.2
+      stat: single
+      source: {kind: text, location: device parameters paragraph}
+    - quantity: T2_star
+      value_us: 1.3
+      stat: single
+      source: {kind: text, location: device parameters paragraph}
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q
+    fidelity: 0.989
+    uncertainty: 0.003
+    method: rb
+    source: {kind: table, location: Table I}
+    notes: error per computational gate (random Pauli + Clifford generator), Gaussian sigma = 3 ns; double-pi error
+      0.7±0.4 %, QPT errors 2.2-2.6 % (Table I)
+  resonators: []
+  readout: []

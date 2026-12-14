@@ -11999,3 +11999,463 @@
   priority: 3
   status: skip
   reason: off-topic or theory/simulation (abstract triage)
+- id: cond-mat/0305433
+  title: Coherent dynamics of a Josephson charge qubit
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: cond-mat/0305433
+  kind: experiment
+  priority: 3
+  status: done
+  record: duty2004_coherent
+- id: cond-mat/0312544
+  title: Free Evolution of Superposition States in a Single Cooper Pair Box
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: cond-mat/0312544
+  kind: experiment
+  priority: 3
+  status: done
+  record: guillaume2004_free
+- id: cond-mat/0402470
+  title: Decoherence in Josephson Qubits from Junction Resonances
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: cond-mat/0402470
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: only a Rabi-decay coherence time (41 ns); no T1/T2/gate/readout values
+- id: cond-mat/0407299
+  title: Single-Shot Readout of Macroscopic Quantum Superposition State in a Superconducting Flux Qubit
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: cond-mat/0407299
+  kind: experiment
+  priority: 3
+  status: done
+  record: tanaka2004_single
+- id: '0804.4430'
+  title: Decoherence in dc SQUID phase qubits
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '0804.4430'
+  kind: experiment
+  priority: 3
+  status: done
+  record: paik2008_decoherence
+- id: '0811.4387'
+  title: Randomized benchmarking and process tomography for gate errors in a solid-state qubit
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '0811.4387'
+  kind: experiment
+  priority: 3
+  status: done
+  record: chow2009_randomized
+- id: '0905.1481'
+  title: On the properties of superconducting planar resonators at mK temperatures
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '0905.1481'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: no Qi with stated power regime (only 'unloaded Q ~3x loaded ~1e5'); TLS parameter not F·delta
+- id: '0909.0547'
+  title: Improving the Coherence Time of Superconducting Coplanar Resonators
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '0909.0547'
+  kind: experiment
+  priority: 3
+  status: done
+  record: wang2009_improving
+- id: '0909.4321'
+  title: Experimental Demonstration of a Robust and Scalable Flux Qubit
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '0909.4321'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1001.1701'
+  title: Enhancing decoherence times in superconducting qubits via circuit design
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1001.1701'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1005.1279'
+  title: Implementing optimal control pulse shaping for improved single-qubit gates
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1005.1279'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1006.3505'
+  title: Large Amplitude Harmonic Driving of Highly Coherent Flux Qubits
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1006.3505'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1106.0553'
+  title: A simple all-microwave entangling gate for fixed-frequency superconducting qubits
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1106.0553'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1202.5541'
+  title: Heralded state preparation in a superconducting qubit
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1202.5541'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1204.6308'
+  title: Characterization of addressability by simultaneous randomized benchmarking
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1204.6308'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1207.2944'
+  title: Feedback control of a solid-state qubit using high-fidelity projective measurement
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1207.2944'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1210.1545'
+  title: Coherent Josephson phase qubit with a single crystal silicon capacitor
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1210.1545'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1210.7011'
+  title: Process verification of two-qubit quantum gates by randomized benchmarking
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1210.7011'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1212.5459'
+  title: Millisecond charge-parity fluctuations and induced decoherence in a superconducting qubit
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1212.5459'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1309.6706'
+  title: Single-shot readout of a superconducting flux qubit with a flux-driven Josephson parametric amplifier
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1309.6706'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1403.0035'
+  title: Optimal quantum control using randomized benchmarking
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1403.0035'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1403.3871'
+  title: Flux Qubits with Long Coherence Times for Hybrid Quantum Circuits
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1403.3871'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1409.3245'
+  title: Copper waveguide cavities with reduced surface loss for coupling to superconducting qubits
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1409.3245'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1411.4815'
+  title: Molybdenum-Rhenium alloy based high-$Q$ superconducting microwave resonators
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1411.4815'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1509.05470'
+  title: Measuring and Suppressing Quantum State Leakage in a Superconducting Qubit
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1509.05470'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1512.09195'
+  title: Gatemon Benchmarking and Two-Qubit Operation
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1512.09195'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '0903.2030'
+  title: Demonstration of Two-Qubit Algorithms with a Superconducting Quantum Processor
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '0903.2030'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1109.4948'
+  title: Realization of Three-Qubit Quantum Error Correction with Superconducting Circuits
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1109.4948'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1306.4002'
+  title: Deterministic entanglement of superconducting qubits by parity measurement and feedback
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1306.4002'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1306.2966'
+  title: Sputtered TiN films for superconducting coplanar waveguide resonators
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1306.2966'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1108.1383'
+  title: Protecting superconducting qubits from external sources of loss and heat
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1108.1383'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1009.2969'
+  title: Observation of quantum jumps in a superconducting artificial atom
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1009.2969'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: cond-mat/0507290
+  title: Dephasing of a flux-qubit coupled to a harmonic oscillator
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: cond-mat/0507290
+  kind: experiment
+  priority: 3
+  status: todo
+- id: cond-mat/0606481
+  title: Decoherence of flux qubits due to 1/f flux noise
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: cond-mat/0606481
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1311.6330'
+  title: Implementing a strand of a scalable fault-tolerant quantum computing fabric
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1311.6330'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: cond-mat/0507548
+  title: Dispersive measurements of superconducting qubit coherence with a fast, latching readout
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: cond-mat/0507548
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1411.5542'
+  title: Detecting bit-flip errors in a logical qubit using stabilizer measurements
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1411.5542'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1007.1690'
+  title: Reduced phase error through optimized control of a superconducting qubit
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1007.1690'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1502.04082'
+  title: Reducing intrinsic loss in superconducting resonators by surface treatment and deep etching of
+    silicon substrates
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1502.04082'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1411.7403'
+  title: State preservation by repetitive error detection in a superconducting quantum circuit
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1411.7403'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '0708.2125'
+  title: 1/f Flux Noise in Josephson Phase Qubits
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '0708.2125'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '0910.1118'
+  title: Quantum Process Tomography of a Universal Entangling Gate Implemented with Josephson Phase Qubits
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '0910.1118'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1004.4246'
+  title: Generation of Three-Qubit Entangled States using Superconducting Phase Qubits
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1004.4246'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '0802.0903'
+  title: High-fidelity gates in a Josephson qubit
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '0802.0903'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1410.6419'
+  title: Detecting arbitrary quantum errors via stabilizer measurements on a sublattice of the surface
+    code
+  type: preprint
+  collections:
+  - arxiv-search-8
+  relevance: likely
+  arxiv: '1410.6419'
+  kind: experiment
+  priority: 3
+  status: todo

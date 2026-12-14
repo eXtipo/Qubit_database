@@ -1,0 +1,135 @@
+paper:
+  key: paik2008_decoherence
+  title: Decoherence in dc SQUID phase qubits
+  authors:
+  - Hanhee Paik
+  - S. K. Dutta
+  - R. M. Lewis
+  - T. A. Palomaki
+  - B. K. Cooper
+  - R. C. Ramos
+  - H. Xu
+  - A. J. Dragt
+  - J. R. Anderson
+  - C. J. Lobb
+  - F. C. Wellstood
+  year: 2008
+  journal: Physical Review B
+  publication_date: 2008-06-13
+  arxiv: '0804.4430'
+  arxiv_date: 2008-04-28
+  doi: 10.1103/physrevb.77.214510
+  institutions:
+  - University of Maryland
+  purpose:
+  - coherence
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 4 device(s): 4 qubit entries (T1, T2_star). Sources: Table I. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: AL1
+  description: Al dc SQUID phase qubit, single-turn loop
+  materials:
+    substrate: silicon
+    substrate_detail: oxidized Si
+    base_metal: Al
+    base_thickness_nm: 50
+    junction_material: Al/AlOx/Al
+    fab_notes: photolithography and double-angle evaporation
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 80}
+  qubits:
+  - id: AL1
+    type: phase
+    tunable: true
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 0.02
+      stat: typical
+      notes: '"~" value in Table I'
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 0.007
+      stat: best
+      notes: spectroscopic coherence time, range 3-7 ns over isolation factors 50-1000; upper endpoint entered
+      source: {kind: table, location: Table I}
+    notes: dc SQUID phase qubit; Rabi decay T' and an estimated T2 also in Table I
+  gates: []
+  readout: []
+  resonators: []
+- id: NB1
+  description: Nb dc SQUID phase qubit, 6-turn loop, 100 A/cm2
+  materials: {base_metal: Nb, junction_material: Nb/AlOx/Nb, fab_notes: Hypres Nb/AlOx/Nb trilayer process}
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 25}
+  qubits:
+  - id: NB1
+    type: phase
+    tunable: true
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 0.014
+      stat: typical
+      notes: '"~" value in Table I'
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 0.006
+      stat: best
+      notes: spectroscopic coherence time, range 3-6 ns over isolation factors 50-1300; upper endpoint entered
+      source: {kind: table, location: Table I}
+    notes: dc SQUID phase qubit; Rabi decay T' and an estimated T2 also in Table I
+  gates: []
+  readout: []
+  resonators: []
+- id: NB2
+  description: Nb dc SQUID phase qubit, 6-turn loop, 30 A/cm2
+  materials: {base_metal: Nb, junction_material: Nb/AlOx/Nb, fab_notes: Hypres Nb/AlOx/Nb trilayer process}
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 25}
+  qubits:
+  - id: NB2
+    type: phase
+    tunable: true
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 0.017
+      stat: typical
+      notes: '"~" value in Table I'
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 0.008
+      stat: best
+      notes: spectroscopic coherence time, range 3-8 ns over isolation factors 500-2500; upper endpoint entered
+      source: {kind: table, location: Table I}
+    notes: dc SQUID phase qubit; Rabi decay T' and an estimated T2 also in Table I
+  gates: []
+  readout: []
+  resonators: []
+- id: NBG
+  description: Nb gradiometric dc SQUID phase qubit, 30 A/cm2
+  materials: {base_metal: Nb, junction_material: Nb/AlOx/Nb, fab_notes: Hypres Nb/AlOx/Nb trilayer process}
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 80}
+  qubits:
+  - id: NBG
+    type: phase
+    tunable: true
+    source: {kind: table, location: Table I}
+    coherence:
+    - quantity: T1
+      value_us: 0.015
+      stat: typical
+      notes: '"~" value in Table I'
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 0.008
+      stat: best
+      notes: spectroscopic coherence time, range 4-8 ns over isolation factors 2300; upper endpoint entered
+      source: {kind: table, location: Table I}
+    notes: dc SQUID phase qubit; Rabi decay T' and an estimated T2 also in Table I
+  gates: []
+  readout: []
+  resonators: []
