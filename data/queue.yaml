@@ -12497,3 +12497,193 @@
   priority: 3
   status: done
   record: corcoles2015_demonstration
+- id: cond-mat/0508588
+  title: Decoherence in a superconducting quantum bit circuit
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: cond-mat/0508588
+  kind: experiment
+  priority: 3
+  status: todo
+- id: cond-mat/0412485
+  title: Relaxation and Dephasing in a Flux-qubit
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: cond-mat/0412485
+  kind: experiment
+  priority: 3
+  status: todo
+- id: cond-mat/0602432
+  title: State tomography of capacitively shunted phase qubits with high fidelity
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: cond-mat/0602432
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1101.4692'
+  title: Decoupling a Cooper-pair box to enhance the lifetime to 0.2 ms
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1101.4692'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1206.1265'
+  title: Photon Shot Noise Dephasing in the Strong-Dispersive Limit of Circuit QED
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1206.1265'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1402.7367'
+  title: Qubit architecture with high coherence and fast tunable coupling
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1402.7367'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1411.2613'
+  title: Qubit metrology of ultralow phase noise using randomized benchmarking
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1411.2613'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1302.4408'
+  title: Reaching 10 ms single photon lifetimes for superconducting aluminum cavities
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1302.4408'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1205.3153'
+  title: Etch Induced Microwave Losses in Titanium Nitride Superconducting Resonators
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1205.3153'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1005.0408'
+  title: Minimal resonator loss for circuit quantum electrodynamics
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1005.0408'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1702.02253'
+  title: Tunable Superconducting Qubits with Flux-Independent Coherence
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1702.02253'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1706.06570'
+  title: Demonstration of Universal Parametric Entangling Gates on a Multi-Qubit Lattice
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1706.06570'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1704.05018'
+  title: Hardware-efficient Variational Quantum Eigensolver for Small Molecules and Quantum Magnets
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1704.05018'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1604.03076'
+  title: A universal gate for fixed-frequency qubits via a tunable bus
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1604.03076'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1907.02510'
+  title: Diabatic gates for frequency-tunable superconducting qubits
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1907.02510'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1706.04116'
+  title: 3D integrated superconducting qubits
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1706.04116'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1605.01351'
+  title: Demonstration of weight-four parity measurements in the surface code architecture
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1605.01351'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1709.06678'
+  title: A blueprint for demonstrating quantum supremacy with superconducting qubits
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1709.06678'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1811.02292'
+  title: Genuine 12-qubit entanglement on a superconducting quantum processor
+  type: preprint
+  collections:
+  - arxiv-search-9
+  relevance: likely
+  arxiv: '1811.02292'
+  kind: experiment
+  priority: 3
+  status: todo
