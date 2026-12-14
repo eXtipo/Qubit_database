@@ -1,0 +1,72 @@
+paper:
+  key: bruno2015_reducing
+  title: Reducing intrinsic loss in superconducting resonators by surface treatment and deep etching of silicon
+    substrates
+  authors:
+  - A. Bruno
+  - G. de Lange
+  - S. Asaad
+  - K. L. van der Enden
+  - N. K. Langford
+  - L. DiCarlo
+  year: 2015
+  journal: Applied Physics Letters
+  publication_date: 2015-05-04
+  arxiv: '1502.04082'
+  arxiv_date: 2015-02-13
+  doi: 10.1063/1.4919761
+  institutions:
+  - QuTech, Delft University of Technology
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 resonator entries. Sources: main text (Fig. 2 and 3 discussion);
+      main text (Fig. 2 discussion). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: NbTiN CPW resonators on HMDS-treated Si with deep reactive-ion etched (Bosch, ~80 um) substrate,
+    hanger-coupled to a common feedline
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (150 kOhm cm) Si <100>
+    substrate_treatment:
+    - boe
+    - hmds
+    base_metal: NbTiN
+    base_metal_detail: Tc ~15.5 K
+    base_thickness_nm: 300
+    deposition: sputtering
+    etch: dry_icp
+    fab_notes: 1:7 buffered HF dip 2 min, then 2 min at 110 C in HMDS-N2 atmosphere; reactive DC sputtering in Ar/N2;
+      DRIE Bosch process (SF6/C4F8 ICP) ~80 um deep with ~1 um under-etch; films 160 or 300 nm depending on sample
+      set
+  environment: {architecture: 2d_planar, magnetic_shielding: true, mxc_temperature_mK: 15}
+  resonators:
+  - id: 2.75 GHz
+    geometry: cpw
+    frequency_GHz: 2.75
+    Qi_low_power: 1000000.0
+    n_photon_low: 1
+    tls_loss: 6.35e-07
+    stat: worst
+    temperature_mK: 15
+    source: {kind: text, location: main text (Fig. 2 and 3 discussion)}
+    notes: Qi stated only as >1 M at <n>~1 (lower bound); tls_loss is k = F*delta = 6.35(4)e-7 from fit of frequency
+      shift vs temperature; Qi rises up to 4x with photon number
+  - id: other HMDS-DRIE
+    geometry: cpw
+    Qi_low_power: 1000000.0
+    n_photon_low: 1
+    stat: worst
+    n_resonators: 3
+    temperature_mK: 15
+    source: {kind: text, location: main text (Fig. 2 discussion)}
+    notes: remaining three of four HMDS-DRIE resonators (f_r = 2.75-6.41 GHz overall); all stated Qi > 1 M at <n>~1
+      (lower bound)
+  qubits: []
+  gates: []
+  readout: []
