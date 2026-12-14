@@ -1,0 +1,197 @@
+paper:
+  key: gambetta2012_characterization
+  title: Characterization of Addressability by Simultaneous Randomized Benchmarking
+  authors:
+  - Jay M. Gambetta
+  - A. D. Córcoles
+  - S. T. Merkel
+  - B. R. Johnson
+  - John A. Smolin
+  - Jerry M. Chow
+  - Colm A. Ryan
+  - Chad Rigetti
+  - S. Poletto
+  - Thomas A. Ohki
+  - Mark B. Ketchen
+  - M. Steffen
+  year: 2012
+  journal: Physical Review Letters
+  publication_date: 2012-12-11
+  arxiv: '1204.6308'
+  arxiv_date: 2012-04-27
+  doi: 10.1103/physrevlett.109.240504
+  institutions:
+  - IBM T.J. Watson Research Center
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 4 qubit entries (T1, T2_star); 8 gate entries (clifford).
+      Sources: samples paragraph; Table I. Interpretations and values not entered are noted in the field-level notes.'
+  notes: Introduces simultaneous randomized benchmarking to quantify addressability errors (cross-talk) on two-transmon
+    samples.
+devices:
+- id: a
+  description: Sample a (same device as Chow 2012), qubit detuning -66 MHz; two single-junction transmons coupled
+    by a CPW resonator at 7.325 GHz
+  materials: {}
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 15, ir_shielding: true}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.9895
+    source: {kind: text, location: samples paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 9.7
+      stat: single
+      source: {kind: text, location: samples paragraph}
+    - quantity: T2_star
+      value_us: 10.3
+      stat: single
+      source: {kind: text, location: samples paragraph}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.0554
+    source: {kind: text, location: samples paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 8.2
+      stat: single
+      source: {kind: text, location: samples paragraph}
+    - quantity: T2_star
+      value_us: 7.1
+      stat: single
+      source: {kind: text, location: samples paragraph}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - Q1
+    fidelity: 0.9961
+    uncertainty: 0.0001
+    per_clifford: true
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table I}
+    notes: individual RB; r = 0.0039
+  - kind: single
+    name: clifford
+    qubits:
+    - Q2
+    fidelity: 0.9933
+    uncertainty: 0.0002
+    per_clifford: true
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table I}
+    notes: individual RB; r = 0.0067
+  - kind: single
+    name: clifford
+    qubits:
+    - Q1
+    fidelity: 0.9914
+    uncertainty: 0.0003
+    per_clifford: true
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Table I}
+    notes: simultaneous RB with Clifford twirl on the other qubit; r = 0.0086
+  - kind: single
+    name: clifford
+    qubits:
+    - Q2
+    fidelity: 0.988
+    uncertainty: 0.0005
+    per_clifford: true
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Table I}
+    notes: simultaneous RB with Clifford twirl on the other qubit; r = 0.012
+  readout: []
+  resonators: []
+- id: b
+  description: Sample b, qubit detuning -579 MHz; two single-junction transmons coupled by a CPW resonator at 7.4269
+    GHz
+  materials: {}
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 15, ir_shielding: true}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.761
+    source: {kind: text, location: samples paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 9.4
+      stat: single
+      source: {kind: text, location: samples paragraph}
+    - quantity: T2_star
+      value_us: 7.3
+      stat: single
+      source: {kind: text, location: samples paragraph}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.3401
+    source: {kind: text, location: samples paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 9.9
+      stat: single
+      source: {kind: text, location: samples paragraph}
+    - quantity: T2_star
+      value_us: 10.2
+      stat: single
+      source: {kind: text, location: samples paragraph}
+  gates:
+  - kind: single
+    name: clifford
+    qubits:
+    - Q1
+    fidelity: 0.9971
+    uncertainty: 0.0002
+    per_clifford: true
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table I}
+    notes: individual RB; r = 0.0029
+  - kind: single
+    name: clifford
+    qubits:
+    - Q2
+    fidelity: 0.9963
+    uncertainty: 0.0003
+    per_clifford: true
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table I}
+    notes: individual RB; r = 0.0037
+  - kind: single
+    name: clifford
+    qubits:
+    - Q1
+    fidelity: 0.9968
+    uncertainty: 0.0003
+    per_clifford: true
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Table I}
+    notes: simultaneous RB with Clifford twirl on the other qubit; r = 0.0032
+  - kind: single
+    name: clifford
+    qubits:
+    - Q2
+    fidelity: 0.9957
+    uncertainty: 0.0002
+    per_clifford: true
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Table I}
+    notes: simultaneous RB with Clifford twirl on the other qubit; r = 0.0043
+  readout: []
+  resonators: []

@@ -1,0 +1,77 @@
+paper:
+  key: chow2010_optimized
+  title: Optimized driving of superconducting artificial atoms for improved single-qubit gates
+  authors:
+  - J. M. Chow
+  - L. DiCarlo
+  - J. M. Gambetta
+  - F. Motzoi
+  - L. Frunzio
+  - S. M. Girvin
+  - R. J. Schoelkopf
+  year: 2010
+  journal: Physical Review A
+  publication_date: 2010-10-27
+  arxiv: '1005.1279'
+  arxiv_date: 2010-05-07
+  doi: 10.1103/physreva.82.040305
+  institutions:
+  - Yale University
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star); 1 gate entry (average_1q).
+      Sources: device paragraph; RB results paragraph. Interpretations and values not entered are noted in the field-level
+      notes.'
+  notes: 'First DRAG demonstration: derivative quadrature pulses cut transmon leakage/phase errors; RB EPG 0.007
+    at 4 ns gates.'
+devices:
+- id: D1
+  description: Two transmons (L, R) coupled to a 6.902 GHz CPW resonator
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: L
+    type: transmon
+    frequency_GHz: 8.21
+    anharmonicity_MHz: -330
+    source: {kind: text, location: device paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 1.2
+      stat: single
+      source: {kind: text, location: device paragraph}
+    - quantity: T2_star
+      value_us: 1.5
+      stat: single
+      source: {kind: text, location: device paragraph}
+  - id: R
+    type: transmon
+    frequency_GHz: 9.645
+    anharmonicity_MHz: -300
+    source: {kind: text, location: device paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 0.9
+      stat: single
+      source: {kind: text, location: device paragraph}
+    - quantity: T2_star
+      value_us: 1.1
+      stat: single
+      source: {kind: text, location: device paragraph}
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - L
+    fidelity: 0.993
+    uncertainty: 0.005
+    method: rb
+    duration_ns: 4
+    source: {kind: text, location: RB results paragraph}
+    notes: EPG 0.007 ± 0.005 with DRAG pulses (sigma = 1 ns, 4 ns gate); ~15x better than plain Gaussian
+  readout: []
+  resonators: []

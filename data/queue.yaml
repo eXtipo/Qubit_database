@@ -12096,7 +12096,8 @@
   arxiv: '0909.4321'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: D-Wave CCJJ rf-SQUID characterization; no coherence/gate/readout values
 - id: '1001.1701'
   title: Enhancing decoherence times in superconducting qubits via circuit design
   type: preprint
@@ -12106,7 +12107,8 @@
   arxiv: '1001.1701'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: theory (Bloch-Redfield model of isolation circuits)
 - id: '1005.1279'
   title: Implementing optimal control pulse shaping for improved single-qubit gates
   type: preprint
@@ -12116,7 +12118,8 @@
   arxiv: '1005.1279'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: chow2010_optimized
 - id: '1006.3505'
   title: Large Amplitude Harmonic Driving of Highly Coherent Flux Qubits
   type: preprint
@@ -12126,7 +12129,8 @@
   arxiv: '1006.3505'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: theory (Floquet treatment of driven flux qubit)
 - id: '1106.0553'
   title: A simple all-microwave entangling gate for fixed-frequency superconducting qubits
   type: preprint
@@ -12136,7 +12140,8 @@
   arxiv: '1106.0553'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: chow2011_simple
 - id: '1202.5541'
   title: Heralded state preparation in a superconducting qubit
   type: preprint
@@ -12146,7 +12151,8 @@
   arxiv: '1202.5541'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: johnson2012_heralded
 - id: '1204.6308'
   title: Characterization of addressability by simultaneous randomized benchmarking
   type: preprint
@@ -12156,7 +12162,8 @@
   arxiv: '1204.6308'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: gambetta2012_characterization
 - id: '1207.2944'
   title: Feedback control of a solid-state qubit using high-fidelity projective measurement
   type: preprint
@@ -12166,7 +12173,8 @@
   arxiv: '1207.2944'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: riste2012_feedback
 - id: '1210.1545'
   title: Coherent Josephson phase qubit with a single crystal silicon capacitor
   type: preprint
@@ -12176,7 +12184,8 @@
   arxiv: '1210.1545'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: patel2013_coherent
 - id: '1210.7011'
   title: Process verification of two-qubit quantum gates by randomized benchmarking
   type: preprint

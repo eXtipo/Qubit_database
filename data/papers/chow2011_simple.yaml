@@ -1,0 +1,86 @@
+paper:
+  key: chow2011_simple
+  title: Simple All-Microwave Entangling Gate for Fixed-Frequency Superconducting Qubits
+  authors:
+  - Jerry M. Chow
+  - A. D. Córcoles
+  - Jay M. Gambetta
+  - Chad Rigetti
+  - B. R. Johnson
+  - John A. Smolin
+  - J. R. Rozen
+  - George A. Keefe
+  - Mary B. Rothwell
+  - Mark B. Ketchen
+  - M. Steffen
+  year: 2011
+  journal: Physical Review Letters
+  publication_date: 2011-08-17
+  arxiv: '1106.0553'
+  arxiv_date: 2011-06-03
+  doi: 10.1103/physrevlett.107.080502
+  institutions:
+  - IBM T.J. Watson Research Center
+  - Raytheon BBN Technologies
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star); 1 gate entry (CNOT). Sources:
+      device paragraph; QPT paragraph. Interpretations and values not entered are noted in the field-level notes.'
+  notes: First cross-resonance gate on fixed-frequency transmons; QPT gate fidelity 0.81 at 220 ns.
+devices:
+- id: D1
+  description: Two transmons at opposite ends of a 9.72 GHz CPW resonator, with flux bias lines
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    anharmonicity_MHz: -224
+    operating_point: sweet spot
+    source: {kind: text, location: device paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 1.6
+      stat: single
+      source: {kind: text, location: device paragraph}
+    - quantity: T2_star
+      value_us: 1.6
+      stat: single
+      source: {kind: text, location: device paragraph}
+    frequency_GHz: 5.854
+    tunable: true
+  - id: Q2
+    type: transmon
+    anharmonicity_MHz: -255
+    operating_point: sweet spot
+    source: {kind: text, location: device paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 1.5
+      stat: single
+      source: {kind: text, location: device paragraph}
+    - quantity: T2_star
+      value_us: 1.5
+      stat: single
+      source: {kind: text, location: device paragraph}
+    frequency_GHz: 5.528
+    tunable: true
+  gates:
+  - kind: two
+    name: CNOT
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.81
+    method: process_tomography
+    duration_ns: 220
+    mechanism: cross_resonance
+    source: {kind: text, location: QPT paragraph}
+    notes: CR gate (CNOT up to single-qubit rotations); gate fidelity 0.81 from process fidelity 0.77; 220 ns identity
+      also gives 0.81
+  readout: []
+  resonators: []

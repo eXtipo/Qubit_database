@@ -1,0 +1,64 @@
+paper:
+  key: patel2013_coherent
+  title: Coherent Josephson phase qubit with a single crystal silicon capacitor
+  authors:
+  - U. Patel
+  - Y. Gao
+  - D. Hover
+  - G. J. Ribeill
+  - S. Sendelbach
+  - R. McDermott
+  year: 2013
+  journal: Applied Physics Letters
+  publication_date: 2013-01-09
+  arxiv: '1210.1545'
+  arxiv_date: 2012-10-04
+  doi: 10.1063/1.4773996
+  institutions:
+  - University of Wisconsin-Madison
+  purpose:
+  - materials
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star). Sources: Fig. 3. Interpretations
+      and values not entered are noted in the field-level notes.'
+  notes: Phase qubit with a crystalline-silicon (SOI membrane) shunt capacitor; T1 up to 1.6 us, 2-3x amorphous-dielectric
+    phase qubits.
+devices:
+- id: D1
+  description: Al phase qubit with crystalline Si membrane shunt capacitor from an SOI wafer
+  materials:
+    substrate: soi
+    substrate_detail: 400 um handle, 500 nm BOX, 2 um crystalline Si device layer; Bosch-etched membrane
+    substrate_treatment:
+    - boe
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    junction_oxidation: static
+    junction_detail: thermal oxidation at ambient temperature, ~100 mT O2 for 10 min
+    fab_notes: native oxide removed by ion milling before oxidation; metallization on both membrane sides forms
+      the capacitor
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 35, ir_shielding: true, packaging: aluminum box}
+  qubits:
+  - id: Q
+    type: phase
+    tunable: true
+    frequency_GHz: 5.093
+    source: {kind: figure, location: Fig. 3}
+    coherence:
+    - quantity: T1
+      value_us: 1.6
+      stat: best
+      notes: 'abstract: T1 times up to 1.6 us'
+      source: {kind: figure, location: Fig. 3}
+    - quantity: T2_star
+      value_us: 0.11
+      stat: single
+      source: {kind: figure, location: Fig. 3}
+    notes: Rabi decay 510 ns
+  gates: []
+  readout: []
+  resonators: []

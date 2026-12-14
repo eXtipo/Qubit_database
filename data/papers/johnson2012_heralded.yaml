@@ -1,0 +1,74 @@
+paper:
+  key: johnson2012_heralded
+  title: Heralded State Preparation in a Superconducting Qubit
+  authors:
+  - J. E. Johnson
+  - C. Macklin
+  - D. H. Slichter
+  - R. Vijay
+  - E. B. Weingarten
+  - John Clarke
+  - I. Siddiqi
+  year: 2012
+  journal: Physical Review Letters
+  publication_date: 2012-08-03
+  arxiv: '1202.5541'
+  arxiv_date: 2012-02-24
+  doi: 10.1103/physrevlett.109.050506
+  institutions:
+  - University of California, Berkeley
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star); 2 readout entries. Sources:
+      qubit characterization paragraph; fidelity vs photon number paragraph; abstract / heralding paragraph. Interpretations
+      and values not entered are noted in the field-level notes.'
+  notes: Single-shot dispersive readout of a flux qubit with a lumped-element paramp; heralding the ground state
+    raises readout fidelity from 91 % to 93.9 %.
+devices:
+- id: D1
+  description: Flux qubit coupled to a lumped-element 5.78 GHz readout resonator, paramp readout
+  materials: {}
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 30}
+  qubits:
+  - id: Q
+    type: flux
+    tunable: true
+    frequency_GHz: 7.8
+    operating_point: away from degeneracy (Delta/h = 6.15 GHz)
+    source: {kind: text, location: qubit characterization paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 1.8
+      stat: single
+      source: {kind: text, location: qubit characterization paragraph}
+    - quantity: T2_star
+      value_us: 0.055
+      stat: single
+      source: {kind: text, location: qubit characterization paragraph}
+    notes: Rabi decay 500 ns
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.911
+    definition: total
+    uncertainty: 0.004
+    stat: best
+    method: dispersive
+    amplifier: jpa
+    source: {kind: text, location: fidelity vs photon number paragraph}
+    notes: raw fidelity F = 1 - P0 - P1 at n = 37.8 photons
+  - qubits:
+    - Q
+    fidelity: 0.939
+    definition: total
+    stat: best
+    method: dispersive
+    amplifier: jpa
+    source: {kind: text, location: abstract / heralding paragraph}
+    notes: with heralded ground-state preparation (removes thermal population), n = 14.6
+  gates: []
+  resonators: []
