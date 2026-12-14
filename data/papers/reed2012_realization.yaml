@@ -1,0 +1,81 @@
+paper:
+  key: reed2012_realization
+  title: Realization of three-qubit quantum error correction with superconducting circuits
+  authors:
+  - M. D. Reed
+  - L. DiCarlo
+  - S. E. Nigg
+  - L. Sun
+  - L. Frunzio
+  - S. M. Girvin
+  - R. J. Schoelkopf
+  year: 2012
+  journal: Nature
+  publication_date: 2012-02-01
+  arxiv: '1109.4948'
+  arxiv_date: 2011-09-22
+  doi: 10.1038/nature10786
+  institutions:
+  - Yale University
+  purpose:
+  - error_correction
+  - processor
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 3 qubit entries (T1, T2_star). Sources: main text, device
+      paragraph. Interpretations and values not entered are noted in the field-level notes.'
+  notes: Three-qubit bit/phase-flip QEC on a four-transmon cQED processor using a Toffoli-sharp CCPhase gate (78
+    % process fidelity); QEC process fidelity 76 %.
+devices:
+- id: D1
+  description: Four flux-tunable transmons in a 9.07 GHz CPW cavity (fourth unused)
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 6
+    source: {kind: text, location: 'main text, device paragraph'}
+    coherence:
+    - quantity: T1
+      value_us: 1.3
+      stat: single
+      source: {kind: text, location: 'main text, device paragraph'}
+    - quantity: T2_star
+      value_us: 0.5
+      stat: single
+      source: {kind: text, location: 'main text, device paragraph'}
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 7
+    source: {kind: text, location: 'main text, device paragraph'}
+    coherence:
+    - quantity: T1
+      value_us: 0.9
+      stat: single
+      source: {kind: text, location: 'main text, device paragraph'}
+    - quantity: T2_star
+      value_us: 0.6
+      stat: single
+      source: {kind: text, location: 'main text, device paragraph'}
+  - id: Q3
+    type: transmon
+    tunable: true
+    frequency_GHz: 7.85
+    source: {kind: text, location: 'main text, device paragraph'}
+    coherence:
+    - quantity: T1
+      value_us: 0.7
+      stat: single
+      source: {kind: text, location: 'main text, device paragraph'}
+    - quantity: T2_star
+      value_us: 1.3
+      stat: single
+      source: {kind: text, location: 'main text, device paragraph'}
+  gates: []
+  readout: []
+  resonators: []

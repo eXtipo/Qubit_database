@@ -1,0 +1,62 @@
+paper:
+  key: corcoles2011_protecting
+  title: Protecting superconducting qubits from radiation
+  authors:
+  - Antonio D. Córcoles
+  - Jerry M. Chow
+  - Jay M. Gambetta
+  - Chad Rigetti
+  - J. R. Rozen
+  - George A. Keefe
+  - Mary Beth Rothwell
+  - Mark B. Ketchen
+  - M. Steffen
+  year: 2011
+  journal: Applied Physics Letters
+  publication_date: 2011-11-03
+  arxiv: '1108.1383'
+  arxiv_date: 2011-08-05
+  doi: 10.1063/1.3658630
+  institutions:
+  - IBM T.J. Watson Research Center
+  purpose:
+  - coherence
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo, T2_star). Sources: after-embedding
+      results / Fig. 3(b). Interpretations and values not entered are noted in the field-level notes.'
+  notes: 'Embedding the qubit package in Eccosorb absorber cuts stray infrared radiation: CSFQ T1 rises 10x (513
+    ns -> 5.7 us) and effective qubit temperature drops.'
+devices:
+- id: D1
+  description: Capacitively shunted flux qubit coupled to a 10.3 GHz CPW resonator, PCB package embedded in absorptive
+    material
+  materials: {}
+  environment: {architecture: 2d_planar, packaging: PCB package, ir_shielding: true, notes: after embedding PCB
+      and qubit in Eccosorb absorber}
+  qubits:
+  - id: Q
+    type: csfq
+    tunable: true
+    operating_point: flux sweet spot
+    source: {kind: text, location: after-embedding results / Fig. 3(b)}
+    coherence:
+    - quantity: T1
+      value_us: 5.7
+      stat: best
+      notes: after embedding; repeated measurements over a week 3.5-5.7 us; 513 ns before embedding
+      source: {kind: text, location: after-embedding results / Fig. 3(b)}
+    - quantity: T2_star
+      value_us: 5.6
+      stat: single
+      source: {kind: text, location: after-embedding results / Fig. 3(b)}
+    - quantity: T2_echo
+      value_us: 9.4
+      stat: single
+      source: {kind: text, location: after-embedding results / Fig. 3(b)}
+  gates: []
+  readout: []
+  resonators: []

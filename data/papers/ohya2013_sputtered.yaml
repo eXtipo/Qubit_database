@@ -1,0 +1,74 @@
+paper:
+  key: ohya2013_sputtered
+  title: Sputtered TiN films for superconducting coplanar waveguide resonators
+  authors:
+  - Shinobu Ohya
+  - Ben Chiaro
+  - Anthony Megrant
+  - Charles Neill
+  - Rami Barends
+  - Yu Chen
+  - Julian Kelly
+  - David Low
+  - Josh Mutus
+  - Peter O'Malley
+  - Pedram Roushan
+  - Daniel Sank
+  - Amit Vainsencher
+  - James Wenner
+  - Theodore C. White
+  - Yi Yin
+  - B. D. Schultz
+  - Chris J Palmstrøm
+  - Benjamin A. Mazin
+  - Andrew N. Cleland
+  - John M. Martinis
+  year: 2013
+  arxiv: '1306.2966'
+  arxiv_date: 2013-06-11
+  institutions:
+  - University of California, Santa Barbara
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 resonator entries. Sources: Sec. VII (properties of the
+      SCPW resonators). Interpretations and values not entered are noted in the field-level notes.'
+  notes: 'Reactive-sputtered TiN: deposition pressure sets strain/texture; lowest-strain film gave low-power Qi
+    = 3.8e6 (not reproduced); >1e6 reliably for low-strain films.'
+devices:
+- id: D1
+  description: TiN coplanar-waveguide resonators on Si with trenched substrate (SCPW), from nearly stoichiometric
+    films at 2-7 mTorr
+  materials:
+    substrate: silicon
+    substrate_detail: Si(001)
+    substrate_treatment:
+    - nanostrip
+    - boe
+    base_metal: TiN
+    base_thickness_nm: 100
+    deposition: sputtering
+    etch: dry_icp
+    fab_notes: UHV DC reactive magnetron sputtering; Cl2 ICP etch then 5 s SF6 etch; Si trench depth 56 ± 11 nm;
+      nominal thickness 100 nm
+  environment: {architecture: 2d_planar}
+  qubits: []
+  resonators:
+  - id: lowest-strain
+    geometry: trench_cpw
+    Qi_low_power: 3800000.0
+    stat: best
+    source: {kind: text, location: Sec. VII (properties of the SCPW resonators)}
+    notes: lowest-strain film (-150 MPa, 7 mTorr); reproduction attempt with a nominally identical film was unsuccessful
+  - id: low-strain
+    geometry: trench_cpw
+    Qi_low_power: 1000000.0
+    stat: worst
+    source: {kind: text, location: Sec. VII (properties of the SCPW resonators)}
+    notes: '"respectable low power Qi > 1e6 can be reliably achieved with low strain TiN" (lower bound)'
+  gates: []
+  readout: []

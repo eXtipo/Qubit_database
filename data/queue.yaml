@@ -12294,7 +12294,8 @@
   arxiv: '0903.2030'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: dicarlo2009_demonstration
 - id: '1109.4948'
   title: Realization of Three-Qubit Quantum Error Correction with Superconducting Circuits
   type: preprint
@@ -12304,7 +12305,8 @@
   arxiv: '1109.4948'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: reed2012_realization
 - id: '1306.4002'
   title: Deterministic entanglement of superconducting qubits by parity measurement and feedback
   type: preprint
@@ -12314,7 +12316,8 @@
   arxiv: '1306.4002'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: riste2013_deterministic
 - id: '1306.2966'
   title: Sputtered TiN films for superconducting coplanar waveguide resonators
   type: preprint
@@ -12324,7 +12327,8 @@
   arxiv: '1306.2966'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: ohya2013_sputtered
 - id: '1108.1383'
   title: Protecting superconducting qubits from external sources of loss and heat
   type: preprint
@@ -12334,7 +12338,8 @@
   arxiv: '1108.1383'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: corcoles2011_protecting
 - id: '1009.2969'
   title: Observation of quantum jumps in a superconducting artificial atom
   type: preprint

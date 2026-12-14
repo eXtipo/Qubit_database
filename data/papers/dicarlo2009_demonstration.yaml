@@ -1,0 +1,88 @@
+paper:
+  key: dicarlo2009_demonstration
+  title: Demonstration of two-qubit algorithms with a superconducting quantum processor
+  authors:
+  - L. DiCarlo
+  - J. M. Chow
+  - J. M. Gambetta
+  - Lev S. Bishop
+  - B. R. Johnson
+  - D. I. Schuster
+  - J. Majer
+  - A. Blais
+  - L. Frunzio
+  - S. M. Girvin
+  - R. J. Schoelkopf
+  year: 2009
+  journal: Nature
+  publication_date: 2009-06-28
+  arxiv: '0903.2030'
+  arxiv_date: 2009-03-11
+  doi: 10.1038/nature08121
+  institutions:
+  - Yale University
+  - Université de Sherbrooke
+  - University of Waterloo
+  - TU Wien
+  purpose:
+  - processor
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star). Sources: operating point
+      paragraph. Interpretations and values not entered are noted in the field-level notes.'
+  notes: Two-transmon processor with flux-pulsed conditional-phase gates (via the 11-02 avoided crossing); Deutsch-Jozsa
+    and Grover algorithms with ~80-85 % output fidelity. No gate fidelity number.
+devices:
+- id: D1
+  description: Two split transmons (L, R) coupled through a Nb CPW cavity, with on-chip flux-bias lines
+  materials:
+    substrate: sapphire
+    substrate_detail: R-plane, epi-polished, 430 um
+    base_metal: Nb
+    base_thickness_nm: 180
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_oxidation: static
+    junction_detail: double-angle evaporation of Al (20/90 nm), oxidation 15 % O2 in Ar at 15 Torr for 12 min, lift-off
+    fab_notes: Nb dc-magnetron sputtered; fluorine-based RIE; transmon features by e-beam lithography
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: L
+    type: transmon
+    tunable: true
+    operating_point: maximum frequency (flux sweet spot)
+    EJ_GHz: 28.48
+    EC_GHz: 0.317
+    source: {kind: text, location: operating point paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 1.3
+      stat: single
+      source: {kind: text, location: operating point paragraph}
+    - quantity: T2_star
+      value_us: 1.8
+      stat: single
+      source: {kind: text, location: operating point paragraph}
+  - id: R
+    type: transmon
+    tunable: true
+    operating_point: maximum frequency (flux sweet spot)
+    EJ_GHz: 42.34
+    EC_GHz: 0.297
+    source: {kind: text, location: operating point paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 0.8
+      stat: single
+      source: {kind: text, location: operating point paragraph}
+    - quantity: T2_star
+      value_us: 1.2
+      stat: single
+      source: {kind: text, location: operating point paragraph}
+  gates: []
+  readout: []
+  resonators: []

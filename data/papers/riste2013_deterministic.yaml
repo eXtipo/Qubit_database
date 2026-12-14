@@ -1,0 +1,74 @@
+paper:
+  key: riste2013_deterministic
+  title: Deterministic entanglement of superconducting qubits by parity measurement and feedback
+  authors:
+  - D. Ristè
+  - M. Dukalski
+  - C. A. Watson
+  - G. de Lange
+  - M. J. Tiggelman
+  - Ya. M. Blanter
+  - K. W. Lehnert
+  - R. N. Schouten
+  - L. DiCarlo
+  year: 2013
+  journal: Nature
+  publication_date: 2013-10-16
+  arxiv: '1306.4002'
+  arxiv_date: 2013-06-17
+  doi: 10.1038/nature12513
+  institutions:
+  - Delft University of Technology
+  - JILA, NIST and University of Colorado
+  purpose:
+  - processor
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, Tphi). Sources: Methods (device parameters).
+      Interpretations and values not entered are noted in the field-level notes.'
+  notes: Entanglement of two 3D transmons by joint dispersive parity measurement with JPA readout; with feedback,
+    66 % Bell fidelity on demand.
+devices:
+- id: D1
+  description: Two transmons (A fixed single-junction, B SQUID-tunable) in a 3D cavity, JPA readout
+  materials: {}
+  environment: {architecture: 3d_cavity}
+  qubits:
+  - id: A
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.52
+    source: {kind: text, location: Methods (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 22
+      stat: single
+      source: {kind: text, location: Methods (device parameters)}
+    - quantity: Tphi
+      value_us: 11
+      stat: single
+      tphi_from: other
+      notes: pure dephasing time; derivation not specified
+      source: {kind: text, location: Methods (device parameters)}
+  - id: B
+    type: transmon
+    tunable: true
+    frequency_GHz: 7.8
+    operating_point: maximum frequency
+    source: {kind: text, location: Methods (device parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 7
+      stat: single
+      source: {kind: text, location: Methods (device parameters)}
+    - quantity: Tphi
+      value_us: 8
+      stat: single
+      tphi_from: other
+      notes: pure dephasing time; derivation not specified
+      source: {kind: text, location: Methods (device parameters)}
+  gates: []
+  readout: []
+  resonators: []
