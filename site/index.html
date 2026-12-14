@@ -188,7 +188,10 @@ function base(){ // points of the chosen metric passing search + year (facets ap
     return true;
   });
 }
-const passes = (p, except) => FACETS.every(([k])=> k===except || !off[k].has(String(val(p,k))));
+const RES = new Set(["Qi_low","Qi_high","tls_loss"]); // resonator metrics: no qubit type
+const isRes = () => RES.has($("metric").value);
+const colourKey = () => isRes() && $("colour").value==="qt" ? "base_metal" : $("colour").value;
+const passes = (p, except) => FACETS.every(([k])=> k===except || (k==="qt" && isRes()) || !off[k].has(String(val(p,k))));
 
 function render(){
   const m=$("metric").value, M=METRICS[m], B=base();
@@ -214,14 +217,14 @@ function groups(key){
 }
 
 function drawPlot(m,M){
-  const ck=$("colour").value, pal=PAL[dark()?"dark":"light"], {top}=groups(ck);
+  const ck=colourKey(), pal=PAL[dark()?"dark":"light"], {top}=groups(ck);
   const ink=css("--ink"), mute=css("--mute"), grid=css("--grid"), bg=css("--bg"), red=css("--red");
   const byG = new Map(); [...top,"Other / not recorded"].forEach(g=>byG.set(g,[]));
   view.forEach(p=>{ const g=String(val(p,ck)); (byG.get(top.includes(g)?g:"Other / not recorded")).push(p); });
   const traces=[], leg=[]; let i=0;
   for (const [g,pts] of byG){
     const k=i++; if(!pts.length) continue;
-    const isOther = g.startsWith("Other /"), hk=ck+"|"+g;
+    const isOther = g.startsWith("Other /"), hk=m+"|"+ck+"|"+g; // legend toggles are remembered per metric
     leg.push({hk, label:`${pretty(g)} (${pts.length})`, sym:isOther?"open":SYMBOLS[k%8], color:isOther?mute:pal[k%8]});
     if (hidden.has(hk)) continue;
     traces.push({type:"scatter",mode:"markers",name:`${pretty(g)} (${pts.length})`,x:pts.map(tx),y:pts.map(p=>p.v),customdata:pts.map(p=>p.i),
@@ -230,11 +233,11 @@ function drawPlot(m,M){
       marker:{size:9,symbol:isOther?"circle-open":SYMBOLS[k%8],color:isOther?mute:pal[k%8],opacity:.85,line:{width:isOther?1.2:.8,color:isOther?mute:bg}}});
   }
   const timeX = $("xaxis").value!=="f";
-  const shown = view.filter(p=>{ const g=String(val(p,ck)); return !hidden.has(ck+"|"+(top.includes(g)?g:"Other / not recorded")); });
+  const shown = view.filter(p=>{ const g=String(val(p,ck)); return !hidden.has(m+"|"+ck+"|"+(top.includes(g)?g:"Other / not recorded")); });
   if ($("frontier").checked && timeX && shown.length){
-    leg.push({hk:"frontier", label:"Record frontier", sym:"line", color:red});
+    leg.push({hk:m+"|frontier", label:"Record frontier", sym:"line", color:red});
   }
-  if ($("frontier").checked && timeX && shown.length && !hidden.has("frontier")){
+  if ($("frontier").checked && timeX && shown.length && !hidden.has(m+"|frontier")){
     const s=[...shown].sort((a,b)=>tx(a)-tx(b)); const fx=[],fy=[]; let best=null;
     s.forEach(p=>{ if(best===null || (M.low? p.v<best : p.v>best)){ best=p.v; fx.push(tx(p)); fy.push(p.v); } });
     const xmax=Math.max(...s.map(tx)); fx.push(xmax); fy.push(best);
@@ -249,10 +252,12 @@ function drawPlot(m,M){
     hoverlabel:{bgcolor:bg,bordercolor:mute,font:{color:ink,size:13}},
     xaxis:{title:{text:timeX?"Year":"Qubit / resonator frequency (GHz)"},gridcolor:grid,zeroline:false,linecolor:mute,tickformat:timeX?"d":undefined},
     yaxis:{title:{text:ylab},type:$("logy").checked?"log":"linear",gridcolor:grid,zeroline:false,linecolor:mute,exponentformat:"power"},
-    showlegend:false};
+    showlegend:false,
+    annotations: view.length && shown.length ? [] : [{xref:"paper",yref:"paper",x:.5,y:.5,showarrow:false,font:{color:mute,size:14},
+      text: view.length ? "Every group is hidden in the legend below. Click an entry to show it." : "No values match the current filters. Use Reset filters to clear them."}]};
   if ($("plot").querySelector("#status")) $("plot").innerHTML="";
   Plotly.react("plot",traces,layout,{responsive:true,displaylogo:false,modeBarButtonsToRemove:["lasso2d","select2d","autoScale2d"]});
-  drawLegend(leg);
+  drawLegend(leg, ck!==$("colour").value ? "Coloured by base metal (resonators have no qubit type)" : "");
 }
 
 const SYM_SVG = {circle:'<circle cx="6" cy="6" r="4.6"/>', square:'<rect x="1.6" y="1.6" width="8.8" height="8.8"/>',
@@ -260,8 +265,9 @@ const SYM_SVG = {circle:'<circle cx="6" cy="6" r="4.6"/>', square:'<rect x="1.6"
   x:'<path d="M2 2 10 10M10 2 2 10" fill="none" stroke-width="2.8"/>', cross:'<path d="M6 .8V11.2M.8 6H11.2" fill="none" stroke-width="3"/>',
   star:'<path d="M6 .5 7.6 4.2 11.6 4.5 8.6 7.1 9.5 11 6 8.9 2.5 11 3.4 7.1.4 4.5 4.4 4.2Z"/>',
   open:'<circle cx="6" cy="6" r="4.4" fill="none" stroke-width="1.4"/>', line:'<path d="M0 6H12" fill="none" stroke-width="2.4"/>'};
-function drawLegend(leg){
+function drawLegend(leg, note){
   const box=$("legend"); box.innerHTML="";
+  if (note){ const t=document.createElement("span"); t.className="hint"; t.style.margin="0"; t.style.width="100%"; t.textContent=note; box.append(t); }
   leg.forEach(it=>{
     const b=document.createElement("button"); b.type="button"; b.className=hidden.has(it.hk)?"off":"";
     b.setAttribute("aria-pressed", String(!hidden.has(it.hk)));
@@ -269,7 +275,7 @@ function drawLegend(leg){
     b.append(document.createTextNode(it.label));
     b.onclick=e=>{
       if (e.detail===2){ // double-click: isolate this group, or show everything if it already is isolated
-        const others=leg.filter(o=>o.hk!==it.hk && o.hk!=="frontier"), isolated=!hidden.has(it.hk) && others.every(o=>hidden.has(o.hk));
+        const others=leg.filter(o=>o.hk!==it.hk && !o.hk.endsWith("|frontier")), isolated=!hidden.has(it.hk) && others.every(o=>hidden.has(o.hk));
         leg.forEach(o=>hidden.delete(o.hk)); if(!isolated) others.forEach(o=>hidden.add(o.hk));
       } else if (e.detail<=1){ hidden.has(it.hk)?hidden.delete(it.hk):hidden.add(it.hk); }
       drawPlot($("metric").value, METRICS[$("metric").value]);
@@ -283,7 +289,7 @@ function esc(s){ return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&
 
 function drawFacets(B){
   const box=$("facets"); box.innerHTML="";
-  const ck=$("colour").value, pal=PAL[dark()?"dark":"light"], {top}=groups(ck);
+  const ck=colourKey(), pal=PAL[dark()?"dark":"light"], {top}=groups(ck);
   FACETS.forEach(([k,label])=>{
     const n={}; B.filter(p=>passes(p,k)).forEach(p=>{ const g=String(val(p,k)); n[g]=(n[g]||0)+1; });
     off[k].forEach(g=>{ if(!(g in n)) n[g]=0; });
