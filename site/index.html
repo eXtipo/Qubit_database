@@ -1,0 +1,341 @@
+<title>Superconducting qubit explorer</title>
+<meta name="claude:search" content="An interactive scatter-plot explorer of superconducting qubit performance from three decades of papers: T1, T2, quality factor, gate and readout errors, and resonator Qi plotted against time or frequency. Hover a point for a summary, click it for every recorded detail of the paper, device and materials, and filter by qubit type, metal, substrate, architecture, statistic and year. Resembles a state-of-play plot with a record inspector.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a lab's reference chart, dense and exact
+   IDEA the state-of-play plot from a review article, with a record card for every dot
+   PICTURE the large scatter of the chosen metric vs time, record frontier stepped in red
+   COLOUR white / near-black ink, steel panels, categorical marks, alarm red for frontier + selection
+   TYPE Inter Tight 700 for figures and headings + Inter for text
+   LAYOUT controls in one row on top; plot ~70% with record card beside it; filters and table below. Phone: stack plot, card, filters */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--ink:light-dark(#111417,#eef1f3);--mute:light-dark(#5b646c,#9aa4ad);--panel:light-dark(#eef1f3,#1f2428);--line:light-dark(#d5dbe0,#2e353b);--grid:light-dark(#e7ebee,#262c31);--red:light-dark(#d8231a,#ff5a4f);--chip:light-dark(#ffffff,#16191c)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1320px;margin:0 auto;padding-block:20px 48px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+h1{font:700 clamp(28px,3.6vw,40px)/1.05 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+h2{font:700 20px/1.2 "Inter Tight",Inter,sans-serif;letter-spacing:-.01em;margin:0 0 10px}
+.lede{color:var(--mute);margin:0 0 16px;max-width:78ch}
+.lede b{color:var(--ink);font-weight:600}
+.bar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px}
+.bar label{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--mute)}
+.bar label.tick{flex-direction:row;align-items:center;gap:6px;color:var(--ink);font-size:14px;min-height:40px}
+select,input[type=search],input[type=number]{font:16px Inter,sans-serif;color:var(--ink);background:var(--chip);border:1px solid var(--line);border-radius:6px;padding:7px 9px;min-height:40px}
+input[type=search]{width:min(260px,80vw)}
+input[type=number]{width:6.2em}
+input[type=checkbox]{width:18px;height:18px;accent-color:var(--red)}
+button{font:500 14px Inter,sans-serif;color:var(--ink);background:var(--chip);border:1px solid var(--line);border-radius:6px;padding:7px 12px;min-height:40px;cursor:pointer}
+button:hover{border-color:var(--mute)}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;margin-top:14px}
+.plotbox{border:1px solid var(--line);border-radius:8px;padding:12px 8px 4px}
+.headline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:0 8px}
+.headline h2{margin:0}
+.count{color:var(--mute);font-size:13px;white-space:nowrap}
+#plot{height:clamp(460px,72vh,700px)}
+#status{padding:40px 8px;color:var(--mute)}
+.card{border:1px solid var(--line);border-radius:8px;padding:14px;align-self:start;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}
+.card .big{font:700 34px/1.05 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;margin:2px 0 4px;font-variant-numeric:tabular-nums}
+.card .ttl{font-weight:600;margin:8px 0 2px}
+.card .sub{color:var(--mute);font-size:13px}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.links a{font-size:13px;color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:3px 8px;text-decoration:none}
+.links a:hover{border-color:var(--red)}
+.card h3{font:600 13px Inter,sans-serif;color:var(--mute);margin:14px 0 4px;border-top:1px solid var(--line);padding-top:10px}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:3px 12px;margin:0;font-size:13.5px}
+dt{color:var(--mute)}
+dd{margin:0;overflow-wrap:anywhere}
+.empty{color:var(--mute);font-size:14px}
+.facets{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:16px}
+.facet{border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.facet header{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
+.facet header b{font-weight:600}
+.facet header span{font-size:13px}
+.facet header a{color:var(--mute);cursor:pointer;text-decoration:underline;margin-left:8px}
+.opt{display:flex;align-items:center;gap:7px;font-size:13.5px;padding:2px 0;cursor:pointer}
+.opt .n{margin-left:auto;color:var(--mute);font-variant-numeric:tabular-nums}
+.opt .sw{width:10px;height:10px;border-radius:2px;flex:none}
+.opt.off{opacity:.45}
+.tablebox{margin-top:22px}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:8px;max-height:460px;overflow-y:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{position:sticky;top:0;background:var(--panel);text-align:left;font-weight:600;padding:7px 10px;white-space:nowrap}
+td{padding:6px 10px;border-top:1px solid var(--line);vertical-align:top}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--panel)}
+tbody tr.sel{outline:2px solid var(--red);outline-offset:-2px}
+.foot{margin-top:18px;color:var(--mute);font-size:13px}
+.foot a{color:inherit}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.card{position:static;max-height:none}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 5px}.hide-s{display:none}}
+</style>
+
+<div class="wrap">
+  <h1>Superconducting qubit explorer</h1>
+  <p class="lede" id="lede">Every coherence time, gate error, readout error and resonator Qi in the database, one dot per reported value. Hover for a summary, click for the full record.</p>
+
+  <div class="bar">
+    <label>Metric<select id="metric"></select></label>
+    <label>X axis<select id="xaxis">
+      <option value="ta">Date (arXiv, else published)</option>
+      <option value="tp">Date (published, else arXiv)</option>
+      <option value="f">Frequency (GHz)</option>
+    </select></label>
+    <label>Colour by<select id="colour">
+      <option value="qt">Qubit type</option>
+      <option value="base_metal">Base metal</option>
+      <option value="substrate">Substrate</option>
+      <option value="deposition">Deposition</option>
+      <option value="env_architecture">Architecture</option>
+      <option value="st">Statistic</option>
+      <option value="inst">First institution</option>
+      <option value="method">Gate/readout method</option>
+    </select></label>
+    <label>Search<input type="search" id="q" placeholder="author, institution, title, notes"></label>
+    <label>From<input type="number" id="y0" step="1"></label>
+    <label>To<input type="number" id="y1" step="1"></label>
+    <label class="tick"><input type="checkbox" id="frontier" checked>Record frontier</label>
+    <label class="tick"><input type="checkbox" id="logy" checked>Log scale</label>
+    <button id="reset" type="button">Reset filters</button>
+  </div>
+
+  <div class="main">
+    <div class="plotbox">
+      <div class="headline"><h2 id="finding">Loading the database…</h2><span class="count" id="count"></span></div>
+      <div id="plot"><div id="status">Loading data…</div></div>
+    </div>
+    <aside class="card" id="card"><p class="empty">Click any point, or any row of the table below, to see everything recorded about it: the value and how it was measured, the device's materials and fabrication, and the paper with links to arXiv, the DOI and the source record.</p></aside>
+  </div>
+
+  <div class="facets" id="facets"></div>
+
+  <div class="tablebox">
+    <h2 id="tabletitle">Values</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>Value</th><th>Paper</th><th class="hide-s">Qubit / item</th><th>Type</th><th class="hide-s">Metal</th><th class="hide-s">Substrate</th><th class="hide-s">Stat</th><th>Year</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+  </div>
+  <p class="foot">Built from the YAML records in <a href="https://github.com/eXtipo/Qubit_database">eXtipo/Qubit_database</a>. Values are as reported by each paper, with the source table, figure caption or sentence named in every record; gate errors are per gate (per-Clifford values divided by the gates per Clifford), readout error is 1 − F with F as defined by the paper.</p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/plotly.js-basic-dist-min@2.35.2/plotly-basic.min.js"></script>
+<script>
+{
+const REPO = "https://github.com/eXtipo/Qubit_database/blob/claude/blissful-curie-4q84k2/data/papers/";
+const METRICS = {
+  T1:{l:"T1",u:"µs",low:false}, T2_echo:{l:"T2 echo",u:"µs",low:false}, T2_star:{l:"T2* (Ramsey)",u:"µs",low:false},
+  T2_CPMG:{l:"T2 with dynamical decoupling",u:"µs",low:false}, Tphi:{l:"Tφ as reported",u:"µs",low:false},
+  Q:{l:"Qubit quality factor 2πf·T1",u:"",low:false}, err1q:{l:"Single-qubit gate error",u:"",low:true},
+  err2q:{l:"Two-qubit gate error",u:"",low:true}, ro_err:{l:"Readout error 1 − F",u:"",low:true},
+  Qi_low:{l:"Resonator Qi, single-photon regime",u:"",low:false}, Qi_high:{l:"Resonator Qi, high power",u:"",low:false},
+  tls_loss:{l:"Resonator TLS loss Fδ",u:"",low:true}
+};
+const FACETS = [["qt","Qubit type"],["base_metal","Base metal"],["substrate","Substrate"],["env_architecture","Architecture"],["deposition","Deposition"],["st","Statistic"]];
+const SYMBOLS = ["circle","square","diamond","triangle-up","x","cross","triangle-down","star"];
+const LABELS = {qubit_id:"Qubit",subtype:"Subtype",frequency_GHz:"Frequency (GHz)",uncertainty_us:"Uncertainty (µs)",n_qubits:"Qubits averaged",n_pulses:"π pulses",tphi_from:"Tφ derived from",time_averaged:"Time averaged",duration_h:"Duration (h)",from_range:"From a range",range_low_us:"Range low (µs)",range_high_us:"Range high (µs)",notes:"Notes",T1_us:"T1 (µs)",name:"Gate",qubits:"Qubits",fidelity:"Fidelity",uncertainty:"Uncertainty",n_gates:"Gates per Clifford",per_clifford:"Per Clifford",method:"Method",duration_ns:"Duration (ns)",mechanism:"Mechanism",coupler:"Coupler",leakage:"Leakage",simultaneous:"Simultaneous",coherence_limit_reported:"Coherence limit (reported)",coherence_limit_error:"Coherence-limit error",coherence_limit_basis:"Limit basis",error_over_limit:"Error / limit",definition:"Fidelity definition",amplifier:"Amplifier",multiplexed:"Multiplexed",qnd_fidelity:"QND fidelity",id:"Resonator",geometry:"Geometry",Qi_low_power:"Qi low power",n_photon_low:"Photons (low)",Qi_high_power:"Qi high power",Qc:"Qc",tls_loss:"TLS loss Fδ",center_width_um:"Centre width (µm)",gap_um:"Gap (µm)",n_resonators:"Resonators",temperature_mK:"Temperature (mK)",fit_method:"Fit method",
+  device_id:"Device",n_qubits_on_chip:"Qubits on chip",substrate:"Substrate",substrate_detail:"Substrate detail",substrate_treatment:"Substrate treatment",base_metal:"Base metal",base_metal_detail:"Metal detail",base_thickness_nm:"Thickness (nm)",deposition:"Deposition",deposition_temperature_C:"Deposition T (°C)",etch:"Etch",junction_material:"Junction",junction_style:"Junction style",junction_oxidation:"Oxidation",junction_detail:"Junction detail",superinductor:"Superinductor",airbridges:"Airbridges",encapsulation:"Encapsulation",surface_treatment:"Surface treatment",fab_notes:"Fab notes",env_architecture:"Architecture",env_packaging:"Packaging",env_purcell_filter:"Purcell filter",env_mxc_temperature_mK:"Mixing chamber (mK)",env_ir_shielding:"IR shielding",env_magnetic_shielding:"Magnetic shielding",env_notes:"Environment notes"};
+const MEAS_SKIP = new Set(["d","m","v","st","qt","ta","tp","src","f","i"]);
+const DEV_KEYS = Object.keys(LABELS).filter(k=>k==="device_id"||k.startsWith("n_qubits_on")||/^(substrate|base_|deposition|etch|junction|superinductor|airbridges|encapsulation|surface|fab|env_)/.test(k));
+
+const $ = id => document.getElementById(id);
+let P = [], D = [], view = [], sel = null;
+const off = {}; FACETS.forEach(([k])=>off[k]=new Set());
+
+const val = (p,k) => {
+  if (k==="qt"||k==="st"||k==="m") return p[k];
+  if (k==="inst") { const s = D[p.d].institutions; return s ? s.split(";")[0] : undefined; }
+  if (k==="method") return p.method || p.amplifier;
+  return p[k] !== undefined ? p[k] : D[p.d][k];
+};
+const pretty = v => v===undefined||v===null ? "not recorded" : String(v).replace(/^other:/,"").replace(/_/g," ");
+const tx = p => $("xaxis").value==="tp" ? (p.tp ?? p.ta) : $("xaxis").value==="ta" ? (p.ta ?? p.tp) : p.f;
+const fmt = (v,m) => {
+  if (METRICS[m].u==="µs") return (v>=100? Math.round(v).toLocaleString("en-US") : v>=1? v.toPrecision(3) : v.toPrecision(2)) + " µs";
+  if (m.startsWith("err")||m==="ro_err") return v>=0.01 ? (v*100).toPrecision(3)+"%" : (v*100).toPrecision(2)+"%";
+  return v>=1e4 ? v.toExponential(2).replace("e+","×10^") : v.toPrecision(3);
+};
+const probe = document.createElement("span"); probe.hidden = true; document.body.append(probe);
+const css = n => { probe.style.color = `var(${n})`; return getComputedStyle(probe).color || "#888"; };
+const PAL = {light:["#257de0","#f47230","#00b894","#f2a600","#ee7fac","#008a17","#6a4ce2","#ec4647"],dark:["#338ced","#e76624","#00a888","#d28e05","#e24d8b","#0aac23","#9887ef","#eb6263"]};
+const dark = () => { const t=document.documentElement.dataset.theme; return t ? t==="dark" : matchMedia("(prefers-color-scheme: dark)").matches; };
+
+async function load(url, label){
+  const r = await fetch(url); if (!r.ok) throw new Error(url+" "+r.status);
+  const rd = r.body.getReader(); const parts=[]; let n=0;
+  for(;;){ const {done,value}=await rd.read(); if(done)break; parts.push(value); n+=value.length; $("status").textContent=`Loading ${label}… ${(n/1e6).toFixed(1)} MB`; }
+  return JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));
+}
+
+function base(){ // points of the chosen metric passing search + year (facets applied separately for counts)
+  const m=$("metric").value, q=$("q").value.trim().toLowerCase(), y0=+$("y0").value||-1e9, y1=+$("y1").value||1e9;
+  return P.filter(p=>{
+    if (p.m!==m) return false;
+    const t = p.ta ?? p.tp; if (t!==undefined && (t<y0 || t>=y1+1)) return false;
+    if (q){ const d=D[p.d]; const hay=[d.label,d.title,d.institutions,d.paper_key,p.notes,p.qubit_id,p.name,d.base_metal_detail,d.substrate_detail].join(" ").toLowerCase(); if(!hay.includes(q)) return false; }
+    return true;
+  });
+}
+const passes = (p, except) => FACETS.every(([k])=> k===except || !off[k].has(String(val(p,k))));
+
+function render(){
+  const m=$("metric").value, M=METRICS[m], B=base();
+  view = B.filter(p=>passes(p)).filter(p=>tx(p)!==undefined);
+  drawFacets(B); drawPlot(m,M); drawTable(m); headline(m,M);
+  try{ localStorage.setItem("qx", JSON.stringify({m, x:$("xaxis").value, c:$("colour").value})); }catch(e){}
+}
+
+function headline(m,M){
+  const timed = view.filter(p=>(p.ta??p.tp)!==undefined);
+  const papers = new Set(view.map(p=>D[p.d].paper_key)).size;
+  $("count").textContent = `${view.length} values · ${papers} papers`;
+  if (!timed.length){ $("finding").textContent = `${M.l}: no values match these filters`; return; }
+  const best = timed.reduce((a,b)=> (M.low ? b.v<a.v : b.v>a.v) ? b : a);
+  const first = timed.reduce((a,b)=> (b.ta??b.tp)<(a.ta??a.tp) ? b : a);
+  $("finding").textContent = `${M.l}: best ${fmt(best.v,m)} (${D[best.d].label}, ${pretty(best.qt)})` + (first!==best ? `, earliest ${fmt(first.v,m)} in ${Math.floor(first.ta??first.tp)}` : "");
+}
+
+function groups(key){
+  const n = {}; view.forEach(p=>{ const g=String(val(p,key)); n[g]=(n[g]||0)+1; });
+  const order = Object.keys(n).filter(g=>g!=="undefined").sort((a,b)=>n[b]-n[a]);
+  const top = order.slice(0,8); return {top, n};
+}
+
+function drawPlot(m,M){
+  const ck=$("colour").value, pal=PAL[dark()?"dark":"light"], {top}=groups(ck);
+  const ink=css("--ink"), mute=css("--mute"), grid=css("--grid"), bg=css("--bg"), red=css("--red");
+  const byG = new Map(); [...top,"Other / not recorded"].forEach(g=>byG.set(g,[]));
+  view.forEach(p=>{ const g=String(val(p,ck)); (byG.get(top.includes(g)?g:"Other / not recorded")).push(p); });
+  const traces=[]; let i=0;
+  for (const [g,pts] of byG){
+    const k=i++; if(!pts.length) continue;
+    const isOther = g.startsWith("Other /");
+    traces.push({type:"scatter",mode:"markers",name:`${pretty(g)} (${pts.length})`,x:pts.map(tx),y:pts.map(p=>p.v),customdata:pts.map(p=>p.i),
+      text:pts.map(p=>`<b>${esc(D[p.d].label)}</b><br>${esc(fmt(p.v,m))} · ${esc(pretty(p.st))}<br>${esc(pretty(p.qt))}${p.qubit_id||p.name||p.id?" · "+esc(p.qubit_id||p.name||p.id):""}<br>${esc(pretty(D[p.d].base_metal))} on ${esc(pretty(D[p.d].substrate))}`),
+      hovertemplate:"%{text}<extra></extra>",
+      marker:{size:9,symbol:isOther?"circle-open":SYMBOLS[k%8],color:isOther?mute:pal[k%8],opacity:.85,line:{width:isOther?1.2:.8,color:isOther?mute:bg}}});
+  }
+  const timeX = $("xaxis").value!=="f";
+  if ($("frontier").checked && timeX && view.length){
+    const s=[...view].sort((a,b)=>tx(a)-tx(b)); const fx=[],fy=[]; let best=null;
+    s.forEach(p=>{ if(best===null || (M.low? p.v<best : p.v>best)){ best=p.v; fx.push(tx(p)); fy.push(p.v); } });
+    const xmax=Math.max(...s.map(tx)); fx.push(xmax); fy.push(best);
+    traces.push({type:"scatter",mode:"lines",name:"Record frontier",x:fx,y:fy,line:{shape:"hv",color:red,width:2},hoverinfo:"skip"});
+  }
+  if (sel && P[sel] && view.includes(P[sel])){ const p=P[sel];
+    traces.push({type:"scatter",mode:"markers",name:"Selected",showlegend:false,x:[tx(p)],y:[p.v],hoverinfo:"skip",marker:{size:18,symbol:"circle-open",color:red,line:{width:2.5,color:red}}}); }
+  const ylab = M.u ? `${M.l} (${M.u})` : M.l;
+  const narrow = $("plot").clientWidth < 560;
+  const layout={paper_bgcolor:bg,plot_bgcolor:bg,font:{family:"Inter, system-ui, sans-serif",size:13,color:ink},
+    margin:{l:62,r:12,t:8,b:narrow?40:40},hovermode:"closest",dragmode:"zoom",
+    hoverlabel:{bgcolor:bg,bordercolor:mute,font:{color:ink,size:13}},
+    xaxis:{title:{text:timeX?"Year":"Qubit / resonator frequency (GHz)"},gridcolor:grid,zeroline:false,linecolor:mute,tickformat:timeX?"d":undefined},
+    yaxis:{title:{text:ylab},type:$("logy").checked?"log":"linear",gridcolor:grid,zeroline:false,linecolor:mute,exponentformat:"power"},
+    legend:{orientation:"h",yanchor:"top",y:narrow?-0.16:-0.13,x:0,font:{size:12}},
+    showlegend:true};
+  if ($("plot").querySelector("#status")) $("plot").innerHTML="";
+  Plotly.react("plot",traces,layout,{responsive:true,displaylogo:false,modeBarButtonsToRemove:["lasso2d","select2d","autoScale2d"]});
+}
+
+function esc(s){ return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+function drawFacets(B){
+  const box=$("facets"); box.innerHTML="";
+  const ck=$("colour").value, pal=PAL[dark()?"dark":"light"], {top}=groups(ck);
+  FACETS.forEach(([k,label])=>{
+    const n={}; B.filter(p=>passes(p,k)).forEach(p=>{ const g=String(val(p,k)); n[g]=(n[g]||0)+1; });
+    off[k].forEach(g=>{ if(!(g in n)) n[g]=0; });
+    const keys=Object.keys(n).sort((a,b)=>n[b]-n[a]||a.localeCompare(b));
+    const f=document.createElement("div"); f.className="facet";
+    const h=document.createElement("header"); const b=document.createElement("b"); b.textContent=label; h.append(b);
+    const sp=document.createElement("span");
+    [["all",()=>off[k].clear()],["none",()=>keys.forEach(g=>off[k].add(g))]].forEach(([t,fn])=>{ const a=document.createElement("a"); a.textContent=t; a.onclick=()=>{fn();render();}; sp.append(a); });
+    h.append(sp); f.append(h);
+    keys.forEach(g=>{
+      const row=document.createElement("label"); row.className="opt"+(off[k].has(g)?" off":"");
+      const cb=document.createElement("input"); cb.type="checkbox"; cb.checked=!off[k].has(g);
+      cb.onchange=()=>{ cb.checked?off[k].delete(g):off[k].add(g); render(); };
+      const sw=document.createElement("span"); sw.className="sw";
+      const ti=top.indexOf(g); sw.style.background = k===ck && ti>=0 ? pal[ti] : "transparent";
+      const t=document.createElement("span"); t.textContent=g==="undefined"?"not recorded":pretty(g);
+      const c=document.createElement("span"); c.className="n"; c.textContent=n[g];
+      row.append(cb,sw,t,c); f.append(row);
+    });
+    box.append(f);
+  });
+}
+
+function drawTable(m){
+  const M=METRICS[m]; $("tabletitle").textContent = `${M.l}, best first`;
+  const rows=[...view].sort((a,b)=>M.low? a.v-b.v : b.v-a.v).slice(0,300);
+  const tb=$("rows"); tb.innerHTML="";
+  rows.forEach(p=>{ const d=D[p.d], i=p.i;
+    const tr=document.createElement("tr"); if(i===sel) tr.className="sel";
+    [[fmt(p.v,m),"num"],[d.label],[p.qubit_id||p.name||p.id||"","hide-s"],[pretty(p.qt)],[pretty(d.base_metal),"hide-s"],[pretty(d.substrate),"hide-s"],[pretty(p.st),"hide-s"],[d.year,"num"]]
+      .forEach(([v,c])=>{ const td=document.createElement("td"); td.textContent=v??""; if(c) td.className=c; tr.append(td); });
+    tr.onclick=()=>select(i); tb.append(tr);
+  });
+  if (view.length>300){ const tr=document.createElement("tr"); const td=document.createElement("td"); td.colSpan=8; td.className="empty"; td.textContent=`Showing the best 300 of ${view.length}. Narrow the filters to see the rest.`; tr.append(td); tb.append(tr); }
+}
+
+function dl(pairs){ const d=document.createElement("dl"); pairs.forEach(([k,v])=>{ const dt=document.createElement("dt"); dt.textContent=k; const dd=document.createElement("dd"); dd.textContent=v; d.append(dt,dd); }); return d; }
+
+function select(i){
+  sel=i; const p=P[i], d=D[p.d], m=p.m, M=METRICS[m], card=$("card"); card.innerHTML="";
+  const add=(tag,cls,text)=>{ const e=document.createElement(tag); if(cls)e.className=cls; e.textContent=text; card.append(e); return e; };
+  add("div","sub",M.l + (p.qubit_id||p.name||p.id ? " · "+(p.qubit_id||p.name||p.id) : ""));
+  add("div","big",fmt(p.v,m));
+  add("div","sub",`${pretty(p.st)} · ${pretty(p.qt)}${p.f?` · ${p.f} GHz`:""}`);
+  add("div","ttl",d.title||d.paper_key);
+  add("div","sub",`${d.label}${d.year?"":""} · ${(d.institutions||"").split(";").join("; ")}`);
+  const ln=document.createElement("div"); ln.className="links";
+  const link=(href,t)=>{ const a=document.createElement("a"); a.href=href; a.textContent=t; a.target="_blank"; a.rel="noopener"; ln.append(a); };
+  if(d.arxiv) link("https://arxiv.org/abs/"+d.arxiv,"arXiv:"+d.arxiv);
+  if(d.doi) link("https://doi.org/"+d.doi,"DOI");
+  link(REPO+encodeURIComponent(d.paper_key)+".yaml","Source record");
+  card.append(ln);
+  const meas=[]; if(p.src) meas.push(["Source in paper",p.src]);
+  Object.keys(p).filter(k=>!MEAS_SKIP.has(k)).forEach(k=>meas.push([LABELS[k]||k, typeof p[k]==="boolean"?(p[k]?"yes":"no"):pretty(p[k])]));
+  if(p.f && p.frequency_GHz===undefined) meas.push(["Frequency (GHz)",p.f]);
+  meas.forEach(r=>{ if(r[0]==="Notes") r[1]=p.notes; });
+  add("h3","","Measurement"); card.append(dl(meas));
+  const dev=DEV_KEYS.filter(k=>d[k]!==undefined).map(k=>[LABELS[k], typeof d[k]==="boolean"?(d[k]?"yes":"no"):(/notes|detail/.test(k)?d[k]:pretty(d[k]))]);
+  add("h3","","Device, materials and setup"); card.append(dev.length?dl(dev):Object.assign(document.createElement("p"),{className:"empty",textContent:"No materials recorded for this device."}));
+  const pub=[["Paper key",d.paper_key],["Purpose",pretty(d.purpose)],["Year",d.year],["Published", d.is_published?"yes":"preprint only"]];
+  if(d.date_arxiv) pub.push(["arXiv date",d.date_arxiv.toFixed(2)]);
+  add("h3","","Paper"); card.append(dl(pub));
+  const others = P.filter(q=>q.d===p.d && q!==p);
+  if (others.length){ add("h3","",`Other values from this device (${others.length})`);
+    const ul=document.createElement("dl"); others.slice(0,40).forEach(q=>{ const dt=document.createElement("dt"); dt.textContent=METRICS[q.m].l.replace(/ \(.*/,"")+(q.qubit_id||q.name||q.id?" "+(q.qubit_id||q.name||q.id):""); const dd=document.createElement("dd"); dd.textContent=`${fmt(q.v,q.m)} (${pretty(q.st)})`; ul.append(dt,dd); }); card.append(ul); }
+  if (matchMedia("(max-width:900px)").matches) card.scrollIntoView({behavior:"smooth",block:"start"});
+  render();
+}
+
+function fromHash(){ const h=location.hash.slice(1); if(METRICS[h]) $("metric").value=h; }
+
+async function start(){
+  $("metric").innerHTML = Object.entries(METRICS).map(([k,v])=>`<option value="${k}">${esc(v.l)}</option>`).join("");
+  try{ const s=JSON.parse(localStorage.getItem("qx")||"{}"); if(METRICS[s.m])$("metric").value=s.m; if(s.x)$("xaxis").value=s.x; if(s.c)$("colour").value=s.c; }catch(e){}
+  fromHash();
+  try{ [D,P] = [await load("devices.json","devices"), await load("points.json","values")]; }
+  catch(e){ $("status").textContent="Could not load the data files ("+e.message+")."; $("finding").textContent="Data unavailable"; return; }
+  if (typeof Plotly==="undefined"){ $("status").textContent="The plotting library did not load."; return; }
+  P.forEach((p,i)=>p.i=i);
+  const yrs=P.map(p=>p.ta??p.tp).filter(Boolean), lo=Math.floor(Math.min(...yrs)), hi=Math.floor(Math.max(...yrs));
+  $("y0").min=$("y1").min=lo; $("y0").max=$("y1").max=hi; $("y0").placeholder=lo; $("y1").placeholder=hi;
+  $("lede").innerHTML = `<b>${P.length.toLocaleString()}</b> reported values from <b>${new Set(D.map(d=>d.paper_key)).size}</b> papers, ${lo}–${hi}. One dot per value as the paper states it; hover for a summary, click for the full record, and filter by any attribute below the chart.`;
+  ["metric","xaxis","colour","frontier","logy","y0","y1"].forEach(id=>$(id).addEventListener("change",()=>{ if(id==="metric"){ history.replaceState(null,"","#"+$("metric").value); } render(); }));
+  let tq; $("q").addEventListener("input",()=>{ clearTimeout(tq); tq=setTimeout(render,200); });
+  $("reset").onclick=()=>{ FACETS.forEach(([k])=>off[k].clear()); $("q").value=""; $("y0").value=""; $("y1").value=""; render(); };
+  addEventListener("hashchange",()=>{ fromHash(); render(); });
+  render();
+  $("plot").on("plotly_click",e=>{ const pt=e.points[0]; if(pt && pt.customdata!==undefined) select(pt.customdata); });
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change",render);
+  new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+}
+start();
+}
+</script>

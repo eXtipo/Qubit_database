@@ -47,6 +47,16 @@ qubitdb stats
 qubitdb plot all --out figures
 ```
 
+Interactive explorer (Plotly; hover a point, click it for the full record, filter by qubit type,
+metal, substrate, architecture, deposition, statistic, year or free text):
+
+```bash
+qubitdb build && qubitdb explore && python -m http.server -d site
+```
+
+then open http://localhost:8000. `qubitdb explore` writes `site/points.json` and `site/devices.json`
+next to `site/index.html`.
+
 In Python:
 
 ```python

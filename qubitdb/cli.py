@@ -90,6 +90,16 @@ def cmd_plot_time(args) -> int:
     return 0
 
 
+def cmd_explore(args) -> int:
+    from . import explorer
+
+    for path in explorer.write(build.load_tables(), Path(args.out)):
+        print(f"wrote {path}")
+    print(f"open {Path(args.out) / 'index.html'} through a local web server, e.g. "
+          f"python -m http.server -d {args.out}")
+    return 0
+
+
 def cmd_new(args) -> int:
     from . import fetch
 
@@ -228,6 +238,10 @@ def main(argv=None) -> int:
     pt.add_argument("--out", default="figures/custom_vs_time.png")
     pt.add_argument("--dpi", type=int, default=200)
     pt.set_defaults(fn=cmd_plot_time)
+
+    ex = sub.add_parser("explore", help="export JSON for the interactive explorer (site/index.html)")
+    ex.add_argument("--out", default="site")
+    ex.set_defaults(fn=cmd_explore)
 
     n = sub.add_parser("new", help="draft a record from an arXiv id or DOI and fetch its source")
     n.add_argument("identifier")
