@@ -1,3 +1,4 @@
+<meta charset="utf-8">
 <title>Superconducting qubit explorer</title>
 <meta name="claude:search" content="An interactive scatter-plot explorer of superconducting qubit performance from three decades of papers: T1, T2, quality factor, gate and readout errors, and resonator Qi plotted against time or frequency. Hover a point for a summary, click it for every recorded detail of the paper, device and materials, and filter by qubit type, metal, substrate, architecture, statistic and year. Resembles a state-of-play plot with a record inspector.">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -56,6 +57,12 @@ dd{margin:0;overflow-wrap:anywhere}
 .facet header a{color:var(--mute);cursor:pointer;text-decoration:underline;margin-left:8px}
 .opt{display:flex;align-items:center;gap:7px;font-size:13.5px;padding:2px 0;cursor:pointer}
 .opt .n{margin-left:auto;color:var(--mute);font-variant-numeric:tabular-nums}
+.legend{display:flex;flex-wrap:wrap;gap:0 6px;padding:6px 4px 2px;font-size:13px;align-items:center}
+.legend button{display:inline-flex;align-items:center;gap:6px;background:none;border:0;min-height:30px;color:var(--ink);font:inherit;padding:3px 6px;border-radius:5px;cursor:pointer;font-variant-numeric:tabular-nums}
+.legend button:hover{background:var(--line)}
+.legend button.off{color:var(--mute);opacity:.55;text-decoration:line-through}
+.legend svg{width:12px;height:12px;flex:none;overflow:visible}
+.legend .hint{color:var(--mute);font-size:12px;margin-left:auto;padding:3px 6px}
 .opt .sw{width:10px;height:10px;border-radius:2px;flex:none}
 .opt.off{opacity:.45}
 .tablebox{margin-top:22px}
@@ -106,8 +113,9 @@ tbody tr.sel{outline:2px solid var(--red);outline-offset:-2px}
     <div class="plotbox">
       <div class="headline"><h2 id="finding">Loading the database…</h2><span class="count" id="count"></span></div>
       <div id="plot"><div id="status">Loading data…</div></div>
+      <div class="legend" id="legend" aria-label="Legend: click to hide or show a group"></div>
     </div>
-    <aside class="card" id="card"><p class="empty">Click any point, or any row of the table below, to see everything recorded about it: the value and how it was measured, the device's materials and fabrication, and the paper with links to arXiv, the DOI and the source record.</p></aside>
+    <aside class="card" id="card"><p class="empty">Click any point, or any row of the table below, to see everything recorded about it: the value and how it was measured, the device's materials and fabrication, and the paper with links to arXiv, the DOI and the source record. Click the same point again to clear it.</p></aside>
   </div>
 
   <div class="facets" id="facets"></div>
@@ -142,7 +150,8 @@ const MEAS_SKIP = new Set(["d","m","v","st","qt","ta","tp","src","f","i"]);
 const DEV_KEYS = Object.keys(LABELS).filter(k=>k==="device_id"||k.startsWith("n_qubits_on")||/^(substrate|base_|deposition|etch|junction|superinductor|airbridges|encapsulation|surface|fab|env_)/.test(k));
 
 const $ = id => document.getElementById(id);
-let P = [], D = [], view = [], sel = null;
+let P = [], D = [], view = [], sel = null, CARD0 = "";
+const hidden = new Set(); // legend toggles, keyed "colourKey|group"; survive redraws and selections
 const off = {}; FACETS.forEach(([k])=>off[k]=new Set());
 
 const val = (p,k) => {
@@ -209,35 +218,65 @@ function drawPlot(m,M){
   const ink=css("--ink"), mute=css("--mute"), grid=css("--grid"), bg=css("--bg"), red=css("--red");
   const byG = new Map(); [...top,"Other / not recorded"].forEach(g=>byG.set(g,[]));
   view.forEach(p=>{ const g=String(val(p,ck)); (byG.get(top.includes(g)?g:"Other / not recorded")).push(p); });
-  const traces=[]; let i=0;
+  const traces=[], leg=[]; let i=0;
   for (const [g,pts] of byG){
     const k=i++; if(!pts.length) continue;
-    const isOther = g.startsWith("Other /");
+    const isOther = g.startsWith("Other /"), hk=ck+"|"+g;
+    leg.push({hk, label:`${pretty(g)} (${pts.length})`, sym:isOther?"open":SYMBOLS[k%8], color:isOther?mute:pal[k%8]});
+    if (hidden.has(hk)) continue;
     traces.push({type:"scatter",mode:"markers",name:`${pretty(g)} (${pts.length})`,x:pts.map(tx),y:pts.map(p=>p.v),customdata:pts.map(p=>p.i),
       text:pts.map(p=>`<b>${esc(D[p.d].label)}</b><br>${esc(fmt(p.v,m))} · ${esc(pretty(p.st))}<br>${esc(pretty(p.qt))}${p.qubit_id||p.name||p.id?" · "+esc(p.qubit_id||p.name||p.id):""}<br>${esc(pretty(D[p.d].base_metal))} on ${esc(pretty(D[p.d].substrate))}`),
       hovertemplate:"%{text}<extra></extra>",
       marker:{size:9,symbol:isOther?"circle-open":SYMBOLS[k%8],color:isOther?mute:pal[k%8],opacity:.85,line:{width:isOther?1.2:.8,color:isOther?mute:bg}}});
   }
   const timeX = $("xaxis").value!=="f";
-  if ($("frontier").checked && timeX && view.length){
-    const s=[...view].sort((a,b)=>tx(a)-tx(b)); const fx=[],fy=[]; let best=null;
+  const shown = view.filter(p=>{ const g=String(val(p,ck)); return !hidden.has(ck+"|"+(top.includes(g)?g:"Other / not recorded")); });
+  if ($("frontier").checked && timeX && shown.length){
+    leg.push({hk:"frontier", label:"Record frontier", sym:"line", color:red});
+  }
+  if ($("frontier").checked && timeX && shown.length && !hidden.has("frontier")){
+    const s=[...shown].sort((a,b)=>tx(a)-tx(b)); const fx=[],fy=[]; let best=null;
     s.forEach(p=>{ if(best===null || (M.low? p.v<best : p.v>best)){ best=p.v; fx.push(tx(p)); fy.push(p.v); } });
     const xmax=Math.max(...s.map(tx)); fx.push(xmax); fy.push(best);
     traces.push({type:"scatter",mode:"lines",name:"Record frontier",x:fx,y:fy,line:{shape:"hv",color:red,width:2},hoverinfo:"skip"});
   }
-  if (sel && P[sel] && view.includes(P[sel])){ const p=P[sel];
+  if (sel!==null && P[sel] && view.includes(P[sel])){ const p=P[sel];
     traces.push({type:"scatter",mode:"markers",name:"Selected",showlegend:false,x:[tx(p)],y:[p.v],hoverinfo:"skip",marker:{size:18,symbol:"circle-open",color:red,line:{width:2.5,color:red}}}); }
   const ylab = M.u ? `${M.l} (${M.u})` : M.l;
-  const narrow = $("plot").clientWidth < 560;
   const layout={paper_bgcolor:bg,plot_bgcolor:bg,font:{family:"Inter, system-ui, sans-serif",size:13,color:ink},
-    margin:{l:62,r:12,t:8,b:narrow?40:40},hovermode:"closest",dragmode:"zoom",
+    margin:{l:62,r:12,t:8,b:44},hovermode:"closest",dragmode:"zoom",
+    uirevision:[m,$("xaxis").value,$("logy").checked].join("|"), // keep zoom when selecting or toggling groups
     hoverlabel:{bgcolor:bg,bordercolor:mute,font:{color:ink,size:13}},
     xaxis:{title:{text:timeX?"Year":"Qubit / resonator frequency (GHz)"},gridcolor:grid,zeroline:false,linecolor:mute,tickformat:timeX?"d":undefined},
     yaxis:{title:{text:ylab},type:$("logy").checked?"log":"linear",gridcolor:grid,zeroline:false,linecolor:mute,exponentformat:"power"},
-    legend:{orientation:"h",yanchor:"top",y:narrow?-0.16:-0.13,x:0,font:{size:12}},
-    showlegend:true};
+    showlegend:false};
   if ($("plot").querySelector("#status")) $("plot").innerHTML="";
   Plotly.react("plot",traces,layout,{responsive:true,displaylogo:false,modeBarButtonsToRemove:["lasso2d","select2d","autoScale2d"]});
+  drawLegend(leg);
+}
+
+const SYM_SVG = {circle:'<circle cx="6" cy="6" r="4.6"/>', square:'<rect x="1.6" y="1.6" width="8.8" height="8.8"/>',
+  diamond:'<path d="M6 .6 11.4 6 6 11.4 .6 6Z"/>', "triangle-up":'<path d="M6 1 11.2 10.6H.8Z"/>', "triangle-down":'<path d="M.8 1.4H11.2L6 11Z"/>',
+  x:'<path d="M2 2 10 10M10 2 2 10" fill="none" stroke-width="2.8"/>', cross:'<path d="M6 .8V11.2M.8 6H11.2" fill="none" stroke-width="3"/>',
+  star:'<path d="M6 .5 7.6 4.2 11.6 4.5 8.6 7.1 9.5 11 6 8.9 2.5 11 3.4 7.1.4 4.5 4.4 4.2Z"/>',
+  open:'<circle cx="6" cy="6" r="4.4" fill="none" stroke-width="1.4"/>', line:'<path d="M0 6H12" fill="none" stroke-width="2.4"/>'};
+function drawLegend(leg){
+  const box=$("legend"); box.innerHTML="";
+  leg.forEach(it=>{
+    const b=document.createElement("button"); b.type="button"; b.className=hidden.has(it.hk)?"off":"";
+    b.setAttribute("aria-pressed", String(!hidden.has(it.hk)));
+    b.innerHTML=`<svg viewBox="0 0 12 12" fill="${it.color}" stroke="${it.color}" aria-hidden="true">${SYM_SVG[it.sym]||SYM_SVG.circle}</svg>`;
+    b.append(document.createTextNode(it.label));
+    b.onclick=e=>{
+      if (e.detail===2){ // double-click: isolate this group, or show everything if it already is isolated
+        const others=leg.filter(o=>o.hk!==it.hk && o.hk!=="frontier"), isolated=!hidden.has(it.hk) && others.every(o=>hidden.has(o.hk));
+        leg.forEach(o=>hidden.delete(o.hk)); if(!isolated) others.forEach(o=>hidden.add(o.hk));
+      } else if (e.detail<=1){ hidden.has(it.hk)?hidden.delete(it.hk):hidden.add(it.hk); }
+      drawPlot($("metric").value, METRICS[$("metric").value]);
+    };
+    box.append(b);
+  });
+  if (leg.length>1){ const h=document.createElement("span"); h.className="hint"; h.textContent="Click to hide or show · double-click to isolate"; box.append(h); }
 }
 
 function esc(s){ return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
@@ -284,6 +323,7 @@ function drawTable(m){
 function dl(pairs){ const d=document.createElement("dl"); pairs.forEach(([k,v])=>{ const dt=document.createElement("dt"); dt.textContent=k; const dd=document.createElement("dd"); dd.textContent=v; d.append(dt,dd); }); return d; }
 
 function select(i){
+  if (sel===i){ sel=null; $("card").innerHTML=CARD0; render(); return; } // clicking the selected point again clears it
   sel=i; const p=P[i], d=D[p.d], m=p.m, M=METRICS[m], card=$("card"); card.innerHTML="";
   const add=(tag,cls,text)=>{ const e=document.createElement(tag); if(cls)e.className=cls; e.textContent=text; card.append(e); return e; };
   add("div","sub",M.l + (p.qubit_id||p.name||p.id ? " · "+(p.qubit_id||p.name||p.id) : ""));
@@ -323,7 +363,7 @@ async function start(){
   try{ [D,P] = [await load("devices.json","devices"), await load("points.json","values")]; }
   catch(e){ $("status").textContent="Could not load the data files ("+e.message+")."; $("finding").textContent="Data unavailable"; return; }
   if (typeof Plotly==="undefined"){ $("status").textContent="The plotting library did not load."; return; }
-  P.forEach((p,i)=>p.i=i);
+  P.forEach((p,i)=>p.i=i); CARD0=$("card").innerHTML;
   const yrs=P.map(p=>p.ta??p.tp).filter(Boolean), lo=Math.floor(Math.min(...yrs)), hi=Math.floor(Math.max(...yrs));
   $("y0").min=$("y1").min=lo; $("y0").max=$("y1").max=hi; $("y0").placeholder=lo; $("y1").placeholder=hi;
   $("lede").innerHTML = `<b>${P.length.toLocaleString()}</b> reported values from <b>${new Set(D.map(d=>d.paper_key)).size}</b> papers, ${lo}–${hi}. One dot per value as the paper states it; hover for a summary, click for the full record, and filter by any attribute below the chart.`;
