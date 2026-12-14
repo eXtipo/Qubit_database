@@ -12768,7 +12768,8 @@
   arxiv: '0706.0765'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: metcalfe2007_measuring
 - id: cond-mat/0512428
   title: Dephasing of a superconducting qubit induced by photon noise
   type: preprint
@@ -12800,7 +12801,8 @@
   arxiv: cond-mat/0609564
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: kakuyanagi2007_dephasing
 - id: cond-mat/0611505
   title: Quantum non-demolition measurement of a superconducting two-level system
   type: preprint
@@ -12810,7 +12812,8 @@
   arxiv: cond-mat/0611505
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: lupascu2007_quantum
 - id: '0710.4455'
   title: Phase-Coherent Dynamics of a Superconducting Flux Qubit with Capacitive-Bias Readout
   type: preprint
@@ -12820,7 +12823,8 @@
   arxiv: '0710.4455'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: deppe2007_phase
 - id: cond-mat/0702648
   title: Generating Single Microwave Photons in a Circuit
   type: preprint
@@ -12830,7 +12834,8 @@
   arxiv: cond-mat/0702648
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: no T1/T2 values; only decay-rate bounds for a deliberately Purcell-limited photon source
 - id: '0808.3279'
   title: Measurement of the decay of Fock states in a superconducting quantum circuit
   type: preprint

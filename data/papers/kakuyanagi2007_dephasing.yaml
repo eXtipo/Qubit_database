@@ -1,0 +1,64 @@
+paper:
+  key: kakuyanagi2007_dephasing
+  title: Dephasing of a Superconducting Flux Qubit
+  authors:
+  - K. Kakuyanagi
+  - T. Meno
+  - S. Saito
+  - H. Nakano
+  - K. Semba
+  - H. Takayanagi
+  - F. Deppe
+  - A. Shnirman
+  year: 2007
+  journal: Physical Review Letters
+  publication_date: 2007-01-23
+  arxiv: cond-mat/0609564
+  arxiv_date: 2006-09-22
+  doi: 10.1103/physrevlett.98.047004
+  institutions:
+  - NTT Basic Research Laboratories
+  purpose:
+  - coherence
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo, Tphi). Sources: spectroscopy
+      (Delta/h = 3.9 GHz); T1 / echo results paragraph. Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: D1
+  description: Al flux qubit with DC-SQUID switching readout and on-chip LC resonator
+  materials: {base_metal: Al, deposition: ebeam_evaporation, junction_material: Al/AlOx/Al, junction_detail: angled
+      shadow evaporation}
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 50}
+  qubits:
+  - id: Q
+    type: flux
+    tunable: true
+    frequency_GHz: 3.9
+    operating_point: optimal point (flux degeneracy)
+    source: {kind: text, location: spectroscopy (Delta/h = 3.9 GHz)}
+    notes: frequency is the gap Delta/h; refrigerator stated as below 50 mK
+    coherence:
+    - quantity: T1
+      value_us: 0.14
+      stat: mean
+      notes: average T1 around the optimal point, "about 140 ns"
+      source: {kind: text, location: T1 / echo results paragraph}
+    - quantity: T2_echo
+      value_us: 0.25
+      stat: single
+      notes: at the optimal point; T2_echo ~ 2 T1
+      source: {kind: text, location: T1 / echo results paragraph}
+    - quantity: Tphi
+      value_us: 2.3
+      stat: single
+      tphi_from: T2_echo
+      notes: pure dephasing rate Gamma_phi^0 = (2.3 us)^-1 at the optimal point
+      source: {kind: text, location: T1 / echo results paragraph}
+  gates: []
+  readout: []
+  resonators: []

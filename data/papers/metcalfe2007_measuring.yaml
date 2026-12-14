@@ -1,0 +1,79 @@
+paper:
+  key: metcalfe2007_measuring
+  title: Measuring the decoherence of a quantronium qubit with the cavity bifurcation amplifier
+  authors:
+  - M. Metcalfe
+  - E. Boaknin
+  - V. Manucharyan
+  - R. Vijay
+  - I. Siddiqi
+  - C. Rigetti
+  - L. Frunzio
+  - R. J. Schoelkopf
+  - M. H. Devoret
+  year: 2007
+  journal: Physical Review B
+  publication_date: 2007-11-21
+  arxiv: '0706.0765'
+  arxiv_date: 2007-06-06
+  doi: 10.1103/physrevb.76.174516
+  institutions:
+  - Yale University
+  purpose:
+  - readout
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star); 1 readout entry. Sources:
+      spectroscopy section; coherence section; Ramsey section; readout contrast paragraph. Interpretations and values
+      not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Quantronium (split Cooper-pair box) read out by a cavity bifurcation amplifier (Al CPW resonator
+    with embedded junction, 9.64 GHz)
+  materials:
+    substrate: silicon
+    substrate_detail: bare Si wafer
+    base_metal: Al
+    base_thickness_nm: 200
+    deposition: ebeam_evaporation
+    etch: liftoff
+    junction_material: Al/AlOx/Al
+    junction_style: dolan
+    junction_detail: double-angle (Dolan bridge) evaporation; resonator evaporated with sloped edges
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: cpb
+    subtype: quantronium
+    tunable: true
+    frequency_GHz: 14.35
+    EJ_GHz: 15.02
+    operating_point: optimal point
+    source: {kind: text, location: spectroscopy section}
+    coherence:
+    - quantity: T1
+      value_us: 1.8
+      stat: best
+      notes: T1 varied between 1.4 and 1.8 us during a run (upper endpoint entered)
+      source: {kind: text, location: coherence section}
+    - quantity: T2_star
+      value_us: 0.5
+      stat: mean
+      time_averaged: true
+      notes: Ramsey T2 fluctuates 150-850 ns (distribution peaks ~600 ns); average over 17.5 min converges to 500
+        ns
+      source: {kind: text, location: Ramsey section}
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.6
+    definition: other
+    method: latching
+    multiplexed: false
+    source: {kind: text, location: readout contrast paragraph}
+    notes: maximum measured contrast about 60 %; ~10 % lost to T1 before readout
+  gates: []
+  resonators: []

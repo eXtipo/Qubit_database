@@ -1,0 +1,74 @@
+paper:
+  key: deppe2007_phase
+  title: Phase coherent dynamics of a superconducting flux qubit with capacitive bias readout
+  authors:
+  - F. Deppe
+  - M. Mariantoni
+  - E. P. Menzel
+  - S. Saito
+  - K. Kakuyanagi
+  - H. Tanaka
+  - T. Meno
+  - K. Semba
+  - H. Takayanagi
+  - R. Gross
+  year: 2007
+  journal: Physical Review B
+  publication_date: 2007-12-04
+  arxiv: '0710.4455'
+  arxiv_date: 2007-10-24
+  doi: 10.1103/physrevb.76.214503
+  institutions:
+  - Walther-Meissner-Institut
+  - NTT Basic Research Laboratories
+  purpose:
+  - coherence
+  - noise_study
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, Tphi). Sources: spectroscopy (Delta/h
+      = 4.22 +/- 0.01 GHz); conclusions; spin-echo analysis; Ramsey analysis. Interpretations and values not entered
+      are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Al three-junction flux qubit with DC-SQUID readout in capacitive-bias configuration, on-chip CPW
+    antenna
+  materials:
+    substrate: silicon
+    substrate_detail: SiO2-passivated Si
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    junction_detail: electron-beam lithography; alpha ~0.63 (design 0.7), E_J/E_C ~ 50
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 50}
+  qubits:
+  - id: Q
+    type: flux
+    tunable: true
+    frequency_GHz: 4.22
+    operating_point: degeneracy point
+    source: {kind: text, location: spectroscopy (Delta/h = 4.22 +/- 0.01 GHz)}
+    notes: frequency is the tunnel gap Delta/h at the degeneracy point
+    coherence:
+    - quantity: T1
+      value_us: 0.082
+      stat: single
+      notes: at the degeneracy point (capacitive-bias readout)
+      source: {kind: text, location: conclusions}
+    - quantity: Tphi
+      value_us: 2
+      stat: single
+      tphi_from: T2_echo
+      notes: T_phiE^0 ~ 2 us at the degeneracy point; T2E ~ 2 T1 there; Ramsey T_phiR^0 ~ 200 ns
+      source: {kind: text, location: spin-echo analysis}
+    - quantity: Tphi
+      value_us: 0.2
+      stat: single
+      tphi_from: T2_star
+      notes: T_phiR^0 ~ 200 ns from flux dependence of Ramsey decay
+      source: {kind: text, location: Ramsey analysis}
+  gates: []
+  readout: []
+  resonators: []

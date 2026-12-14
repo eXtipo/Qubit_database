@@ -1,0 +1,64 @@
+paper:
+  key: lupascu2007_quantum
+  title: Quantum non-demolition measurement of a superconducting two-level system
+  authors:
+  - A. Lupaşcu
+  - S. Saito
+  - T. Picot
+  - P. C. de Groot
+  - C. J. P. M. Harmans
+  - J. E. Mooij
+  year: 2007
+  journal: Nature Physics
+  publication_date: 2007-01-14
+  arxiv: cond-mat/0611505
+  arxiv_date: 2006-11-19
+  doi: 10.1038/nphys509
+  institutions:
+  - TU Delft
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1); 1 readout entry. Sources: qubit parameters
+      and measurement description; QND analysis paragraph; readout and QND paragraphs. Interpretations and values
+      not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Al three-junction flux qubit (plus auxiliary junction) read out by a DC-SQUID nonlinear (bifurcation)
+    oscillator
+  materials:
+    base_metal: Al
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_detail: overlap junctions of 25 nm and 50 nm Al layers with thin Al oxide; E_J = 250 GHz, E_C = 6.7
+      GHz, alpha = 0.73
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: flux
+    tunable: true
+    frequency_GHz: 14.2
+    operating_point: away from degeneracy (nu_qb = 14.2 GHz; Delta = 4.6 GHz)
+    source: {kind: text, location: qubit parameters and measurement description}
+    coherence:
+    - quantity: T1
+      value_us: 0.47
+      stat: single
+      notes: without resonator driving; 260 ns when the oscillator is driven
+      source: {kind: text, location: QND analysis paragraph}
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.9515
+    definition: assignment
+    method: latching
+    multiplexed: false
+    qnd_fidelity: 0.88
+    source: {kind: text, location: readout and QND paragraphs}
+    notes: assignment fidelity computed as 1 - (alpha + beta)/2 from stated alpha = 0.2 % and beta = 9.5 % (inferred,
+      Rabi-decay corrected); raw max contrast 85.4 %; QND fidelity 88 % (92 % corrected for relaxation)
+  gates: []
+  resonators: []
