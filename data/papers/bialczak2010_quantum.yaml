@@ -1,0 +1,83 @@
+paper:
+  key: bialczak2010_quantum
+  title: Quantum process tomography of a universal entangling gate implemented with Josephson phase qubits
+  authors:
+  - R. C. Bialczak
+  - M. Ansmann
+  - M. Hofheinz
+  - E. Lucero
+  - M. Neeley
+  - A. D. O’Connell
+  - D. Sank
+  - H. Wang
+  - J. Wenner
+  - M. Steffen
+  - A. N. Cleland
+  - J. M. Martinis
+  year: 2010
+  journal: Nature Physics
+  publication_date: 2010-04-25
+  arxiv: '0910.1118'
+  arxiv_date: 2009-10-06
+  doi: 10.1038/nphys1639
+  institutions:
+  - University of California, Santa Barbara
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1, T2_star); 1 gate entry (sqrt_iSWAP).
+      Sources: single-qubit gate paragraph; conclusion. Interpretations and values not entered are noted in the
+      field-level notes.'
+  notes: 'First two-qubit quantum process tomography in a solid-state system: sqrt(iSWAP) between capacitively coupled
+    phase qubits, process fidelity 0.65, on/off ratio 300.'
+devices:
+- id: D1
+  description: Two capacitively coupled Josephson phase qubits (Cc ~2 fF), coupling switched by detuning
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A
+    type: phase
+    tunable: true
+    source: {kind: text, location: single-qubit gate paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 0.4
+      stat: single
+      source: {kind: text, location: single-qubit gate paragraph}
+    - quantity: T2_star
+      value_us: 0.12
+      stat: single
+      notes: dephasing time T2 (Ramsey)
+      source: {kind: text, location: single-qubit gate paragraph}
+  - id: B
+    type: phase
+    tunable: true
+    source: {kind: text, location: single-qubit gate paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 0.4
+      stat: single
+      source: {kind: text, location: single-qubit gate paragraph}
+    - quantity: T2_star
+      value_us: 0.12
+      stat: single
+      notes: dephasing time T2 (Ramsey)
+      source: {kind: text, location: single-qubit gate paragraph}
+  gates:
+  - kind: two
+    name: sqrt_iSWAP
+    qubits:
+    - A
+    - B
+    fidelity: 0.72
+    method: process_tomography
+    mechanism: flux_tuned_direct
+    source: {kind: text, location: conclusion}
+    notes: converted from process fidelity 0.65 via F = (4 Fp + 1)/5; coupling turned on/off by tuning qubit B bias
+      (current-biased phase qubit)
+  readout: []
+  resonators: []

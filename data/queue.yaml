@@ -12382,7 +12382,8 @@
   arxiv: '1311.6330'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: chow2014_implementing
 - id: cond-mat/0507548
   title: Dispersive measurements of superconducting qubit coherence with a fast, latching readout
   type: preprint
@@ -12445,7 +12446,8 @@
   arxiv: '0708.2125'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: flux-noise spectroscopy; no coherence/gate/readout values in text
 - id: '0910.1118'
   title: Quantum Process Tomography of a Universal Entangling Gate Implemented with Josephson Phase Qubits
   type: preprint
@@ -12455,7 +12457,8 @@
   arxiv: '0910.1118'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: bialczak2010_quantum
 - id: '1004.4246'
   title: Generation of Three-Qubit Entangled States using Superconducting Phase Qubits
   type: preprint
@@ -12465,7 +12468,8 @@
   arxiv: '1004.4246'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: neeley2010_generation
 - id: '0802.0903'
   title: High-fidelity gates in a Josephson qubit
   type: preprint

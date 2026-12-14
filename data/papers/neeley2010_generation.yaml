@@ -1,0 +1,91 @@
+paper:
+  key: neeley2010_generation
+  title: Generation of three-qubit entangled states using superconducting phase qubits
+  authors:
+  - Matthew Neeley
+  - Radoslaw C. Bialczak
+  - M. Lenander
+  - E. Lucero
+  - Matteo Mariantoni
+  - A. D. O’Connell
+  - D. Sank
+  - H. Wang
+  - M. Weides
+  - J. Wenner
+  - Y. Yin
+  - T. Yamamoto
+  - A. N. Cleland
+  - John M. Martinis
+  year: 2010
+  journal: Nature
+  publication_date: 2010-09-29
+  arxiv: '1004.4246'
+  arxiv_date: 2010-04-24
+  doi: 10.1038/nature09418
+  institutions:
+  - University of California, Santa Barbara
+  purpose:
+  - processor
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 3 qubit entries (T1, T2_echo). Sources: Table I (single-qubit
+      parameters). Interpretations and values not entered are noted in the field-level notes.'
+  notes: Three mutually coupled phase qubits generate W (F = 0.78) and GHZ (F = 0.62) states using iSWAP-family
+    gates (~40 ns iSWAP).
+devices:
+- id: D1
+  description: Three phase qubits mutually coupled through capacitors (2g/2pi ~12-13 MHz)
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    junction_material: Al/AlOx/Al
+    fab_notes: a-Si:H dielectric for qubit/SQUID shunt capacitors and wiring crossovers
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 25, packaging: superconducting aluminum sample holder}
+  qubits:
+  - id: A
+    type: phase
+    tunable: true
+    frequency_GHz: 6.2995
+    source: {kind: table, location: Table I (single-qubit parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 0.46
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+    - quantity: T2_echo
+      value_us: 0.27
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+  - id: B
+    type: phase
+    tunable: true
+    frequency_GHz: 6.5506
+    source: {kind: table, location: Table I (single-qubit parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 0.46
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+    - quantity: T2_echo
+      value_us: 0.3
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+  - id: C
+    type: phase
+    tunable: true
+    frequency_GHz: 6.7988
+    source: {kind: table, location: Table I (single-qubit parameters)}
+    coherence:
+    - quantity: T1
+      value_us: 0.45
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+    - quantity: T2_echo
+      value_us: 0.39
+      stat: single
+      source: {kind: table, location: Table I (single-qubit parameters)}
+  gates: []
+  readout: []
+  resonators: []
