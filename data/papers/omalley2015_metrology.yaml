@@ -1,0 +1,123 @@
+paper:
+  key: omalley2015_metrology
+  title: Qubit Metrology of Ultralow Phase Noise Using Randomized Benchmarking
+  authors:
+  - P. J. J. O’Malley
+  - J. Kelly
+  - R. Barends
+  - B. Campbell
+  - Y. Chen
+  - Z. Chen
+  - B. Chiaro
+  - A. Dunsworth
+  - A. G. Fowler
+  - I.-C. Hoi
+  - E. Jeffrey
+  - A. Megrant
+  - J. Mutus
+  - C. Neill
+  - C. Quintana
+  - P. Roushan
+  - D. Sank
+  - A. Vainsencher
+  - J. Wenner
+  - T. C. White
+  - A. N. Korotkov
+  - A. N. Cleland
+  - John M. Martinis
+  year: 2015
+  journal: Physical Review Applied
+  publication_date: 2015-04-17
+  arxiv: '1411.2613'
+  arxiv_date: 2014-11-10
+  doi: 10.1103/physrevapplied.3.044009
+  institutions:
+  - UC Santa Barbara
+  - Google
+  purpose:
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 4 qubit entries (T1, Tphi). Sources: Appendix table of
+      operating points (f10, T1, T_phi1); Appendix table of Ramsey / spin-echo fit parameters. Interpretations and
+      values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Xmon transmon (q2 of the nine-qubit Kelly 2015 chip) used for RB-based idle-error noise metrology
+  materials: {}
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 20}
+  qubits:
+  - id: Q@5.1GHz
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 5.1
+    anharmonicity_MHz: -220
+    operating_point: 5.1 GHz (df/dPhi nonzero)
+    source: {kind: table, location: 'Appendix table of operating points (f10, T1, T_phi1)'}
+    notes: same physical Xmon (q2 of Kelly 2015) at different flux bias; anharmonicity stated as typical -0.22 GHz
+    coherence:
+    - quantity: T1
+      value_us: 30.6
+      stat: single
+      source: {kind: table, location: 'Appendix table of operating points (f10, T1, T_phi1)'}
+  - id: Q@4.9GHz
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 4.9
+    anharmonicity_MHz: -220
+    operating_point: 4.9 GHz (df/dPhi nonzero)
+    source: {kind: table, location: 'Appendix table of operating points (f10, T1, T_phi1)'}
+    notes: same physical Xmon (q2 of Kelly 2015) at different flux bias; anharmonicity stated as typical -0.22 GHz
+    coherence:
+    - quantity: T1
+      value_us: 26.7
+      stat: single
+      source: {kind: table, location: 'Appendix table of operating points (f10, T1, T_phi1)'}
+    - quantity: Tphi
+      value_us: 6.8
+      stat: single
+      tphi_from: T2_star
+      notes: white-noise dephasing time T_phi1 from Ramsey fit V = A exp[-t/T_phi1 - (t/T_phi2)^2] + B; Gaussian
+        component T_phi2 = 2.8 us
+      source: {kind: table, location: Appendix table of Ramsey / spin-echo fit parameters}
+    - quantity: Tphi
+      value_us: 15.1
+      stat: single
+      tphi_from: T2_echo
+      notes: white-noise dephasing time T_phi1 from spin-echo fit; Gaussian component T_phi2 = 7.5 us
+      source: {kind: table, location: Appendix table of Ramsey / spin-echo fit parameters}
+  - id: Q@4.5GHz
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 4.5
+    anharmonicity_MHz: -220
+    operating_point: 4.5 GHz (df/dPhi nonzero)
+    source: {kind: table, location: 'Appendix table of operating points (f10, T1, T_phi1)'}
+    notes: same physical Xmon (q2 of Kelly 2015) at different flux bias; anharmonicity stated as typical -0.22 GHz
+    coherence:
+    - quantity: T1
+      value_us: 31.3
+      stat: single
+      source: {kind: table, location: 'Appendix table of operating points (f10, T1, T_phi1)'}
+  - id: Q@4.0GHz
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 4.0
+    anharmonicity_MHz: -220
+    operating_point: 4.0 GHz (df/dPhi nonzero)
+    source: {kind: table, location: 'Appendix table of operating points (f10, T1, T_phi1)'}
+    notes: same physical Xmon (q2 of Kelly 2015) at different flux bias; anharmonicity stated as typical -0.22 GHz
+    coherence:
+    - quantity: T1
+      value_us: 36.2
+      stat: single
+      source: {kind: table, location: 'Appendix table of operating points (f10, T1, T_phi1)'}
+  gates: []
+  readout: []
+  resonators: []

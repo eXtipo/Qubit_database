@@ -12572,7 +12572,8 @@
   arxiv: '1411.2613'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: omalley2015_metrology
 - id: '1302.4408'
   title: Reaching 10 ms single photon lifetimes for superconducting aluminum cavities
   type: preprint
