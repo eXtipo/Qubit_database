@@ -12404,7 +12404,9 @@
   arxiv: '1411.5542'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: per-qubit coherence/gate values only in Extended Data figures; only stabilizer-level fidelities
+    in text
 - id: '1007.1690'
   title: Reduced phase error through optimized control of a superconducting qubit
   type: preprint
@@ -12436,7 +12438,8 @@
   arxiv: '1411.7403'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: kelly2015_state
 - id: '0708.2125'
   title: 1/f Flux Noise in Josephson Phase Qubits
   type: preprint
@@ -12491,4 +12494,5 @@
   arxiv: '1410.6419'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: corcoles2015_demonstration

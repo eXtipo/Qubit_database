@@ -1,0 +1,283 @@
+paper:
+  key: corcoles2015_demonstration
+  title: Demonstration of a quantum error detection code using a square lattice of four superconducting qubits
+  authors:
+  - A.D. Córcoles
+  - Easwar Magesan
+  - Srikanth J. Srinivasan
+  - Andrew W. Cross
+  - M. Steffen
+  - Jay M. Gambetta
+  - Jerry M. Chow
+  year: 2015
+  journal: Nature Communications
+  publication_date: 2015-04-29
+  arxiv: '1410.6419'
+  arxiv_date: 2014-10-23
+  doi: 10.1038/ncomms7979
+  institutions:
+  - IBM T.J. Watson Research Center
+  purpose:
+  - error_correction
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 4 qubit entries (T1, T2_echo); 12 gate entries (2q_clifford,
+      average_1q); 4 readout entries. Sources: Methods (device parameters); Extended Data Table 1 (simultaneous
+      RB summary); Methods (two-qubit gates) and Extended Data Fig. 2 caption; Methods, assignment-fidelity table.
+      Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: 2x2 square lattice of four fixed-frequency transmons, nearest neighbours coupled by four CPW bus
+    resonators, individual readout resonators
+  materials:
+    substrate: silicon
+    substrate_detail: 720 um
+    base_metal: Nb
+    base_thickness_nm: 200
+    deposition: sputtering
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    junction_detail: double-angle Al deposition 35/85 nm, liftoff
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 15}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.303
+    anharmonicity_MHz: -330
+    source: {kind: text, location: Methods (device parameters)}
+    notes: anharmonicity stated as "around 330 MHz" for all qubits
+    coherence:
+    - quantity: T1
+      value_us: 33
+      stat: single
+      source: {kind: text, location: Methods (device parameters)}
+    - quantity: T2_echo
+      value_us: 17
+      stat: single
+      source: {kind: text, location: Methods (device parameters)}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.101
+    anharmonicity_MHz: -330
+    source: {kind: text, location: Methods (device parameters)}
+    notes: anharmonicity stated as "around 330 MHz" for all qubits
+    coherence:
+    - quantity: T1
+      value_us: 36
+      stat: single
+      source: {kind: text, location: Methods (device parameters)}
+    - quantity: T2_echo
+      value_us: 16
+      stat: single
+      source: {kind: text, location: Methods (device parameters)}
+  - id: Q3
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.291
+    anharmonicity_MHz: -330
+    source: {kind: text, location: Methods (device parameters)}
+    notes: anharmonicity stated as "around 330 MHz" for all qubits
+    coherence:
+    - quantity: T1
+      value_us: 31
+      stat: single
+      source: {kind: text, location: Methods (device parameters)}
+    - quantity: T2_echo
+      value_us: 18
+      stat: single
+      source: {kind: text, location: Methods (device parameters)}
+  - id: Q4
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.415
+    anharmonicity_MHz: -330
+    source: {kind: text, location: Methods (device parameters)}
+    notes: anharmonicity stated as "around 330 MHz" for all qubits
+    coherence:
+    - quantity: T1
+      value_us: 29
+      stat: single
+      source: {kind: text, location: Methods (device parameters)}
+    - quantity: T2_echo
+      value_us: 22
+      stat: single
+      source: {kind: text, location: Methods (device parameters)}
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q1
+    fidelity: 0.99863
+    uncertainty: 3.0e-05
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Extended Data Table 1 (simultaneous RB summary)}
+    notes: RB error 1.37e-3 with only this qubit randomised
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q1
+    fidelity: 0.99793
+    uncertainty: 5.0e-05
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Extended Data Table 1 (simultaneous RB summary)}
+    notes: RB error 2.07e-3 with all four qubits randomised simultaneously (label 1111)
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q2
+    fidelity: 0.99878
+    uncertainty: 3.0e-05
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Extended Data Table 1 (simultaneous RB summary)}
+    notes: RB error 1.22e-3 with only this qubit randomised
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q2
+    fidelity: 0.99863
+    uncertainty: 5.0e-05
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Extended Data Table 1 (simultaneous RB summary)}
+    notes: RB error 1.37e-3 with all four qubits randomised simultaneously (label 1111)
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q3
+    fidelity: 0.99882
+    uncertainty: 3.0e-05
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Extended Data Table 1 (simultaneous RB summary)}
+    notes: RB error 1.18e-3 with only this qubit randomised
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q3
+    fidelity: 0.99788
+    uncertainty: 6.0e-05
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Extended Data Table 1 (simultaneous RB summary)}
+    notes: RB error 2.12e-3 with all four qubits randomised simultaneously (label 1111)
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q4
+    fidelity: 0.99893
+    uncertainty: 3.0e-05
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Extended Data Table 1 (simultaneous RB summary)}
+    notes: RB error 1.07e-3 with only this qubit randomised
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q4
+    fidelity: 0.99883
+    uncertainty: 4.0e-05
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: table, location: Extended Data Table 1 (simultaneous RB summary)}
+    notes: RB error 1.17e-3 with all four qubits randomised simultaneously (label 1111)
+  - kind: two
+    name: 2q_clifford
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9396
+    uncertainty: 0.0006
+    method: rb
+    per_clifford: true
+    mechanism: cross_resonance
+    coupler: CPW bus resonator
+    source: {kind: text, location: Methods (two-qubit gates) and Extended Data Fig. 2 caption}
+    notes: error per two-qubit Clifford 0.0604; Cliffords built from echoed cross-resonance ECR^12 gates with tau
+      = 400 ns (ECR gate time 2*tau + 53.3 ns)
+  - kind: two
+    name: 2q_clifford
+    qubits:
+    - Q2
+    - Q3
+    fidelity: 0.9369
+    uncertainty: 0.0007
+    method: rb
+    per_clifford: true
+    mechanism: cross_resonance
+    coupler: CPW bus resonator
+    source: {kind: text, location: Methods (two-qubit gates) and Extended Data Fig. 2 caption}
+    notes: error per two-qubit Clifford 0.0631; Cliffords built from echoed cross-resonance ECR^23 gates with tau
+      = 360 ns (ECR gate time 2*tau + 53.3 ns)
+  - kind: two
+    name: 2q_clifford
+    qubits:
+    - Q3
+    - Q4
+    fidelity: 0.9431
+    uncertainty: 0.0015
+    method: rb
+    per_clifford: true
+    mechanism: cross_resonance
+    coupler: CPW bus resonator
+    source: {kind: text, location: Methods (two-qubit gates) and Extended Data Fig. 2 caption}
+    notes: error per two-qubit Clifford 0.0569; Cliffords built from echoed cross-resonance ECR^34 gates with tau
+      = 440 ns (ECR gate time 2*tau + 53.3 ns)
+  - kind: two
+    name: 2q_clifford
+    qubits:
+    - Q4
+    - Q1
+    fidelity: 0.9647
+    uncertainty: 0.0015
+    method: rb
+    per_clifford: true
+    mechanism: cross_resonance
+    coupler: CPW bus resonator
+    source: {kind: text, location: Methods (two-qubit gates) and Extended Data Fig. 2 caption}
+    notes: error per two-qubit Clifford 0.0353; Cliffords built from echoed cross-resonance ECR^41 gates with tau
+      = 190 ns (ECR gate time 2*tau + 53.3 ns)
+  readout:
+  - qubits:
+    - Q1
+    fidelity: 0.9592
+    definition: assignment
+    method: dispersive
+    amplifier: jpa
+    multiplexed: false
+    source: {kind: table, location: 'Methods, assignment-fidelity table'}
+    notes: F_a = 1 - P(0|1)/2 - P(1|0)/2; separate JPA per readout line
+  - qubits:
+    - Q2
+    fidelity: 0.9476
+    definition: assignment
+    method: dispersive
+    amplifier: jpa
+    multiplexed: false
+    source: {kind: table, location: 'Methods, assignment-fidelity table'}
+    notes: F_a = 1 - P(0|1)/2 - P(1|0)/2; separate JPA per readout line
+  - qubits:
+    - Q3
+    fidelity: 0.9416
+    definition: assignment
+    method: dispersive
+    amplifier: jpa
+    multiplexed: false
+    source: {kind: table, location: 'Methods, assignment-fidelity table'}
+    notes: F_a = 1 - P(0|1)/2 - P(1|0)/2; separate JPA per readout line
+  - qubits:
+    - Q4
+    fidelity: 0.9646
+    definition: assignment
+    method: dispersive
+    amplifier: jpa
+    multiplexed: false
+    source: {kind: table, location: 'Methods, assignment-fidelity table'}
+    notes: F_a = 1 - P(0|1)/2 - P(1|0)/2; separate JPA per readout line
+  resonators: []

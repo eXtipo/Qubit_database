@@ -1,0 +1,320 @@
+paper:
+  key: kelly2015_state
+  title: State preservation by repetitive error detection in a superconducting quantum circuit
+  authors:
+  - J. Kelly
+  - R. Barends
+  - A. G. Fowler
+  - A. Megrant
+  - E. Jeffrey
+  - T. C. White
+  - D. Sank
+  - J. Y. Mutus
+  - B. Campbell
+  - Yu Chen
+  - Z. Chen
+  - B. Chiaro
+  - A. Dunsworth
+  - I.-C. Hoi
+  - C. Neill
+  - P. J. J. O’Malley
+  - C. Quintana
+  - P. Roushan
+  - A. Vainsencher
+  - J. Wenner
+  - A. N. Cleland
+  - John M. Martinis
+  year: 2015
+  journal: Nature
+  publication_date: 2015-03-04
+  arxiv: '1411.7403'
+  arxiv_date: 2014-11-26
+  doi: 10.1038/nature14270
+  institutions:
+  - University of California, Santa Barbara
+  - Google Inc.
+  purpose:
+  - error_correction
+  - processor
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 9 qubit entries (T1); 5 gate entries (2q_clifford, average_1q);
+      9 readout entries. Sources: Table S3; Sec. XIII / Fig. S22. Interpretations and values not entered are noted
+      in the field-level notes.'
+  notes: 'Nine-Xmon repetition code with repeated stabilizer cycles: logical error suppressed 8.5x vs a physical
+    qubit after 8 cycles (Lambda ~3.2).'
+devices:
+- id: D1
+  description: Linear chain of nine Xmon transmons (five data, four measure) with bandpass-filtered multiplexed
+    readout
+  materials:
+    substrate: sapphire
+    base_metal: Al
+    deposition: mbe
+    etch: dry_rie
+    junction_material: Al/AlOx/Al
+    fab_notes: MBE Al on sapphire; BCl3/Cl2 RIE; SiO2 crossover dielectric (e-beam, lift-off) with Al crossovers;
+      e-beam lithography, in-situ Ar ion mill and double-angle shadow evaporation for junctions
+  environment: {architecture: 2d_planar, purcell_filter: true}
+  qubits:
+  - id: Q0
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 4.3
+    anharmonicity_MHz: -230
+    operating_point: idle point (fmax = 5.3 GHz)
+    source: {kind: supplement, location: Table S3}
+    coherence:
+    - quantity: T1
+      value_us: 26.3
+      stat: single
+      notes: at idling point
+      source: {kind: supplement, location: Table S3}
+    notes: data qubit; Xpi length 25 ns
+  - id: Q1
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 5.18
+    anharmonicity_MHz: -216
+    operating_point: idle point (fmax = 5.93 GHz)
+    source: {kind: supplement, location: Table S3}
+    coherence:
+    - quantity: T1
+      value_us: 24.7
+      stat: single
+      notes: at idling point
+      source: {kind: supplement, location: Table S3}
+    notes: measure qubit; Xpi length 20 ns
+  - id: Q2
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 4.43
+    anharmonicity_MHz: -229
+    operating_point: idle point (fmax = 5.39 GHz)
+    source: {kind: supplement, location: Table S3}
+    coherence:
+    - quantity: T1
+      value_us: 39.2
+      stat: single
+      notes: at idling point
+      source: {kind: supplement, location: Table S3}
+    notes: data qubit; Xpi length 25 ns
+  - id: Q3
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 5.28
+    anharmonicity_MHz: -214
+    operating_point: idle point (fmax = 5.9 GHz)
+    source: {kind: supplement, location: Table S3}
+    coherence:
+    - quantity: T1
+      value_us: 21.3
+      stat: single
+      notes: at idling point
+      source: {kind: supplement, location: Table S3}
+    notes: measure qubit; Xpi length 20 ns
+  - id: Q4
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 4.49
+    anharmonicity_MHz: -227
+    operating_point: idle point (fmax = 5.36 GHz)
+    source: {kind: supplement, location: Table S3}
+    coherence:
+    - quantity: T1
+      value_us: 41.1
+      stat: single
+      notes: at idling point
+      source: {kind: supplement, location: Table S3}
+    notes: data qubit; Xpi length 25 ns
+  - id: Q5
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 5.4
+    anharmonicity_MHz: -214
+    operating_point: idle point (fmax = 5.94 GHz)
+    source: {kind: supplement, location: Table S3}
+    coherence:
+    - quantity: T1
+      value_us: 19.1
+      stat: single
+      notes: at idling point
+      source: {kind: supplement, location: Table S3}
+    notes: measure qubit; Xpi length 20 ns
+  - id: Q6
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 4.6
+    anharmonicity_MHz: -242
+    operating_point: idle point (fmax = 5.33 GHz)
+    source: {kind: supplement, location: Table S3}
+    coherence:
+    - quantity: T1
+      value_us: 22.0
+      stat: single
+      notes: at idling point
+      source: {kind: supplement, location: Table S3}
+    notes: data qubit; Xpi length 25 ns
+  - id: Q7
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 5.46
+    anharmonicity_MHz: -212
+    operating_point: idle point (fmax = 5.91 GHz)
+    source: {kind: supplement, location: Table S3}
+    coherence:
+    - quantity: T1
+      value_us: 28.1
+      stat: single
+      notes: at idling point
+      source: {kind: supplement, location: Table S3}
+    notes: measure qubit; Xpi length 20 ns
+  - id: Q8
+    type: transmon
+    subtype: xmon
+    tunable: true
+    frequency_GHz: 4.7
+    anharmonicity_MHz: -225
+    operating_point: idle point (fmax = 5.39 GHz)
+    source: {kind: supplement, location: Table S3}
+    coherence:
+    - quantity: T1
+      value_us: 18.6
+      stat: single
+      notes: at idling point
+      source: {kind: supplement, location: Table S3}
+    notes: data qubit; Xpi length 25 ns
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q1
+    fidelity: 0.9994
+    method: rb
+    duration_ns: 20
+    source: {kind: supplement, location: Table S3}
+    notes: '"single qubit gate error" in Table S3'
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q3
+    fidelity: 0.9991
+    method: rb
+    duration_ns: 20
+    source: {kind: supplement, location: Table S3}
+    notes: '"single qubit gate error" in Table S3'
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q5
+    fidelity: 0.999
+    method: rb
+    duration_ns: 20
+    source: {kind: supplement, location: Table S3}
+    notes: '"single qubit gate error" in Table S3'
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q7
+    fidelity: 0.999
+    method: rb
+    duration_ns: 20
+    source: {kind: supplement, location: Table S3}
+    notes: '"single qubit gate error" in Table S3'
+  - kind: two
+    name: 2q_clifford
+    qubits:
+    - Q4
+    - Q5
+    fidelity: 0.9809
+    per_clifford: true
+    method: rb
+    mechanism: flux_tuned_direct
+    duration_ns: 45
+    source: {kind: supplement, location: Sec. XIII / Fig. S22}
+    notes: average error per two-qubit Clifford 0.0191 (CZ-based; consistent with CZ fidelity > 0.99); CZ length
+      45 ns
+  readout:
+  - qubits:
+    - Q0
+    fidelity: 0.985
+    definition: other
+    duration_ns: 800
+    method: dispersive
+    source: {kind: supplement, location: Table S3}
+    notes: '"RO error" 0.015 (definition not stated in table); RO pulse 800 ns'
+  - qubits:
+    - Q1
+    fidelity: 0.996
+    definition: other
+    duration_ns: 160
+    method: dispersive
+    source: {kind: supplement, location: Table S3}
+    notes: '"RO error" 0.004 (definition not stated in table); RO pulse 160 ns'
+  - qubits:
+    - Q2
+    fidelity: 0.933
+    definition: other
+    duration_ns: 800
+    method: dispersive
+    source: {kind: supplement, location: Table S3}
+    notes: '"RO error" 0.067 (definition not stated in table); RO pulse 800 ns'
+  - qubits:
+    - Q3
+    fidelity: 0.993
+    definition: other
+    duration_ns: 300
+    method: dispersive
+    source: {kind: supplement, location: Table S3}
+    notes: '"RO error" 0.007 (definition not stated in table); RO pulse 300 ns'
+  - qubits:
+    - Q4
+    fidelity: 0.952
+    definition: other
+    duration_ns: 800
+    method: dispersive
+    source: {kind: supplement, location: Table S3}
+    notes: '"RO error" 0.048 (definition not stated in table); RO pulse 800 ns'
+  - qubits:
+    - Q5
+    fidelity: 0.987
+    definition: other
+    duration_ns: 300
+    method: dispersive
+    source: {kind: supplement, location: Table S3}
+    notes: '"RO error" 0.013 (definition not stated in table); RO pulse 300 ns'
+  - qubits:
+    - Q6
+    fidelity: 0.983
+    definition: other
+    duration_ns: 800
+    method: dispersive
+    source: {kind: supplement, location: Table S3}
+    notes: '"RO error" 0.017 (definition not stated in table); RO pulse 800 ns'
+  - qubits:
+    - Q7
+    fidelity: 0.989
+    definition: other
+    duration_ns: 300
+    method: dispersive
+    source: {kind: supplement, location: Table S3}
+    notes: '"RO error" 0.011 (definition not stated in table); RO pulse 300 ns'
+  - qubits:
+    - Q8
+    fidelity: 0.982
+    definition: other
+    duration_ns: 800
+    method: dispersive
+    source: {kind: supplement, location: Table S3}
+    notes: '"RO error" 0.018 (definition not stated in table); RO pulse 800 ns'
+  resonators: []
