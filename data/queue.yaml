@@ -12693,3 +12693,151 @@
   kind: experiment
   priority: 3
   status: todo
+- id: cond-mat/0111402
+  title: Charge echo in a Cooper-pair box
+  type: preprint
+  collections:
+  - arxiv-search-10
+  relevance: likely
+  arxiv: cond-mat/0111402
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: echo/FID decay times only in figures
+- id: cond-mat/0212314
+  title: Quantum oscillations in two coupled charge qubits
+  type: preprint
+  collections:
+  - arxiv-search-10
+  relevance: likely
+  arxiv: cond-mat/0212314
+  kind: experiment
+  priority: 3
+  status: done
+  record: pashkin2003_quantum
+- id: cond-mat/0311067
+  title: Demonstration of conditional gate operation using superconducting charge qubits
+  type: preprint
+  collections:
+  - arxiv-search-10
+  relevance: likely
+  arxiv: cond-mat/0311067
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: no coherence times or gate fidelity stated; truth table only in figure
+- id: cond-mat/0411216
+  title: Quantum noise in the Josephson charge qubit
+  type: preprint
+  collections:
+  - arxiv-search-10
+  relevance: likely
+  arxiv: cond-mat/0411216
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: relaxation and dephasing rates only in figures
+- id: cond-mat/0404503
+  title: NMR-like control of a quantum bit superconducting circuit
+  type: preprint
+  collections:
+  - arxiv-search-10
+  relevance: likely
+  arxiv: cond-mat/0404503
+  kind: experiment
+  priority: 3
+  status: done
+  record: collin2004_nmr
+- id: cond-mat/0209315
+  title: Rabi oscillations, Ramsey fringes and spin echoes in an electrical circuit
+  type: preprint
+  collections:
+  - arxiv-search-10
+  relevance: likely
+  arxiv: cond-mat/0209315
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: same sample and values as vion2002_manipulating; echo decay only in figure
+- id: '0706.0765'
+  title: Measuring the Decoherence of a Quantronium Qubit with the Cavity Bifurcation Amplifier
+  type: preprint
+  collections:
+  - arxiv-search-10
+  relevance: likely
+  arxiv: '0706.0765'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: cond-mat/0512428
+  title: Dephasing of a superconducting qubit induced by photon noise
+  type: preprint
+  collections:
+  - arxiv-search-10
+  relevance: likely
+  arxiv: cond-mat/0512428
+  kind: experiment
+  priority: 3
+  status: done
+  record: bertet2005_dephasing
+- id: cond-mat/0407810
+  title: Coherent dynamics of a flux qubit coupled to a harmonic oscillator
+  type: preprint
+  collections:
+  - arxiv-search-10
+  relevance: likely
+  arxiv: cond-mat/0407810
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: only Rabi / coupled-oscillation decay times, no T1 or T2
+- id: cond-mat/0609564
+  title: Dephasing of a superconducting flux qubit
+  type: preprint
+  collections:
+  - arxiv-search-10
+  relevance: likely
+  arxiv: cond-mat/0609564
+  kind: experiment
+  priority: 3
+  status: todo
+- id: cond-mat/0611505
+  title: Quantum non-demolition measurement of a superconducting two-level system
+  type: preprint
+  collections:
+  - arxiv-search-10
+  relevance: likely
+  arxiv: cond-mat/0611505
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '0710.4455'
+  title: Phase-Coherent Dynamics of a Superconducting Flux Qubit with Capacitive-Bias Readout
+  type: preprint
+  collections:
+  - arxiv-search-10
+  relevance: likely
+  arxiv: '0710.4455'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: cond-mat/0702648
+  title: Generating Single Microwave Photons in a Circuit
+  type: preprint
+  collections:
+  - arxiv-search-10
+  relevance: likely
+  arxiv: cond-mat/0702648
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '0808.3279'
+  title: Measurement of the decay of Fock states in a superconducting quantum circuit
+  type: preprint
+  collections:
+  - arxiv-search-10
+  relevance: likely
+  arxiv: '0808.3279'
+  kind: experiment
+  priority: 3
+  status: todo

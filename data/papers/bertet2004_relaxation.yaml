@@ -26,7 +26,8 @@ paper:
       and values not entered are noted in the field-level notes.'
 devices:
 - id: A
-  description: Three-junction flux qubit inside a switching DC-SQUID detector (sample A)
+  description: Three-junction flux qubit inside a switching DC-SQUID detector (sample A). Sample B of this preprint
+    is recorded under bertet2005_dephasing (same sample, reported with T1).
   materials: {base_metal: Al, deposition: ebeam_evaporation, junction_material: Al/AlOx/Al, junction_detail: two-angle
       shadow evaporation}
   environment: {architecture: 2d_planar}
@@ -44,29 +45,6 @@ devices:
       stat: single
       notes: sharp maximum of Ramsey T2 at the optimal point
       source: {kind: text, location: Ramsey results}
-  gates: []
-  readout: []
-  resonators: []
-- id: B
-  description: Four-junction flux qubit (one junction 3x larger) inside a switching DC-SQUID detector (sample B)
-  materials: {base_metal: Al, deposition: ebeam_evaporation, junction_material: Al/AlOx/Al, junction_detail: two-angle
-      shadow evaporation}
-  environment: {architecture: 2d_planar}
-  qubits:
-  - id: B
-    type: flux
-    tunable: true
-    frequency_GHz: 5.5
-    operating_point: decoupled optimal point (epsilon = 0, I_b = I_b*)
-    source: {kind: text, location: device parameters (Delta = 5.5 GHz)}
-    notes: frequency is the gap Delta, the qubit frequency at the optimal point; T1 shown only in Fig. 4
-    coherence:
-    - quantity: T2_echo
-      value_us: 3.9
-      uncertainty_us: 0.1
-      stat: single
-      notes: spin-echo decay at the decoupled optimal point; stated as limited by relaxation
-      source: {kind: text, location: spin-echo results}
   gates: []
   readout: []
   resonators: []

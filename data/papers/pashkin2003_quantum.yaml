@@ -1,0 +1,74 @@
+paper:
+  key: pashkin2003_quantum
+  title: Quantum oscillations in two coupled charge qubits
+  authors:
+  - Yu. A. Pashkin
+  - T. Yamamoto
+  - O. Astafiev
+  - Y. Nakamura
+  - D. V. Averin
+  - J. S. Tsai
+  year: 2003
+  journal: Nature
+  arxiv: cond-mat/0212314
+  arxiv_date: 2002-12-13
+  doi: 10.1038/nature01365
+  institutions:
+  - NEC Fundamental Research Laboratories
+  - RIKEN
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T2_star). Sources: energy parameters (Fig.
+      1 caption and text); single-qubit oscillation results (Fig. 3a discussion). Interpretations and values not
+      entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Two capacitively coupled Cooper-pair boxes (coupling island), pulsed-gate control, probe-junction
+    quasiparticle readout
+  materials:
+    base_metal: Al
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_detail: e-beam lithography, three-angle Al evaporation
+    fab_notes: on a SiNx insulating layer
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: cpb
+    tunable: false
+    frequency_GHz: 13.4
+    EJ_GHz: 13.4
+    EC_GHz: 117
+    operating_point: charge degeneracy (pulse-induced free oscillations)
+    source: {kind: text, location: energy parameters (Fig. 1 caption and text)}
+    notes: frequency = E_J (oscillation frequency at charge degeneracy); E_C quoted as charging energy of the box
+    coherence:
+    - quantity: T2_star
+      value_us: 0.0025
+      stat: typical
+      notes: free oscillations at charge degeneracy fitted with exponential decay time "about 2.5 ns"; coupled-qubit
+        oscillations decay in ~0.6 ns
+      source: {kind: text, location: single-qubit oscillation results (Fig. 3a discussion)}
+  - id: Q2
+    type: cpb
+    tunable: false
+    frequency_GHz: 9.1
+    EJ_GHz: 9.1
+    EC_GHz: 152
+    operating_point: charge degeneracy (pulse-induced free oscillations)
+    source: {kind: text, location: energy parameters (Fig. 1 caption and text)}
+    notes: frequency = E_J (oscillation frequency at charge degeneracy); E_C quoted as charging energy of the box
+    coherence:
+    - quantity: T2_star
+      value_us: 0.0025
+      stat: typical
+      notes: free oscillations at charge degeneracy fitted with exponential decay time "about 2.5 ns"; coupled-qubit
+        oscillations decay in ~0.6 ns
+      source: {kind: text, location: single-qubit oscillation results (Fig. 3a discussion)}
+  gates: []
+  readout: []
+  resonators: []

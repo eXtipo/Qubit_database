@@ -1,0 +1,62 @@
+paper:
+  key: bertet2005_dephasing
+  title: Dephasing of a Superconducting Qubit Induced by Photon Noise
+  authors:
+  - P. Bertet
+  - I. Chiorescu
+  - G. Burkard
+  - K. Semba
+  - C. J. P. M. Harmans
+  - D. P. DiVincenzo
+  - J. E. Mooij
+  year: 2005
+  journal: Physical Review Letters
+  publication_date: 2005-12-13
+  arxiv: cond-mat/0512428
+  arxiv_date: 2005-12-18
+  doi: 10.1103/physrevlett.95.257002
+  institutions:
+  - TU Delft
+  purpose:
+  - coherence
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo). Sources: Fig. 2 caption (Delta
+      = 5.5 GHz); relaxation paragraph; spin-echo paragraph. Interpretations and values not entered are noted in
+      the field-level notes.'
+devices:
+- id: B
+  description: Four-junction Al flux qubit coupled to a DC-SQUID oscillator (plasma mode 3.17 GHz); same sample
+    as sample B of cond-mat/0412485
+  materials:
+    base_metal: Al
+    deposition: ebeam_evaporation
+    junction_material: Al/AlOx/Al
+    junction_detail: electron-beam lithography and shadow evaporation; four junctions in the loop
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: flux
+    tunable: true
+    frequency_GHz: 5.5
+    operating_point: flux-insensitive point, decoupled bias current I_b* = 180 nA
+    source: {kind: figure, location: Fig. 2 caption (Delta = 5.5 GHz)}
+    notes: frequency is the gap Delta, the qubit frequency at the optimal point
+    coherence:
+    - quantity: T1
+      value_us: 4
+      stat: single
+      notes: at the optimal point
+      source: {kind: text, location: relaxation paragraph}
+    - quantity: T2_echo
+      value_us: 3.9
+      uncertainty_us: 0.1
+      stat: single
+      notes: exponential fit of echo decay at the optimal point; spectroscopic t2 varied 50-200 ns
+      source: {kind: text, location: spin-echo paragraph}
+  gates: []
+  readout: []
+  resonators: []

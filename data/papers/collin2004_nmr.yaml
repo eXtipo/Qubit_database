@@ -1,0 +1,71 @@
+paper:
+  key: collin2004_nmr
+  title: NMR-like Control of a Quantum Bit Superconducting Circuit
+  authors:
+  - E. Collin
+  - G. Ithier
+  - A. Aassime
+  - P. Joyez
+  - D. Vion
+  - D. Esteve
+  year: 2004
+  journal: Physical Review Letters
+  publication_date: 2004-10-06
+  arxiv: cond-mat/0404503
+  arxiv_date: 2004-04-21
+  doi: 10.1103/physrevlett.93.157005
+  institutions:
+  - CEA-Saclay (Quantronics)
+  purpose:
+  - gates
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo, T2_star); 1 readout entry.
+      Sources: sample description; relaxation paragraph; Ramsey paragraph; spin-echo paragraph; .... Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Quantronium (split Cooper-pair box with large readout junction in the loop), switching readout
+  materials: {}
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 20}
+  qubits:
+  - id: Q
+    type: cpb
+    subtype: quantronium
+    tunable: true
+    frequency_GHz: 16.4
+    operating_point: optimal working point
+    source: {kind: text, location: sample description}
+    coherence:
+    - quantity: T1
+      value_us: 0.5
+      uncertainty_us: 0.05
+      stat: single
+      source: {kind: text, location: relaxation paragraph}
+    - quantity: T2_star
+      value_us: 0.3
+      uncertainty_us: 0.05
+      stat: single
+      notes: Ramsey decay close to exponential, called T2 in the paper
+      source: {kind: text, location: Ramsey paragraph}
+    - quantity: T2_echo
+      value_us: 0.55
+      uncertainty_us: 0.05
+      stat: single
+      notes: echo decay at the optimal point; spin-locking decay 650 +/- 50 ns
+      source: {kind: text, location: spin-echo paragraph}
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.4
+    definition: other
+    method: other:switching of readout junction
+    multiplexed: false
+    source: {kind: text, location: readout paragraph}
+    notes: measurement fidelity eta (largest difference of switching probabilities between the two states) stated
+      as 0.3-0.4 for 100 ns readout pulses; upper endpoint entered
+  gates: []
+  resonators: []
