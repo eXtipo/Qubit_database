@@ -1,0 +1,63 @@
+paper:
+  key: lucero2008_fidelity
+  title: High-Fidelity Gates in a Single Josephson Qubit
+  authors:
+  - Erik Lucero
+  - M. Hofheinz
+  - M. Ansmann
+  - Radoslaw C. Bialczak
+  - N. Katz
+  - Matthew Neeley
+  - A. D. O’Connell
+  - H. Wang
+  - A. N. Cleland
+  - John M. Martinis
+  year: 2008
+  journal: Physical Review Letters
+  publication_date: 2008-06-16
+  arxiv: '0802.0903'
+  arxiv_date: 2008-02-07
+  doi: 10.1103/physrevlett.100.247001
+  institutions:
+  - University of California, Santa Barbara
+  - Hebrew University of Jerusalem
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T2_star); 1 gate entry (X180). Sources:
+      Fig. 1 caption; reference note on T2; double-pi experiment paragraph. Interpretations and values not entered
+      are noted in the field-level notes.'
+  notes: 'Phase-qubit single-qubit gates: double-pi-pulse protocol gives 0.98 fidelity per pi pulse; Ramsey error
+    filter shows |2>-state leakage can be suppressed to ~1e-4.'
+devices:
+- id: D1
+  description: Single Josephson phase qubit with tunneling readout
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: phase
+    tunable: true
+    source: {kind: figure, location: Fig. 1 caption}
+    coherence:
+    - quantity: T2_star
+      value_us: 0.12
+      stat: typical
+      notes: '"T2 ≃ 120 ns" (Ramsey coherence time)'
+      source: {kind: text, location: reference note on T2}
+    notes: measured at omega10/2pi = 6.75 and 7.22 GHz (Fig. 1); TLS at 7.05 GHz
+  gates:
+  - kind: single
+    name: X180
+    qubits:
+    - Q
+    fidelity: 0.98
+    method: other:double pi-pulse
+    duration_ns: 8
+    source: {kind: text, location: double-pi experiment paragraph}
+    notes: two pi pulses separated by 12 ns give error 0.04, so 0.98 per gate; 8 ns shaped pulse
+  readout: []
+  resonators: []

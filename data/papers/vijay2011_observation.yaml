@@ -1,0 +1,61 @@
+paper:
+  key: vijay2011_observation
+  title: Observation of Quantum Jumps in a Superconducting Artificial Atom
+  authors:
+  - R. Vijay
+  - D. H. Slichter
+  - I. Siddiqi
+  year: 2011
+  journal: Physical Review Letters
+  publication_date: 2011-03-14
+  arxiv: '1009.2969'
+  arxiv_date: 2010-09-15
+  doi: 10.1103/physrevlett.106.110502
+  institutions:
+  - University of California, Berkeley
+  purpose:
+  - readout
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star); 1 readout entry. Sources:
+      main text, qubit parameters. Interpretations and values not entered are noted in the field-level notes.'
+  notes: First observation of quantum jumps in a superconducting qubit, using a lumped-element paramp for continuous
+    dispersive readout; readout fidelity ~70 %, limited by T1 vs cavity rise time.
+devices:
+- id: D1
+  description: Transmon coupled to a quasi-lumped-element readout resonator (probed at 5.932 GHz), lumped-element
+    Josephson paramp
+  materials: {}
+  environment: {architecture: 2d_planar, mxc_temperature_mK: 30}
+  qubits:
+  - id: Q
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.753
+    EJ_GHz: 11.4
+    EC_GHz: 0.28
+    source: {kind: text, location: 'main text, qubit parameters'}
+    coherence:
+    - quantity: T1
+      value_us: 0.32
+      stat: single
+      source: {kind: text, location: 'main text, qubit parameters'}
+    - quantity: T2_star
+      value_us: 0.29
+      stat: single
+      source: {kind: text, location: 'main text, qubit parameters'}
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.7
+    definition: other
+    stat: best
+    method: dispersive
+    amplifier: jpa
+    source: {kind: text, location: 'main text, qubit parameters'}
+    notes: '"maximum qubit readout fidelity is about 70 %", definition not stated; limited by T1 = 320 ns vs 65
+      ns cavity rise time'
+  gates: []
+  resonators: []

@@ -1,0 +1,58 @@
+paper:
+  key: lucero2010_reduced
+  title: Reduced phase error through optimized control of a superconducting qubit
+  authors:
+  - Erik Lucero
+  - Julian Kelly
+  - Radoslaw C. Bialczak
+  - Mike Lenander
+  - Matteo Mariantoni
+  - Matthew Neeley
+  - A. D. O’Connell
+  - Daniel Sank
+  - H. Wang
+  - Martin Weides
+  - James Wenner
+  - Tsuyoshi Yamamoto
+  - A. N. Cleland
+  - John M. Martinis
+  year: 2010
+  journal: Physical Review A
+  publication_date: 2010-10-29
+  arxiv: '1007.1690'
+  arxiv_date: 2010-07-10
+  doi: 10.1103/physreva.82.042339
+  institutions:
+  - University of California, Santa Barbara
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo). Sources: experimental setup
+      paragraph. Interpretations and values not entered are noted in the field-level notes.'
+  notes: 'Amplified-phase-error (APE) pulses and half-derivative DRAG on a phase qubit: phase error ~1.6 deg per
+    gate, leakage to |2> ~1e-4. No average gate fidelity quoted.'
+devices:
+- id: D1
+  description: Single superconducting phase qubit
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: phase
+    tunable: true
+    source: {kind: text, location: experimental setup paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 0.45
+      stat: single
+      source: {kind: text, location: experimental setup paragraph}
+    - quantity: T2_echo
+      value_us: 0.39
+      stat: single
+      source: {kind: text, location: experimental setup paragraph}
+  gates: []
+  readout: []
+  resonators: []

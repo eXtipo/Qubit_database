@@ -1,0 +1,110 @@
+paper:
+  key: siddiqi2006_dispersive
+  title: Dispersive measurements of superconducting qubit coherence with a fast latching readout
+  authors:
+  - I. Siddiqi
+  - R. Vijay
+  - M. Metcalfe
+  - E. Boaknin
+  - L. Frunzio
+  - R. J. Schoelkopf
+  - M. H. Devoret
+  year: 2006
+  journal: Physical Review B
+  publication_date: 2006-02-23
+  arxiv: cond-mat/0507548
+  arxiv_date: 2005-07-25
+  doi: 10.1103/physrevb.73.054510
+  institutions:
+  - Yale University
+  purpose:
+  - readout
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 2 qubit entries (T1, T2_echo, T2_star); 2 readout entries.
+      Sources: Table I. Interpretations and values not entered are noted in the field-level notes.'
+  notes: 'Quantronium read out dispersively with a Josephson bifurcation amplifier (latching): discrimination power
+    up to 0.61; T1 1-5 us, T2 ~300 ns.'
+devices:
+- id: A
+  description: Quantronium sample A with Josephson bifurcation amplifier (JBA) readout at 1.55 GHz
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A
+    type: cpb
+    subtype: quantronium
+    tunable: true
+    frequency_GHz: 9.513
+    operating_point: optimal working point
+    source: {kind: table, location: Table I}
+    notes: E_J/E_C = 2.7
+    coherence:
+    - quantity: T1
+      value_us: 4.0
+      stat: typical
+      notes: range 2.5-5 us (text)
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 0.32
+      stat: single
+      notes: Ramsey T2
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 0.5
+      stat: best
+      notes: T_echo 400-500 ns; upper endpoint entered
+      source: {kind: table, location: Table I}
+  readout:
+  - qubits:
+    - A
+    fidelity: 0.48
+    definition: total
+    method: latching
+    source: {kind: table, location: Table I}
+    notes: discrimination power eta (max difference of switching probabilities for |0> and |1>); calculated 0.70
+      ± 0.05
+  gates: []
+  resonators: []
+- id: B
+  description: Quantronium sample B with Josephson bifurcation amplifier (JBA) readout at 1.7 GHz
+  materials: {base_metal: Al, junction_material: Al/AlOx/Al}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: B
+    type: cpb
+    subtype: quantronium
+    tunable: true
+    frequency_GHz: 18.989
+    operating_point: optimal working point
+    source: {kind: table, location: Table I}
+    notes: E_J/E_C = 6.0
+    coherence:
+    - quantity: T1
+      value_us: 1.0
+      stat: typical
+      notes: range 1.0-1.3 us (text)
+      source: {kind: table, location: Table I}
+    - quantity: T2_star
+      value_us: 0.3
+      stat: single
+      notes: Ramsey T2
+      source: {kind: table, location: Table I}
+    - quantity: T2_echo
+      value_us: 0.3
+      stat: single
+      source: {kind: table, location: Table I}
+  readout:
+  - qubits:
+    - B
+    fidelity: 0.61
+    definition: total
+    method: latching
+    source: {kind: table, location: Table I}
+    notes: discrimination power eta (max difference of switching probabilities for |0> and |1>); calculated 0.70
+      ± 0.05
+  gates: []
+  resonators: []

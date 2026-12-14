@@ -12349,7 +12349,8 @@
   arxiv: '1009.2969'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: vijay2011_observation
 - id: cond-mat/0507290
   title: Dephasing of a flux-qubit coupled to a harmonic oscillator
   type: preprint
@@ -12359,7 +12360,8 @@
   arxiv: cond-mat/0507290
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: theory companion paper (photon-noise dephasing model)
 - id: cond-mat/0606481
   title: Decoherence of flux qubits due to 1/f flux noise
   type: preprint
@@ -12369,7 +12371,8 @@
   arxiv: cond-mat/0606481
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: coherence times appear only in figures
 - id: '1311.6330'
   title: Implementing a strand of a scalable fault-tolerant quantum computing fabric
   type: preprint
@@ -12389,7 +12392,8 @@
   arxiv: cond-mat/0507548
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: siddiqi2006_dispersive
 - id: '1411.5542'
   title: Detecting bit-flip errors in a logical qubit using stabilizer measurements
   type: preprint
@@ -12409,7 +12413,8 @@
   arxiv: '1007.1690'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: lucero2010_reduced
 - id: '1502.04082'
   title: Reducing intrinsic loss in superconducting resonators by surface treatment and deep etching of
     silicon substrates
@@ -12470,7 +12475,8 @@
   arxiv: '0802.0903'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: lucero2008_fidelity
 - id: '1410.6419'
   title: Detecting arbitrary quantum errors via stabilizer measurements on a sublattice of the surface
     code
