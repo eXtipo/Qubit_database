@@ -1,0 +1,77 @@
+paper:
+  key: wang2008_measurement
+  title: Measurement of the Decay of Fock States in a Superconducting Quantum Circuit
+  authors:
+  - H. Wang
+  - M. Hofheinz
+  - M. Ansmann
+  - R. C. Bialczak
+  - E. Lucero
+  - M. Neeley
+  - A. D. O’Connell
+  - D. Sank
+  - J. Wenner
+  - A. N. Cleland
+  - John M. Martinis
+  year: 2008
+  journal: Physical Review Letters
+  publication_date: 2008-12-08
+  arxiv: '0808.3279'
+  arxiv_date: 2008-08-24
+  doi: 10.1103/physrevlett.101.240401
+  institutions:
+  - UC Santa Barbara
+  purpose:
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-14
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star); 1 readout entry; 1 resonator
+      entry. Sources: qubit characterization paragraph; resonator decay paragraph. Interpretations and values not
+      entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Phase qubit coupled to a half-wavelength Re CPW resonator (8.8 mm, 6.570 GHz); reduced amorphous
+    dielectric near the resonator
+  materials:
+    base_metal: Re
+    base_metal_detail: Re resonator centre conductor, Tc ~ 1.8 K
+    fab_notes: design reduces amorphous dielectric near the resonator; earlier devices used Al
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q
+    type: phase
+    tunable: true
+    source: {kind: text, location: qubit characterization paragraph}
+    coherence:
+    - quantity: T1
+      value_us: 0.6
+      stat: single
+      notes: stated as ~600 ns
+      source: {kind: text, location: qubit characterization paragraph}
+    - quantity: T2_star
+      value_us: 0.1
+      stat: single
+      notes: '"phase coherence time ~100 ns" (measurement type not specified)'
+      source: {kind: text, location: qubit characterization paragraph}
+  readout:
+  - qubits:
+    - Q
+    fidelity: 0.9
+    definition: other
+    method: other:junction tunneling (switching) measurement
+    multiplexed: false
+    source: {kind: text, location: qubit characterization paragraph}
+    notes: measurement visibility between g and e "close to 90 %"
+  resonators:
+  - id: Re CPW (classical)
+    geometry: cpw
+    frequency_GHz: 6.57
+    Qi_low_power: 130000
+    stat: worst
+    source: {kind: text, location: resonator decay paragraph}
+    notes: Q ~ 130,000 at low power (not stated whether loaded or internal, so entered as a lower bound on Qi) from
+      classical measurement of the twin resonator design on the same wafer (predicts T1 = 3.15 us); qubit-based
+      resonator T1 = 3.47 us, T2 = 6.53 us
+  gates: []

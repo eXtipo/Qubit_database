@@ -12845,4 +12845,5 @@
   arxiv: '0808.3279'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: wang2008_measurement
