@@ -1,0 +1,66 @@
+paper:
+  key: buijtendorp2022_hydrogenated
+  title: 'Hydrogenated Amorphous Silicon Carbide: A Low-Loss Deposited Dielectric for Microwave to Submillimeter-Wave
+    Superconducting Circuits'
+  authors:
+  - B.T. Buijtendorp
+  - S. Vollebregt
+  - K. Karatsu
+  - D.J. Thoen
+  - V. Murugesan
+  - K. Kouwenhoven
+  - S. Hähnle
+  - J.J.A. Baselmans
+  - A. Endo
+  year: 2022
+  journal: Physical Review Applied
+  publication_date: 2022-12-01
+  arxiv: '2110.03500'
+  arxiv_date: 2021-10-07
+  doi: 10.1103/physrevapplied.18.064003
+  institutions:
+  - TU Delft
+  - SRON Netherlands Institute for Space Research
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: aSiC_microstrip
+  description: NbTiN / PECVD a-SiC:H / NbTiN microstrip resonators (~7 GHz) on c-Si
+  materials: {substrate: silicon, base_metal: NbTiN}
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 3.2e-05
+    uncertainty: 2.0e-06
+    stat: mean
+    regime: low_power_limit
+    material: a-SiC:H (PECVD)
+    method: TLS fit of tan d vs internal power for four shunted microstrip resonators (average tan d_0)
+    source: {kind: text, location: results}
+    notes: mm-submm (270-385 GHz) loss tangent 0.80-1.43e-4
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: NbTiN_CPW_ref
+  description: Shunted NbTiN CPW quarter-wave resonator directly on c-Si (reference)
+  materials: {substrate: silicon, base_metal: NbTiN}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 4.1e-06
+    uncertainty: 1.0e-07
+    regime: low_power_limit
+    method: TLS fit (tan d_0)
+    source: {kind: text, location: results}
+    notes: confirms low-power microstrip loss is dominated by the a-SiC:H
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

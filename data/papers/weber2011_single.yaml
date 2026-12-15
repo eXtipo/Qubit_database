@@ -1,0 +1,126 @@
+paper:
+  key: weber2011_single
+  title: Single crystal silicon capacitors with low microwave loss in the single photon regime
+  authors:
+  - S. J. Weber
+  - K. W. Murch
+  - D. H. Slichter
+  - R. Vijay
+  - I. Siddiqi
+  year: 2011
+  journal: Applied Physics Letters
+  publication_date: 2011-04-29
+  arxiv: '1102.2917'
+  arxiv_date: 2011-02-14
+  doi: 10.1063/1.3583449
+  institutions:
+  - UC Berkeley
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 8 resonator entries. Sources: Table 1 (lumped-element resonators).
+      Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: oxide_stripped
+  description: Al lumped LC resonators with single-crystal Si parallel-plate capacitors (C > 2 pF); native oxide
+    stripped before patterning
+  materials:
+    base_metal: Al
+    substrate: silicon
+    substrate_detail: single-crystal Si device layer of SOI (buried oxide removed) as capacitor dielectric
+    surface_treatment:
+    - other:native oxide stripped from device layer before patterning
+  environment: {}
+  resonators:
+  - id: 4.99223 GHz
+    geometry: lumped
+    frequency_GHz: 4.99223
+    Qi_low_power: 240000.0
+    n_photon_low: 1
+    Qc: 71000.0
+    temperature_mK: 20
+    source: {kind: table, location: Table 1 (lumped-element resonators)}
+  - id: 6.26773 GHz
+    geometry: lumped
+    frequency_GHz: 6.26773
+    Qi_low_power: 150000.0
+    n_photon_low: 1
+    Qc: 8900.0
+    temperature_mK: 20
+    source: {kind: table, location: Table 1 (lumped-element resonators)}
+  - id: 4.05102 GHz
+    geometry: lumped
+    frequency_GHz: 4.05102
+    Qi_low_power: 220000.0
+    n_photon_low: 1
+    Qc: 210000.0
+    temperature_mK: 20
+    source: {kind: table, location: Table 1 (lumped-element resonators)}
+  - id: 4.91246 GHz
+    geometry: lumped
+    frequency_GHz: 4.91246
+    Qi_low_power: 180000.0
+    n_photon_low: 1
+    Qc: 260000.0
+    temperature_mK: 20
+    source: {kind: table, location: Table 1 (lumped-element resonators)}
+  - id: 6.49231 GHz
+    geometry: lumped
+    frequency_GHz: 6.49231
+    Qi_low_power: 111000.0
+    n_photon_low: 1
+    Qc: 91000.0
+    temperature_mK: 20
+    source: {kind: table, location: Table 1 (lumped-element resonators)}
+  loss_tangents:
+  - interface: other:single-crystal Si capacitor dielectric
+    value: 5.4e-06
+    stat: mean
+    regime: single_photon
+    material: single-crystal Si (SOI device layer)
+    temperature_mK: 20
+    method: 1/Q_i at n = 1 attributed to the capacitor dielectric
+    source: {kind: text, location: results}
+    notes: average over oxide-stripped devices; abstract quotes an upper bound tan d_i = 5e-6
+  qubits: []
+  gates: []
+  readout: []
+- id: native_oxide
+  description: Same design with native oxide left on the device layer
+  materials:
+    base_metal: Al
+    substrate: silicon
+    substrate_detail: single-crystal Si device layer of SOI (buried oxide removed) as capacitor dielectric
+  environment: {}
+  resonators:
+  - id: 5.02214 GHz
+    geometry: lumped
+    frequency_GHz: 5.02214
+    Qi_low_power: 28000.0
+    n_photon_low: 1
+    Qc: 350000.0
+    temperature_mK: 20
+    source: {kind: table, location: Table 1 (lumped-element resonators)}
+  - id: 4.47342 GHz
+    geometry: lumped
+    frequency_GHz: 4.47342
+    Qi_low_power: 23000.0
+    n_photon_low: 1
+    Qc: 450000.0
+    temperature_mK: 20
+    source: {kind: table, location: Table 1 (lumped-element resonators)}
+  - id: 4.96406 GHz
+    geometry: lumped
+    frequency_GHz: 4.96406
+    Qi_low_power: 32700.0
+    n_photon_low: 1
+    Qc: 100000.0
+    temperature_mK: 20
+    source: {kind: table, location: Table 1 (lumped-element resonators)}
+  qubits: []
+  gates: []
+  readout: []

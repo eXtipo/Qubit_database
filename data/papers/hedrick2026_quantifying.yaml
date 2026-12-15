@@ -1,0 +1,198 @@
+paper:
+  key: hedrick2026_quantifying
+  title: Quantifying surface losses in superconducting aluminum microwave resonators
+  authors:
+  - Elizabeth Hedrick
+  - Faranak Bahrami
+  - Alexander C. Pakpour-Tabrizi
+  - Atharv Joshi
+  - Q. Rumman Rahman
+  - Ambrose Yang
+  - Ray D. Chang
+  - Matthew P. Bland
+  - Apoorv Jindal
+  - Guangming Cheng
+  - Nan Yao
+  - Robert J. Cava
+  - Andrew A. Houck
+  - Nathalie P. de Leon
+  year: 2026
+  arxiv: '2603.13183'
+  arxiv_date: 2026-03-13
+  institutions:
+  - Princeton University
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: Al_on_sapphire
+  description: Al CPW resonators on c-plane sapphire with different deposition temperature, patterning and surface
+    treatment (SPR series)
+  materials: {substrate: sapphire, base_metal: Al}
+  environment: {}
+  loss_tangents:
+  - interface: surface_combined
+    value: 0.0025299999999999997
+    uncertainty: 0.00014000000000000001
+    regime: low_power_limit
+    condition: 'Wet etch: 200 C film, wet etch, untreated'
+    normalization: apparent surface loss tangent referenced to p_MS
+    method: fit of Q_TLS,0 vs surface participation (Crowley 2023 method)
+    source: {kind: table, location: 'Table II (chips, treatments, loss tangents)'}
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  - interface: surface_combined
+    value: 0.0029100000000000003
+    uncertainty: 0.00017
+    regime: low_power_limit
+    condition: 'H2O2: 200 C film, wet etch, H2O2 treated'
+    normalization: apparent surface loss tangent referenced to p_MS
+    method: fit of Q_TLS,0 vs surface participation (Crowley 2023 method)
+    source: {kind: table, location: 'Table II (chips, treatments, loss tangents)'}
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  - interface: surface_combined
+    value: 0.0036000000000000003
+    uncertainty: 0.00021
+    regime: low_power_limit
+    condition: 'Cryo: -72 C film, liftoff, untreated'
+    normalization: apparent surface loss tangent referenced to p_MS
+    method: fit of Q_TLS,0 vs surface participation (Crowley 2023 method)
+    source: {kind: table, location: 'Table II (chips, treatments, loss tangents)'}
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  - interface: surface_combined
+    value: 0.00543
+    uncertainty: 0.00014000000000000001
+    regime: low_power_limit
+    condition: 'Dry etch: 200 C film, reactive ion etch, untreated'
+    normalization: apparent surface loss tangent referenced to p_MS
+    method: fit of Q_TLS,0 vs surface participation (Crowley 2023 method)
+    source: {kind: table, location: 'Table II (chips, treatments, loss tangents)'}
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  - interface: surface_combined
+    value: 0.00186
+    uncertainty: 0.00017999999999999998
+    regime: low_power_limit
+    condition: 'H2O2 + 49% HF 5 s: 200 C film, wet etch, H2O2 then 49 % HF 5 s'
+    normalization: apparent surface loss tangent referenced to p_MS
+    method: fit of Q_TLS,0 vs surface participation (Crowley 2023 method)
+    source: {kind: table, location: 'Table II (chips, treatments, loss tangents)'}
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  - interface: surface_combined
+    value: 0.0025099999999999996
+    uncertainty: 0.00029
+    regime: low_power_limit
+    condition: '49% HF, 3 months: 200 C film, wet etch, HF then 3 months in air'
+    normalization: apparent surface loss tangent referenced to p_MS
+    method: fit of Q_TLS,0 vs surface participation (Crowley 2023 method)
+    source: {kind: table, location: 'Table II (chips, treatments, loss tangents)'}
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  - interface: surface_combined
+    value: 0.00168
+    uncertainty: 0.00014000000000000001
+    regime: low_power_limit
+    condition: '49% HF 15 s: 200 C film, wet etch, 49 % HF 15 s'
+    normalization: apparent surface loss tangent referenced to p_MS
+    method: fit of Q_TLS,0 vs surface participation (Crowley 2023 method)
+    source: {kind: table, location: 'Table II (chips, treatments, loss tangents)'}
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  - interface: metal_air
+    value: 0.0174
+    uncertainty: 0.007
+    regime: low_power_limit
+    material: amorphous AlOx (intrinsic)
+    method: difference between HF-treated and 90-day re-oxidised Al with measured oxide thicknesses
+    source: {kind: text, location: 'main text, surface loss analysis'}
+    notes: rescaled (p_MA/p_MS) value (1.82 +/- 0.74)e-3; ~3x TaOx
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  - interface: other:metal_substrate + rescaled substrate_air
+    value: 0.000619
+    uncertainty: 0.000496
+    regime: low_power_limit
+    method: HF-treated surface loss minus AlOx contribution
+    source: {kind: text, location: 'main text, surface loss analysis'}
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  - interface: metal_air
+    value: 0.0039
+    uncertainty: 0.0011
+    regime: low_power_limit
+    material: photoresist residue / hydrocarbons (MA and SA)
+    method: untreated minus treated surface loss with XPS hydrocarbon thickness
+    source: {kind: text, location: 'main text, surface loss analysis'}
+    notes: rescaled value (4.9 +/- 1.4)e-3
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  - interface: metal_air
+    value: 0.00299
+    uncertainty: 0.00023
+    regime: single_photon
+    material: amorphous AlOx (intrinsic)
+    method: same analysis on Q_TLS(n=1)
+    source: {kind: supplement, location: single-photon analysis, note: supplement}
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  - interface: other:metal_substrate + rescaled substrate_air
+    value: 0.00104
+    uncertainty: 1.0e-05
+    regime: single_photon
+    method: same analysis on Q_TLS(n=1)
+    source: {kind: supplement, location: single-photon analysis, note: supplement}
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  - interface: junction_barrier
+    value: 4.3e-07
+    uncertainty: 3.7e-07
+    regime: single_photon
+    material: AlOx tunnel barrier
+    method: qubit loss budget with Ta-on-Si pads and Al leads subtracted
+    source: {kind: supplement, location: single-photon analysis, note: supplement}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: Al_on_Si
+  description: Room-temperature Al CPW resonators on (100) Si, 49 % HF treated (SPR series)
+  materials:
+    substrate: silicon
+    base_metal: Al
+    surface_treatment:
+    - hf_dip
+  environment: {}
+  loss_tangents:
+  - interface: surface_combined
+    value: 0.00134
+    uncertainty: 7.000000000000001e-05
+    regime: low_power_limit
+    condition: 'RT Si, 49% HF 10 s (a): 25 C film on Si, wet etch, 49 % HF 10 s'
+    normalization: apparent surface loss tangent referenced to p_MS
+    method: fit of Q_TLS,0 vs surface participation (Crowley 2023 method)
+    source: {kind: table, location: 'Table II (chips, treatments, loss tangents)'}
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  - interface: surface_combined
+    value: 0.00195
+    uncertainty: 8.0e-05
+    regime: low_power_limit
+    condition: 'RT Si, 49% HF 10 s (b): 25 C film on Si, wet etch, 49 % HF 10 s'
+    normalization: apparent surface loss tangent referenced to p_MS
+    method: fit of Q_TLS,0 vs surface participation (Crowley 2023 method)
+    source: {kind: table, location: 'Table II (chips, treatments, loss tangents)'}
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

@@ -1,0 +1,66 @@
+paper:
+  key: deng2022_titanium
+  title: Titanium Nitride Film on Sapphire Substrate with Low Dielectric Loss for Superconducting Qubits
+  authors:
+  - Hao Deng
+  - Zhijun Song
+  - Ran Gao
+  - Tian Xia
+  - Feng Bao
+  - Xun Jiang
+  - Hsiang-Sheng Ku
+  - Zhisheng Li
+  - Xizheng Ma
+  - Jin Qin
+  - Hantao Sun
+  - Chengchun Tang
+  - Tenghui Wang
+  - Feng Wu
+  - Wenlong Yu
+  - Gengyan Zhang
+  - Xiaohang Zhang
+  - Jingwei Zhou
+  - Xing Zhu
+  - Yaoyun Shi
+  - Hui-Hai Zhao
+  - Chunqing Deng
+  year: 2022
+  arxiv: '2205.03528'
+  arxiv_date: 2022-05-07
+  institutions:
+  - Alibaba Quantum Laboratory
+  purpose:
+  - materials
+  - coherence
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: TiN_transmons
+  description: Transmons with TiN-on-sapphire capacitors of varying geometry and Al junctions (participation-ratio
+    series)
+  materials: {substrate: sapphire, base_metal: TiN, junction_material: Al/AlOx/Al}
+  environment: {}
+  loss_tangents:
+  - interface: metal_substrate
+    value: 0.00089
+    stat: worst
+    regime: unspecified
+    interface_thickness_nm: 1
+    material: TiN/sapphire disordered interface layer
+    method: fit of qubit Q vs simulated SM participation across capacitor geometries (updated model incl. junction
+      region)
+    source: {kind: text, location: loss analysis}
+    notes: upper limit; simpler model gives 8.3e-4 and data allow 7e-4 to 5e-3
+  - interface: other:junction-region interfaces (Al lift-off)
+    value: 0.0035
+    regime: unspecified
+    method: same fit, junction-region participation term
+    source: {kind: text, location: loss analysis}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

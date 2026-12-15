@@ -12946,7 +12946,8 @@
   arxiv: '2402.17155'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: 'boron-induced bulk loss: Qi and loss values only in figures'
 - id: '1102.2917'
   title: Single crystal silicon capacitors with low microwave loss in the single photon regime
   type: preprint
@@ -12956,7 +12957,8 @@
   arxiv: '1102.2917'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: weber2011_single
 - id: '2110.03500'
   title: 'Hydrogenated Amorphous Silicon Carbide: A Low-loss Deposited Dielectric for Microwave to Submillimeter
     Wave Superconducting Circuits'
@@ -12967,7 +12969,8 @@
   arxiv: '2110.03500'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: buijtendorp2022_hydrogenated
 - id: '2603.13183'
   title: Quantifying surface losses in superconducting aluminum microwave resonators
   type: preprint
@@ -12977,7 +12980,8 @@
   arxiv: '2603.13183'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: hedrick2026_quantifying
 - id: '2011.08359'
   title: Characterization of the Chemical and Electrical Properties of Defects at the Niobium-Silicon
     Interface
@@ -12988,7 +12992,8 @@
   arxiv: '2011.08359'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: DLTS defect spectroscopy at Nb/Si interface; no microwave loss values
 - id: '2205.03528'
   title: Titanium Nitride Film on Sapphire Substrate with Low Dielectric Loss for Superconducting Qubits
   type: preprint
@@ -12998,4 +13003,5 @@
   arxiv: '2205.03528'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: deng2022_titanium
