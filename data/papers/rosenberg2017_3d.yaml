@@ -1,0 +1,65 @@
+paper:
+  key: rosenberg2017_3d
+  title: 3D integrated superconducting qubits
+  authors:
+  - D. Rosenberg
+  - D. Kim
+  - R. Das
+  - D. Yost
+  - S. Gustavsson
+  - D. Hover
+  - P. Krantz
+  - A. Melville
+  - L. Racz
+  - G. O. Samach
+  - S. J. Weber
+  - F. Yan
+  - J. L. Yoder
+  - A. J. Kerman
+  - W. D. Oliver
+  year: 2017
+  journal: npj Quantum Information
+  publication_date: 2017-10-09
+  arxiv: '1706.04116'
+  arxiv_date: 2017-06-13
+  doi: 10.1038/s41534-017-0044-0
+  institutions:
+  - MIT Lincoln Laboratory
+  purpose:
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_echo). Sources: abstract. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Capacitively shunted Al flux qubit chip bump-bonded (indium pillars) to a Si interposer carrying
+    readout/control elements
+  materials:
+    substrate: silicon
+    base_metal: Al
+    fab_notes: qubits as in Yan 2016 process on 2-inch Si wafers; interposer 250 nm evaporated Al; 8-30 um indium
+      bumps
+  environment: {architecture: 'other:flip-chip (bump-bonded interposer)'}
+  qubits:
+  - id: Q
+    type: csfq
+    tunable: true
+    source: {kind: abstract, location: abstract}
+    notes: large-loop annealing-style qubits
+    coherence:
+    - quantity: T1
+      value_us: 20
+      stat: worst
+      notes: stated as T1 > 20 us in the flip-chip geometry (lower bound)
+      source: {kind: abstract, location: abstract}
+    - quantity: T2_echo
+      value_us: 20
+      stat: worst
+      notes: stated as T2,echo > 20 us (lower bound)
+      source: {kind: abstract, location: abstract}
+  gates: []
+  readout: []
+  resonators: []

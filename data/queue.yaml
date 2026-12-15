@@ -12660,7 +12660,8 @@
   arxiv: '1907.02510'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: barends2019_diabatic
 - id: '1706.04116'
   title: 3D integrated superconducting qubits
   type: preprint
@@ -12670,7 +12671,8 @@
   arxiv: '1706.04116'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: rosenberg2017_3d
 - id: '1605.01351'
   title: Demonstration of weight-four parity measurements in the surface code architecture
   type: preprint

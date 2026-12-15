@@ -1,0 +1,143 @@
+paper:
+  key: barends2019_diabatic
+  title: Diabatic Gates for Frequency-Tunable Superconducting Qubits
+  authors:
+  - R. Barends
+  - C. M. Quintana
+  - A. G. Petukhov
+  - Yu Chen
+  - D. Kafri
+  - K. Kechedzhi
+  - R. Collins
+  - O. Naaman
+  - S. Boixo
+  - F. Arute
+  - K. Arya
+  - D. Buell
+  - B. Burkett
+  - Z. Chen
+  - B. Chiaro
+  - A. Dunsworth
+  - B. Foxen
+  - A. Fowler
+  - C. Gidney
+  - M. Giustina
+  - R. Graff
+  - T. Huang
+  - E. Jeffrey
+  - J. Kelly
+  - P. V. Klimov
+  - F. Kostritsa
+  - D. Landhuis
+  - E. Lucero
+  - M. McEwen
+  - A. Megrant
+  - X. Mi
+  - J. Mutus
+  - M. Neeley
+  - C. Neill
+  - E. Ostby
+  - P. Roushan
+  - D. Sank
+  - K. J. Satzinger
+  - A. Vainsencher
+  - T. White
+  - J. Yao
+  - P. Yeh
+  - A. Zalcman
+  - H. Neven
+  - V. N. Smelyanskiy
+  - John M. Martinis
+  year: 2019
+  journal: Physical Review Letters
+  publication_date: 2019-11-19
+  arxiv: '1907.02510'
+  arxiv_date: 2019-07-04
+  doi: 10.1103/physrevlett.123.210501
+  institutions:
+  - Google AI Quantum
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1); 4 gate entries (average_1q, other:CPHASE,
+      other:iSWAP-like (theta = 1.42 rad)). Sources: XEB benchmarking section; single-qubit cross-entropy benchmarking
+      section. Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Pair of frequency-tunable Xmon-style transmons with fixed capacitive coupling (g/2pi = 17.1 MHz at
+    5.89 GHz)
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: A
+    type: transmon
+    tunable: true
+    anharmonicity_MHz: -212
+    source: {kind: text, location: XEB benchmarking section}
+    notes: maximum frequency 6.84 GHz; two-qubit interaction frequency 5.89 GHz
+    coherence:
+    - quantity: T1
+      value_us: 20
+      stat: typical
+      notes: '"Qubit T1 values lie around 20 us"'
+      source: {kind: text, location: XEB benchmarking section}
+  - id: B
+    type: transmon
+    tunable: true
+    anharmonicity_MHz: -219
+    source: {kind: text, location: XEB benchmarking section}
+    notes: maximum frequency 6.04 GHz; two-qubit interaction frequency 5.89 GHz
+    coherence:
+    - quantity: T1
+      value_us: 20
+      stat: typical
+      notes: '"Qubit T1 values lie around 20 us"'
+      source: {kind: text, location: XEB benchmarking section}
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - A
+    fidelity: 0.99873
+    method: xeb
+    simultaneous: false
+    source: {kind: supplement, location: single-qubit cross-entropy benchmarking section}
+    notes: single-qubit XEB Pauli error 0.0019 converted to average error (x 2/3)
+  - kind: single
+    name: average_1q
+    qubits:
+    - B
+    fidelity: 0.99925
+    method: xeb
+    simultaneous: false
+    source: {kind: supplement, location: single-qubit cross-entropy benchmarking section}
+    notes: single-qubit XEB Pauli error 0.00112 converted to average error (x 2/3)
+  - kind: two
+    name: other:iSWAP-like (theta = 1.42 rad)
+    qubits:
+    - A
+    - B
+    fidelity: 0.9966
+    uncertainty: 0.0002
+    method: xeb
+    duration_ns: 18
+    mechanism: flux_tuned_direct
+    source: {kind: text, location: XEB benchmarking section}
+    notes: Pauli error 4.3(2)e-3 after removing single-qubit contribution; diabatic gate
+  - kind: two
+    name: other:CPHASE
+    qubits:
+    - A
+    - B
+    fidelity: 0.9954
+    uncertainty: 0.0002
+    method: xeb
+    duration_ns: 28
+    mechanism: flux_tuned_direct
+    source: {kind: text, location: XEB benchmarking section}
+    notes: CPHASE-type gate; Pauli error 5.8(2)e-3 after removing single-qubit contribution
+  readout: []
+  resonators: []
