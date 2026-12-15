@@ -1,0 +1,258 @@
+paper:
+  key: takita2016_demonstration
+  title: Demonstration of Weight-Four Parity Measurements in the Surface Code Architecture
+  authors:
+  - Maika Takita
+  - A. D. Córcoles
+  - Easwar Magesan
+  - Baleegh Abdo
+  - Markus Brink
+  - Andrew Cross
+  - Jerry M. Chow
+  - Jay M. Gambetta
+  year: 2016
+  journal: Physical Review Letters
+  publication_date: 2016-11-18
+  arxiv: '1605.01351'
+  arxiv_date: 2016-05-04
+  doi: 10.1103/physrevlett.117.210505
+  institutions:
+  - IBM T.J. Watson Research Center
+  purpose:
+  - error_correction
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 5 qubit entries (T1, T2_echo); 14 gate entries (average_1q,
+      other:ECR (2-pulse cross-resonance)). Sources: Table S1 (qubit and readout characterization); Table 2 (two-qubit
+      gate fidelities). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Seven fixed-frequency transmon lattice with two CPW buses; five-qubit plaquette (four data qubits
+    + syndrome) used
+  materials: {}
+  environment: {architecture: 2d_planar}
+  n_qubits_on_chip: 7
+  qubits:
+  - id: D1
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.79098
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    coherence:
+    - quantity: T1
+      value_us: 35.1
+      uncertainty_us: 1.3
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    - quantity: T2_echo
+      value_us: 40.8
+      uncertainty_us: 2.1
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - id: D2
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.80196
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    coherence:
+    - quantity: T1
+      value_us: 46.9
+      uncertainty_us: 3.6
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    - quantity: T2_echo
+      value_us: 31.4
+      uncertainty_us: 4.1
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - id: D3
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.89785
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    coherence:
+    - quantity: T1
+      value_us: 56.1
+      uncertainty_us: 2.7
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    - quantity: T2_echo
+      value_us: 44.7
+      uncertainty_us: 2.7
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - id: D4
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.94908
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    coherence:
+    - quantity: T1
+      value_us: 48.5
+      uncertainty_us: 2.5
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    - quantity: T2_echo
+      value_us: 35.5
+      uncertainty_us: 1.7
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - id: S1
+    type: transmon
+    tunable: false
+    frequency_GHz: 4.65808
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    coherence:
+    - quantity: T1
+      value_us: 54.3
+      uncertainty_us: 2.8
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    - quantity: T2_echo
+      value_us: 44.0
+      uncertainty_us: 2.4
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - D1
+    fidelity: 0.99928
+    uncertainty: 2.0e-05
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - kind: single
+    name: average_1q
+    qubits:
+    - D1
+    fidelity: 0.99845
+    uncertainty: 4.0e-05
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - kind: single
+    name: average_1q
+    qubits:
+    - D2
+    fidelity: 0.99923
+    uncertainty: 4.0e-05
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - kind: single
+    name: average_1q
+    qubits:
+    - D2
+    fidelity: 0.99919
+    uncertainty: 7.0e-05
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - kind: single
+    name: average_1q
+    qubits:
+    - D3
+    fidelity: 0.99925
+    uncertainty: 2.0e-05
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - kind: single
+    name: average_1q
+    qubits:
+    - D3
+    fidelity: 0.99917
+    uncertainty: 3.0e-05
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - kind: single
+    name: average_1q
+    qubits:
+    - D4
+    fidelity: 0.99909
+    uncertainty: 2.0e-05
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - kind: single
+    name: average_1q
+    qubits:
+    - D4
+    fidelity: 0.99904
+    uncertainty: 2.0e-05
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - kind: single
+    name: average_1q
+    qubits:
+    - S1
+    fidelity: 0.99841
+    uncertainty: 4.0e-05
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - kind: single
+    name: average_1q
+    qubits:
+    - S1
+    fidelity: 0.99807
+    uncertainty: 4.0e-05
+    method: simultaneous_rb
+    simultaneous: true
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - kind: two
+    name: other:ECR (2-pulse cross-resonance)
+    qubits: []
+    fidelity: 0.9637
+    uncertainty: 0.0014
+    method: rb
+    duration_ns: 660
+    mechanism: cross_resonance
+    coupler: CPW bus resonator
+    source: {kind: table, location: Table 2 (two-qubit gate fidelities)}
+    notes: CR_1 between syndrome S1 and a data qubit (pair mapping not stated); Clifford RB with ECR as generator;
+      4-pulse ECR variant gives 0.938-0.947
+  - kind: two
+    name: other:ECR (2-pulse cross-resonance)
+    qubits: []
+    fidelity: 0.9572
+    uncertainty: 0.0014
+    method: rb
+    duration_ns: 340
+    mechanism: cross_resonance
+    coupler: CPW bus resonator
+    source: {kind: table, location: Table 2 (two-qubit gate fidelities)}
+    notes: CR_2 between syndrome S1 and a data qubit (pair mapping not stated); Clifford RB with ECR as generator;
+      4-pulse ECR variant gives 0.938-0.947
+  - kind: two
+    name: other:ECR (2-pulse cross-resonance)
+    qubits: []
+    fidelity: 0.9523
+    uncertainty: 0.0001
+    method: rb
+    duration_ns: 720
+    mechanism: cross_resonance
+    coupler: CPW bus resonator
+    source: {kind: table, location: Table 2 (two-qubit gate fidelities)}
+    notes: CR_3 between syndrome S1 and a data qubit (pair mapping not stated); Clifford RB with ECR as generator;
+      4-pulse ECR variant gives 0.938-0.947
+  - kind: two
+    name: other:ECR (2-pulse cross-resonance)
+    qubits: []
+    fidelity: 0.9469
+    uncertainty: 0.0007
+    method: rb
+    duration_ns: 1010
+    mechanism: cross_resonance
+    coupler: CPW bus resonator
+    source: {kind: table, location: Table 2 (two-qubit gate fidelities)}
+    notes: CR_4 between syndrome S1 and a data qubit (pair mapping not stated); Clifford RB with ECR as generator;
+      4-pulse ECR variant gives 0.938-0.947
+  readout: []
+  resonators: []

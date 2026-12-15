@@ -12682,7 +12682,8 @@
   arxiv: '1605.01351'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: takita2016_demonstration
 - id: '1709.06678'
   title: A blueprint for demonstrating quantum supremacy with superconducting qubits
   type: preprint
