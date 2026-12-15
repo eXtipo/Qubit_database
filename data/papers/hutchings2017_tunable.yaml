@@ -1,0 +1,58 @@
+paper:
+  key: hutchings2017_tunable
+  title: Tunable Superconducting Qubits with Flux-Independent Coherence
+  authors:
+  - M. D. Hutchings
+  - J. B. Hertzberg
+  - Y. Liu
+  - N. T. Bronn
+  - G. A. Keefe
+  - Markus Brink
+  - Jerry M. Chow
+  - B. L. T. Plourde
+  year: 2017
+  journal: Physical Review Applied
+  publication_date: 2017-10-12
+  arxiv: '1702.02253'
+  arxiv_date: 2017-02-08
+  doi: 10.1103/physrevapplied.8.044003
+  institutions:
+  - Syracuse University
+  - IBM T.J. Watson Research Center
+  purpose:
+  - coherence
+  - noise_study
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1). Sources: main text, coherence paragraph.
+      Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: A+B
+  description: Fixed-frequency, symmetric-SQUID and asymmetric-SQUID (alpha up to 15) transmons on two chips (four
+    qubits on sample A, two on sample B)
+  materials:
+    substrate: silicon
+    base_metal: Nb
+    deposition: sputtering
+    junction_material: Al/AlOx/Al
+    fab_notes: Nb capacitors, CPWs and ground plane patterned by photolithography and etch; 100 nm Nb (sample A),
+      200 nm Nb (sample B); Al SQUID loops
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: all
+    type: transmon
+    tunable: true
+    n_qubits: 6
+    source: {kind: text, location: 'main text, coherence paragraph'}
+    notes: aggregate over the six qubits reported (fixed and tunable); per-qubit T1 and T2* only in figures
+    coherence:
+    - quantity: T1
+      value_us: 50
+      stat: best
+      notes: '"T1 ranged from ~20-50 us over the six qubits" (upper endpoint entered)'
+      source: {kind: text, location: 'main text, coherence paragraph'}
+  gates: []
+  readout: []
+  resonators: []

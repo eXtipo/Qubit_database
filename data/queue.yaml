@@ -12616,7 +12616,8 @@
   arxiv: '1702.02253'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: hutchings2017_tunable
 - id: '1706.06570'
   title: Demonstration of Universal Parametric Entangling Gates on a Multi-Qubit Lattice
   type: preprint
@@ -12626,7 +12627,8 @@
   arxiv: '1706.06570'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: reagor2018_demonstration
 - id: '1704.05018'
   title: Hardware-efficient Variational Quantum Eigensolver for Small Molecules and Quantum Magnets
   type: preprint

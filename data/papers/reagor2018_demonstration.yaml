@@ -1,0 +1,397 @@
+paper:
+  key: reagor2018_demonstration
+  title: Demonstration of universal parametric entangling gates on a multi-qubit lattice
+  authors:
+  - Matthew Reagor
+  - Christopher B. Osborn
+  - Nikolas Tezak
+  - Alexa Staley
+  - Guenevere Prawiroatmodjo
+  - Michael Scheer
+  - Nasser Alidoust
+  - Eyob A. Sete
+  - Nicolas Didier
+  - Marcus P. da Silva
+  - Ezer Acala
+  - Joel Angeles
+  - Andrew Bestwick
+  - Maxwell Block
+  - Benjamin Bloom
+  - Adam Bradley
+  - Catvu Bui
+  - Shane Caldwell
+  - Lauren Capelluto
+  - Rick Chilcott
+  - Jeff Cordova
+  - Genya Crossman
+  - Michael Curtis
+  - Saniya Deshpande
+  - Tristan El Bouayadi
+  - Daniel Girshovich
+  - Sabrina Hong
+  - Alex Hudson
+  - Peter Karalekas
+  - Kat Kuang
+  - Michael Lenihan
+  - Riccardo Manenti
+  - Thomas Manning
+  - Jayss Marshall
+  - Yuvraj Mohan
+  - William O’Brien
+  - Johannes Otterbach
+  - Alexander Papageorge
+  - Jean-Philip Paquette
+  - Michael Pelstring
+  - Anthony Polloreno
+  - Vijay Rawat
+  - Colm A. Ryan
+  - Russ Renzas
+  - Nick Rubin
+  - Damon Russel
+  - Michael Rust
+  - Diego Scarabelli
+  - Michael Selvanayagam
+  - Rodney Sinclair
+  - Robert Smith
+  - Mark Suska
+  - Ting-Wai To
+  - Mehrnoosh Vahidpour
+  - Nagesh Vodrahalli
+  - Tyler Whyland
+  - Kamal Yadav
+  - William Zeng
+  - Chad T. Rigetti
+  year: 2018
+  journal: Science Advances
+  publication_date: 2018-02-02
+  arxiv: '1706.06570'
+  arxiv_date: 2017-06-20
+  doi: 10.1126/sciadv.aao3603
+  institutions:
+  - Rigetti Computing
+  purpose:
+  - gates
+  - processor
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 8 qubit entries (T1, T2_star); 11 gate entries (CZ, average_1q);
+      8 readout entries. Sources: Table 1; Table 2. Interpretations and values not entered are noted in the field-level
+      notes.'
+devices:
+- id: D1
+  description: 8-qubit ring of alternating fixed-frequency and flux-tunable transmons with individual readout resonators
+    and JPAs; through-silicon vias
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (>15 kOhm cm) intrinsic Si with through-silicon vias
+    base_metal: Al
+    base_thickness_nm: 160
+    deposition: ebeam_evaporation
+    etch: liftoff
+    junction_material: Al/AlOx/Al
+    junction_detail: double-angle evaporation at 20 deg after gentle ion mill (200 V, 8 mA)
+  environment: {architecture: 2d_planar}
+  n_qubits_on_chip: 8
+  qubits:
+  - id: Q0
+    type: transmon
+    tunable: false
+    anharmonicity_MHz: -216.2
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 34.1
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 18.1
+      stat: single
+      source: {kind: table, location: Table 1}
+    frequency_GHz: 3.7191
+  - id: Q1
+    type: transmon
+    tunable: true
+    anharmonicity_MHz: -204.0
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 17.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 4.3
+      stat: single
+      source: {kind: table, location: Table 1}
+    notes: flux-tunable; f_max = 4.9340 GHz, f_min = 3.8179 GHz; statically biased at a first-order flux-insensitive
+      point (which one not stated, so no frequency entered); anharmonicity at operating frequency
+  - id: Q2
+    type: transmon
+    tunable: false
+    anharmonicity_MHz: -199.4
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 14.2
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 12.9
+      stat: single
+      source: {kind: table, location: Table 1}
+    frequency_GHz: 4.6858
+  - id: Q3
+    type: transmon
+    tunable: true
+    anharmonicity_MHz: -204.0
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 15.8
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 6.6
+      stat: single
+      source: {kind: table, location: Table 1}
+    notes: flux-tunable; f_max = 4.8709 GHz, f_min = 3.8300 GHz; statically biased at a first-order flux-insensitive
+      point (which one not stated, so no frequency entered); anharmonicity at operating frequency
+  - id: Q4
+    type: transmon
+    tunable: false
+    anharmonicity_MHz: -211.0
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 23.7
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 18.7
+      stat: single
+      source: {kind: table, location: Table 1}
+    frequency_GHz: 4.0315
+  - id: Q5
+    type: transmon
+    tunable: true
+    anharmonicity_MHz: -175.2
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 28.0
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 11.7
+      stat: single
+      source: {kind: table, location: Table 1}
+    notes: flux-tunable; f_max = 4.8176 GHz, f_min = 3.9200 GHz; statically biased at a first-order flux-insensitive
+      point (which one not stated, so no frequency entered); anharmonicity at operating frequency
+  - id: Q6
+    type: transmon
+    tunable: false
+    anharmonicity_MHz: -196.6
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 16.9
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 15.4
+      stat: single
+      source: {kind: table, location: Table 1}
+    frequency_GHz: 4.6625
+  - id: Q7
+    type: transmon
+    tunable: true
+    anharmonicity_MHz: -182.8
+    source: {kind: table, location: Table 1}
+    coherence:
+    - quantity: T1
+      value_us: 5.6
+      stat: single
+      source: {kind: table, location: Table 1}
+    - quantity: T2_star
+      value_us: 8.6
+      stat: single
+      source: {kind: table, location: Table 1}
+    notes: flux-tunable; f_max = 4.8124 GHz, f_min = 3.8035 GHz; statically biased at a first-order flux-insensitive
+      point (which one not stated, so no frequency entered); anharmonicity at operating frequency
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q0
+    fidelity: 0.9857
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table 1}
+    notes: single-qubit average error p = 1.43 % from RB with Pauli generators of the Clifford group
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q1
+    fidelity: 0.993
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table 1}
+    notes: single-qubit average error p = 0.7 % from RB with Pauli generators of the Clifford group
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q2
+    fidelity: 0.9898
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table 1}
+    notes: single-qubit average error p = 1.02 % from RB with Pauli generators of the Clifford group
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q3
+    fidelity: 0.9963
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table 1}
+    notes: single-qubit average error p = 0.37 % from RB with Pauli generators of the Clifford group
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q4
+    fidelity: 0.993
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table 1}
+    notes: single-qubit average error p = 0.7 % from RB with Pauli generators of the Clifford group
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q5
+    fidelity: 0.98
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table 1}
+    notes: single-qubit average error p = 2.0 % from RB with Pauli generators of the Clifford group
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q6
+    fidelity: 0.988
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table 1}
+    notes: single-qubit average error p = 1.2 % from RB with Pauli generators of the Clifford group
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q7
+    fidelity: 0.9865
+    method: rb
+    simultaneous: false
+    source: {kind: table, location: Table 1}
+    notes: single-qubit average error p = 1.35 % from RB with Pauli generators of the Clifford group
+  - kind: two
+    name: CZ
+    qubits:
+    - Q0
+    - Q1
+    fidelity: 0.95
+    method: process_tomography
+    duration_ns: 278
+    mechanism: other:parametric flux modulation of tunable transmon
+    source: {kind: table, location: Table 2}
+    notes: average gate fidelity estimated from QPT Pauli transfer matrix
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.93
+    method: process_tomography
+    duration_ns: 353
+    mechanism: other:parametric flux modulation of tunable transmon
+    source: {kind: table, location: Table 2}
+    notes: average gate fidelity estimated from QPT Pauli transfer matrix
+  - kind: two
+    name: CZ
+    qubits:
+    - Q2
+    - Q3
+    fidelity: 0.91
+    method: process_tomography
+    duration_ns: 395
+    mechanism: other:parametric flux modulation of tunable transmon
+    source: {kind: table, location: Table 2}
+    notes: average gate fidelity estimated from QPT Pauli transfer matrix
+  readout:
+  - qubits:
+    - Q0
+    fidelity: 0.95
+    definition: assignment
+    method: dispersive
+    amplifier: jpa
+    multiplexed: false
+    source: {kind: table, location: Table 1}
+    notes: F_RO = [p(0|0)+p(1|1)]/2
+  - qubits:
+    - Q1
+    fidelity: 0.932
+    definition: assignment
+    method: dispersive
+    amplifier: jpa
+    multiplexed: false
+    source: {kind: table, location: Table 1}
+    notes: F_RO = [p(0|0)+p(1|1)]/2
+  - qubits:
+    - Q2
+    fidelity: 0.937
+    definition: assignment
+    method: dispersive
+    amplifier: jpa
+    multiplexed: false
+    source: {kind: table, location: Table 1}
+    notes: F_RO = [p(0|0)+p(1|1)]/2
+  - qubits:
+    - Q3
+    fidelity: 0.9
+    definition: assignment
+    method: dispersive
+    amplifier: jpa
+    multiplexed: false
+    source: {kind: table, location: Table 1}
+    notes: F_RO = [p(0|0)+p(1|1)]/2
+  - qubits:
+    - Q4
+    fidelity: 0.9520000000000001
+    definition: assignment
+    method: other:high-power (bright-state) readout
+    multiplexed: false
+    source: {kind: table, location: Table 1}
+    notes: F_RO = [p(0|0)+p(1|1)]/2; non-QND (high-power) readout
+  - qubits:
+    - Q5
+    fidelity: 0.873
+    definition: assignment
+    method: other:high-power (bright-state) readout
+    multiplexed: false
+    source: {kind: table, location: Table 1}
+    notes: F_RO = [p(0|0)+p(1|1)]/2; non-QND (high-power) readout
+  - qubits:
+    - Q6
+    fidelity: 0.938
+    definition: assignment
+    method: other:high-power (bright-state) readout
+    multiplexed: false
+    source: {kind: table, location: Table 1}
+    notes: F_RO = [p(0|0)+p(1|1)]/2; non-QND (high-power) readout
+  - qubits:
+    - Q7
+    fidelity: 0.899
+    definition: assignment
+    method: other:high-power (bright-state) readout
+    multiplexed: false
+    source: {kind: table, location: Table 1}
+    notes: F_RO = [p(0|0)+p(1|1)]/2; non-QND (high-power) readout
+  resonators: []
