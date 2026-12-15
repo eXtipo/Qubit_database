@@ -1,0 +1,47 @@
+paper:
+  key: buijtendorp2022_characterization
+  title: Characterization of low-loss hydrogenated amorphous silicon films for superconducting resonators
+  authors:
+  - Bruno T. Buijtendorp
+  - Juan Bueno
+  - David J. Thoen
+  - Vignesh Murugesan
+  - Paolo M. Sberna
+  - Jochem J. A. Baselmans
+  - Sten Vollebregt
+  - Akira Endo
+  year: 2022
+  journal: Journal of Astronomical Telescopes, Instruments, and Systems
+  publication_date: 2022-06-10
+  arxiv: '2012.07692'
+  arxiv_date: 2020-12-14
+  doi: 10.1117/1.jatis.8.2.028006
+  institutions:
+  - TU Delft
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: aSiH_films
+  description: Superconducting resonators with PECVD a-Si:H films deposited at 100, 250 and 350 C
+  materials: {}
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 1.0e-05
+    stat: worst
+    regime: high_power
+    material: a-Si:H (PECVD, 100-350 C substrate)
+    temperature_mK: 120
+    method: resonator loss at ~1e5 photons, 4-7 GHz
+    source: {kind: abstract, location: abstract}
+    notes: all three films "below 1e-5" at a resonator energy of 1e5 photons (upper bound)
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

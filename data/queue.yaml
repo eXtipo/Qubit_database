@@ -13005,3 +13005,282 @@
   priority: 3
   status: done
   record: deng2022_titanium
+- id: '1203.5112'
+  title: Identifying capacitive and inductive loss in lumped element superconducting hybrid titanium nitride/aluminum
+    resonators
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '1203.5112'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1312.7362'
+  title: Characterization of low-temperature microwave loss of thin aluminum oxide formed by plasma oxidation
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '1312.7362'
+  kind: experiment
+  priority: 3
+  status: done
+  record: deng2014_characterization
+- id: '1403.2078'
+  title: Microwave dielectric losses at millikelvin temperatures of substrates suitable for High critical
+    Temperature Superconductors epitaxial growth
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '1403.2078'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1712.08706'
+  title: Thin film metrology and microwave loss characterization of indium and aluminum/indium superconducting
+    planar resonators
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '1712.08706'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1909.04720'
+  title: Intrinsic Photon Loss at the Interface of Superconducting Devices
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '1909.04720'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2009.10101'
+  title: Cryogenic microwave loss in epitaxial Al/GaAs/Al trilayers for superconducting circuits
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2009.10101'
+  kind: experiment
+  priority: 3
+  status: done
+  record: mcrae2021_cryogenic
+- id: '2012.07692'
+  title: Characterization of low-loss hydrogenated amorphous silicon films for superconducting resonators
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2012.07692'
+  kind: experiment
+  priority: 3
+  status: done
+  record: buijtendorp2022_characterization
+- id: '2108.13352'
+  title: Oxygen Vacancies in Niobium Pentoxide as a Source of Two-Level System Losses in Superconducting
+    Niobium
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2108.13352'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2201.01776'
+  title: Nitrogen Plasma Passivated Niobium Resonators for Superconducting Quantum Circuits
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2201.01776'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2302.12916'
+  title: Millikelvin measurements of permittivity and loss tangent of lithium niobate
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2302.12916'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2302.14113'
+  title: Engineering of Niobium Surfaces Through Accelerated Neutral Atom Beam Technology For Quantum
+    Applications
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2302.14113'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2304.01103'
+  title: Measurement of Dielectric Loss in Silicon Nitride at Centimeter and Millimeter Wavelengths
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2304.01103'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2312.13504'
+  title: Annealing reduces Si$_3$N$_4$ microwave-frequency dielectric loss in superconducting resonators
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2312.13504'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2403.03534'
+  title: Characterization of the low electric field and zero-temperature two-level-system loss in hydrogenated
+    amorphous silicon
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2403.03534'
+  kind: experiment
+  priority: 3
+  status: done
+  record: defrance2024_characterization
+- id: '2409.10780'
+  title: Revealing the Origin and Nature of the Buried Metal-Substrate Interface Layer in Ta/Sapphire
+    Superconducting Films
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2409.10780'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2412.08811'
+  title: 'TLS and Quasiparticle Loss in Thin-Film Aluminum CPW Resonators: A Modified Model and Design
+    Implications'
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2412.08811'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2503.12889'
+  title: Reversing Hydrogen-Related Loss in $α$-Ta Thin Films for Quantum Device Fabrication
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2503.12889'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2512.03780'
+  title: Poly- and single-crystalline diamond nitrogen-induced TLS losses estimation with superconducting
+    lumped elements micro-resonators
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2512.03780'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2512.05407'
+  title: Comparison of Nb and Ta Pentoxide Loss Tangents for Superconducting Quantum Devices
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2512.05407'
+  kind: experiment
+  priority: 3
+  status: done
+  record: goronzy2025_comparison
+- id: '2601.06668'
+  title: Comparison of Two-Level System Microwave Losses in Pure Bulk Microcrystalline Nb2O5 and NbO2
+    Oxide Samples
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2601.06668'
+  kind: experiment
+  priority: 3
+  status: done
+  record: ganesan2026_comparison
+- id: '2603.29065'
+  title: Oxide-Nitride Heteroepitaxy for Low-Loss Dielectrics in Superconducting Quantum Circuits
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2603.29065'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2604.22086'
+  title: Tantalum Damascene Coplanar Waveguide Resonators Fabricated Using 300 mm Scale Processes
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2604.22086'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2607.00903'
+  title: Characterization of Hydroxyls in Surface Oxide of Superconducting Tantalum and Their Mitigation
+    in Quantum Circuits
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2607.00903'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2607.22265'
+  title: Low loss superconducting resonators enabled by aluminum microstructural engineering and dielectric
+    trimming
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2607.22265'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2610.10767'
+  title: 'Microwave Loss in Low-Temperature ICPCVD Silicon Nitride: Dependence on Precursor Ratio and
+    RF Substrate Bias'
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2610.10767'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2608.07306'
+  title: Flip-chip integrated superconducting qubits using electroplated bump bonds
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2608.07306'
+  kind: experiment
+  priority: 3
+  status: todo

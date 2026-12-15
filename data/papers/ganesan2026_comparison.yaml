@@ -1,0 +1,89 @@
+paper:
+  key: ganesan2026_comparison
+  title: Comparison of Two-Level System Microwave Losses in Pure Bulk Microcrystalline Nb2O5 and NbO2 Oxide Samples
+  authors:
+  - Vishal Ganesan
+  - Jiankun Zhang
+  - Drew G. Wild
+  - Alexey Bezryadin
+  year: 2026
+  arxiv: '2601.06668'
+  arxiv_date: 2026-01-10
+  institutions:
+  - University of Illinois Urbana-Champaign
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: oxide_powder_cavity
+  description: Superconducting 3D cavity loaded with bulk microcrystalline Nb2O5 (or NbO2) powder samples
+  materials: {}
+  environment: {architecture: 3d_cavity}
+  loss_tangents:
+  - interface: bulk_material
+    value: 0.0006500000000000001
+    regime: low_power_limit
+    material: microcrystalline Nb2O5 powder (99.9 %)
+    condition: sample Nb25_AP1
+    method: F*delta from TLS fit of 3D-cavity Qi vs power, divided by simulated sample participation F ~ 0.02
+    source: {kind: table, location: Table I (Nb2O5 fit parameters)}
+  - interface: bulk_material
+    value: 0.00061
+    regime: low_power_limit
+    material: microcrystalline Nb2O5 powder (99.9 %)
+    condition: sample Nb25_NP1
+    method: F*delta from TLS fit of 3D-cavity Qi vs power, divided by simulated sample participation F ~ 0.02
+    source: {kind: table, location: Table I (Nb2O5 fit parameters)}
+  - interface: bulk_material
+    value: 0.0009199999999999999
+    regime: low_power_limit
+    material: microcrystalline Nb2O5 powder (99.9 %)
+    condition: sample Nb25_NP3 (1st)
+    method: F*delta from TLS fit of 3D-cavity Qi vs power, divided by simulated sample participation F ~ 0.02
+    source: {kind: table, location: Table I (Nb2O5 fit parameters)}
+  - interface: bulk_material
+    value: 0.00051
+    regime: low_power_limit
+    material: microcrystalline Nb2O5 powder (99.9 %)
+    condition: sample Nb25_NP3 (2nd)
+    method: F*delta from TLS fit of 3D-cavity Qi vs power, divided by simulated sample participation F ~ 0.02
+    source: {kind: table, location: Table I (Nb2O5 fit parameters)}
+  - interface: bulk_material
+    value: 0.0009699999999999999
+    regime: low_power_limit
+    material: microcrystalline Nb2O5 powder (99.9 %)
+    condition: sample Nb25_NP5 (1st)
+    method: F*delta from TLS fit of 3D-cavity Qi vs power, divided by simulated sample participation F ~ 0.02
+    source: {kind: table, location: Table I (Nb2O5 fit parameters)}
+  - interface: bulk_material
+    value: 0.0012000000000000001
+    regime: low_power_limit
+    material: microcrystalline Nb2O5 powder (99.9 %)
+    condition: sample Nb25_NP5 (2nd)
+    method: F*delta from TLS fit of 3D-cavity Qi vs power, divided by simulated sample participation F ~ 0.02
+    source: {kind: table, location: Table I (Nb2O5 fit parameters)}
+  - interface: bulk_material
+    value: 0.00081
+    stat: mean
+    regime: low_power_limit
+    material: microcrystalline Nb2O5 powder (99.9 %)
+    method: average of Table I samples
+    source: {kind: text, location: results}
+  - interface: bulk_material
+    value: 0.0016
+    regime: low_power_limit
+    material: microcrystalline Nb2O5 powder (99.9 %)
+    condition: sample Nb25_NP2
+    temperature_mK: 60
+    method: TLS fit at 60 mK in dilution refrigerator
+    source: {kind: table, location: temperature-dependence table}
+    notes: NbO2 powder showed no detectable TLS loss signature
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

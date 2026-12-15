@@ -1,0 +1,52 @@
+paper:
+  key: defrance2024_characterization
+  title: Characterization of the low electric field and zero-temperature two-level-system loss in hydrogenated amorphous
+    silicon
+  authors:
+  - Fabien Defrance
+  - Andrew D. Beyer
+  - Shibo Shu
+  - Jack Sayers
+  - Sunil R. Golwala
+  year: 2024
+  journal: Physical Review Materials
+  publication_date: 2024-03-05
+  arxiv: '2403.03534'
+  arxiv_date: 2024-03-06
+  doi: 10.1103/physrevmaterials.8.035602
+  institutions:
+  - JPL
+  - Caltech
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: aSiH_PPC
+  description: Nb lumped-element resonators with 800 nm a-Si:H parallel-plate capacitors (two deposition recipes)
+  materials: {base_metal: Nb, base_thickness_nm: 400, deposition: sputtering}
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 1.2e-05
+    stat: mean
+    regime: low_power_limit
+    material: a-Si:H, recipe A (PECVD, Caltech KNI)
+    method: zero-temperature delta_TLS^0 from f_res(T) and Q_i(E) fits, averaged per recipe
+    source: {kind: text, location: delta_TLS^0 results}
+    notes: device values range 6.4-21.5e-6 for recipe A
+  - interface: deposited_dielectric
+    value: 7.0e-06
+    stat: mean
+    regime: low_power_limit
+    material: a-Si:H, recipe B (ICP-PECVD, JPL MDL)
+    method: zero-temperature delta_TLS^0 from f_res(T) and Q_i(E) fits, averaged per recipe
+    source: {kind: text, location: delta_TLS^0 results}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

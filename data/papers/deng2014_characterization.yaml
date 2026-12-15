@@ -1,0 +1,96 @@
+paper:
+  key: deng2014_characterization
+  title: Characterization of low-temperature microwave loss of thin aluminum oxide formed by plasma oxidation
+  authors:
+  - Chunqing Deng
+  - M. Otto
+  - A. Lupascu
+  year: 2014
+  journal: Applied Physics Letters
+  publication_date: 2014-01-31
+  arxiv: '1312.7362'
+  arxiv_date: 2013-12-27
+  doi: 10.1063/1.4863686
+  institutions:
+  - University of Waterloo (IQC)
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: AlOx_PPC
+  description: Al LC resonators with 5 nm plasma-oxidised AlOx parallel-plate capacitors on oxidised high-resistivity
+    Si
+  materials:
+    substrate: silicon
+    substrate_detail: oxidised high-resistivity Si
+    base_metal: Al
+    base_thickness_nm: 100
+    deposition: ebeam_evaporation
+    etch: liftoff
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 0.0015400000000000001
+    regime: low_power_limit
+    material: AlOx, 5 nm, plasma oxidation of Al
+    condition: chip C1 LC1, design A, 4.91 GHz
+    temperature_mK: 54
+    method: LC resonator with AlOx parallel-plate capacitor; low-voltage saturated loss from TLS fit
+    source: {kind: table, location: Table I (resonator results at 54 mK)}
+  - interface: deposited_dielectric
+    value: 0.00172
+    regime: low_power_limit
+    material: AlOx, 5 nm, plasma oxidation of Al
+    condition: chip C1 LC2, design A, 5.79 GHz
+    temperature_mK: 54
+    method: LC resonator with AlOx parallel-plate capacitor; low-voltage saturated loss from TLS fit
+    source: {kind: table, location: Table I (resonator results at 54 mK)}
+  - interface: deposited_dielectric
+    value: 0.00157
+    regime: low_power_limit
+    material: AlOx, 5 nm, plasma oxidation of Al
+    condition: chip C1 LC3, design B, 6.16 GHz
+    temperature_mK: 54
+    method: LC resonator with AlOx parallel-plate capacitor; low-voltage saturated loss from TLS fit
+    source: {kind: table, location: Table I (resonator results at 54 mK)}
+  - interface: deposited_dielectric
+    value: 0.00175
+    regime: low_power_limit
+    material: AlOx, 5 nm, plasma oxidation of Al
+    condition: chip C2 LC1, design A, 5.03 GHz
+    temperature_mK: 54
+    method: LC resonator with AlOx parallel-plate capacitor; low-voltage saturated loss from TLS fit
+    source: {kind: table, location: Table I (resonator results at 54 mK)}
+  - interface: deposited_dielectric
+    value: 0.00152
+    regime: low_power_limit
+    material: AlOx, 5 nm, plasma oxidation of Al
+    condition: chip C2 LC2, design A, 5.75 GHz
+    temperature_mK: 54
+    method: LC resonator with AlOx parallel-plate capacitor; low-voltage saturated loss from TLS fit
+    source: {kind: table, location: Table I (resonator results at 54 mK)}
+  - interface: deposited_dielectric
+    value: 0.0014
+    regime: low_power_limit
+    material: AlOx, 5 nm, plasma oxidation of Al
+    condition: chip C2 LC3, design B, 6.08 GHz
+    temperature_mK: 54
+    method: LC resonator with AlOx parallel-plate capacitor; low-voltage saturated loss from TLS fit
+    source: {kind: table, location: Table I (resonator results at 54 mK)}
+  - interface: deposited_dielectric
+    value: 0.0015
+    regime: low_power_limit
+    material: AlOx, 5 nm, plasma oxidation of Al
+    condition: LC1 on C1, temperature dependence
+    method: fit of low-power loss vs temperature (tan d_0)
+    source: {kind: text, location: temperature dependence}
+    notes: TLS-theory frequency-shift analysis gives ~2e-3
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

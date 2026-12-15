@@ -1,0 +1,64 @@
+paper:
+  key: goronzy2025_comparison
+  title: Comparison of Nb and Ta Pentoxide Loss Tangents for Superconducting Quantum Devices
+  authors:
+  - D. P. Goronzy
+  - W. W. Mah
+  - P. G. Lim
+  - T. Guess
+  - S. Majumder
+  - D. A. Garcia-Wetten
+  - M. J. Walker
+  - J. Ramirez
+  - W. -R. Syong
+  - D. Bennett
+  - M. Vissers
+  - R. dos Reis
+  - T. Pham
+  - V. P. Dravid
+  - M. C. Hersam
+  - M. J. Bedzyk
+  - C. R. H. McRae
+  year: 2025
+  arxiv: '2512.05407'
+  arxiv_date: 2025-12-05
+  institutions:
+  - Northwestern University
+  - University of Colorado Boulder
+  - NIST Boulder
+  - Virginia Tech
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: PLD_oxide_CPW
+  description: DC-sputtered Nb-on-sapphire CPW resonators (6 um / 3 um) blanket-coated with PLD amorphous Nb2O5
+    or Ta2O5 at three thicknesses
+  materials: {substrate: sapphire, base_metal: Nb, deposition: sputtering}
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 3.5e-06
+    regime: single_photon
+    material: amorphous Nb2O5 (PLD, room temperature)
+    normalization: added resonator TLS loss per nm of deposited oxide (F*delta per nm)
+    method: linear fit of TLS loss vs deposited oxide thickness
+    source: {kind: text, location: results (linear fit vs oxide thickness)}
+    notes: ~30 % above Ta2O5; power-independent loss adds 0.10e-6 /nm
+  - interface: deposited_dielectric
+    value: 2.3e-06
+    regime: single_photon
+    material: amorphous Ta2O5 (PLD, room temperature)
+    normalization: added resonator TLS loss per nm of deposited oxide (F*delta per nm)
+    method: linear fit of TLS loss vs deposited oxide thickness
+    source: {kind: text, location: results (linear fit vs oxide thickness)}
+    notes: power-independent loss adds 0.20e-6 /nm
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

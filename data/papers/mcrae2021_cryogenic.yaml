@@ -1,0 +1,71 @@
+paper:
+  key: mcrae2021_cryogenic
+  title: Cryogenic microwave loss in epitaxial Al/GaAs/Al trilayers for superconducting circuits
+  authors:
+  - C. R. H. McRae
+  - A. McFadden
+  - R. Zhao
+  - H. Wang
+  - J. L. Long
+  - T. Zhao
+  - S. Park
+  - M. Bal
+  - C. J. Palmstrøm
+  - D. P. Pappas
+  year: 2021
+  journal: Journal of Applied Physics
+  publication_date: 2021-01-12
+  arxiv: '2009.10101'
+  arxiv_date: 2020-09-21
+  doi: 10.1063/5.0029855
+  institutions:
+  - University of Colorado Boulder
+  - NIST Boulder
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: trilayer
+  description: Lumped-element resonators with epitaxial Al/GaAs/Al trilayer parallel-plate capacitors
+  materials: {base_metal: Al}
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 7.2e-05
+    regime: low_power_limit
+    material: epitaxial GaAs (Al/GaAs/Al trilayer)
+    method: TLS loss of trilayer resonator corrected for planar-element contribution
+    source: {kind: text, location: trilayer loss analysis}
+    notes: device-level F*delta_TLS^0 = (6.4 +/- 0.2)e-5 for device A
+  - interface: device_effective
+    value: 6.4e-05
+    uncertainty: 2.0e-06
+    regime: low_power_limit
+    condition: device A (trilayer 1, 7.41 GHz)
+    method: TLS fit F*delta_TLS^0
+    source: {kind: table, location: Table I}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: planar
+  description: Planar Al lumped-element reference resonators (no trilayer capacitor)
+  materials: {base_metal: Al}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 6.2e-06
+    uncertainty: 2.0e-07
+    regime: low_power_limit
+    condition: device B (planar 1, 7.92 GHz)
+    method: TLS fit F*delta_TLS^0
+    source: {kind: table, location: Table I}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
