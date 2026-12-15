@@ -1,0 +1,45 @@
+paper:
+  key: cicak2009_vacuum
+  title: Vacuum-Gap Capacitors for Low-Loss Superconducting Resonant Circuits
+  authors:
+  - K. Cicak
+  - M.S. Allman
+  - J.A. Strong
+  - K.D. Osborn
+  - R.W. Simmonds
+  year: 2009
+  journal: IEEE Transactions on Applied Superconductivity
+  arxiv: '0810.1976'
+  arxiv_date: 2008-10-10
+  doi: 10.1109/tasc.2009.2019665
+  institutions:
+  - NIST Boulder
+  purpose:
+  - materials
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: VGC_LC
+  description: Lumped LC resonators (4-8 GHz) with micromachined vacuum-gap parallel-plate capacitors (Al plates;
+    Si or Nb posts)
+  materials: {}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 4.0e-05
+    stat: best
+    regime: single_photon
+    material: vacuum-gap capacitor (Nb posts in base holes)
+    temperature_mK: 50
+    method: LC resonator internal Q at low power (tan d = 1/Q_I)
+    source: {kind: abstract, location: abstract}
+    notes: '"as low as 4e-5"; within a factor of two of a planar IDC on sapphire'
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

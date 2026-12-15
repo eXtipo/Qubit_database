@@ -1,0 +1,80 @@
+paper:
+  key: paik2010_reducing
+  title: Reducing quantum-regime dielectric loss of silicon nitride for superconducting quantum circuits
+  authors:
+  - Hanhee Paik
+  - Kevin D. Osborn
+  year: 2010
+  journal: Applied Physics Letters
+  publication_date: 2010-02-17
+  arxiv: '0908.2948'
+  arxiv_date: 2009-08-20
+  doi: 10.1063/1.3309703
+  institutions:
+  - Laboratory for Physical Sciences
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: SiNx_LC
+  description: Al lumped LC resonators with 250 nm a-SiNx:H parallel-plate capacitors of varying stoichiometry
+  materials: {base_metal: Al}
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 2.4999999999999998e-05
+    regime: single_photon
+    material: a-SiNx:H (ICP-CVD, 300 C, 250 nm)
+    condition: film A (Si rich), N2/SiH4 = 1
+    temperature_mK: 30
+    method: parallel-plate LC resonator, TLS-model fit of tan d vs RMS voltage (intrinsic tan d_0)
+    source: {kind: table, location: Table I (film parameters and loss-tangent fits)}
+  - interface: deposited_dielectric
+    value: 2.4999999999999998e-05
+    regime: single_photon
+    material: a-SiNx:H (ICP-CVD, 300 C, 250 nm)
+    condition: film B (Si rich), N2/SiH4 = 1.1
+    temperature_mK: 30
+    method: parallel-plate LC resonator, TLS-model fit of tan d vs RMS voltage (intrinsic tan d_0)
+    source: {kind: table, location: Table I (film parameters and loss-tangent fits)}
+  - interface: deposited_dielectric
+    value: 2.4999999999999998e-05
+    regime: single_photon
+    material: a-SiNx:H (ICP-CVD, 300 C, 250 nm)
+    condition: film C (Si rich), N2/SiH4 = 1.12
+    temperature_mK: 30
+    method: parallel-plate LC resonator, TLS-model fit of tan d vs RMS voltage (intrinsic tan d_0)
+    source: {kind: table, location: Table I (film parameters and loss-tangent fits)}
+  - interface: deposited_dielectric
+    value: 0.0005
+    regime: single_photon
+    material: a-SiNx:H (ICP-CVD, 300 C, 250 nm)
+    condition: film D (N rich), N2/SiH4 = 1.2
+    temperature_mK: 30
+    method: parallel-plate LC resonator, TLS-model fit of tan d vs RMS voltage (intrinsic tan d_0)
+    source: {kind: table, location: Table I (film parameters and loss-tangent fits)}
+  - interface: deposited_dielectric
+    value: 0.0012
+    regime: single_photon
+    material: a-SiNx:H (ICP-CVD, 300 C, 250 nm)
+    condition: film E (N rich), N2/SiH4 = 1.21
+    temperature_mK: 30
+    method: parallel-plate LC resonator, TLS-model fit of tan d vs RMS voltage (intrinsic tan d_0)
+    source: {kind: table, location: Table I (film parameters and loss-tangent fits)}
+  - interface: metal_air
+    value: 0.003
+    stat: worst
+    regime: single_photon
+    material: native AlOx on bottom electrode
+    method: upper estimate assuming all observed loss is in the native oxide (~1e-2 field participation)
+    source: {kind: text, location: discussion}
+    notes: '"tan d_0,AlOx ~ 3e-3" under that assumption'
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

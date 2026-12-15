@@ -1,0 +1,83 @@
+paper:
+  key: verjauw2021_investigation
+  title: Investigation of Microwave Loss Induced by Oxide Regrowth in High- <i>Q</i> Niobium Resonators
+  authors:
+  - J. Verjauw
+  - A. Potočnik
+  - M. Mongillo
+  - R. Acharya
+  - F. Mohiyaddin
+  - G. Simion
+  - A. Pacco
+  - Ts. Ivanov
+  - D. Wan
+  - A. Vanleenhove
+  - L. Souriau
+  - J. Jussot
+  - A. Thiam
+  - J. Swerts
+  - X. Piao
+  - S. Couet
+  - M. Heyns
+  - B. Govoreanu
+  - I. Radu
+  year: 2021
+  journal: Physical Review Applied
+  publication_date: 2021-07-08
+  arxiv: '2012.10761'
+  arxiv_date: 2020-12-19
+  doi: 10.1103/physrevapplied.16.014018
+  institutions:
+  - imec
+  - KU Leuven
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: Nb_LER
+  description: 100 nm Nb lumped-element resonators on high-resistivity Si, oxides stripped by HF and regrown in
+    air for controlled times
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Nb
+    base_thickness_nm: 100
+    surface_treatment:
+    - hf_dip
+  environment: {}
+  loss_tangents:
+  - interface: metal_air
+    value: 0.0099
+    uncertainty: 0.0006
+    regime: single_photon
+    material: Nb2O5 (native, measured thickness)
+    method: fit of single-photon loss vs Nb2O5 regrowth time using measured oxide thickness and simulated participations
+    source: {kind: text, location: loss analysis (Fig. 5 fit)}
+    notes: tan d_SiO2 = 1.7e-3 taken from literature in the fit
+  - interface: bulk_substrate
+    value: 1.3e-07
+    uncertainty: 1.0e-08
+    regime: single_photon
+    material: silicon
+    method: fit of single-photon loss vs Nb2O5 regrowth time using measured oxide thickness and simulated participations
+      (time-independent component if assigned to Si)
+    source: {kind: text, location: loss analysis (Fig. 5 fit)}
+    notes: time-independent loss F*tan d = 1.2e-7 attributable either to Si bulk or to the MS interface
+  - interface: metal_substrate
+    value: 0.00035
+    uncertainty: 3.0e-05
+    regime: single_photon
+    method: fit of single-photon loss vs Nb2O5 regrowth time using measured oxide thickness and simulated participations
+      (time-independent component if assigned to MS)
+    source: {kind: text, location: loss analysis (Fig. 5 fit)}
+    notes: alternative attribution of the same time-independent component
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

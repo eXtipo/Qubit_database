@@ -9434,10 +9434,11 @@
   - arxiv-search-2
   - loss-tangents
   relevance: likely
-  status: todo
+  status: done
   arxiv: '0810.1976'
   kind: experiment
   priority: 3
+  record: cicak2009_vacuum
 - id: '1004.4323'
   title: High-Fidelity Readout in Circuit Quantum Electrodynamics Using the Jaynes-Cummings Nonlinearity
   year: 2010
@@ -12872,7 +12873,8 @@
   arxiv: '2012.10761'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: verjauw2021_investigation
 - id: '2108.08894'
   title: Measurement of the Low-temperature Loss Tangent of High-resistivity Silicon with a High Q-factor
     Superconducting Resonator
@@ -12906,7 +12908,8 @@
   arxiv: '0908.2948'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: paik2010_reducing
 - id: '0910.5252'
   title: Low-loss superconducting resonant circuits using vacuum-gap-based microwave components
   type: preprint
@@ -12916,7 +12919,8 @@
   arxiv: '0910.5252'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: cicak2010_low
 - id: '2012.07604'
   title: Localization and mitigation of loss in niobium superconducting circuits
   type: preprint
@@ -12926,4 +12930,5 @@
   arxiv: '2012.07604'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: loss attributed only as relative percentages per interface; no tan delta values

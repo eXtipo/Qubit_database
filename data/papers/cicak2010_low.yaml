@@ -1,0 +1,59 @@
+paper:
+  key: cicak2010_low
+  title: Low-loss superconducting resonant circuits using vacuum-gap-based microwave components
+  authors:
+  - Katarina Cicak
+  - Dale Li
+  - Joshua A. Strong
+  - Michael S. Allman
+  - Fabio Altomare
+  - Adam J. Sirois
+  - Jed D. Whittaker
+  - John D. Teufel
+  - Raymond W. Simmonds
+  year: 2010
+  journal: Applied Physics Letters
+  publication_date: 2010-03-04
+  arxiv: '0910.5252'
+  arxiv_date: 2009-10-27
+  doi: 10.1063/1.3304168
+  institutions:
+  - NIST Boulder
+  - University of Colorado Boulder
+  purpose:
+  - materials
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1). Sources: results (Fig. 4d). Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: VGC
+  description: Lumped LC resonators and a phase qubit on sapphire using vacuum-gap capacitors and crossovers
+  materials: {substrate: sapphire}
+  environment: {}
+  qubits:
+  - id: Q
+    type: phase
+    tunable: true
+    source: {kind: text, location: results (Fig. 4d)}
+    coherence:
+    - quantity: T1
+      value_us: 0.17
+      stat: single
+      notes: '"energy relaxation time of ~170 ns" for the VGC-based phase qubit'
+      source: {kind: text, location: results (Fig. 4d)}
+  loss_tangents:
+  - interface: device_effective
+    value: 3.0e-05
+    stat: typical
+    regime: single_photon
+    material: vacuum-gap capacitor resonators
+    method: LC resonator internal Q in the single-photon limit
+    source: {kind: text, location: results (Fig. 4c)}
+    notes: '"tan(d) ~ 3e-5", within a factor 1.5 of an IDC device'
+  gates: []
+  readout: []
+  resonators: []
