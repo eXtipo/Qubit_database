@@ -5802,10 +5802,11 @@
   - Papers
   - loss-tangents
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1908.02606'
   kind: experiment
   priority: 4
+  record: niepce2020_geometric
 - id: '2508.10990'
   title: Generation of frequency-bin-encoded dual-rail cluster states via time-frequency multiplexing
     of microwave photonic qubits
@@ -6803,10 +6804,11 @@
   - Papers
   - loss-tangents
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1010.6063'
   kind: experiment
   priority: 7
+  record: sage2011_study
 - id: 10.1103/physrevlett.95.210503
   title: Decoherence in Josephson Qubits from Dielectric Loss
   year: 2005
@@ -7001,10 +7003,11 @@
   - Papers
   - loss-tangents
   relevance: likely
-  status: todo
+  status: done
   arxiv: '0802.4457'
   kind: experiment
   priority: 4
+  record: gao2008_experimental
 - id: 10.1103/physrevapplied.20.024045
   title: Characterization of Microwave Loss Using Multimode Superconducting Resonators
   year: 2023
@@ -9508,10 +9511,11 @@
   - arxiv-search-2
   - loss-tangents
   relevance: likely
-  status: todo
+  status: skip
   arxiv: '1407.0985'
   kind: experiment
   priority: 3
+  reason: tan delta table commented out of the source; values only in figures
 - id: '1510.05957'
   title: Loss mechanisms in superconducting thin film microwave resonators
   year: 2015
@@ -9571,10 +9575,11 @@
   - arxiv-search-2
   - loss-tangents
   relevance: likely
-  status: todo
+  status: done
   arxiv: '1909.07428'
   kind: experiment
   priority: 3
+  record: mcrae2020_dielectric
 - id: '2009.01167'
   title: Control and readout of a superconducting qubit using a photonic link
   year: 2020

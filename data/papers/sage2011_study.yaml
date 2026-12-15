@@ -1,0 +1,215 @@
+paper:
+  key: sage2011_study
+  title: Study of loss in superconducting coplanar waveguide resonators
+  authors:
+  - Jeremy M. Sage
+  - Vladimir Bolkhovsky
+  - William D. Oliver
+  - Benjamin Turek
+  - Paul B. Welander
+  year: 2011
+  journal: Journal of Applied Physics
+  publication_date: 2011-03-24
+  arxiv: '1010.6063'
+  arxiv_date: 2010-10-28
+  doi: 10.1063/1.3552890
+  institutions:
+  - MIT Lincoln Laboratory
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 9 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: Nb_poly_wetSiO2_Si
+  description: Nb (poly) CPW resonators on "wet" SiO2/Si
+  materials: {substrate: silicon, base_metal: Nb, base_metal_detail: polycrystalline, substrate_detail: '"wet" SiO2/Si
+      (oxide on Si)'}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 2.4e-05
+    regime: low_power_limit
+    condition: centre width W = 10 um
+    method: TLS-model fit of Q vs power and temperature (tan d_eff = V_f / Q_d^0)
+    source: {kind: table, location: Table II (fit values of tan d_eff)}
+    notes: effective (filling-weighted) TLS loss tangent of the resonator
+  - interface: device_effective
+    value: 5.7e-05
+    regime: low_power_limit
+    condition: centre width W = 3 um
+    method: TLS-model fit of Q vs power and temperature (tan d_eff = V_f / Q_d^0)
+    source: {kind: table, location: Table II (fit values of tan d_eff)}
+    notes: effective (filling-weighted) TLS loss tangent of the resonator
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: Nb_poly_Si
+  description: Nb (poly) CPW resonators on Si
+  materials: {substrate: silicon, base_metal: Nb, base_metal_detail: polycrystalline}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 1.5e-05
+    regime: low_power_limit
+    condition: centre width W = 10 um
+    method: TLS-model fit of Q vs power and temperature (tan d_eff = V_f / Q_d^0)
+    source: {kind: table, location: Table II (fit values of tan d_eff)}
+    notes: effective (filling-weighted) TLS loss tangent of the resonator
+  - interface: device_effective
+    value: 3.7e-05
+    regime: low_power_limit
+    condition: centre width W = 3 um
+    method: TLS-model fit of Q vs power and temperature (tan d_eff = V_f / Q_d^0)
+    source: {kind: table, location: Table II (fit values of tan d_eff)}
+    notes: effective (filling-weighted) TLS loss tangent of the resonator
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: Nb_poly_Sapphire
+  description: Nb (poly) CPW resonators on Sapphire
+  materials: {substrate: sapphire, base_metal: Nb, base_metal_detail: polycrystalline}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 1.8e-05
+    regime: low_power_limit
+    condition: centre width W = 10 um
+    method: TLS-model fit of Q vs power and temperature (tan d_eff = V_f / Q_d^0)
+    source: {kind: table, location: Table II (fit values of tan d_eff)}
+    notes: effective (filling-weighted) TLS loss tangent of the resonator
+  - interface: device_effective
+    value: 2.3e-05
+    regime: low_power_limit
+    condition: centre width W = 3 um
+    method: TLS-model fit of Q vs power and temperature (tan d_eff = V_f / Q_d^0)
+    source: {kind: table, location: Table II (fit values of tan d_eff)}
+    notes: effective (filling-weighted) TLS loss tangent of the resonator
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: Al_poly_drySiO2_Si
+  description: Al (poly) CPW resonators on "dry" SiO2/Si
+  materials: {substrate: silicon, base_metal: Al, base_metal_detail: polycrystalline, substrate_detail: '"dry" SiO2/Si
+      (oxide on Si)'}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 2.0e-05
+    regime: low_power_limit
+    condition: centre width W = 10 um
+    method: TLS-model fit of Q vs power and temperature (tan d_eff = V_f / Q_d^0)
+    source: {kind: table, location: Table II (fit values of tan d_eff)}
+    notes: effective (filling-weighted) TLS loss tangent of the resonator
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: Al_poly_Si
+  description: Al (poly) CPW resonators on Si
+  materials: {substrate: silicon, base_metal: Al, base_metal_detail: polycrystalline}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 1.5e-06
+    regime: low_power_limit
+    condition: centre width W = 10 um
+    method: TLS-model fit of Q vs power and temperature (tan d_eff = V_f / Q_d^0)
+    source: {kind: table, location: Table II (fit values of tan d_eff)}
+    notes: effective (filling-weighted) TLS loss tangent of the resonator
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: Al_poly_Sapphire
+  description: Al (poly) CPW resonators on Sapphire
+  materials: {substrate: sapphire, base_metal: Al, base_metal_detail: polycrystalline}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 1.6e-06
+    regime: low_power_limit
+    condition: centre width W = 10 um
+    method: TLS-model fit of Q vs power and temperature (tan d_eff = V_f / Q_d^0)
+    source: {kind: table, location: Table II (fit values of tan d_eff)}
+    notes: effective (filling-weighted) TLS loss tangent of the resonator
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: Al_epi_Sapphire
+  description: Al (epi) CPW resonators on Sapphire
+  materials: {substrate: sapphire, base_metal: Al, base_metal_detail: epitaxial}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 1.8e-06
+    regime: low_power_limit
+    condition: centre width W = 10 um
+    method: TLS-model fit of Q vs power and temperature (tan d_eff = V_f / Q_d^0)
+    source: {kind: table, location: Table II (fit values of tan d_eff)}
+    notes: effective (filling-weighted) TLS loss tangent of the resonator
+  - interface: device_effective
+    value: 6.5e-06
+    regime: low_power_limit
+    condition: centre width W = 3 um
+    method: TLS-model fit of Q vs power and temperature (tan d_eff = V_f / Q_d^0)
+    source: {kind: table, location: Table II (fit values of tan d_eff)}
+    notes: effective (filling-weighted) TLS loss tangent of the resonator
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: Re_epi_Sapphire
+  description: Re (epi) CPW resonators on Sapphire
+  materials: {substrate: sapphire, base_metal: Re, base_metal_detail: epitaxial}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 1.8e-06
+    regime: low_power_limit
+    condition: centre width W = 10 um
+    method: TLS-model fit of Q vs power and temperature (tan d_eff = V_f / Q_d^0)
+    source: {kind: table, location: Table II (fit values of tan d_eff)}
+    notes: effective (filling-weighted) TLS loss tangent of the resonator
+  - interface: device_effective
+    value: 3.3e-06
+    regime: low_power_limit
+    condition: centre width W = 3 um
+    method: TLS-model fit of Q vs power and temperature (tan d_eff = V_f / Q_d^0)
+    source: {kind: table, location: Table II (fit values of tan d_eff)}
+    notes: effective (filling-weighted) TLS loss tangent of the resonator
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: TiN_poly_Si
+  description: TiN (poly) CPW resonators on Si
+  materials: {substrate: silicon, base_metal: TiN, base_metal_detail: polycrystalline}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 9.6e-07
+    regime: low_power_limit
+    condition: centre width W = 10 um
+    method: TLS-model fit of Q vs power and temperature (tan d_eff = V_f / Q_d^0)
+    source: {kind: table, location: Table II (fit values of tan d_eff)}
+    notes: effective (filling-weighted) TLS loss tangent of the resonator
+  - interface: device_effective
+    value: 3.0e-06
+    regime: low_power_limit
+    condition: centre width W = 3 um
+    method: TLS-model fit of Q vs power and temperature (tan d_eff = V_f / Q_d^0)
+    source: {kind: table, location: Table II (fit values of tan d_eff)}
+    notes: effective (filling-weighted) TLS loss tangent of the resonator
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

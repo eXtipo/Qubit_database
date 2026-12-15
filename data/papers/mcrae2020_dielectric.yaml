@@ -1,0 +1,48 @@
+paper:
+  key: mcrae2020_dielectric
+  title: Dielectric loss extraction for superconducting microwave resonators
+  authors:
+  - C. R. H. McRae
+  - R. E. Lake
+  - J. L. Long
+  - M. Bal
+  - X. Wu
+  - B. Jugdersuren
+  - T. H. Metcalf
+  - X. Liu
+  - D. P. Pappas
+  year: 2020
+  journal: Applied Physics Letters
+  publication_date: 2020-05-14
+  arxiv: '1909.07428'
+  arxiv_date: 2019-09-16
+  doi: 10.1063/5.0004622
+  institutions:
+  - NIST Boulder
+  - University of Colorado Boulder
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: trilayer
+  description: Resonators (LE parallel-plate, LE interdigitated, CPW) fabricated from a sputtered Al/Al2O3/Al trilayer
+    (50/50/50 nm)
+  materials: {base_metal: Al, deposition: sputtering}
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 0.001
+    regime: low_power_limit
+    material: sputtered Al2O3 (50 nm, incl. its interfaces)
+    method: dielectric loss extraction combining PPC, IDC and CPW resonators to remove inductor loss
+    source: {kind: text, location: results}
+    notes: single-resonator estimate F*tan d = 9.20e-4; extracted inductor loss F_L tan d_L = 1.12e-5
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
