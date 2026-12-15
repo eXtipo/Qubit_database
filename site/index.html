@@ -143,7 +143,7 @@ const METRICS = {
   tls_loss:{l:"Resonator TLS loss Fδ",u:"",low:true},
   tan_delta:{l:"Material / interface loss tangent tan δ",u:"",low:true}
 };
-const FACETS = [["qt","Qubit type"],["base_metal","Base metal"],["substrate","Substrate"],["env_architecture","Architecture"],["deposition","Deposition"],["st","Statistic"]];
+const FACETS = [["qt","Qubit type"],["base_metal","Base metal"],["substrate","Substrate"],["env_architecture","Architecture"],["deposition","Deposition"],["st","Statistic"],["interface","Interface (loss tangents)"]];
 const SYMBOLS = ["circle","square","diamond","triangle-up","x","cross","triangle-down","star"];
 const LABELS = {qubit_id:"Qubit",subtype:"Subtype",frequency_GHz:"Frequency (GHz)",uncertainty_us:"Uncertainty (µs)",n_qubits:"Qubits averaged",n_pulses:"π pulses",tphi_from:"Tφ derived from",time_averaged:"Time averaged",duration_h:"Duration (h)",from_range:"From a range",range_low_us:"Range low (µs)",range_high_us:"Range high (µs)",notes:"Notes",interface:"Interface",material:"Material",condition:"Condition",regime:"Power regime",interface_thickness_nm:"Assumed interface thickness (nm)",interface_permittivity:"Assumed permittivity",normalization:"Normalization",n_devices:"Devices in fit",T1_us:"T1 (µs)",name:"Gate",qubits:"Qubits",fidelity:"Fidelity",uncertainty:"Uncertainty",n_gates:"Gates per Clifford",per_clifford:"Per Clifford",method:"Method",duration_ns:"Duration (ns)",mechanism:"Mechanism",coupler:"Coupler",leakage:"Leakage",simultaneous:"Simultaneous",coherence_limit_reported:"Coherence limit (reported)",coherence_limit_error:"Coherence-limit error",coherence_limit_basis:"Limit basis",error_over_limit:"Error / limit",definition:"Fidelity definition",amplifier:"Amplifier",multiplexed:"Multiplexed",qnd_fidelity:"QND fidelity",id:"Resonator",geometry:"Geometry",Qi_low_power:"Qi low power",n_photon_low:"Photons (low)",Qi_high_power:"Qi high power",Qc:"Qc",tls_loss:"TLS loss Fδ",center_width_um:"Centre width (µm)",gap_um:"Gap (µm)",n_resonators:"Resonators",temperature_mK:"Temperature (mK)",fit_method:"Fit method",
   device_id:"Device",n_qubits_on_chip:"Qubits on chip",substrate:"Substrate",substrate_detail:"Substrate detail",substrate_treatment:"Substrate treatment",base_metal:"Base metal",base_metal_detail:"Metal detail",base_thickness_nm:"Thickness (nm)",deposition:"Deposition",deposition_temperature_C:"Deposition T (°C)",etch:"Etch",junction_material:"Junction",junction_style:"Junction style",junction_oxidation:"Oxidation",junction_detail:"Junction detail",superinductor:"Superinductor",airbridges:"Airbridges",encapsulation:"Encapsulation",surface_treatment:"Surface treatment",fab_notes:"Fab notes",env_architecture:"Architecture",env_packaging:"Packaging",env_purcell_filter:"Purcell filter",env_mxc_temperature_mK:"Mixing chamber (mK)",env_ir_shielding:"IR shielding",env_magnetic_shielding:"Magnetic shielding",env_notes:"Environment notes"};
@@ -208,7 +208,7 @@ function headline(m,M){
   if (!timed.length){ $("finding").textContent = `${M.l}: no values match these filters`; return; }
   const best = timed.reduce((a,b)=> (M.low ? b.v<a.v : b.v>a.v) ? b : a);
   const first = timed.reduce((a,b)=> (b.ta??b.tp)<(a.ta??a.tp) ? b : a);
-  $("finding").textContent = `${M.l}: best ${fmt(best.v,m)} (${D[best.d].label}, ${pretty(best.qt)})` + (first!==best ? `, earliest ${fmt(first.v,m)} in ${Math.floor(first.ta??first.tp)}` : "");
+  $("finding").textContent = `${M.l}: best ${fmt(best.v,m)} (${D[best.d].label}${best.qt?", "+pretty(best.qt):best.interface?", "+pretty(best.interface):""})` + (first!==best ? `, earliest ${fmt(first.v,m)} in ${Math.floor(first.ta??first.tp)}` : "");
 }
 
 function groups(key){
@@ -229,7 +229,9 @@ function drawPlot(m,M){
     leg.push({hk, label:`${pretty(g)} (${pts.length})`, sym:isOther?"open":SYMBOLS[k%8], color:isOther?mute:pal[k%8]});
     if (hidden.has(hk)) continue;
     traces.push({type:"scatter",mode:"markers",name:`${pretty(g)} (${pts.length})`,x:pts.map(tx),y:pts.map(p=>p.v),customdata:pts.map(p=>p.i),
-      text:pts.map(p=>`<b>${esc(D[p.d].label)}</b><br>${esc(fmt(p.v,m))} · ${esc(pretty(p.st))}<br>${esc(pretty(p.qt))}${p.qubit_id||p.name||p.id?" · "+esc(p.qubit_id||p.name||p.id):""}<br>${esc(pretty(D[p.d].base_metal))} on ${esc(pretty(D[p.d].substrate))}`),
+      text:pts.map(p=>{ const d=D[p.d], what=p.qt?pretty(p.qt):p.interface?pretty(p.interface)+(p.material?" · "+p.material:""):"", tag=p.qubit_id||p.name||p.id||p.condition;
+        const mat=[d.base_metal&&pretty(d.base_metal), d.substrate&&"on "+pretty(d.substrate)].filter(Boolean).join(" ");
+        return `<b>${esc(d.label)}</b><br>${esc(fmt(p.v,m))} · ${esc(pretty(p.st))}`+(what||tag?`<br>${esc(what)}${what&&tag?" · ":""}${esc(tag||"")}`:"")+(mat?`<br>${esc(mat)}`:""); }),
       hovertemplate:"%{text}<extra></extra>",
       marker:{size:9,symbol:isOther?"circle-open":SYMBOLS[k%8],color:isOther?mute:pal[k%8],opacity:.85,line:{width:isOther?1.2:.8,color:isOther?mute:bg}}});
   }
@@ -295,6 +297,7 @@ function drawFacets(B){
     const n={}; B.filter(p=>passes(p,k)).forEach(p=>{ const g=String(val(p,k)); n[g]=(n[g]||0)+1; });
     off[k].forEach(g=>{ if(!(g in n)) n[g]=0; });
     const keys=Object.keys(n).sort((a,b)=>n[b]-n[a]||a.localeCompare(b));
+    if (keys.length<=1 && (keys[0]===undefined || keys[0]==="undefined")) return; // facet not applicable to this metric
     const f=document.createElement("div"); f.className="facet";
     const h=document.createElement("header"); const b=document.createElement("b"); b.textContent=label; h.append(b);
     const sp=document.createElement("span");
@@ -335,7 +338,7 @@ function select(i){
   const add=(tag,cls,text)=>{ const e=document.createElement(tag); if(cls)e.className=cls; e.textContent=text; card.append(e); return e; };
   add("div","sub",M.l + (p.qubit_id||p.name||p.id ? " · "+(p.qubit_id||p.name||p.id) : ""));
   add("div","big",fmt(p.v,m));
-  add("div","sub",`${pretty(p.st)} · ${pretty(p.qt)}${p.f?` · ${p.f} GHz`:""}`);
+  add("div","sub",`${pretty(p.st)}${p.qt?` · ${pretty(p.qt)}`:""}${p.interface?` · ${pretty(p.interface)}`:""}${p.f?` · ${p.f} GHz`:""}`);
   add("div","ttl",d.title||d.paper_key);
   add("div","sub",`${d.label}${d.year?"":""} · ${(d.institutions||"").split(";").join("; ")}`);
   const ln=document.createElement("div"); ln.className="links";
