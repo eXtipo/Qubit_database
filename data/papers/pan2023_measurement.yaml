@@ -1,0 +1,53 @@
+paper:
+  key: pan2023_measurement
+  title: Measurement of Dielectric Loss in Silicon Nitride at Centimeter and Millimeter Wavelengths
+  authors:
+  - Z. Pan
+  - P. S. Barry
+  - T. Cecil
+  - C. Albert
+  - A. N. Bender
+  - C. L. Chang
+  - R. Gualtieri
+  - J. Hood
+  - J. Li
+  - J. Zhang
+  - M. Lisovenko
+  - V. Novosad
+  - G. Wang
+  - V. Yefremenko
+  year: 2023
+  journal: IEEE Transactions on Applied Superconductivity
+  arxiv: '2304.01103'
+  arxiv_date: 2023-04-03
+  doi: 10.1109/tasc.2023.3264953
+  institutions:
+  - Argonne National Laboratory
+  - Cardiff University
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: SiN_microstrip
+  description: Al/Nb microstrip and lumped resonators with 500 nm CVD SiNx dielectric (275 C, SiH4 + N2) over a
+    300 nm Nb ground plane
+  materials: {}
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 0.002
+    uncertainty: 0.0002
+    regime: low_power_limit
+    material: SiNx (CVD, 275 C, 500 nm)
+    method: TLS fit of resonator f(T) and Q(P) near 1 GHz (delta_TLS^0)
+    source: {kind: text, location: ~1 GHz resonator results}
+    notes: mm-wave (150 GHz) loss tangent ~4e-3; second GHz method gives >~1e-3
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

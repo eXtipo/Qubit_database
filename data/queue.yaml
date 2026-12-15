@@ -13015,7 +13015,8 @@
   arxiv: '1203.5112'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: vissers2012_identifying
 - id: '1312.7362'
   title: Characterization of low-temperature microwave loss of thin aluminum oxide formed by plasma oxidation
   type: preprint
@@ -13037,7 +13038,8 @@
   arxiv: '1403.2078'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: arzeo2014_microwave
 - id: '1712.08706'
   title: Thin film metrology and microwave loss characterization of indium and aluminum/indium superconducting
     planar resonators
@@ -13048,7 +13050,8 @@
   arxiv: '1712.08706'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: mcrae2018_thin
 - id: '1909.04720'
   title: Intrinsic Photon Loss at the Interface of Superconducting Devices
   type: preprint
@@ -13058,7 +13061,8 @@
   arxiv: '1909.04720'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: 'theory: calculated intrinsic interface loss'
 - id: '2009.10101'
   title: Cryogenic microwave loss in epitaxial Al/GaAs/Al trilayers for superconducting circuits
   type: preprint
@@ -13091,7 +13095,8 @@
   arxiv: '2108.13352'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: F*delta only in figures (cites Romanenko delta0 = 0.08)
 - id: '2201.01776'
   title: Nitrogen Plasma Passivated Niobium Resonators for Superconducting Quantum Circuits
   type: preprint
@@ -13101,7 +13106,8 @@
   arxiv: '2201.01776'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: zheng2022_nitrogen
 - id: '2302.12916'
   title: Millikelvin measurements of permittivity and loss tangent of lithium niobate
   type: preprint
@@ -13111,7 +13117,8 @@
   arxiv: '2302.12916'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: zorzetti2023_millikelvin
 - id: '2302.14113'
   title: Engineering of Niobium Surfaces Through Accelerated Neutral Atom Beam Technology For Quantum
     Applications
@@ -13122,7 +13129,8 @@
   arxiv: '2302.14113'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: ANAB Nb surface materials study; no measured microwave loss (quotes Verjauw)
 - id: '2304.01103'
   title: Measurement of Dielectric Loss in Silicon Nitride at Centimeter and Millimeter Wavelengths
   type: preprint
@@ -13132,7 +13140,8 @@
   arxiv: '2304.01103'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: pan2023_measurement
 - id: '2312.13504'
   title: Annealing reduces Si$_3$N$_4$ microwave-frequency dielectric loss in superconducting resonators
   type: preprint
@@ -13142,7 +13151,8 @@
   arxiv: '2312.13504'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: mittal2024_annealing
 - id: '2403.03534'
   title: Characterization of the low electric field and zero-temperature two-level-system loss in hydrogenated
     amorphous silicon

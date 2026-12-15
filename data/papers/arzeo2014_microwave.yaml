@@ -1,0 +1,86 @@
+paper:
+  key: arzeo2014_microwave
+  title: Microwave dielectric losses at millikelvin temperatures of substrates suitable for High critical Temperature
+    Superconductors epitaxial growth
+  authors:
+  - Marco Arzeo
+  - Floriana Lombardi
+  - Thilo Bauch
+  year: 2014
+  arxiv: '1403.2078'
+  arxiv_date: 2014-03-09
+  institutions:
+  - Chalmers University of Technology
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 4 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: MgO
+  description: 200 nm UHV-sputtered Nb CPW resonators on polished, annealed MgO substrate
+  materials: {substrate: 'other:MgO', base_metal: Nb, base_thickness_nm: 200, deposition: sputtering}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 0.00033
+    regime: low_power_limit
+    material: MgO substrate (TLS)
+    method: F*alpha_TLS from power/temperature dependence of Qi (eqs. 1,2)
+    source: {kind: table, location: Table I (F alpha_TLS and tan delta_L by substrate)}
+    notes: 'other fits: 0.00055 (eq. 3), 0.00049 (eq. 4)'
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: LAO
+  description: 200 nm UHV-sputtered Nb CPW resonators on polished, annealed LAO substrate
+  materials: {substrate: 'other:LAO', base_metal: Nb, base_thickness_nm: 200, deposition: sputtering}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 1.8e-05
+    regime: low_power_limit
+    material: LAO substrate (TLS)
+    method: F*alpha_TLS from power/temperature dependence of Qi (eqs. 1,2)
+    source: {kind: table, location: Table I (F alpha_TLS and tan delta_L by substrate)}
+    notes: 'other fits: 2.5e-05 (eq. 4)'
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: LSAT
+  description: 200 nm UHV-sputtered Nb CPW resonators on polished, annealed LSAT substrate
+  materials: {substrate: 'other:LSAT', base_metal: Nb, base_thickness_nm: 200, deposition: sputtering}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 3.4e-05
+    regime: low_power_limit
+    material: LSAT substrate (TLS)
+    method: F*alpha_TLS from power/temperature dependence of Qi (eqs. 1,2)
+    source: {kind: table, location: Table I (F alpha_TLS and tan delta_L by substrate)}
+    notes: 'other fits: 4.6e-05 (eq. 3), 4.6e-05 (eq. 4)'
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: sapphire
+  description: 200 nm UHV-sputtered Nb CPW resonators on polished, annealed sapphire substrate
+  materials: {substrate: sapphire, base_metal: Nb, base_thickness_nm: 200, deposition: sputtering}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 7.9e-06
+    regime: low_power_limit
+    material: sapphire substrate (TLS)
+    method: F*alpha_TLS from power/temperature dependence of Qi (eqs. 1,2)
+    source: {kind: table, location: Table I (F alpha_TLS and tan delta_L by substrate)}
+    notes: 'other fits: 4.8e-06 (eq. 3), 1.4e-05 (eq. 4)'
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

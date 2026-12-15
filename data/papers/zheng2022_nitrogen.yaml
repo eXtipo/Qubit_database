@@ -1,0 +1,85 @@
+paper:
+  key: zheng2022_nitrogen
+  title: Nitrogen plasma passivated niobium resonators for superconducting quantum circuits
+  authors:
+  - K. Zheng
+  - D. Kowsari
+  - N. J. Thobaben
+  - X. Du
+  - X. Song
+  - S. Ran
+  - E. A. Henriksen
+  - D. S. Wisbey
+  - K. W. Murch
+  year: 2022
+  journal: Applied Physics Letters
+  publication_date: 2022-03-11
+  arxiv: '2201.01776'
+  arxiv_date: 2022-01-05
+  doi: 10.1063/5.0082755
+  institutions:
+  - Washington University in St. Louis
+  - Saint Louis University
+  purpose:
+  - materials
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: untreated
+  description: Nb CPW resonators (untreated native oxide)
+  materials: {base_metal: Nb}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 1.2499999999999999e-06
+    uncertainty: 1.5e-07
+    stat: mean
+    regime: low_power_limit
+    condition: 3 um centre strip, untreated
+    method: average filling-factor-adjusted TLS loss F*delta_TLS
+    source: {kind: text, location: results}
+  - interface: device_effective
+    value: 4.5999999999999994e-07
+    uncertainty: 1.0e-07
+    stat: mean
+    regime: low_power_limit
+    condition: 20 um centre strip, untreated
+    method: average filling-factor-adjusted TLS loss F*delta_TLS
+    source: {kind: text, location: results}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: passivated
+  description: Nb CPW resonators (nitrogen-plasma passivated surface)
+  materials:
+    base_metal: Nb
+    surface_treatment:
+    - other:RF nitrogen plasma passivation
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 2.9e-07
+    uncertainty: 5.0e-08
+    stat: mean
+    regime: low_power_limit
+    condition: 3 um centre strip, N-plasma passivated
+    method: average filling-factor-adjusted TLS loss F*delta_TLS
+    source: {kind: text, location: results}
+  - interface: device_effective
+    value: 1.0e-07
+    uncertainty: 3.0e-08
+    stat: mean
+    regime: low_power_limit
+    condition: 20 um centre strip, N-plasma passivated
+    method: average filling-factor-adjusted TLS loss F*delta_TLS
+    source: {kind: text, location: results}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

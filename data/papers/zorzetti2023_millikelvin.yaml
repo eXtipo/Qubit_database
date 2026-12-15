@@ -1,0 +1,53 @@
+paper:
+  key: zorzetti2023_millikelvin
+  title: Millikelvin measurements of permittivity and loss tangent of lithium niobate
+  authors:
+  - Silvia Zorzetti
+  - Changqing Wang
+  - Ivan Gonin
+  - Sergey Kazakov
+  - Timergali Khabiboulline
+  - Alexander Romanenko
+  - Vyacheslav P. Yakovlev
+  - Anna Grassellino
+  year: 2023
+  journal: Physical Review B
+  publication_date: 2023-06-15
+  arxiv: '2302.12916'
+  arxiv_date: 2023-02-24
+  doi: 10.1103/physrevb.107.l220302
+  institutions:
+  - Fermi National Accelerator Laboratory
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: LN_SRF
+  description: 6 mm cube of lithium niobate in a 7 GHz SRF cavity (TE01 / TM01 modes) for anisotropic permittivity
+    and loss
+  materials: {}
+  environment: {architecture: 3d_cavity}
+  loss_tangents:
+  - interface: bulk_material
+    value: 1.73e-05
+    regime: unspecified
+    material: LiNbO3 (perpendicular to c-axis)
+    temperature_mK: 50
+    method: SRF cavity resonant method, TE01/TM01 participation inversion
+    source: {kind: text, location: results}
+  - interface: bulk_material
+    value: 1.28e-05
+    regime: unspecified
+    material: LiNbO3 (parallel to c-axis)
+    temperature_mK: 50
+    method: SRF cavity resonant method, TE01/TM01 participation inversion
+    source: {kind: text, location: results}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
