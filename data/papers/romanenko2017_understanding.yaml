@@ -1,0 +1,41 @@
+paper:
+  key: romanenko2017_understanding
+  title: Understanding Quality Factor Degradation in Superconducting Niobium Cavities at Low Microwave Field Amplitudes
+  authors:
+  - A. Romanenko
+  - D. I. Schuster
+  year: 2017
+  journal: Physical Review Letters
+  publication_date: 2017-12-28
+  arxiv: '1705.05982'
+  arxiv_date: 2017-05-17
+  doi: 10.1103/physrevlett.119.264801
+  institutions:
+  - Fermi National Accelerator Laboratory
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: Nb_SRF_1p3
+  description: 1.3 GHz bulk Nb SRF cavities with various surface treatments, measured at low fields
+  materials: {base_metal: Nb, base_metal_detail: bulk Nb SRF cavity}
+  environment: {architecture: 3d_cavity}
+  loss_tangents:
+  - interface: metal_air
+    value: 0.01
+    stat: typical
+    regime: low_power_limit
+    material: native Nb oxide
+    method: saturation-level Q ~ 3e10 attributed to TLS (F*delta ~ 3e-11) divided by participation of ~5 nm oxide
+    source: {kind: text, location: discussion}
+    notes: order-of-magnitude estimate "~1e-2"
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
