@@ -73,3 +73,12 @@ devices:
   gates: []
   readout: []
   resonators: []
+  loss_tangents:
+  - interface: device_effective
+    value: 1.5e-06
+    stat: best
+    regime: unspecified
+    material: fluxonium total capacitance (TiAlN superinductor devices)
+    method: qubit T1 analysis across devices
+    source: {kind: text, location: abstract / results}
+    notes: '"typical value around ~1.5-4e-6 in the weak-disorder limit" (lower end entered)'

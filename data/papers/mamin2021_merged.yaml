@@ -176,6 +176,15 @@ devices:
       time_averaged: true
       source: {kind: table, location: Table II}
     notes: junction area 1.9 µm², EJ/EC = 24; table lists |α|/2π, stored negative (transmon)
+  loss_tangents:
+  - interface: junction_barrier
+    value: 5.0e-07
+    stat: worst
+    regime: unspecified
+    material: AlOx merged-element junction
+    method: from best measured mean qubit Q = 2.2e6 attributing loss to the junction
+    source: {kind: text, location: discussion}
+    notes: '"delta_JJ <~ 5e-7"'
 - id: unannealed
   description: MET qubits without junction anneal
   materials:

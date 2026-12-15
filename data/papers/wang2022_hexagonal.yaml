@@ -113,3 +113,31 @@ devices:
     stat: single
     source: {kind: text, location: 'main text, Fig. 2A'}
     notes: '''approximately 6e5'''
+  loss_tangents:
+  - interface: other:hBN parallel-plate dielectric
+    value: 6.7e-06
+    stat: worst
+    regime: single_photon
+    material: exfoliated hBN (NbSe2/hBN/NbSe2 PPC)
+    condition: PPC device 1
+    method: total resonator loss divided by hBN participation, attributing all loss to hBN
+    source: {kind: text, location: 'main text, hBN loss-tangent bound'}
+    notes: worst-case upper bound
+  - interface: other:hBN parallel-plate dielectric
+    value: 4.9999999999999996e-06
+    stat: worst
+    regime: single_photon
+    material: exfoliated hBN (NbSe2/hBN/NbSe2 PPC)
+    condition: PPC device 2
+    method: total resonator loss divided by hBN participation, attributing all loss to hBN
+    source: {kind: text, location: 'main text, hBN loss-tangent bound'}
+    notes: worst-case upper bound
+  - interface: other:hBN parallel-plate dielectric
+    value: 7.8e-06
+    stat: worst
+    regime: single_photon
+    material: exfoliated hBN (NbSe2/hBN/NbSe2 PPC)
+    condition: PPC device 3
+    method: total resonator loss divided by hBN participation, attributing all loss to hBN
+    source: {kind: text, location: 'main text, hBN loss-tangent bound'}
+    notes: worst-case upper bound

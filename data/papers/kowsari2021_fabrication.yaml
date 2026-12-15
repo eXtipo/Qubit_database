@@ -57,3 +57,12 @@ devices:
   qubits: []
   gates: []
   readout: []
+  loss_tangents:
+  - interface: device_effective
+    value: 1.5e-07
+    stat: best
+    regime: low_power_limit
+    condition: 2 um CPW gap, native Nb oxide removed
+    method: filling-factor-adjusted TLS loss F*delta_TLS from power-dependent fits
+    source: {kind: abstract, location: abstract}
+    notes: '"as low as 1.5e-7"'

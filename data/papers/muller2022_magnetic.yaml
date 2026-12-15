@@ -67,3 +67,10 @@ devices:
   qubits: []
   gates: []
   readout: []
+  loss_tangents:
+  - interface: device_effective
+    value: 3.6e-06
+    uncertainty: 1.0e-07
+    regime: low_power_limit
+    method: fit of Q_int vs photon number (F tan d_TLS^0)
+    source: {kind: text, location: results}

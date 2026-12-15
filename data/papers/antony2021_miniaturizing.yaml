@@ -64,6 +64,15 @@ devices:
       n_pulses: 1
       stat: single
       source: {kind: text, location: main text}
+  loss_tangents:
+  - interface: device_effective
+    value: 2.83e-05
+    stat: worst
+    regime: unspecified
+    material: NbSe2/hBN vdW parallel-plate capacitor
+    method: 1/T1 = omega_01 tan d, attributing all relaxation to the capacitor
+    source: {kind: text, location: results}
+    notes: upper bound for the vdW PPC; not the intrinsic hBN value
 - id: control
   description: Conventional coplanar transmon used for comparison
   environment: {architecture: 2d_planar}

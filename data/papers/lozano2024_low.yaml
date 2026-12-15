@@ -40,8 +40,8 @@ paper:
     by: claude
     date: 2026-12-11
     verified: false
-    notes: 'arXiv PDF (no LaTeX source). Transcribed 2 device(s): 3 resonator entries. Sources: Discussion; Results (resonator
-      measurements, Fig. 4). Interpretations and values not entered are noted in the field-level notes.'
+    notes: 'arXiv PDF (no LaTeX source). Transcribed 2 device(s): 3 resonator entries. Sources: Discussion; Results
+      (resonator measurements, Fig. 4). Interpretations and values not entered are noted in the field-level notes.'
 devices:
 - id: HF
   description: alpha-Ta CPW resonators on Si, post-fab HF clean (6 chips)
@@ -74,6 +74,55 @@ devices:
     source: {kind: text, location: 'Results (resonator measurements, Fig. 4)'}
     notes: chip-mean Qi,low ranges 1.0e6-2.5e6; chip-mean Qi,high 1.6-1.8e6 (holder A), 18-34e6 (holder B); values
       here are upper ends of chip-mean ranges
+  loss_tangents:
+  - interface: device_effective
+    value: 4.0e-07
+    uncertainty: 9.0e-08
+    stat: mean
+    regime: low_power_limit
+    condition: Ta deposited at 400 C, sample holder A
+    method: weighted mean F tan d0 from TLS fits of CPW resonators
+    source: {kind: table, location: Table 1 (weighted mean F tan d0)}
+  - interface: device_effective
+    value: 4.3999999999999997e-07
+    uncertainty: 1.5e-07
+    stat: mean
+    regime: low_power_limit
+    condition: Ta deposited at 400 C, sample holder B
+    method: weighted mean F tan d0 from TLS fits of CPW resonators
+    source: {kind: table, location: Table 1 (weighted mean F tan d0)}
+  - interface: device_effective
+    value: 4.0e-07
+    uncertainty: 1.4e-07
+    stat: mean
+    regime: low_power_limit
+    condition: Ta deposited at 450 C, sample holder A
+    method: weighted mean F tan d0 from TLS fits of CPW resonators
+    source: {kind: table, location: Table 1 (weighted mean F tan d0)}
+  - interface: device_effective
+    value: 2.8e-07
+    uncertainty: 1.0e-07
+    stat: mean
+    regime: low_power_limit
+    condition: Ta deposited at 450 C, sample holder B
+    method: weighted mean F tan d0 from TLS fits of CPW resonators
+    source: {kind: table, location: Table 1 (weighted mean F tan d0)}
+  - interface: device_effective
+    value: 3.5e-07
+    uncertainty: 9.0e-08
+    stat: mean
+    regime: low_power_limit
+    condition: Ta deposited at 500 C, sample holder A
+    method: weighted mean F tan d0 from TLS fits of CPW resonators
+    source: {kind: table, location: Table 1 (weighted mean F tan d0)}
+  - interface: device_effective
+    value: 3.6e-07
+    uncertainty: 7.0e-08
+    stat: mean
+    regime: low_power_limit
+    condition: Ta deposited at 500 C, sample holder B
+    method: weighted mean F tan d0 from TLS fits of CPW resonators
+    source: {kind: table, location: Table 1 (weighted mean F tan d0)}
 - id: reference
   description: alpha-Ta CPW resonators on Si, as fabricated (6 chips)
   materials:
@@ -97,3 +146,52 @@ devices:
     source: {kind: text, location: 'Results (resonator measurements, Fig. 4)'}
     notes: chip-mean Qi,low ranges 0.4e6-0.8e6; chip-mean Qi,high 0.8-2.0e6 (holder A), 24-28e6 (holder B); upper
       ends recorded
+  loss_tangents:
+  - interface: device_effective
+    value: 1.06e-06
+    uncertainty: 4.8e-07
+    stat: mean
+    regime: low_power_limit
+    condition: Ta deposited at 400 C, sample holder A
+    method: weighted mean F tan d0 from TLS fits of CPW resonators
+    source: {kind: table, location: Table 1 (weighted mean F tan d0)}
+  - interface: device_effective
+    value: 1.04e-06
+    uncertainty: 3.4000000000000003e-07
+    stat: mean
+    regime: low_power_limit
+    condition: Ta deposited at 400 C, sample holder B
+    method: weighted mean F tan d0 from TLS fits of CPW resonators
+    source: {kind: table, location: Table 1 (weighted mean F tan d0)}
+  - interface: device_effective
+    value: 1.06e-06
+    uncertainty: 2.3e-07
+    stat: mean
+    regime: low_power_limit
+    condition: Ta deposited at 450 C, sample holder A
+    method: weighted mean F tan d0 from TLS fits of CPW resonators
+    source: {kind: table, location: Table 1 (weighted mean F tan d0)}
+  - interface: device_effective
+    value: 1.1299999999999998e-06
+    uncertainty: 3.0e-07
+    stat: mean
+    regime: low_power_limit
+    condition: Ta deposited at 450 C, sample holder B
+    method: weighted mean F tan d0 from TLS fits of CPW resonators
+    source: {kind: table, location: Table 1 (weighted mean F tan d0)}
+  - interface: device_effective
+    value: 1.1399999999999999e-06
+    uncertainty: 2.0999999999999997e-07
+    stat: mean
+    regime: low_power_limit
+    condition: Ta deposited at 500 C, sample holder A
+    method: weighted mean F tan d0 from TLS fits of CPW resonators
+    source: {kind: table, location: Table 1 (weighted mean F tan d0)}
+  - interface: device_effective
+    value: 1.1299999999999998e-06
+    uncertainty: 2.0e-07
+    stat: mean
+    regime: low_power_limit
+    condition: Ta deposited at 500 C, sample holder B
+    method: weighted mean F tan d0 from TLS fits of CPW resonators
+    source: {kind: table, location: Table 1 (weighted mean F tan d0)}

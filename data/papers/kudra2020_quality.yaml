@@ -125,6 +125,16 @@ devices:
     stat: single
     source: {kind: table, location: Table I}
     notes: stub height 50 mm
+  loss_tangents:
+  - interface: metal_air
+    value: 0.0098
+    regime: low_power_limit
+    material: aluminium surface oxide
+    condition: cavity C10 after etching and annealing
+    interface_thickness_nm: 5
+    interface_permittivity: 10
+    method: F*delta_TLS from TLS fit of Qi vs photon number divided by simulated F = 3.6e-7
+    source: {kind: text, location: TLS analysis section}
 - id: Al_4N
   description: Coaxial stub-geometry 3D cavities machined from 4N aluminum
   materials:

@@ -1002,3 +1002,37 @@ devices:
       stat: best
       source: {kind: table, location: 'Extended Data Table: 8 qubits, higher background pressure'}
       n_pulses: 1
+- id: Ta2O5_resonators
+  description: Ta-on-Si resonators coated with 7 or 14 nm UHV-evaporated Ta2O5 (12 resonators, 3 chips)
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity Si, 4.9% HF strip, loaded within 15 min
+    base_metal: Ta
+    deposition: sputtering
+    deposition_temperature_C: 650
+    substrate_treatment:
+    - hf_dip
+    surface_treatment:
+    - ion_mill
+    - hf_dip
+    - anneal
+    fab_notes: 'AJA Orion 8 UHV sputtering with Ta gettering step; advanced surface processing: KOH/IPA + 4.9% HF
+      oxide strip (surface oxide 1.3 nm), then 250 °C 16 h UHV anneal to remove hydrogen; ambient exposure ≤ 2 h.
+      Standard (low-background-pressure) junction deposition.'
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 0.0032
+    uncertainty: 0.0001
+    regime: low_power_limit
+    material: Ta2O5 (7 nm, UHV evaporated)
+    method: SPR fit of Q_TLS,0 for Ta-on-Si resonators coated with UHV-evaporated Ta2O5
+    source: {kind: text, location: main text (Fig. 1a)}
+    notes: surface loss tangent grows linearly with oxide thickness, slope (4.5 +/- 0.2)e-4 /nm
+  - interface: deposited_dielectric
+    value: 0.0059
+    uncertainty: 0.0001
+    regime: low_power_limit
+    material: Ta2O5 (14 nm, UHV evaporated)
+    method: SPR fit of Q_TLS,0 for Ta-on-Si resonators coated with UHV-evaporated Ta2O5
+    source: {kind: text, location: main text (Fig. 1a)}

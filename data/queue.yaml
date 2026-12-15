@@ -12937,3 +12937,65 @@
   priority: 3
   status: skip
   reason: loss attributed only as relative percentages per interface; no tan delta values
+- id: '2402.17155'
+  title: Acceptor-induced bulk dielectric loss in superconducting circuits on silicon
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2402.17155'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1102.2917'
+  title: Single crystal silicon capacitors with low microwave loss in the single photon regime
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '1102.2917'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2110.03500'
+  title: 'Hydrogenated Amorphous Silicon Carbide: A Low-loss Deposited Dielectric for Microwave to Submillimeter
+    Wave Superconducting Circuits'
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2110.03500'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2603.13183'
+  title: Quantifying surface losses in superconducting aluminum microwave resonators
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2603.13183'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2011.08359'
+  title: Characterization of the Chemical and Electrical Properties of Defects at the Niobium-Silicon
+    Interface
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2011.08359'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2205.03528'
+  title: Titanium Nitride Film on Sapphire Substrate with Low Dielectric Loss for Superconducting Qubits
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2205.03528'
+  kind: experiment
+  priority: 3
+  status: todo

@@ -87,6 +87,16 @@ devices:
     stat: mean
     source: {kind: text, location: Conclusion}
     notes: resonators on the control chip (SU-8/thick In environment)
+  loss_tangents:
+  - interface: other:indium bump transition
+    value: 1.0e-07
+    stat: worst
+    regime: unspecified
+    material: indium bump bond
+    method: least-squares fit of resonator loss vs number of In transitions
+    source: {kind: text, location: results}
+    notes: bounded "< 1e-7 per indium transition" (fit 0.54 +/- 0.42e-7); control-chip reference resonators (1.03
+      +/- 0.23)e-6
 - id: planar_ref
   description: Planar transmon reference sample, same process
   materials:
