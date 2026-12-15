@@ -561,3 +561,32 @@ devices:
       stat: best
       source: {kind: table, location: 'Extended Data Table: 12 qubits'}
       n_pulses: 1
+- id: SiO2_coated_resonators
+  description: Ta-on-Si CPW and LE resonators coated with 14 nm deposited SiO2 to measure its TLS loss tangent
+  materials:
+    substrate: silicon
+    substrate_detail: high-purity Si
+    base_metal: Ta
+    deposition: sputtering
+    fab_notes: Ta capacitors/resonators as in Bland 2025 / Bahrami 2026; evaporated SiO2 tanδ = 4.1e-3 (14 nm, UHV)
+      vs 1.4e-2 for PECVD
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 0.0041
+    uncertainty: 0.0002
+    regime: low_power_limit
+    material: SiO2 (14 nm, UHV e-beam evaporated)
+    method: fit of Q_TLS,0 vs participation, subtracting Ta-on-Si surface loss (11.3 +/- 0.5)e-4
+    n_devices: 10
+    source: {kind: text, location: 'main text, SiO2 resonator loss (Fig. 1a)'}
+    notes: supplement also quotes (1.1 +/- 0.1)e-4 per 2.5 nm
+  - interface: deposited_dielectric
+    value: 0.014
+    uncertainty: 0.001
+    regime: low_power_limit
+    material: SiO2 (14 nm, high-vacuum deposition)
+    method: fit of Q_TLS,0 vs participation
+    n_devices: 4
+    source: {kind: text, location: 'main text, SiO2 resonator loss (Fig. 1a)'}
+    notes: main text says PECVD; supplement labels it HV chamber and quotes (4.9 +/- 0.4)e-4 per 2.5 nm

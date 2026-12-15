@@ -1466,3 +1466,33 @@ devices:
       stat: best
       source: {kind: table, location: Table S2 (12 qubits with drive lines)}
     notes: capacitor pitch 70 µm
+- id: Ta_on_Si_resonators
+  description: Ta-on-Si CPW and lumped-element resonators with varying surface participation ratio (loss-budget
+    study)
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    substrate_treatment:
+    - hf_dip
+    base_metal: Ta
+    base_metal_detail: α-Ta, UHV sputtered (2e-9 Torr base)
+    deposition: sputtering
+  environment: {}
+  loss_tangents:
+  - interface: surface_combined
+    value: 0.0011
+    uncertainty: 0.00018
+    regime: low_power_limit
+    condition: 0.3 nm SiOx on exposed Si
+    method: fit of Q_TLS,0 vs surface participation ratio (CPW resonators)
+    source: {kind: text, location: 'main text, resonator loss analysis'}
+    notes: similar to Ta-on-sapphire (Crowley 2023)
+  - interface: surface_combined
+    value: 0.00087
+    uncertainty: 6.0e-05
+    regime: low_power_limit
+    condition: 1.5 nm SiOx (after 65 days in air)
+    method: fit of Q_TLS,0 vs surface participation ratio (CPW resonators)
+    source: {kind: text, location: 'main text, resonator loss analysis'}
+    notes: SiOx inferred to be <10 % of surface loss; bulk-limited Q_TLS,0 lower bound 5.3e7 (no bulk saturation
+      observed)

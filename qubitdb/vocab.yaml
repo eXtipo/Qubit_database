@@ -208,3 +208,11 @@ resonator_geometry:
   trench_cpw: ["deep-etched cpw", "trenched cpw"]
   stripline: ["tripole stripline", "segmented stripline", "stripline resonator"]
   spiral: ["archimedean spiral", "asr", "spiral resonator"]
+loss_interface:
+  metal_air: [ma, metal-air, metal-vacuum, conductor-vacuum, cv]
+  substrate_air: [sa, substrate-air, substrate-vacuum, sv]
+  metal_substrate: [ms, metal-substrate, conductor-substrate, cs]
+  surface_combined: [surface, apparent surface, all surfaces]
+  bulk_substrate: [bulk, substrate bulk, bulk dielectric]
+  junction_barrier: [tunnel barrier, junction oxide]
+  deposited_dielectric: [ild, crossover dielectric, interlayer dielectric]

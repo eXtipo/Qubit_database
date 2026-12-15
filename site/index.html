@@ -140,11 +140,12 @@ const METRICS = {
   Q:{l:"Qubit quality factor 2πf·T1",u:"",low:false}, err1q:{l:"Single-qubit gate error",u:"",low:true},
   err2q:{l:"Two-qubit gate error",u:"",low:true}, ro_err:{l:"Readout error 1 − F",u:"",low:true},
   Qi_low:{l:"Resonator Qi, single-photon regime",u:"",low:false}, Qi_high:{l:"Resonator Qi, high power",u:"",low:false},
-  tls_loss:{l:"Resonator TLS loss Fδ",u:"",low:true}
+  tls_loss:{l:"Resonator TLS loss Fδ",u:"",low:true},
+  tan_delta:{l:"Material / interface loss tangent tan δ",u:"",low:true}
 };
 const FACETS = [["qt","Qubit type"],["base_metal","Base metal"],["substrate","Substrate"],["env_architecture","Architecture"],["deposition","Deposition"],["st","Statistic"]];
 const SYMBOLS = ["circle","square","diamond","triangle-up","x","cross","triangle-down","star"];
-const LABELS = {qubit_id:"Qubit",subtype:"Subtype",frequency_GHz:"Frequency (GHz)",uncertainty_us:"Uncertainty (µs)",n_qubits:"Qubits averaged",n_pulses:"π pulses",tphi_from:"Tφ derived from",time_averaged:"Time averaged",duration_h:"Duration (h)",from_range:"From a range",range_low_us:"Range low (µs)",range_high_us:"Range high (µs)",notes:"Notes",T1_us:"T1 (µs)",name:"Gate",qubits:"Qubits",fidelity:"Fidelity",uncertainty:"Uncertainty",n_gates:"Gates per Clifford",per_clifford:"Per Clifford",method:"Method",duration_ns:"Duration (ns)",mechanism:"Mechanism",coupler:"Coupler",leakage:"Leakage",simultaneous:"Simultaneous",coherence_limit_reported:"Coherence limit (reported)",coherence_limit_error:"Coherence-limit error",coherence_limit_basis:"Limit basis",error_over_limit:"Error / limit",definition:"Fidelity definition",amplifier:"Amplifier",multiplexed:"Multiplexed",qnd_fidelity:"QND fidelity",id:"Resonator",geometry:"Geometry",Qi_low_power:"Qi low power",n_photon_low:"Photons (low)",Qi_high_power:"Qi high power",Qc:"Qc",tls_loss:"TLS loss Fδ",center_width_um:"Centre width (µm)",gap_um:"Gap (µm)",n_resonators:"Resonators",temperature_mK:"Temperature (mK)",fit_method:"Fit method",
+const LABELS = {qubit_id:"Qubit",subtype:"Subtype",frequency_GHz:"Frequency (GHz)",uncertainty_us:"Uncertainty (µs)",n_qubits:"Qubits averaged",n_pulses:"π pulses",tphi_from:"Tφ derived from",time_averaged:"Time averaged",duration_h:"Duration (h)",from_range:"From a range",range_low_us:"Range low (µs)",range_high_us:"Range high (µs)",notes:"Notes",interface:"Interface",material:"Material",condition:"Condition",regime:"Power regime",interface_thickness_nm:"Assumed interface thickness (nm)",interface_permittivity:"Assumed permittivity",normalization:"Normalization",n_devices:"Devices in fit",T1_us:"T1 (µs)",name:"Gate",qubits:"Qubits",fidelity:"Fidelity",uncertainty:"Uncertainty",n_gates:"Gates per Clifford",per_clifford:"Per Clifford",method:"Method",duration_ns:"Duration (ns)",mechanism:"Mechanism",coupler:"Coupler",leakage:"Leakage",simultaneous:"Simultaneous",coherence_limit_reported:"Coherence limit (reported)",coherence_limit_error:"Coherence-limit error",coherence_limit_basis:"Limit basis",error_over_limit:"Error / limit",definition:"Fidelity definition",amplifier:"Amplifier",multiplexed:"Multiplexed",qnd_fidelity:"QND fidelity",id:"Resonator",geometry:"Geometry",Qi_low_power:"Qi low power",n_photon_low:"Photons (low)",Qi_high_power:"Qi high power",Qc:"Qc",tls_loss:"TLS loss Fδ",center_width_um:"Centre width (µm)",gap_um:"Gap (µm)",n_resonators:"Resonators",temperature_mK:"Temperature (mK)",fit_method:"Fit method",
   device_id:"Device",n_qubits_on_chip:"Qubits on chip",substrate:"Substrate",substrate_detail:"Substrate detail",substrate_treatment:"Substrate treatment",base_metal:"Base metal",base_metal_detail:"Metal detail",base_thickness_nm:"Thickness (nm)",deposition:"Deposition",deposition_temperature_C:"Deposition T (°C)",etch:"Etch",junction_material:"Junction",junction_style:"Junction style",junction_oxidation:"Oxidation",junction_detail:"Junction detail",superinductor:"Superinductor",airbridges:"Airbridges",encapsulation:"Encapsulation",surface_treatment:"Surface treatment",fab_notes:"Fab notes",env_architecture:"Architecture",env_packaging:"Packaging",env_purcell_filter:"Purcell filter",env_mxc_temperature_mK:"Mixing chamber (mK)",env_ir_shielding:"IR shielding",env_magnetic_shielding:"Magnetic shielding",env_notes:"Environment notes"};
 const MEAS_SKIP = new Set(["d","m","v","st","qt","ta","tp","src","f","i"]);
 const DEV_KEYS = Object.keys(LABELS).filter(k=>k==="device_id"||k.startsWith("n_qubits_on")||/^(substrate|base_|deposition|etch|junction|superinductor|airbridges|encapsulation|surface|fab|env_)/.test(k));
@@ -165,7 +166,7 @@ const tx = p => $("xaxis").value==="tp" ? (p.tp ?? p.ta) : $("xaxis").value==="t
 const fmt = (v,m) => {
   if (METRICS[m].u==="µs") return (v>=100? Math.round(v).toLocaleString("en-US") : v>=1? v.toPrecision(3) : v.toPrecision(2)) + " µs";
   if (m.startsWith("err")||m==="ro_err") return v>=0.01 ? (v*100).toPrecision(3)+"%" : (v*100).toPrecision(2)+"%";
-  return v>=1e4 ? v.toExponential(2).replace("e+","×10^") : v.toPrecision(3);
+  return v>=1e4 ? v.toExponential(2).replace("e+","×10^") : v<1e-2 ? v.toExponential(2).replace("e-","×10^-") : v.toPrecision(3);
 };
 const probe = document.createElement("span"); probe.hidden = true; document.body.append(probe);
 const css = n => { probe.style.color = `var(${n})`; return getComputedStyle(probe).color || "#888"; };
@@ -188,9 +189,9 @@ function base(){ // points of the chosen metric passing search + year (facets ap
     return true;
   });
 }
-const RES = new Set(["Qi_low","Qi_high","tls_loss"]); // resonator metrics: no qubit type
+const RES = new Set(["Qi_low","Qi_high","tls_loss","tan_delta"]); // resonator / material metrics: no qubit type
 const isRes = () => RES.has($("metric").value);
-const colourKey = () => isRes() && $("colour").value==="qt" ? "base_metal" : $("colour").value;
+const colourKey = () => !(isRes() && $("colour").value==="qt") ? $("colour").value : ($("metric").value==="tan_delta" ? "interface" : "base_metal");
 const passes = (p, except) => FACETS.every(([k])=> k===except || (k==="qt" && isRes()) || !off[k].has(String(val(p,k))));
 
 function render(){
@@ -257,7 +258,7 @@ function drawPlot(m,M){
       text: view.length ? "Every group is hidden in the legend below. Click an entry to show it." : "No values match the current filters. Use Reset filters to clear them."}]};
   if ($("plot").querySelector("#status")) $("plot").innerHTML="";
   Plotly.react("plot",traces,layout,{responsive:true,displaylogo:false,modeBarButtonsToRemove:["lasso2d","select2d","autoScale2d"]});
-  drawLegend(leg, ck!==$("colour").value ? "Coloured by base metal (resonators have no qubit type)" : "");
+  drawLegend(leg, ck===$("colour").value ? "" : ck==="interface" ? "Coloured by interface (loss tangents have no qubit type)" : "Coloured by base metal (resonators have no qubit type)");
 }
 
 const SYM_SVG = {circle:'<circle cx="6" cy="6" r="4.6"/>', square:'<rect x="1.6" y="1.6" width="8.8" height="8.8"/>',

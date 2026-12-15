@@ -13,6 +13,7 @@ Tables (all carry paper + device + materials + environment context columns):
                    coherence-limited error computed from the referenced qubits
 * ``readout``    – one row per readout entry
 * ``resonators`` – one row per resonator entry
+* ``loss_tangents`` – one row per material / interface loss tangent
 * ``papers``     – one row per paper
 """
 from __future__ import annotations
@@ -320,8 +321,18 @@ def _resonator_rows(record: Record, device: Device) -> list[dict]:
     return rows
 
 
+def _loss_tangent_rows(record: Record, device: Device) -> list[dict]:
+    ctx = _context(record, device)
+    rows = []
+    for lt in device.loss_tangents:
+        d = lt.model_dump()
+        src = d.pop("source") or {}
+        rows.append({**ctx, **d, "source_kind": src.get("kind"), "source_location": src.get("location")})
+    return rows
+
+
 def build_tables(records: dict[str, Record], priority=STAT_PRIORITY) -> dict[str, pd.DataFrame]:
-    qrows, crows, rrows, resrows, prow = [], [], [], [], []
+    qrows, crows, rrows, resrows, ltrows, prow = [], [], [], [], [], []
     for rec in records.values():
         p = rec.paper
         prow.append({
@@ -336,6 +347,7 @@ def build_tables(records: dict[str, Record], priority=STAT_PRIORITY) -> dict[str
             crows += _coherence_rows(rec, dev)
             rrows += _readout_rows(rec, dev)
             resrows += _resonator_rows(rec, dev)
+            ltrows += _loss_tangent_rows(rec, dev)
     by_stat = _derive_qubit_columns(pd.DataFrame(qrows))
     qubits = _headline_rows(by_stat, priority)
     grows = []
@@ -350,6 +362,7 @@ def build_tables(records: dict[str, Record], priority=STAT_PRIORITY) -> dict[str
         "gates": pd.DataFrame(grows),
         "readout": pd.DataFrame(rrows),
         "resonators": pd.DataFrame(resrows),
+        "loss_tangents": pd.DataFrame(ltrows),
     }
     for name, df in tables.items():
         tables[name] = df.replace({math.inf: float("nan")}) if not df.empty else df

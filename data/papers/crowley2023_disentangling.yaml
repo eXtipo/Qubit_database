@@ -38,7 +38,7 @@ paper:
   - noise_study
   extraction:
     by: claude
-    date: '2026-11-30'
+    date: 2026-12-15
     verified: false
     notes: arXiv source. Per-resonator Qint only in figures; the text gives the single-photon range 'Qint from 5
       to 15 × 10^6' for the chemically processed resonators, stored as worst/best entries without frequency. Fitted
@@ -80,3 +80,131 @@ devices:
     stat: best
     source: {kind: text, location: abstract / main text}
     notes: upper end of stated 5-15e6 single-photon range (CPW and LE devices)
+  loss_tangents:
+  - interface: surface_combined
+    value: 0.00072
+    uncertainty: 6.0e-05
+    regime: low_power_limit
+    condition: BOE
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: apparent surface loss tangent referenced to p_MS (1/Q_TLS,0 = p_MS tan d_surface + bulk)
+    method: fit of Q_TLS,0 vs surface participation ratio over 105 CPW and LE resonators
+    n_devices: 105
+    source: {kind: text, location: 'main text, Parametrizing sources of loss'}
+  - interface: surface_combined
+    value: 0.0007
+    uncertainty: 0.0001
+    regime: low_power_limit
+    condition: long BOE
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: apparent surface loss tangent referenced to p_MS (1/Q_TLS,0 = p_MS tan d_surface + bulk)
+    method: fit of Q_TLS,0 vs surface participation ratio over 105 CPW and LE resonators
+    n_devices: 105
+    source: {kind: text, location: 'main text, Parametrizing sources of loss'}
+  - interface: surface_combined
+    value: 0.00136
+    uncertainty: 6.0e-05
+    regime: low_power_limit
+    condition: native
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: apparent surface loss tangent referenced to p_MS (1/Q_TLS,0 = p_MS tan d_surface + bulk)
+    method: fit of Q_TLS,0 vs surface participation ratio over 105 CPW and LE resonators
+    n_devices: 105
+    source: {kind: text, location: 'main text, Parametrizing sources of loss'}
+  - interface: surface_combined
+    value: 0.0014
+    uncertainty: 0.0003
+    regime: low_power_limit
+    condition: triacid
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: apparent surface loss tangent referenced to p_MS (1/Q_TLS,0 = p_MS tan d_surface + bulk)
+    method: fit of Q_TLS,0 vs surface participation ratio over 105 CPW and LE resonators
+    n_devices: 105
+    source: {kind: text, location: 'main text, Parametrizing sources of loss'}
+  - interface: surface_combined
+    value: 0.00066
+    uncertainty: 4.0e-05
+    regime: single_photon
+    condition: BOE
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: apparent surface loss tangent referenced to p_MS
+    method: fit of Q_TLS(n=1) vs surface participation ratio
+    source: {kind: text, location: 'main text, Parametrizing sources of loss'}
+  - interface: surface_combined
+    value: 0.0007
+    uncertainty: 0.0002
+    regime: single_photon
+    condition: long BOE
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: apparent surface loss tangent referenced to p_MS
+    method: fit of Q_TLS(n=1) vs surface participation ratio
+    source: {kind: text, location: 'main text, Parametrizing sources of loss'}
+  - interface: surface_combined
+    value: 0.00117
+    uncertainty: 5.0e-05
+    regime: single_photon
+    condition: native
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: apparent surface loss tangent referenced to p_MS
+    method: fit of Q_TLS(n=1) vs surface participation ratio
+    source: {kind: text, location: 'main text, Parametrizing sources of loss'}
+  - interface: surface_combined
+    value: 0.0011
+    uncertainty: 0.0001
+    regime: single_photon
+    condition: triacid
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: apparent surface loss tangent referenced to p_MS
+    method: fit of Q_TLS(n=1) vs surface participation ratio
+    source: {kind: text, location: 'main text, Parametrizing sources of loss'}
+  - interface: bulk_substrate
+    value: 1.5e-07
+    uncertainty: 2.0e-08
+    regime: low_power_limit
+    material: sapphire
+    method: fit of Q_TLS,0 vs surface participation ratio over 105 CPW and LE resonators
+    n_devices: 105
+    source: {kind: text, location: 'main text, Parametrizing sources of loss'}
+    notes: SPR-independent component; an order of magnitude above bulk measurements on the same substrates, attributed
+      to a surface damage layer within ~50 um
+  - interface: metal_air
+    value: 0.005
+    uncertainty: 0.001
+    regime: low_power_limit
+    material: TaOx
+    condition: all treatments (oxide-thickness model)
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    method: loss model combining four surface treatments with measured oxide thicknesses
+    source: {kind: text, location: 'main text, Parametrizing sources of loss'}
+    notes: intrinsic TaOx loss tangent; rescaled (p_MA/p_MS) tan d_TaOx = (5 +/- 1)e-4
+  - interface: metal_air
+    value: 0.00049
+    uncertainty: 5.0e-05
+    regime: low_power_limit
+    material: hydrocarbon contamination
+    condition: native (removed by triacid/BOE)
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: rescaled by p_MA/p_MS
+    method: loss model combining four surface treatments
+    source: {kind: text, location: 'main text, Parametrizing sources of loss'}
+    notes: putative hydrocarbon-related loss tangent, assumed eliminated by triacid or BOE treatment
+  - interface: other:metal_substrate + rescaled substrate_air
+    value: 0.0004
+    uncertainty: 0.0001
+    regime: low_power_limit
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: tan d_MS + (p_SA/p_MS) tan d_SA
+    method: loss model combining four surface treatments
+    source: {kind: text, location: 'main text, Parametrizing sources of loss'}
+    notes: assumes treatments do not affect the MS and SA interfaces

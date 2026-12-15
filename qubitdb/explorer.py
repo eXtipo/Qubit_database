@@ -30,7 +30,8 @@ DEVICE_COLS = [
 
 # Metric ids written to points.json (labels live in site/index.html):
 # T1, T2_star, T2_echo, T2_CPMG, Tphi (µs); Q (2πf·T1); err1q, err2q (error per gate);
-# ro_err (1 − readout fidelity); Qi_low, Qi_high, tls_loss (resonators).
+# ro_err (1 − readout fidelity); Qi_low, Qi_high, tls_loss (resonators);
+# tan_delta (material / interface loss tangents).
 
 
 def _clean(v):
@@ -109,6 +110,11 @@ def export(tables: dict[str, pd.DataFrame]) -> tuple[list[dict], list[dict]]:
         add(r, "Qi_low", r["Qi_low_power"], res_extra, f=f)
         add(r, "Qi_high", r["Qi_high_power"], res_extra, f=f)
         add(r, "tls_loss", r["tls_loss"], res_extra, f=f)
+
+    lt_extra = ["interface", "material", "condition", "regime", "uncertainty", "interface_thickness_nm",
+                "interface_permittivity", "normalization", "method", "n_devices", "temperature_mK", "notes"]
+    for _, r in tables.get("loss_tangents", pd.DataFrame()).iterrows():
+        add(r, "tan_delta", r["value"], lt_extra)
     return devices, points
 
 

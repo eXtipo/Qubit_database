@@ -64,6 +64,22 @@ or a person and Claude, extracting the same paper produce the same record.
 * **Resonators:**
   * `Qi_low_power` is at ~single-photon power; give `n_photon_low` if stated.
   * Give `center_width_um` / `gap_um` when stated.
+  * `tls_loss` is the device-level product F·tan δ (e.g. from a fit of f_r(T)), not a
+    material loss tangent.
+* **Loss tangents** (`devices[].loss_tangents`): intrinsic tan δ of a material or interface,
+  usually fitted across devices with different participation ratios.
+  * `interface`: `metal_air`, `substrate_air`, `metal_substrate`, `bulk_substrate`,
+    `surface_combined` (one apparent surface loss tangent), `junction_barrier`,
+    `deposited_dielectric`, or `other:<text>` for combinations (e.g.
+    `other:metal_substrate + rescaled substrate_air`).
+  * `material` names the lossy layer when the paper does (TaOx, hydrocarbons, sapphire).
+  * `condition` is the surface treatment or process variant the value belongs to.
+  * `regime`: `low_power_limit` for TLS loss extrapolated to zero power (Q_TLS,0, F·δ⁰);
+    `single_photon` for values at ⟨n⟩ ≈ 1; `high_power`; otherwise `unspecified`.
+  * Interface loss tangents only mean something with the assumed interface thickness and
+    permittivity, so record `interface_thickness_nm` / `interface_permittivity` when stated.
+    Put any rescaling (e.g. "× p_MA/p_MS") in `normalization`.
+  * Enter bulk-substrate loss tangents from resonator or cavity measurements here too.
 * **Frequencies:** `frequency_GHz` is f₀₁ at the operating point where the coherence was
   measured. If it's only inferable (e.g. from a reported Q), record it and say how in
   `source.note`.

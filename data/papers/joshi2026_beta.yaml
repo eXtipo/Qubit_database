@@ -475,3 +475,33 @@ devices:
     Qi_low_power: 1600000.0
     notes: 21 nm film, s = 8 µm, L_k = 259 ± 33 pH/sq; Qi uncertainty ±0.1e6
     source: {kind: text, location: 'main text, kinetic inductance section'}
+- id: beta_Ta_resonators
+  description: β-Ta CPW and lumped-element resonators (71) with varying metal-substrate participation
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane HEMEX, 500 µm
+    substrate_treatment:
+    - piranha
+    - anneal
+    base_metal: Ta
+    base_metal_detail: β-phase (tetragonal), Tc ≈ 0.5–1 K, λ ≈ 1.78 µm
+    deposition: sputtering
+    deposition_temperature_C: 20
+    etch: dry_icp
+    surface_treatment:
+    - piranha
+    - boe
+    fab_notes: In-situ 300 °C 1 h substrate bake then RT DC magnetron sputter; Cl2/Ar ICP etch; post-fab piranha
+      + 10:1 BOE 20 min. Surface tanδ = 1.6e-3 (≈2× α-Ta).
+  environment: {}
+  loss_tangents:
+  - interface: surface_combined
+    value: 0.0016
+    uncertainty: 0.0001
+    regime: low_power_limit
+    condition: β-Ta
+    normalization: effective surface loss tangent referenced to p_MS
+    method: linear fit of Q_TLS,0 vs p_MS over 71 resonators
+    n_devices: 71
+    source: {kind: text, location: 'main text, TLS loss section'}
+    notes: about twice the α-Ta value of Crowley 2023; no bulk contribution resolved

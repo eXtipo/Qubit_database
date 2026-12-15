@@ -77,3 +77,17 @@ def test_template_is_valid():
 
     path = pathlib.Path(__file__).resolve().parent.parent / "templates" / "paper_template.yaml"
     Record.model_validate(yaml.safe_load(path.read_text()))
+
+
+def test_loss_tangents_table():
+    rec = Record.model_validate(minimal(loss_tangents=[
+        {"interface": "MA", "value": 5e-4, "uncertainty": 1e-4, "regime": "low_power_limit",
+         "material": "TaOx", "interface_thickness_nm": 3, "interface_permittivity": 10},
+        {"interface": "bulk", "value": 1.5e-7},
+    ]))
+    lts = rec.devices[0].loss_tangents
+    assert [lt.interface for lt in lts] == ["metal_air", "bulk_substrate"]
+    df = build_tables({"doe2020_test": rec})["loss_tangents"]
+    assert len(df) == 2 and set(df["interface"]) == {"metal_air", "bulk_substrate"}
+    with pytest.raises(ValidationError):
+        Record.model_validate(minimal(loss_tangents=[{"interface": "metal_air", "value": -1}]))

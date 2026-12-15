@@ -9,7 +9,8 @@ Hierarchy::
         ├── qubits[]      Hamiltonian params + coherence measurements
         ├── gates[]       single- and two-qubit gate fidelities
         ├── readout[]     readout fidelities
-        └── resonators[]  resonator internal quality factors
+        ├── resonators[]  resonator internal quality factors
+        └── loss_tangents[]  material / interface dielectric loss tangents (tan δ)
 
 Units are fixed by field-name suffix: ``_GHz``, ``_MHz``, ``_us``, ``_ns``, ``_mK``, ``_nm``.
 Fidelities are dimensionless in [0, 1] (average gate fidelity, not error, not percent).
@@ -55,6 +56,7 @@ BenchmarkMethod = Annotated[str, _vocab("benchmark_method")]
 Amplifier = Annotated[str, _vocab("amplifier")]
 ReadoutMethod = Annotated[str, _vocab("readout_method")]
 ResonatorGeometry = Annotated[str, _vocab("resonator_geometry")]
+LossInterface = Annotated[str, _vocab("loss_interface")]
 
 Positive = Annotated[float, Field(gt=0)]
 Fraction = Annotated[float, Field(ge=0, le=1)]
@@ -254,6 +256,31 @@ class Resonator(_Strict):
         return self
 
 
+class LossTangent(_Strict):
+    """An intrinsic dielectric loss tangent tan δ attributed to one material or interface.
+
+    Unlike ``Resonator.tls_loss`` (the device-level product F·tan δ), this is the material
+    property itself, usually extracted by fitting the loss of many devices against their
+    participation ratio. Interface loss tangents depend on the thickness and permittivity
+    assumed when computing participation ratios, so record them when stated.
+    """
+    interface: LossInterface  # metal_air, substrate_air, metal_substrate, surface_combined, bulk_substrate, ...
+    value: Positive  # tan δ (dimensionless)
+    uncertainty: Positive | None = None
+    stat: Stat = "single"
+    regime: Literal["low_power_limit", "single_photon", "high_power", "unspecified"] = "unspecified"
+    material: str | None = None  # "TaOx", "sapphire (HEMEX)", "hydrocarbon contamination"
+    condition: str | None = None  # surface treatment / process variant the value applies to
+    interface_thickness_nm: Positive | None = None  # thickness assumed for participation ratios
+    interface_permittivity: Positive | None = None  # relative permittivity assumed
+    normalization: str | None = None  # e.g. "rescaled by p_MA/p_MS"
+    method: str | None = None  # how it was extracted, e.g. "fit of Q_TLS,0 vs SPR over 105 resonators"
+    n_devices: int | None = Field(None, ge=1)
+    temperature_mK: Positive | None = None
+    source: Source | None = None
+    notes: str | None = None
+
+
 class Device(_Strict):
     id: str
     description: str | None = None
@@ -264,6 +291,7 @@ class Device(_Strict):
     gates: list[Gate] = []
     readout: list[Readout] = []
     resonators: list[Resonator] = []
+    loss_tangents: list[LossTangent] = []
 
     @model_validator(mode="after")
     def _check_refs(self):
