@@ -216,3 +216,4 @@ loss_interface:
   bulk_substrate: [bulk, substrate bulk, bulk dielectric]
   junction_barrier: [tunnel barrier, junction oxide]
   deposited_dielectric: [ild, crossover dielectric, interlayer dielectric]
+  device_effective: [effective capacitive, effective qubit, qubit capacitance]

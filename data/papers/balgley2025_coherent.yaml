@@ -170,3 +170,21 @@ devices:
   gates: []
   readout: []
   resonators: []
+  loss_tangents:
+  - interface: junction_barrier
+    value: 1.69e-05
+    stat: best
+    regime: unspecified
+    material: WSe2 barrier (NbSe2/WSe2/NbSe2)
+    condition: Device 2 (qubit-derived)
+    method: qubit T1 attributed to merged-element junction loss
+    source: {kind: text, location: loss analysis}
+  - interface: junction_barrier
+    value: 3.31e-05
+    stat: best
+    regime: unspecified
+    material: WSe2 barrier (NbSe2/WSe2/NbSe2)
+    condition: Device 5 (capacitor resonator-derived)
+    method: resonator measurement of vdW capacitor
+    source: {kind: text, location: loss analysis}
+    notes: best resonator-derived value

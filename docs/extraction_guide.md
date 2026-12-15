@@ -70,7 +70,8 @@ or a person and Claude, extracting the same paper produce the same record.
   usually fitted across devices with different participation ratios.
   * `interface`: `metal_air`, `substrate_air`, `metal_substrate`, `bulk_substrate`,
     `surface_combined` (one apparent surface loss tangent), `junction_barrier`,
-    `deposited_dielectric`, or `other:<text>` for combinations (e.g.
+    `deposited_dielectric`, `device_effective` (an effective tan δ of a whole qubit or
+    capacitor inferred from T1, i.e. Q_cap⁻¹, not an interface property), or `other:<text>` for combinations (e.g.
     `other:metal_substrate + rescaled substrate_air`).
   * `material` names the lossy layer when the paper does (TaOx, hydrocarbons, sapphire).
   * `condition` is the surface treatment or process variant the value belongs to.

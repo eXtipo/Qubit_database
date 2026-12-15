@@ -172,3 +172,132 @@ devices:
       value_us: 235
       source: {kind: table, location: Table I}
     notes: array of N = 100 junctions
+  loss_tangents:
+  - interface: device_effective
+    value: 1.6999999999999998e-06
+    regime: unspecified
+    material: fluxonium shunt capacitance
+    condition: qubit A
+    method: fit of T1 vs frequency to dielectric-loss model (referenced to 6 GHz)
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+  - interface: junction_barrier
+    value: 0.00011000000000000002
+    stat: worst
+    regime: unspecified
+    material: AlOx (array junction barrier)
+    condition: qubit A
+    method: bound from measured T1, attributing loss to array-junction capacitance
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+    notes: 'upper-bound estimate (text: average tan d_AlOx < 1e-4)'
+  - interface: device_effective
+    value: 1.5e-06
+    regime: unspecified
+    material: fluxonium shunt capacitance
+    condition: qubit B
+    method: fit of T1 vs frequency to dielectric-loss model (referenced to 6 GHz)
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+  - interface: junction_barrier
+    value: 0.00013000000000000002
+    stat: worst
+    regime: unspecified
+    material: AlOx (array junction barrier)
+    condition: qubit B
+    method: bound from measured T1, attributing loss to array-junction capacitance
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+    notes: 'upper-bound estimate (text: average tan d_AlOx < 1e-4)'
+  - interface: device_effective
+    value: 1.1499999999999998e-06
+    regime: unspecified
+    material: fluxonium shunt capacitance
+    condition: qubit C
+    method: fit of T1 vs frequency to dielectric-loss model (referenced to 6 GHz)
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+  - interface: junction_barrier
+    value: 9.0e-05
+    stat: worst
+    regime: unspecified
+    material: AlOx (array junction barrier)
+    condition: qubit C
+    method: bound from measured T1, attributing loss to array-junction capacitance
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+    notes: 'upper-bound estimate (text: average tan d_AlOx < 1e-4)'
+  - interface: device_effective
+    value: 1.8999999999999998e-06
+    regime: unspecified
+    material: fluxonium shunt capacitance
+    condition: qubit D
+    method: fit of T1 vs frequency to dielectric-loss model (referenced to 6 GHz)
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+  - interface: junction_barrier
+    value: 0.0004
+    stat: worst
+    regime: unspecified
+    material: AlOx (array junction barrier)
+    condition: qubit D
+    method: bound from measured T1, attributing loss to array-junction capacitance
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+    notes: 'upper-bound estimate (text: average tan d_AlOx < 1e-4)'
+  - interface: device_effective
+    value: 3.25e-06
+    regime: unspecified
+    material: fluxonium shunt capacitance
+    condition: qubit E
+    method: fit of T1 vs frequency to dielectric-loss model (referenced to 6 GHz)
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+  - interface: junction_barrier
+    value: 0.0001
+    stat: worst
+    regime: unspecified
+    material: AlOx (array junction barrier)
+    condition: qubit E
+    method: bound from measured T1, attributing loss to array-junction capacitance
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+    notes: 'upper-bound estimate (text: average tan d_AlOx < 1e-4)'
+  - interface: device_effective
+    value: 3.0e-07
+    regime: unspecified
+    material: fluxonium shunt capacitance
+    condition: qubit F
+    method: fit of T1 vs frequency to dielectric-loss model (referenced to 6 GHz)
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+  - interface: junction_barrier
+    value: 0.00045000000000000004
+    stat: worst
+    regime: unspecified
+    material: AlOx (array junction barrier)
+    condition: qubit F
+    method: bound from measured T1, attributing loss to array-junction capacitance
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+    notes: 'upper-bound estimate (text: average tan d_AlOx < 1e-4)'
+  - interface: device_effective
+    value: 5.6e-06
+    regime: unspecified
+    material: fluxonium shunt capacitance
+    condition: qubit G
+    method: fit of T1 vs frequency to dielectric-loss model (referenced to 6 GHz)
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+  - interface: junction_barrier
+    value: 0.00038
+    stat: worst
+    regime: unspecified
+    material: AlOx (array junction barrier)
+    condition: qubit G
+    method: bound from measured T1, attributing loss to array-junction capacitance
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+    notes: 'upper-bound estimate (text: average tan d_AlOx < 1e-4)'
+  - interface: device_effective
+    value: 1.1e-06
+    regime: unspecified
+    material: fluxonium shunt capacitance
+    condition: qubit H
+    method: fit of T1 vs frequency to dielectric-loss model (referenced to 6 GHz)
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+  - interface: junction_barrier
+    value: 9.0e-05
+    stat: worst
+    regime: unspecified
+    material: AlOx (array junction barrier)
+    condition: qubit H
+    method: bound from measured T1, attributing loss to array-junction capacitance
+    source: {kind: table, location: Table 1 (summary of measured and inferred parameters)}
+    notes: 'upper-bound estimate (text: average tan d_AlOx < 1e-4)'

@@ -57,3 +57,14 @@ devices:
   qubits: []
   gates: []
   readout: []
+  loss_tangents:
+  - interface: surface_combined
+    value: 0.01
+    stat: typical
+    regime: low_power_limit
+    material: Nb2O5 (assumed 5 nm, eps 33)
+    interface_thickness_nm: 5
+    interface_permittivity: 33
+    method: F*delta_TLS = 1.1e-6 from frequency-shift fit divided by simulated participation F = 1e-4
+    source: {kind: text, location: TLS analysis}
+    notes: stated as "~1e-2"

@@ -184,3 +184,37 @@ devices:
       time_averaged: true
       source: {kind: table, location: 'Table: mergemon parameters'}
       notes: ± 12 µs; measured at f_q,T1 (appendix), not necessarily f_q
+  loss_tangents:
+  - interface: surface_combined
+    value: 0.0078
+    condition: approach A
+    method: fit of T1 vs frequency with simulated surface participation
+    source: {kind: text, location: T1 analysis}
+    regime: unspecified
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    notes: effective surface loss tangent
+  - interface: surface_combined
+    value: 0.0013
+    condition: approach B
+    method: fit of T1 vs frequency spectrum
+    source: {kind: text, location: T1 analysis}
+    regime: unspecified
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    notes: effective surface loss tangent
+  - interface: junction_barrier
+    value: 6.0e-06
+    condition: approach B
+    material: AlOx merged-element junction barrier
+    regime: unspecified
+    method: junction participation analysis of T1
+    source: {kind: text, location: junction loss analysis}
+  - interface: junction_barrier
+    value: 0.0012
+    condition: approach B (TLS model estimate)
+    material: AlOx merged-element junction barrier
+    regime: unspecified
+    method: estimate from average TLS dipole moment and junction TLS density 2300 /GHz/um^3
+    source: {kind: text, location: junction TLS analysis}
+    notes: approximate model estimate

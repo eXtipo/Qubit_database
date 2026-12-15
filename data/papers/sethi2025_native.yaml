@@ -88,6 +88,15 @@ devices:
       value_us: 36
       source: {kind: figure, location: Fig. 3 caption}
       notes: single decay trace
+  loss_tangents:
+  - interface: junction_barrier
+    value: 1.0e-05
+    stat: worst
+    regime: unspecified
+    material: native Nb oxide (NAPA junctions)
+    method: upper bound assuming all qubit loss is junction loss (1/Q ~ 1e-6, p_J ~ 5 %)
+    source: {kind: text, location: discussion}
+    notes: stated as an upper bound "of order 1e-5"
 - id: AlOx_ref
   description: Reference transmon with conventional Al/AlOx/Al junction (0.2 µm)
   materials: {substrate: silicon, base_metal: Nb, junction_material: Al/AlOx/Al}

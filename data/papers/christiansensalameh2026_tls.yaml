@@ -69,6 +69,15 @@ devices:
     fit_method: DCM
     source: {kind: text, location: Results}
     notes: 1/median δ_i^LP (δ = 4.5e-06); Kopas 2022 open-source 8-resonator layout, 4.3–6.8 GHz
+  loss_tangents:
+  - interface: metal_substrate
+    value: 0.00569
+    regime: low_power_limit
+    material: Nb/hBN/sapphire interface incl. hBN film
+    method: participation analysis of median F*delta_TLS^0
+    source: {kind: text, location: 'discussion, interface loss estimate'}
+    notes: derived from median F*delta_TLS^0 assuming delta_SA = 1.5e-3 (EFG sapphire, Read 2023) and delta_MA =
+      1.0e-3 (Nb oxide)
 - id: control
   description: Nb CPW resonators directly on sapphire (control, same batch)
   materials:
@@ -89,3 +98,11 @@ devices:
     fit_method: DCM
     source: {kind: text, location: Results}
     notes: 1/median δ_i^LP (δ = 1.65e-06); Kopas 2022 open-source 8-resonator layout, 4.3–6.8 GHz
+  loss_tangents:
+  - interface: metal_substrate
+    value: 0.00567
+    regime: low_power_limit
+    method: participation analysis of median F*delta_TLS^0
+    source: {kind: text, location: 'discussion, interface loss estimate'}
+    notes: derived from median F*delta_TLS^0 assuming delta_SA = 1.5e-3 (EFG sapphire, Read 2023) and delta_MA =
+      1.0e-3 (Nb oxide)

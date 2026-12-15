@@ -67,3 +67,36 @@ devices:
     n_resonators: 100
     source: {kind: text, location: main text}
     notes: ~100 nominally identical resonators, >87% above 1e6; power not explicit
+  loss_tangents:
+  - interface: metal_substrate
+    value: 0.00059
+    stat: mean
+    regime: low_power_limit
+    interface_thickness_nm: 10
+    interface_permittivity: 10
+    method: global fit of Q_TLS across trench depths using simulated participation ratios
+    source: {kind: text, location: 'loss-factor analysis (mean values, Eq. 18 and comparison table)'}
+    notes: mean of solution range (Eq. 19 gives ranges)
+  - interface: substrate_air
+    value: 0.00071
+    stat: mean
+    regime: low_power_limit
+    interface_thickness_nm: 10
+    interface_permittivity: 10
+    method: global fit of Q_TLS across trench depths using simulated participation ratios
+    source: {kind: text, location: 'loss-factor analysis (mean values, Eq. 18 and comparison table)'}
+  - interface: metal_air
+    value: 0.0039
+    stat: mean
+    regime: low_power_limit
+    interface_thickness_nm: 10
+    interface_permittivity: 10
+    method: global fit of Q_TLS across trench depths using simulated participation ratios
+    source: {kind: text, location: 'loss-factor analysis (mean values, Eq. 18 and comparison table)'}
+  - interface: bulk_substrate
+    value: 1.2e-07
+    stat: mean
+    material: silicon
+    regime: low_power_limit
+    method: global fit of Q_TLS across trench depths using simulated participation ratios
+    source: {kind: text, location: 'loss-factor analysis (mean values, Eq. 18 and comparison table)'}

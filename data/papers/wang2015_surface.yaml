@@ -276,3 +276,40 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 2.4e-4 (excl. leads < 1 µm)
+  loss_tangents:
+  - interface: other:MS + 1.2 SA + 0.1 MA (weighted sum)
+    value: 0.0026
+    uncertainty: 0.0001
+    regime: unspecified
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    method: fit of qubit 1/T1 vs surface participation across 3D transmon designs
+    source: {kind: text, location: main text}
+    notes: tan d_MS + 1.2 tan d_SA + 0.1 tan d_MA
+  - interface: metal_substrate
+    value: 0.0026
+    stat: worst
+    regime: unspecified
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    method: fit of qubit 1/T1 vs surface participation across 3D transmon designs
+    source: {kind: text, location: main text / supplement}
+    notes: upper bound assuming MS is the only lossy surface
+  - interface: substrate_air
+    value: 0.0022
+    stat: worst
+    regime: unspecified
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    method: fit of qubit 1/T1 vs surface participation across 3D transmon designs
+    source: {kind: text, location: supplement}
+    notes: upper bound assuming SA is the only lossy surface
+  - interface: metal_air
+    value: 0.021
+    stat: worst
+    regime: unspecified
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    method: fit of qubit 1/T1 vs surface participation across 3D transmon designs
+    source: {kind: text, location: supplement}
+    notes: upper bound assuming MA is the only lossy surface

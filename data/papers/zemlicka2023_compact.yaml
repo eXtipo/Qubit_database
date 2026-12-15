@@ -109,3 +109,28 @@ devices:
       source: {kind: table, location: 'Table: qubit parameters'}
       notes: initial decay T1,in of double-exponential fit
     notes: residual decay T1,res = 3.22 µs
+  loss_tangents:
+  - interface: metal_air
+    value: 0.000274
+    regime: low_power_limit
+    condition: vacuum-gap resonators, ~9.25 GHz
+    method: fit of low-power resonator Q vs simulated MA sensitivity
+    source: {kind: text, location: resonator loss analysis}
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  - interface: metal_air
+    value: 0.000147
+    regime: unspecified
+    condition: vacuum-gap qubit capacitors, ~5.4 GHz
+    method: fit of qubit Q vs simulated MA sensitivity
+    source: {kind: text, location: qubit loss analysis}
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+  - interface: other:metal_substrate = substrate_air (assumed equal)
+    value: 0.0003
+    regime: unspecified
+    method: qubit loss with tan d_MA fixed from vacuum-gap qubits
+    source: {kind: text, location: qubit loss analysis}
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    notes: approximate ("~3.0e-4")

@@ -52,3 +52,18 @@ devices:
   qubits: []
   gates: []
   readout: []
+  loss_tangents:
+  - interface: surface_combined
+    value: 0.0015
+    regime: unspecified
+    material: Nb surface oxide
+    method: estimate from TLS densities and dipole moments of strongly coupled TLS families
+    source: {kind: text, location: TLS analysis}
+    notes: approximate estimate
+  - interface: surface_combined
+    value: 0.022
+    regime: low_power_limit
+    material: Nb surface oxide
+    method: low-power Qi divided by electric-field participation ratio 0.8e-7
+    source: {kind: text, location: TLS analysis}
+    notes: order of magnitude above the dipole-based estimate
