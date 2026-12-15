@@ -3218,12 +3218,13 @@
   type: journalArticle
   collections:
   - Papers
+  - loss-tangents
   relevance: likely
-  status: skip
+  status: done
   arxiv: '0802.2404'
   kind: theory
   priority: 2
-  reason: reports filling-corrected intrinsic loss tangents (table), not resonator Qi values
+  record: oconnell2008_microwave
 - id: 10.1103/physreva.95.022306
   title: Proposal for detecting a single electron spin in a microwave resonator
   year: 2017
@@ -5799,12 +5800,12 @@
   type: journalArticle
   collections:
   - Papers
+  - loss-tangents
   relevance: likely
-  status: skip
+  status: todo
   arxiv: '1908.02606'
   kind: experiment
   priority: 4
-  reason: only TLS loss (F*delta) reported, no Qi
 - id: '2508.10990'
   title: Generation of frequency-bin-encoded dual-rail cluster states via time-frequency multiplexing
     of microwave photonic qubits
@@ -6694,12 +6695,13 @@
   type: journalArticle
   collections:
   - Papers
+  - loss-tangents
   relevance: likely
-  status: skip
+  status: done
   arxiv: '2007.07338'
   kind: experiment
   priority: 7
-  reason: reports extracted loss tangents only; resonator Q values in figures/supplement
+  record: melville2020_comparison
 - id: 10.1109/tasc.2019.2891883
   title: Using Surface Engineering to Modulate Superconducting Coplanar Microwave Resonator Performance
   year: 2019
@@ -6799,12 +6801,12 @@
   type: journalArticle
   collections:
   - Papers
+  - loss-tangents
   relevance: likely
-  status: skip
+  status: todo
   arxiv: '1010.6063'
   kind: experiment
   priority: 7
-  reason: loss tangents only; Qi in figures
 - id: 10.1103/physrevlett.95.210503
   title: Decoherence in Josephson Qubits from Dielectric Loss
   year: 2005
@@ -6997,12 +6999,12 @@
   type: journalArticle
   collections:
   - Papers
+  - loss-tangents
   relevance: likely
-  status: skip
+  status: todo
   arxiv: '0802.4457'
   kind: experiment
   priority: 4
-  reason: phase-slip/TLS/QD physics or simulation; no qubit benchmark
 - id: 10.1103/physrevapplied.20.024045
   title: Characterization of Microwave Loss Using Multimode Superconducting Resonators
   year: 2023
@@ -9430,12 +9432,12 @@
   type: preprint
   collections:
   - arxiv-search-2
+  - loss-tangents
   relevance: likely
-  status: skip
+  status: todo
   arxiv: '0810.1976'
   kind: experiment
   priority: 3
-  reason: reports only capacitor loss tangent (4e-5, vacuum-gap capacitors); no Qi or qubit data
 - id: '1004.4323'
   title: High-Fidelity Readout in Circuit Quantum Electrodynamics Using the Jaynes-Cummings Nonlinearity
   year: 2010
@@ -9503,12 +9505,12 @@
   type: preprint
   collections:
   - arxiv-search-2
+  - loss-tangents
   relevance: likely
-  status: skip
+  status: todo
   arxiv: '1407.0985'
   kind: experiment
   priority: 3
-  reason: SiO dielectric loss tangents only; no Qi of a qubit-relevant resonator
 - id: '1510.05957'
   title: Loss mechanisms in superconducting thin film microwave resonators
   year: 2015
@@ -9553,24 +9555,25 @@
   type: preprint
   collections:
   - arxiv-search-2
+  - loss-tangents
   relevance: likely
-  status: skip
+  status: done
   arxiv: '1808.10347'
   kind: experiment
   priority: 3
-  reason: interface loss tangents from participation analysis; Qi only in figures
+  record: woods2019_determining
 - id: '1909.07428'
   title: Dielectric loss extraction for superconducting microwave resonators
   year: 2019
   type: preprint
   collections:
   - arxiv-search-2
+  - loss-tangents
   relevance: likely
-  status: skip
+  status: todo
   arxiv: '1909.07428'
   kind: experiment
   priority: 3
-  reason: thin-film dielectric TLS loss (F tan delta) only; no Qi reported
 - id: '2009.01167'
   title: Control and readout of a superconducting qubit using a photonic link
   year: 2020
@@ -12860,3 +12863,67 @@
   priority: 3
   status: done
   record: wang2008_measurement
+- id: '2012.10761'
+  title: Investigation of microwave loss induced by oxide regrowth in high-Q Nb resonators
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2012.10761'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2108.08894'
+  title: Measurement of the Low-temperature Loss Tangent of High-resistivity Silicon with a High Q-factor
+    Superconducting Resonator
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2108.08894'
+  kind: experiment
+  priority: 3
+  status: done
+  record: checchin2021_measurement
+- id: '2206.14334'
+  title: Precision measurement of the microwave dielectric loss of sapphire in the quantum regime with
+    parts-per-billion sensitivity
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2206.14334'
+  kind: experiment
+  priority: 3
+  status: done
+  record: read2023_precision
+- id: '0908.2948'
+  title: Reducing quantum-regime dielectric loss of silicon nitride for superconducting quantum circuits
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '0908.2948'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '0910.5252'
+  title: Low-loss superconducting resonant circuits using vacuum-gap-based microwave components
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '0910.5252'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2012.07604'
+  title: Localization and mitigation of loss in niobium superconducting circuits
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2012.07604'
+  kind: experiment
+  priority: 3
+  status: todo

@@ -1,0 +1,82 @@
+paper:
+  key: read2023_precision
+  title: Precision Measurement of the Microwave Dielectric Loss of Sapphire in the Quantum Regime with Parts-per-Billion
+    Sensitivity
+  authors:
+  - Alexander P. Read
+  - Benjamin J. Chapman
+  - Chan U Lei
+  - Jacob C. Curtis
+  - Suhas Ganjam
+  - Lev Krayzman
+  - Luigi Frunzio
+  - Robert J. Schoelkopf
+  year: 2023
+  journal: Physical Review Applied
+  publication_date: 2023-03-20
+  arxiv: '2206.14334'
+  arxiv_date: 2022-06-29
+  doi: 10.1103/physrevapplied.19.034064
+  institutions:
+  - Yale University
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: EFG
+  description: EFG sapphire samples (100 and 460 um) inserted into a high-Q Al coaxial cavity (dielectric dipper)
+  materials: {substrate: sapphire, substrate_detail: EFG}
+  environment: {architecture: 3d_cavity}
+  loss_tangents:
+  - interface: bulk_substrate
+    value: 6.3e-08
+    uncertainty: 8.0e-09
+    regime: low_power_limit
+    material: EFG sapphire
+    method: 'dielectric dipper: differential measurement vs sample insertion in a high-Q Al cavity'
+    source: {kind: table, location: Table I (bulk and SA loss tangents)}
+  - interface: substrate_air
+    value: 0.0015
+    uncertainty: 0.0003
+    regime: low_power_limit
+    material: EFG sapphire surface
+    interface_thickness_nm: 3
+    method: 'dielectric dipper: differential measurement vs sample insertion in a high-Q Al cavity'
+    source: {kind: table, location: Table I (bulk and SA loss tangents)}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: HEMEX
+  description: HEMEX sapphire sample (440 um) in the dielectric dipper
+  materials: {substrate: sapphire, substrate_detail: HEMEX}
+  environment: {architecture: 3d_cavity}
+  loss_tangents:
+  - interface: bulk_substrate
+    value: 1.9e-08
+    uncertainty: 6.0e-09
+    stat: worst
+    regime: low_power_limit
+    material: HEMEX sapphire
+    method: 'dielectric dipper: differential measurement vs sample insertion in a high-Q Al cavity'
+    source: {kind: table, location: Table I (bulk and SA loss tangents)}
+    notes: upper bound ("< 19(6)e-9")
+  - interface: substrate_air
+    value: 0.0011
+    uncertainty: 0.0004
+    stat: worst
+    regime: low_power_limit
+    material: HEMEX sapphire surface
+    interface_thickness_nm: 3
+    method: 'dielectric dipper: differential measurement vs sample insertion in a high-Q Al cavity'
+    source: {kind: table, location: Table I (bulk and SA loss tangents)}
+    notes: upper bound
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

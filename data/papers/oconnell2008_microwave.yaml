@@ -1,0 +1,151 @@
+paper:
+  key: oconnell2008_microwave
+  title: Microwave dielectric loss at single photon energies and millikelvin temperatures
+  authors:
+  - Aaron D. O’Connell
+  - M. Ansmann
+  - R. C. Bialczak
+  - M. Hofheinz
+  - N. Katz
+  - Erik Lucero
+  - C. McKenney
+  - M. Neeley
+  - H. Wang
+  - E. M. Weig
+  - A. N. Cleland
+  - J. M. Martinis
+  year: 2008
+  journal: Applied Physics Letters
+  publication_date: 2008-03-18
+  arxiv: '0802.2404'
+  arxiv_date: 2008-02-18
+  doi: 10.1063/1.2898887
+  institutions:
+  - UC Santa Barbara
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: dielectric_survey
+  description: CPW and lumped LC resonators (Al or Re) with different amorphous and crystalline dielectrics, ~6
+    GHz, T < 100 mK
+  materials: {}
+  environment: {}
+  loss_tangents:
+  - interface: bulk_substrate
+    value: 4.8e-06
+    regime: single_photon
+    material: 100 Ohm-cm single-crystal Si
+    condition: Al CPW on Si
+    method: limiting loss tangent at lowest excitation corrected for CPW field distribution
+    source: {kind: text, location: analysis section}
+    notes: table lists < 5-12e-6 for this material
+  - interface: bulk_substrate
+    value: 6.0e-06
+    stat: worst
+    regime: single_photon
+    material: sapphire
+    condition: sapphire (single crystal), Re CPW
+    method: intrinsic loss tangent from resonator loss at ~1 photon, corrected for external loss and CPW filling
+    source: {kind: table, location: Table I (intrinsic loss tangents)}
+    notes: upper bound; table gives < 6-10e-6
+  - interface: bulk_substrate
+    value: 9.0e-06
+    stat: worst
+    regime: single_photon
+    material: sapphire
+    condition: sapphire (single crystal), Al CPW
+    method: intrinsic loss tangent from resonator loss at ~1 photon, corrected for external loss and CPW filling
+    source: {kind: table, location: Table I (intrinsic loss tangents)}
+    notes: upper bound; table gives < 9-21e-6
+  - interface: deposited_dielectric
+    value: 2.2e-05
+    stat: best
+    regime: single_photon
+    material: a-Si:H
+    condition: a-Si:H, Al LC
+    method: intrinsic loss tangent from resonator loss at ~1 photon, corrected for external loss and CPW filling
+    source: {kind: table, location: Table I (intrinsic loss tangents)}
+    notes: range 22-25e-6 over devices (lower end entered)
+  - interface: deposited_dielectric
+    value: 9.999999999999999e-06
+    stat: best
+    regime: single_photon
+    material: a-Si:H
+    condition: a-Si:H, Al CPW
+    method: intrinsic loss tangent from resonator loss at ~1 photon, corrected for external loss and CPW filling
+    source: {kind: table, location: Table I (intrinsic loss tangents)}
+    notes: range 10-130e-6 over devices (lower end entered)
+  - interface: other:interdigitated capacitor on sapphire
+    value: 4.1e-05
+    stat: best
+    regime: single_photon
+    material: sapphire + surfaces
+    condition: interdigitated capacitor on sapphire, Al LC
+    method: intrinsic loss tangent from resonator loss at ~1 photon, corrected for external loss and CPW filling
+    source: {kind: table, location: Table I (intrinsic loss tangents)}
+    notes: range 41-47e-6 over devices (lower end entered)
+  - interface: deposited_dielectric
+    value: 9.999999999999999e-05
+    stat: best
+    regime: single_photon
+    material: SiNx
+    condition: SiNx, Re or Al, LC or CPW
+    method: intrinsic loss tangent from resonator loss at ~1 photon, corrected for external loss and CPW filling
+    source: {kind: table, location: Table I (intrinsic loss tangents)}
+    notes: range 100-200e-6 over devices (lower end entered)
+  - interface: deposited_dielectric
+    value: 0.0003
+    stat: best
+    regime: single_photon
+    material: thermal SiO2
+    condition: thermal SiO2, Al CPW
+    method: intrinsic loss tangent from resonator loss at ~1 photon, corrected for external loss and CPW filling
+    source: {kind: table, location: Table I (intrinsic loss tangents)}
+    notes: range 300-330e-6 over devices (lower end entered)
+  - interface: deposited_dielectric
+    value: 0.0005
+    stat: best
+    regime: single_photon
+    material: sputtered Si
+    condition: sputtered Si, Al CPW
+    method: intrinsic loss tangent from resonator loss at ~1 photon, corrected for external loss and CPW filling
+    source: {kind: table, location: Table I (intrinsic loss tangents)}
+    notes: range 500-600e-6 over devices (lower end entered)
+  - interface: deposited_dielectric
+    value: 0.0010999999999999998
+    stat: best
+    regime: single_photon
+    material: AlN
+    condition: AlN, Al CPW
+    method: intrinsic loss tangent from resonator loss at ~1 photon, corrected for external loss and CPW filling
+    source: {kind: table, location: Table I (intrinsic loss tangents)}
+    notes: range 1100-1800e-6 over devices (lower end entered)
+  - interface: deposited_dielectric
+    value: 0.0026999999999999997
+    stat: best
+    regime: single_photon
+    material: PECVD SiO2
+    condition: PECVD SiO2, Al CPW
+    method: intrinsic loss tangent from resonator loss at ~1 photon, corrected for external loss and CPW filling
+    source: {kind: table, location: Table I (intrinsic loss tangents)}
+    notes: range 2700-2900e-6 over devices (lower end entered)
+  - interface: deposited_dielectric
+    value: 0.005
+    stat: best
+    regime: single_photon
+    material: MgO
+    condition: MgO, Al CPW
+    method: intrinsic loss tangent from resonator loss at ~1 photon, corrected for external loss and CPW filling
+    source: {kind: table, location: Table I (intrinsic loss tangents)}
+    notes: range 5000-8000e-6 over devices (lower end entered)
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

@@ -1,0 +1,79 @@
+paper:
+  key: woods2019_determining
+  title: Determining Interface Dielectric Losses in Superconducting Coplanar-Waveguide Resonators
+  authors:
+  - W. Woods
+  - G. Calusine
+  - A. Melville
+  - A. Sevi
+  - E. Golden
+  - D.K. Kim
+  - D. Rosenberg
+  - J.L. Yoder
+  - W.D. Oliver
+  year: 2019
+  journal: Physical Review Applied
+  publication_date: 2019-07-08
+  arxiv: '1808.10347'
+  arxiv_date: 2018-08-30
+  doi: 10.1103/physrevapplied.12.014012
+  institutions:
+  - MIT Lincoln Laboratory
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: TiN_isotropic
+  description: TiN CPW resonators (450 or 750 nm) on isotropically etched Si with varying geometry and etch depth
+  materials: {substrate: silicon, base_metal: TiN, etch: 'other:isotropic Si etch after Cl-based TiN etch'}
+  environment: {}
+  loss_tangents:
+  - interface: metal_substrate
+    value: 0.00048
+    uncertainty: 0.0002
+    stat: mean
+    regime: low_power_limit
+    interface_thickness_nm: 2
+    interface_permittivity: 11.4
+    method: Monte Carlo inversion of Q_TLS over CPW geometries on isotropically etched Si (participation matrix)
+    source: {kind: text, location: Eq. 3 (Monte Carlo mean values)}
+    notes: uncertainty is the quoted +/- (95 % interval of the Monte Carlo output)
+  - interface: substrate_air
+    value: 0.0017
+    uncertainty: 0.0004
+    stat: mean
+    regime: low_power_limit
+    interface_thickness_nm: 2
+    interface_permittivity: 4
+    method: Monte Carlo inversion of Q_TLS over CPW geometries on isotropically etched Si (participation matrix)
+    source: {kind: text, location: Eq. 3 (Monte Carlo mean values)}
+    notes: uncertainty is the quoted +/- (95 % interval of the Monte Carlo output)
+  - interface: metal_air
+    value: 0.0033
+    uncertainty: 0.0004
+    stat: mean
+    regime: low_power_limit
+    interface_thickness_nm: 2
+    interface_permittivity: 10
+    method: Monte Carlo inversion of Q_TLS over CPW geometries on isotropically etched Si (participation matrix)
+    source: {kind: text, location: Eq. 3 (Monte Carlo mean values)}
+    notes: uncertainty is the quoted +/- (95 % interval of the Monte Carlo output)
+  - interface: bulk_substrate
+    value: 2.6e-07
+    uncertainty: 4.0e-08
+    stat: mean
+    regime: low_power_limit
+    material: silicon
+    method: Monte Carlo inversion of Q_TLS over CPW geometries on isotropically etched Si (participation matrix)
+    source: {kind: text, location: Eq. 3 (Monte Carlo mean values)}
+    notes: uncertainty is the quoted +/- (95 % interval of the Monte Carlo output)
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

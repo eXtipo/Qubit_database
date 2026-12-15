@@ -1,0 +1,224 @@
+paper:
+  key: melville2020_comparison
+  title: Comparison of dielectric loss in titanium nitride and aluminum superconducting resonators
+  authors:
+  - A. Melville
+  - G. Calusine
+  - W. Woods
+  - K. Serniak
+  - E. Golden
+  - B. M. Niedzielski
+  - D. K. Kim
+  - A. Sevi
+  - J. L. Yoder
+  - E. A. Dauler
+  - W. D. Oliver
+  year: 2020
+  journal: Applied Physics Letters
+  publication_date: 2020-09-23
+  arxiv: '2007.07338'
+  arxiv_date: 2020-07-14
+  doi: 10.1063/5.0021950
+  institutions:
+  - MIT Lincoln Laboratory
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 4 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: TiN
+  description: TiN CPW resonators on Si, isotropically trenched
+  materials:
+    substrate: silicon
+    base_metal: TiN
+    substrate_treatment:
+    - rca
+    base_thickness_nm: 750
+    deposition: sputtering
+  environment: {}
+  loss_tangents:
+  - interface: metal_substrate
+    value: 0.00046
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    uncertainty: 0.00024
+    interface_thickness_nm: 2
+    interface_permittivity: 11.4
+  - interface: substrate_air
+    value: 0.0017
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    uncertainty: 0.0004
+    interface_thickness_nm: 2
+    interface_permittivity: 4
+  - interface: metal_air
+    value: 0.0033
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    uncertainty: 0.0004
+    interface_thickness_nm: 2
+    interface_permittivity: 10
+  - interface: bulk_substrate
+    value: 2.6e-07
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    uncertainty: 4.0e-08
+    material: silicon
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: TiN_HF
+  description: TiN CPW resonators on Si, isotropically trenched (post-process 1 % HF, ~30 s)
+  materials:
+    substrate: silicon
+    base_metal: TiN
+    substrate_treatment:
+    - rca
+    surface_treatment:
+    - hf_dip
+    base_thickness_nm: 750
+    deposition: sputtering
+  environment: {}
+  loss_tangents:
+  - interface: metal_substrate
+    value: 0.00027
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    uncertainty: 0.0003
+    interface_thickness_nm: 2
+    interface_permittivity: 11.4
+  - interface: substrate_air
+    value: 0.0012
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    stat: worst
+    notes: upper bound ("<")
+    interface_thickness_nm: 2
+    interface_permittivity: 4
+  - interface: metal_air
+    value: 0.0035
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    uncertainty: 0.0012
+    interface_thickness_nm: 2
+    interface_permittivity: 10
+  - interface: bulk_substrate
+    value: 2.8e-07
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    uncertainty: 6.0e-08
+    material: silicon
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: Al
+  description: Al CPW resonators on Si, isotropically trenched
+  materials:
+    substrate: silicon
+    base_metal: Al
+    substrate_treatment:
+    - rca
+    - hf_dip
+  environment: {}
+  loss_tangents:
+  - interface: metal_substrate
+    value: 0.00032
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    stat: worst
+    notes: upper bound ("<")
+    interface_thickness_nm: 2
+    interface_permittivity: 11.4
+  - interface: substrate_air
+    value: 0.0029
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    stat: worst
+    notes: upper bound ("<")
+    interface_thickness_nm: 2
+    interface_permittivity: 4
+  - interface: metal_air
+    value: 0.0294
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    uncertainty: 0.0029
+    interface_thickness_nm: 2
+    interface_permittivity: 10
+  - interface: bulk_substrate
+    value: 2.6e-07
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    uncertainty: 8.0e-08
+    material: silicon
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: Al_HF
+  description: Al CPW resonators on Si, isotropically trenched (post-process 1 % HF, ~30 s)
+  materials:
+    substrate: silicon
+    base_metal: Al
+    substrate_treatment:
+    - rca
+    - hf_dip
+    surface_treatment:
+    - hf_dip
+  environment: {}
+  loss_tangents:
+  - interface: metal_substrate
+    value: 0.00013
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    stat: worst
+    notes: upper bound ("<")
+    interface_thickness_nm: 2
+    interface_permittivity: 11.4
+  - interface: substrate_air
+    value: 0.0035
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    stat: worst
+    notes: upper bound ("<")
+    interface_thickness_nm: 2
+    interface_permittivity: 4
+  - interface: metal_air
+    value: 0.0327
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    uncertainty: 0.0036
+    interface_thickness_nm: 2
+    interface_permittivity: 10
+  - interface: bulk_substrate
+    value: 1.3e-07
+    regime: low_power_limit
+    method: participation-matrix inversion of Q_TLS from four isotropically trenched CPW designs
+    source: {kind: table, location: Table I (loss tangents by material and process)}
+    uncertainty: 1.7e-07
+    material: silicon
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

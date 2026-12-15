@@ -1,0 +1,43 @@
+paper:
+  key: checchin2021_measurement
+  title: Measurement of the Low-temperature Loss Tangent of High-resistivity Silicon with a High Q-factor Superconducting
+    Resonator
+  authors:
+  - Mattia Checchin
+  - Daniil Frolov
+  - Andrei Lunin
+  - Anna Grassellino
+  - Alexander Romanenko
+  year: 2021
+  arxiv: '2108.08894'
+  arxiv_date: 2021-08-19
+  institutions:
+  - Fermi National Accelerator Laboratory
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: Si_strip
+  description: High-resistivity intrinsic (100) Si strip (675 um, 10 kOhm cm) inserted in a high-Q Nb SRF cavity
+    (TM010, 2.6 GHz)
+  materials: {substrate: silicon, substrate_detail: 'intrinsic (100), 10 kOhm cm at room temperature, 675 um'}
+  environment: {architecture: 3d_cavity}
+  loss_tangents:
+  - interface: bulk_substrate
+    value: 2.7e-06
+    regime: unspecified
+    material: high-resistivity intrinsic Si
+    temperature_mK: 74
+    method: loaded-Q change of Nb SRF cavity with inserted sample, corrected for cavity and SiO2 participation
+    source: {kind: text, location: results}
+    notes: value at the lowest temperature (74 mK); loss increases with electric field; non-monotonic in T with
+      minimum near 80 mK
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
