@@ -211,3 +211,11 @@ devices:
     duration_ns: 6
     source: {kind: table, location: 'Table: iRB gate errors (fluxonium 3)'}
     notes: ~10% relative error on the error rate
+  loss_tangents:
+  - interface: device_effective
+    value: 1.6e-06
+    regime: unspecified
+    material: fluxonium total capacitance
+    method: from maximal T1 at 1.252 GHz
+    source: {kind: text, location: main text}
+    notes: '"approximately 1.6e-6"; 1.0e-6 if T = 60 mK assumed'

@@ -88,3 +88,13 @@ devices:
   qubits: []
   gates: []
   readout: []
+  loss_tangents:
+  - interface: metal_air
+    value: 0.0029
+    uncertainty: 0.0007
+    stat: mean
+    regime: unspecified
+    material: Nb oxide
+    method: participation analysis averaged over four coplanar-stripline resonators
+    source: {kind: text, location: MA loss analysis}
+    notes: 'table also gives upper bounds on t*tan d (x1e-3 nm): MA 10 +/- 2, MS 2.5 +/- 0.5, SA 2.9 +/- 0.5'

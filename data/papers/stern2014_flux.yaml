@@ -158,3 +158,19 @@ devices:
   gates: []
   readout: []
   resonators: []
+  loss_tangents:
+  - interface: junction_barrier
+    value: 2.1e-06
+    stat: worst
+    regime: unspecified
+    material: AlOx (qubit junctions)
+    method: bound from measured qubit decay assuming purely dielectric relaxation (33 mK)
+    source: {kind: supplement, location: 'supplement, dielectric loss estimate'}
+    notes: upper bound ("~2.1e-6")
+  - interface: other:ground (shunt) capacitance
+    value: 2.4e-05
+    stat: worst
+    regime: unspecified
+    method: bound from measured qubit decay assuming purely dielectric relaxation (33 mK)
+    source: {kind: supplement, location: 'supplement, dielectric loss estimate'}
+    notes: upper bound ("~2.4e-5")

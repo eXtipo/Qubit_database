@@ -86,6 +86,19 @@ devices:
     stat: single
     source: {kind: supplement, location: 'Supplementary table: resonator Qi'}
     notes: ion-milled lift-off center trace
+  loss_tangents:
+  - interface: metal_substrate
+    value: 0.007
+    stat: worst
+    regime: single_photon
+    material: ion-milled Si/Al interfacial layer (~3.9 nm)
+    condition: lift-off centre trace after ion milling
+    interface_thickness_nm: 3.9
+    interface_permittivity: 11.6
+    method: excess single-photon loss of lift-off vs etched resonators attributed entirely to the centre-trace SM
+      interface (2D FEM)
+    source: {kind: text, location: resonator section}
+    notes: '"~7e-3"; upper-bound style estimate (all excess loss assigned to this layer)'
 - id: xmons
   description: Xmon qubits with bandage junction contacts vs ion-milled substrate
   materials: {base_metal: Al, junction_material: Al/AlOx/Al, junction_style: overlap}

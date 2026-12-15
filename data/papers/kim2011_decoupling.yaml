@@ -83,6 +83,15 @@ devices:
   resonators: []
   gates: []
   readout: []
+  loss_tangents:
+  - interface: junction_barrier
+    value: 4.0e-08
+    stat: worst
+    regime: unspecified
+    material: AlOx (small CPB junctions)
+    method: T1 = 200 us at 4.5 GHz interpreted as junction dielectric loss
+    source: {kind: text, location: discussion}
+    notes: upper bound "less than about 4e-8" at 4.5 GHz
 - id: D2
   description: Second CPB device of the same design
   materials:

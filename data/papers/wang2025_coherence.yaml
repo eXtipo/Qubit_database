@@ -239,6 +239,63 @@ devices:
   gates: []
   readout: []
   resonators: []
+  loss_tangents:
+  - interface: device_effective
+    value: 1.6499999999999999e-06
+    regime: low_power_limit
+    material: fluxonium shunt capacitance
+    condition: qubit A
+    method: fit of T1 vs external flux to dielectric-loss model (T = 0 value)
+    source: {kind: table, location: Table I (coherence metrics)}
+    notes: tan d_C at T = 0 extrapolation
+  - interface: device_effective
+    value: 1.2099999999999998e-06
+    regime: low_power_limit
+    material: fluxonium shunt capacitance
+    condition: qubit B
+    method: fit of T1 vs external flux to dielectric-loss model (T = 0 value)
+    source: {kind: table, location: Table I (coherence metrics)}
+    notes: tan d_C at T = 0 extrapolation
+  - interface: device_effective
+    value: 2.64e-06
+    regime: low_power_limit
+    material: fluxonium shunt capacitance
+    condition: qubit C
+    method: fit of T1 vs external flux to dielectric-loss model (T = 0 value)
+    source: {kind: table, location: Table I (coherence metrics)}
+    notes: tan d_C at T = 0 extrapolation
+  - interface: device_effective
+    value: 3.5699999999999997e-06
+    regime: low_power_limit
+    material: fluxonium shunt capacitance
+    condition: qubit D
+    method: fit of T1 vs external flux to dielectric-loss model (T = 0 value)
+    source: {kind: table, location: Table I (coherence metrics)}
+    notes: tan d_C at T = 0 extrapolation
+  - interface: device_effective
+    value: 1.84e-06
+    regime: low_power_limit
+    material: fluxonium shunt capacitance
+    condition: qubit E
+    method: fit of T1 vs external flux to dielectric-loss model (T = 0 value)
+    source: {kind: table, location: Table I (coherence metrics)}
+    notes: tan d_C at T = 0 extrapolation
+  - interface: device_effective
+    value: 4.929999999999999e-06
+    regime: low_power_limit
+    material: fluxonium shunt capacitance
+    condition: qubit F
+    method: fit of T1 vs external flux to dielectric-loss model (T = 0 value)
+    source: {kind: table, location: Table I (coherence metrics)}
+    notes: tan d_C at T = 0 extrapolation
+  - interface: device_effective
+    value: 2.64e-06
+    regime: low_power_limit
+    material: fluxonium shunt capacitance
+    condition: qubit G
+    method: fit of T1 vs external flux to dielectric-loss model (T = 0 value)
+    source: {kind: table, location: Table I (coherence metrics)}
+    notes: tan d_C at T = 0 extrapolation
 - id: manhattan
   description: Comparison fluxoniums with Manhattan-style JJ array
   materials:
@@ -371,3 +428,52 @@ devices:
   gates: []
   readout: []
   resonators: []
+  loss_tangents:
+  - interface: device_effective
+    value: 2.64e-06
+    regime: low_power_limit
+    material: fluxonium shunt capacitance
+    condition: qubit S_A
+    method: fit of T1 vs external flux to dielectric-loss model (T = 0 value)
+    source: {kind: table, location: Appendix table (Manhattan-style JJA)}
+    notes: tan d_C at T = 0 extrapolation
+  - interface: device_effective
+    value: 2.01e-06
+    regime: low_power_limit
+    material: fluxonium shunt capacitance
+    condition: qubit S_B
+    method: fit of T1 vs external flux to dielectric-loss model (T = 0 value)
+    source: {kind: table, location: Appendix table (Manhattan-style JJA)}
+    notes: tan d_C at T = 0 extrapolation
+  - interface: device_effective
+    value: 2.52e-06
+    regime: low_power_limit
+    material: fluxonium shunt capacitance
+    condition: qubit S_C
+    method: fit of T1 vs external flux to dielectric-loss model (T = 0 value)
+    source: {kind: table, location: Appendix table (Manhattan-style JJA)}
+    notes: tan d_C at T = 0 extrapolation
+  - interface: device_effective
+    value: 3.24e-06
+    regime: low_power_limit
+    material: fluxonium shunt capacitance
+    condition: qubit S_D
+    method: fit of T1 vs external flux to dielectric-loss model (T = 0 value)
+    source: {kind: table, location: Appendix table (Manhattan-style JJA)}
+    notes: tan d_C at T = 0 extrapolation
+  - interface: device_effective
+    value: 2.05e-06
+    regime: low_power_limit
+    material: fluxonium shunt capacitance
+    condition: qubit S_E
+    method: fit of T1 vs external flux to dielectric-loss model (T = 0 value)
+    source: {kind: table, location: Appendix table (Manhattan-style JJA)}
+    notes: tan d_C at T = 0 extrapolation
+  - interface: device_effective
+    value: 4.599999999999999e-06
+    regime: low_power_limit
+    material: fluxonium shunt capacitance
+    condition: qubit S_F
+    method: fit of T1 vs external flux to dielectric-loss model (T = 0 value)
+    source: {kind: table, location: Appendix table (Manhattan-style JJA)}
+    notes: tan d_C at T = 0 extrapolation

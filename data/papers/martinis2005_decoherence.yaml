@@ -75,3 +75,31 @@ devices:
       - 0.02
       source: {kind: text, location: Junction-resonance section}
       notes: measured 10–20 ns (prediction 8 ns from junction TLS)
+  loss_tangents:
+  - interface: junction_barrier
+    value: 0.0016
+    regime: low_power_limit
+    material: AlOx tunnel barrier
+    method: TLS density and coupling from junction-resonance spectroscopy (predicts T1 = 8 ns vs 10-20 ns measured)
+    source: {kind: text, location: junction-resonance section}
+- id: dielectric_resonators
+  description: Lumped LC resonators with deposited dielectric capacitors (a-SiO2, a-SiNx) for loss-tangent measurement
+  materials: {}
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 0.005
+    regime: low_power_limit
+    material: a-SiO2 (CVD)
+    temperature_mK: 25
+    method: LC resonator loss vs drive amplitude, saturating intrinsic value delta_i (~6 GHz)
+    source: {kind: text, location: dielectric-loss section}
+    notes: '"delta_i ~ 5e-3"'
+  - interface: deposited_dielectric
+    value: 0.00015
+    regime: low_power_limit
+    material: a-SiNx (100 C, silane + nitrogen)
+    temperature_mK: 25
+    method: LC resonator loss vs drive amplitude, saturating intrinsic value
+    source: {kind: figure, location: Fig. 1 caption}
+    notes: ~30x lower than SiO2
