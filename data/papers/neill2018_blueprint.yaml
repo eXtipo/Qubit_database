@@ -1,0 +1,81 @@
+paper:
+  key: neill2018_blueprint
+  title: A blueprint for demonstrating quantum supremacy with superconducting qubits
+  authors:
+  - C. Neill
+  - P. Roushan
+  - K. Kechedzhi
+  - S. Boixo
+  - S. V. Isakov
+  - V. Smelyanskiy
+  - A. Megrant
+  - B. Chiaro
+  - A. Dunsworth
+  - K. Arya
+  - R. Barends
+  - B. Burkett
+  - Y. Chen
+  - Z. Chen
+  - A. Fowler
+  - B. Foxen
+  - M. Giustina
+  - R. Graff
+  - E. Jeffrey
+  - T. Huang
+  - J. Kelly
+  - P. Klimov
+  - E. Lucero
+  - J. Mutus
+  - M. Neeley
+  - C. Quintana
+  - D. Sank
+  - A. Vainsencher
+  - J. Wenner
+  - T. C. White
+  - H. Neven
+  - J. M. Martinis
+  year: 2018
+  journal: Science
+  publication_date: 2018-04-13
+  arxiv: '1709.06678'
+  arxiv_date: 2017-09-19
+  doi: 10.1126/science.aao4309
+  institutions:
+  - Google AI Quantum
+  purpose:
+  - processor
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 qubit entry (T1, T2_star). Sources: device description
+      (coherence sentence). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Linear chain of nine gmon transmons with tunable inductive couplers (Al, air-bridge crossovers)
+  materials: {base_metal: Al, airbridges: true}
+  environment: {architecture: 2d_planar}
+  n_qubits_on_chip: 9
+  qubits:
+  - id: all
+    type: transmon
+    subtype: gmon
+    tunable: true
+    n_qubits: 9
+    operating_point: near the flux-insensitive point
+    source: {kind: supplement, location: device description (coherence sentence)}
+    notes: aggregate over the nine qubits
+    coherence:
+    - quantity: T1
+      value_us: 15
+      stat: best
+      notes: '"T1 ~ 10-15 us" across qubits (upper endpoint entered)'
+      source: {kind: supplement, location: device description (coherence sentence)}
+    - quantity: T2_star
+      value_us: 5
+      stat: typical
+      notes: '"Ramsey dephasing times of around 5 us near the flux-insensitive point"'
+      source: {kind: supplement, location: device description (coherence sentence)}
+  gates: []
+  readout: []
+  resonators: []

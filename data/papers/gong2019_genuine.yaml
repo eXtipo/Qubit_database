@@ -1,0 +1,608 @@
+paper:
+  key: gong2019_genuine
+  title: Genuine 12-Qubit Entanglement on a Superconducting Quantum Processor
+  authors:
+  - Ming Gong
+  - Ming-Cheng Chen
+  - Yarui Zheng
+  - Shiyu Wang
+  - Chen Zha
+  - Hui Deng
+  - Zhiguang Yan
+  - Hao Rong
+  - Yulin Wu
+  - Shaowei Li
+  - Fusheng Chen
+  - Youwei Zhao
+  - Futian Liang
+  - Jin Lin
+  - Yu Xu
+  - Cheng Guo
+  - Lihua Sun
+  - Juno Clark
+  - Haohua Wang
+  - Chengzhi Peng
+  - Chao-Yang Lu
+  - Xiaobo Zhu
+  - Jian-Wei Pan
+  year: 2019
+  journal: Physical Review Letters
+  publication_date: 2019-03-20
+  arxiv: '1811.02292'
+  arxiv_date: 2018-11-06
+  doi: 10.1103/physrevlett.122.110501
+  institutions:
+  - University of Science and Technology of China
+  - Zhejiang University
+  purpose:
+  - processor
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 12 qubit entries (T1, T2_star); 23 gate entries (CZ, other:Y/2);
+      12 readout entries. Sources: Table S1 (experimental parameters of all 12 qubits). Interpretations and values
+      not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: 12 frequency-tunable transmons in a 1D chain (alternating ~5 GHz / ~4.2 GHz idle frequencies) with
+    nearest-neighbour capacitive coupling
+  materials: {}
+  environment: {architecture: 2d_planar}
+  n_qubits_on_chip: 12
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.978
+    anharmonicity_MHz: -248
+    operating_point: idle frequency (sweet spot 5.086 GHz)
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    coherence:
+    - quantity: T1
+      value_us: 40.1
+      stat: single
+      notes: at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    - quantity: T2_star
+      value_us: 7.9
+      stat: single
+      notes: Ramsey, at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+  - id: Q2
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.183
+    anharmonicity_MHz: -204
+    operating_point: idle frequency (sweet spot 4.628 GHz)
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    coherence:
+    - quantity: T1
+      value_us: 34.7
+      stat: single
+      notes: at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    - quantity: T2_star
+      value_us: 1.5
+      stat: single
+      notes: Ramsey, at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+  - id: Q3
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.192
+    anharmonicity_MHz: -246
+    operating_point: idle frequency (sweet spot 5.226 GHz)
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    coherence:
+    - quantity: T1
+      value_us: 30.8
+      stat: single
+      notes: at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    - quantity: T2_star
+      value_us: 6.3
+      stat: single
+      notes: Ramsey, at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+  - id: Q4
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.352
+    anharmonicity_MHz: -203
+    operating_point: idle frequency (sweet spot 4.753 GHz)
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    coherence:
+    - quantity: T1
+      value_us: 43.2
+      stat: single
+      notes: at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    - quantity: T2_star
+      value_us: 2.4
+      stat: single
+      notes: Ramsey, at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+  - id: Q5
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.11
+    anharmonicity_MHz: -247
+    operating_point: idle frequency (sweet spot 5.197 GHz)
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    coherence:
+    - quantity: T1
+      value_us: 31.8
+      stat: single
+      notes: at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    - quantity: T2_star
+      value_us: 4.9
+      stat: single
+      notes: Ramsey, at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+  - id: Q6
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.226
+    anharmonicity_MHz: -202
+    operating_point: idle frequency (sweet spot 4.765 GHz)
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    coherence:
+    - quantity: T1
+      value_us: 34.3
+      stat: single
+      notes: at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    - quantity: T2_star
+      value_us: 2.7
+      stat: single
+      notes: Ramsey, at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+  - id: Q7
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.03
+    anharmonicity_MHz: -246
+    operating_point: idle frequency (sweet spot 5.147 GHz)
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    coherence:
+    - quantity: T1
+      value_us: 46.5
+      stat: single
+      notes: at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    - quantity: T2_star
+      value_us: 6.8
+      stat: single
+      notes: Ramsey, at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+  - id: Q8
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.3
+    anharmonicity_MHz: -203
+    operating_point: idle frequency (sweet spot 4.755 GHz)
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    coherence:
+    - quantity: T1
+      value_us: 38.1
+      stat: single
+      notes: at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    - quantity: T2_star
+      value_us: 2.3
+      stat: single
+      notes: Ramsey, at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+  - id: Q9
+    type: transmon
+    tunable: true
+    frequency_GHz: 5.142
+    anharmonicity_MHz: -244
+    operating_point: idle frequency (sweet spot 5.274 GHz)
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    coherence:
+    - quantity: T1
+      value_us: 32.2
+      stat: single
+      notes: at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    - quantity: T2_star
+      value_us: 5.1
+      stat: single
+      notes: Ramsey, at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+  - id: Q10
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.14
+    anharmonicity_MHz: -203
+    operating_point: idle frequency (sweet spot 4.551 GHz)
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    coherence:
+    - quantity: T1
+      value_us: 54.6
+      stat: single
+      notes: at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    - quantity: T2_star
+      value_us: 3.5
+      stat: single
+      notes: Ramsey, at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+  - id: Q11
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.996
+    anharmonicity_MHz: -246
+    operating_point: idle frequency (sweet spot 5.107 GHz)
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    coherence:
+    - quantity: T1
+      value_us: 29.6
+      stat: single
+      notes: at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    - quantity: T2_star
+      value_us: 5.9
+      stat: single
+      notes: Ramsey, at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+  - id: Q12
+    type: transmon
+    tunable: true
+    frequency_GHz: 4.26
+    anharmonicity_MHz: -201
+    operating_point: idle frequency (sweet spot 4.711 GHz)
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    coherence:
+    - quantity: T1
+      value_us: 30.3
+      stat: single
+      notes: at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    - quantity: T2_star
+      value_us: 3.0
+      stat: single
+      notes: Ramsey, at idle frequency
+      source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+  gates:
+  - kind: single
+    name: other:Y/2
+    qubits:
+    - Q1
+    fidelity: 0.9997
+    uncertainty: 0.0011
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: Y/2 gate fidelity from randomized benchmarking (95 % CI)
+  - kind: single
+    name: other:Y/2
+    qubits:
+    - Q2
+    fidelity: 0.9981
+    uncertainty: 0.0006
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: Y/2 gate fidelity from randomized benchmarking (95 % CI)
+  - kind: single
+    name: other:Y/2
+    qubits:
+    - Q3
+    fidelity: 0.9975
+    uncertainty: 0.0022
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: Y/2 gate fidelity from randomized benchmarking (95 % CI)
+  - kind: single
+    name: other:Y/2
+    qubits:
+    - Q4
+    fidelity: 0.9965999999999999
+    uncertainty: 0.0011
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: Y/2 gate fidelity from randomized benchmarking (95 % CI)
+  - kind: single
+    name: other:Y/2
+    qubits:
+    - Q5
+    fidelity: 0.9984000000000001
+    uncertainty: 0.0006
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: Y/2 gate fidelity from randomized benchmarking (95 % CI)
+  - kind: single
+    name: other:Y/2
+    qubits:
+    - Q6
+    fidelity: 0.9981
+    uncertainty: 0.0008
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: Y/2 gate fidelity from randomized benchmarking (95 % CI)
+  - kind: single
+    name: other:Y/2
+    qubits:
+    - Q7
+    fidelity: 0.9995
+    uncertainty: 0.0007000000000000001
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: Y/2 gate fidelity from randomized benchmarking (95 % CI)
+  - kind: single
+    name: other:Y/2
+    qubits:
+    - Q8
+    fidelity: 0.998
+    uncertainty: 0.0006
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: Y/2 gate fidelity from randomized benchmarking (95 % CI)
+  - kind: single
+    name: other:Y/2
+    qubits:
+    - Q9
+    fidelity: 0.9983
+    uncertainty: 0.0007000000000000001
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: Y/2 gate fidelity from randomized benchmarking (95 % CI)
+  - kind: single
+    name: other:Y/2
+    qubits:
+    - Q10
+    fidelity: 0.9984999999999999
+    uncertainty: 0.0022
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: Y/2 gate fidelity from randomized benchmarking (95 % CI)
+  - kind: single
+    name: other:Y/2
+    qubits:
+    - Q11
+    fidelity: 0.9990000000000001
+    uncertainty: 0.0009
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: Y/2 gate fidelity from randomized benchmarking (95 % CI)
+  - kind: single
+    name: other:Y/2
+    qubits:
+    - Q12
+    fidelity: 0.9984999999999999
+    uncertainty: 0.0012
+    method: rb
+    simultaneous: false
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: Y/2 gate fidelity from randomized benchmarking (95 % CI)
+  - kind: two
+    name: CZ
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9334
+    uncertainty: 0.0034999999999999996
+    method: process_tomography
+    mechanism: flux_tuned_direct
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: CZ fidelity from QPT (MLE) as listed; adiabatic |11>-|02> trajectory; paper averages these as "average
+      CZ gate fidelity 0.939"
+  - kind: two
+    name: CZ
+    qubits:
+    - Q2
+    - Q3
+    fidelity: 0.8741
+    uncertainty: 0.0037
+    method: process_tomography
+    mechanism: flux_tuned_direct
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: CZ fidelity from QPT (MLE) as listed; adiabatic |11>-|02> trajectory; paper averages these as "average
+      CZ gate fidelity 0.939"
+  - kind: two
+    name: CZ
+    qubits:
+    - Q3
+    - Q4
+    fidelity: 0.9235
+    uncertainty: 0.004
+    method: process_tomography
+    mechanism: flux_tuned_direct
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: CZ fidelity from QPT (MLE) as listed; adiabatic |11>-|02> trajectory; paper averages these as "average
+      CZ gate fidelity 0.939"
+  - kind: two
+    name: CZ
+    qubits:
+    - Q4
+    - Q5
+    fidelity: 0.9573999999999999
+    uncertainty: 0.0039000000000000003
+    method: process_tomography
+    mechanism: flux_tuned_direct
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: CZ fidelity from QPT (MLE) as listed; adiabatic |11>-|02> trajectory; paper averages these as "average
+      CZ gate fidelity 0.939"
+  - kind: two
+    name: CZ
+    qubits:
+    - Q5
+    - Q6
+    fidelity: 0.9378
+    uncertainty: 0.0034000000000000002
+    method: process_tomography
+    mechanism: flux_tuned_direct
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: CZ fidelity from QPT (MLE) as listed; adiabatic |11>-|02> trajectory; paper averages these as "average
+      CZ gate fidelity 0.939"
+  - kind: two
+    name: CZ
+    qubits:
+    - Q6
+    - Q7
+    fidelity: 0.9381999999999999
+    uncertainty: 0.0033
+    method: process_tomography
+    mechanism: flux_tuned_direct
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: CZ fidelity from QPT (MLE) as listed; adiabatic |11>-|02> trajectory; paper averages these as "average
+      CZ gate fidelity 0.939"
+  - kind: two
+    name: CZ
+    qubits:
+    - Q7
+    - Q8
+    fidelity: 0.9445
+    uncertainty: 0.0032
+    method: process_tomography
+    mechanism: flux_tuned_direct
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: CZ fidelity from QPT (MLE) as listed; adiabatic |11>-|02> trajectory; paper averages these as "average
+      CZ gate fidelity 0.939"
+  - kind: two
+    name: CZ
+    qubits:
+    - Q8
+    - Q9
+    fidelity: 0.9564
+    uncertainty: 0.0032
+    method: process_tomography
+    mechanism: flux_tuned_direct
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: CZ fidelity from QPT (MLE) as listed; adiabatic |11>-|02> trajectory; paper averages these as "average
+      CZ gate fidelity 0.939"
+  - kind: two
+    name: CZ
+    qubits:
+    - Q9
+    - Q10
+    fidelity: 0.95
+    uncertainty: 0.0032
+    method: process_tomography
+    mechanism: flux_tuned_direct
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: CZ fidelity from QPT (MLE) as listed; adiabatic |11>-|02> trajectory; paper averages these as "average
+      CZ gate fidelity 0.939"
+  - kind: two
+    name: CZ
+    qubits:
+    - Q10
+    - Q11
+    fidelity: 0.9531000000000001
+    uncertainty: 0.0031
+    method: process_tomography
+    mechanism: flux_tuned_direct
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: CZ fidelity from QPT (MLE) as listed; adiabatic |11>-|02> trajectory; paper averages these as "average
+      CZ gate fidelity 0.939"
+  - kind: two
+    name: CZ
+    qubits:
+    - Q11
+    - Q12
+    fidelity: 0.9642000000000001
+    uncertainty: 0.0032
+    method: process_tomography
+    mechanism: flux_tuned_direct
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: CZ fidelity from QPT (MLE) as listed; adiabatic |11>-|02> trajectory; paper averages these as "average
+      CZ gate fidelity 0.939"
+  readout:
+  - qubits:
+    - Q1
+    fidelity: 0.814
+    definition: assignment
+    method: dispersive
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: computed as (F00 + F11)/2 from stated F00 = 82.8 %, F11 = 80.0 %
+  - qubits:
+    - Q2
+    fidelity: 0.891
+    definition: assignment
+    method: dispersive
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: computed as (F00 + F11)/2 from stated F00 = 94.4 %, F11 = 83.8 %
+  - qubits:
+    - Q3
+    fidelity: 0.923
+    definition: assignment
+    method: dispersive
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: computed as (F00 + F11)/2 from stated F00 = 97.9 %, F11 = 86.7 %
+  - qubits:
+    - Q4
+    fidelity: 0.8765
+    definition: assignment
+    method: dispersive
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: computed as (F00 + F11)/2 from stated F00 = 95.8 %, F11 = 79.5 %
+  - qubits:
+    - Q5
+    fidelity: 0.935
+    definition: assignment
+    method: dispersive
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: computed as (F00 + F11)/2 from stated F00 = 96.1 %, F11 = 90.9 %
+  - qubits:
+    - Q6
+    fidelity: 0.9275
+    definition: assignment
+    method: dispersive
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: computed as (F00 + F11)/2 from stated F00 = 95.8 %, F11 = 89.7 %
+  - qubits:
+    - Q7
+    fidelity: 0.94
+    definition: assignment
+    method: dispersive
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: computed as (F00 + F11)/2 from stated F00 = 97.2 %, F11 = 90.8 %
+  - qubits:
+    - Q8
+    fidelity: 0.925
+    definition: assignment
+    method: dispersive
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: computed as (F00 + F11)/2 from stated F00 = 95.4 %, F11 = 89.6 %
+  - qubits:
+    - Q9
+    fidelity: 0.943
+    definition: assignment
+    method: dispersive
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: computed as (F00 + F11)/2 from stated F00 = 98.5 %, F11 = 90.1 %
+  - qubits:
+    - Q10
+    fidelity: 0.9315
+    definition: assignment
+    method: dispersive
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: computed as (F00 + F11)/2 from stated F00 = 97.1 %, F11 = 89.2 %
+  - qubits:
+    - Q11
+    fidelity: 0.944
+    definition: assignment
+    method: dispersive
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: computed as (F00 + F11)/2 from stated F00 = 97.7 %, F11 = 91.1 %
+  - qubits:
+    - Q12
+    fidelity: 0.891
+    definition: assignment
+    method: dispersive
+    source: {kind: supplement, location: Table S1 (experimental parameters of all 12 qubits)}
+    notes: computed as (F00 + F11)/2 from stated F00 = 96.5 %, F11 = 81.7 %
+  resonators: []
