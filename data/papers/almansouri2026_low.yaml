@@ -1,0 +1,70 @@
+paper:
+  key: almansouri2026_low
+  title: Low loss superconducting resonators enabled by aluminum microstructural engineering and dielectric trimming
+  authors:
+  - Mahmoud Almansouri
+  - Umar T. F. Alhuwaymel
+  - Ibraheem AlYousef
+  - Albaraa Shafi
+  - Abdullah Albogime
+  - Igor Getmanov
+  - Ahmed Hajr
+  - Atif Shamim
+  year: 2026
+  arxiv: '2607.22265'
+  arxiv_date: 2026-07-24
+  institutions:
+  - KAUST
+  purpose:
+  - materials
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 3 device(s): 3 resonator entries. Sources: results (single-photon Qi).
+      Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: Al_RT
+  description: Al resonators on Si, room-temperature Al deposition, conventional SF6 trench
+  materials: {substrate: silicon, base_metal: Al, deposition_temperature_C: 25}
+  environment: {}
+  resonators:
+  - id: Al_RT
+    Qi_low_power: 40000.0
+    n_photon_low: 1
+    stat: mean
+    source: {kind: text, location: results (single-photon Qi)}
+    notes: mean single-photon Qi for room-temperature deposition (untreated devices quoted as 6e4 in the abstract)
+  qubits: []
+  gates: []
+  readout: []
+- id: Al_300C
+  description: Al resonators on Si, Al deposited at 300 C (larger grains)
+  materials: {substrate: silicon, base_metal: Al, deposition_temperature_C: 300}
+  environment: {}
+  resonators:
+  - id: Al_300C
+    Qi_low_power: 420000.0
+    n_photon_low: 1
+    stat: mean
+    source: {kind: text, location: results (single-photon Qi)}
+    notes: mean single-photon Qi at 300 C deposition
+  qubits: []
+  gates: []
+  readout: []
+- id: Al_300C_tropic
+  description: Al resonators on Si, 300 C deposition plus two-step "Tropic" dielectric trimming etch
+  materials: {substrate: silicon, base_metal: Al, deposition_temperature_C: 300, etch: 'other:two-step Tropic Si
+      trimming etch'}
+  environment: {}
+  resonators:
+  - id: Al_300C_tropic
+    Qi_low_power: 2300000.0
+    n_photon_low: 1
+    stat: best
+    source: {kind: text, location: results (single-photon Qi)}
+    notes: single-photon Qi with both grain engineering and Tropic etching
+  qubits: []
+  gates: []
+  readout: []

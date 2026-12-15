@@ -9511,11 +9511,11 @@
   - arxiv-search-2
   - loss-tangents
   relevance: likely
-  status: skip
+  status: done
   arxiv: '1407.0985'
   kind: experiment
   priority: 3
-  reason: tan delta table commented out of the source; values only in figures
+  record: skacel2014_probing
 - id: '1510.05957'
   title: Loss mechanisms in superconducting thin film microwave resonators
   year: 2015
@@ -13255,7 +13255,8 @@
   arxiv: '2604.22086'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: 'damascene Ta: Qi only in figures (''modest improvement'')'
 - id: '2607.00903'
   title: Characterization of Hydroxyls in Surface Oxide of Superconducting Tantalum and Their Mitigation
     in Quantum Circuits
@@ -13266,7 +13267,8 @@
   arxiv: '2607.00903'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: Ta oxide hydroxyl chemistry; no extractable loss values in text
 - id: '2607.22265'
   title: Low loss superconducting resonators enabled by aluminum microstructural engineering and dielectric
     trimming
@@ -13277,7 +13279,8 @@
   arxiv: '2607.22265'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: almansouri2026_low
 - id: '2610.10767'
   title: 'Microwave Loss in Low-Temperature ICPCVD Silicon Nitride: Dependence on Precursor Ratio and
     RF Substrate Bias'
@@ -13288,7 +13291,8 @@
   arxiv: '2610.10767'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: athreya2026_microwave
 - id: '2608.07306'
   title: Flip-chip integrated superconducting qubits using electroplated bump bonds
   type: preprint
@@ -13298,4 +13302,5 @@
   arxiv: '2608.07306'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: shih2026_flip

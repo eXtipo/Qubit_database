@@ -1,0 +1,47 @@
+paper:
+  key: shih2026_flip
+  title: Flip-chip integrated superconducting qubits using electroplated bump bonds
+  authors:
+  - Yen-An Shih
+  - Rebecca Gharibaan
+  - Barka Khan
+  - Dhananjay Joshi
+  - Siddharth Singh
+  - Martijn F. S. Zwanenburg
+  - Eugene Y. Huang
+  - Nataliia Zhurbina
+  - Figen Yilmaz
+  - Lukas Johannes Splitthoff
+  - Srijit Goswami
+  - Christian Kraglund Andersen
+  year: 2026
+  arxiv: '2608.07306'
+  arxiv_date: 2026-08-07
+  institutions:
+  - QuTech / TU Delft
+  purpose:
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: Au_bumps
+  description: Flip-chip resonators and transmons with electroplated Au-covered bump bonds
+  materials: {}
+  environment: {architecture: 'other:flip-chip'}
+  loss_tangents:
+  - interface: metal_air
+    value: 0.05
+    stat: best
+    regime: unspecified
+    material: Au-covered metal-air interface
+    method: consistency of resonator, flip-resonator and flip-transmon Q with simulated Au MA participation
+    source: {kind: text, location: loss analysis}
+    notes: '"effective Au MA loss tangent between ~5e-2 and 1e-1" (lower end entered)'
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

@@ -1,0 +1,93 @@
+paper:
+  key: athreya2026_microwave
+  title: 'Microwave Loss in Low-Temperature ICPCVD Silicon Nitride: Dependence on Precursor Ratio and RF Substrate
+    Bias'
+  authors:
+  - H. Athreya
+  - J. Cornelison
+  - M. Mikhailov
+  - R. J. H. van der Kolk
+  - C. Chang
+  - T. Cecil
+  - M. N. Ali
+  - J. A. Zebrowski
+  year: 2026
+  arxiv: '2610.10767'
+  arxiv_date: 2026-10-07
+  institutions:
+  - University of Chicago
+  - Argonne National Laboratory
+  - TU Delft
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: ICPCVD_films
+  description: Superconducting resonators with 300 nm low-temperature ICPCVD SiNx (varied precursor ratio, RF bias)
+    or a-Si:H dielectric films
+  materials: {}
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 0.0033
+    uncertainty: 3.3e-05
+    stat: mean
+    regime: unspecified
+    material: SiNx (low-temperature ICPCVD, 300 nm)
+    condition: 'R3C2: SiNx, N2/SiH4 = 30/21'
+    method: microwave loss tangent of resonators with the deposited film; uncertainty is 1-sigma spread across resonators
+    source: {kind: table, location: Table I (dielectric deposition properties and measured loss tangents)}
+  - interface: deposited_dielectric
+    value: 0.000914
+    uncertainty: 9.5e-06
+    stat: mean
+    regime: unspecified
+    material: SiNx (low-temperature ICPCVD, 300 nm)
+    condition: 'R2C1: SiNx, N2/SiH4 = 25/26'
+    method: microwave loss tangent of resonators with the deposited film; uncertainty is 1-sigma spread across resonators
+    source: {kind: table, location: Table I (dielectric deposition properties and measured loss tangents)}
+  - interface: deposited_dielectric
+    value: 0.000368
+    uncertainty: 4.7e-06
+    stat: mean
+    regime: unspecified
+    material: SiNx (low-temperature ICPCVD, 300 nm)
+    condition: 'B1+B2: SiNx, N2/SiH4 = 25/26, RF substrate bias'
+    method: microwave loss tangent of resonators with the deposited film; uncertainty is 1-sigma spread across resonators
+    source: {kind: table, location: Table I (dielectric deposition properties and measured loss tangents)}
+  - interface: deposited_dielectric
+    value: 0.000468
+    uncertainty: 6.6e-06
+    stat: mean
+    regime: unspecified
+    material: SiNx (low-temperature ICPCVD, 300 nm)
+    condition: 'R3C1: SiNx, N2/SiH4 = 21/30'
+    method: microwave loss tangent of resonators with the deposited film; uncertainty is 1-sigma spread across resonators
+    source: {kind: table, location: Table I (dielectric deposition properties and measured loss tangents)}
+  - interface: deposited_dielectric
+    value: 0.000104
+    uncertainty: 8.2e-06
+    stat: mean
+    regime: unspecified
+    material: SiNx (low-temperature ICPCVD, 300 nm)
+    condition: 'H1: SiNx, N2/SiH4 = 21/30, RF substrate bias'
+    method: microwave loss tangent of resonators with the deposited film; uncertainty is 1-sigma spread across resonators
+    source: {kind: table, location: Table I (dielectric deposition properties and measured loss tangents)}
+  - interface: deposited_dielectric
+    value: 6.04e-05
+    uncertainty: 3.7e-06
+    stat: mean
+    regime: unspecified
+    material: a-Si:H (low-temperature ICPCVD, 300 nm)
+    condition: 'E1: a-Si:H, SiH4 only'
+    method: microwave loss tangent of resonators with the deposited film; uncertainty is 1-sigma spread across resonators
+    source: {kind: table, location: Table I (dielectric deposition properties and measured loss tangents)}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

@@ -1,0 +1,61 @@
+paper:
+  key: skacel2014_probing
+  title: Probing the TLS Density of States in SiO Films using Superconducting Lumped Element Resonators
+  authors:
+  - S. T. Skacel
+  - Ch. Kaiser
+  - S. Wuensch
+  - H. Rotzinger
+  - A. Lukashenko
+  - M. Jerger
+  - G. Weiss
+  - M. Siegel
+  - A. V. Ustinov
+  year: 2014
+  arxiv: '1407.0985'
+  arxiv_date: 2014-07-03
+  institutions:
+  - Karlsruhe Institute of Technology
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: SiO_LER
+  description: Multiplexed lumped-element resonators with amorphous SiO parallel-plate capacitor dielectric (1.2-5
+    GHz), measured at 106 mK
+  materials: {}
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 6.6e-05
+    regime: low_power_limit
+    material: amorphous SiO film (parallel-plate lumped-element resonator)
+    condition: 1.18 GHz, -110 dBm (1e-14 W, thermal-equilibrium TLS regime)
+    method: fit of tan d = tan d_sat + alpha F(P) tanh(E/2kT); alpha = unsaturated TLS loss
+    source: {kind: table, location: Table I (tan d_sat and alpha from fits)}
+    notes: saturated level tan d_sat = 7.3e-05
+  - interface: deposited_dielectric
+    value: 0.00018
+    regime: low_power_limit
+    material: amorphous SiO film (parallel-plate lumped-element resonator)
+    condition: 2.35 GHz, -110 dBm (1e-14 W, thermal-equilibrium TLS regime)
+    method: fit of tan d = tan d_sat + alpha F(P) tanh(E/2kT); alpha = unsaturated TLS loss
+    source: {kind: table, location: Table I (tan d_sat and alpha from fits)}
+    notes: saturated level tan d_sat = 0.0001
+  - interface: deposited_dielectric
+    value: 0.000302
+    regime: low_power_limit
+    material: amorphous SiO film (parallel-plate lumped-element resonator)
+    condition: 5.01 GHz, -110 dBm (1e-14 W, thermal-equilibrium TLS regime)
+    method: fit of tan d = tan d_sat + alpha F(P) tanh(E/2kT); alpha = unsaturated TLS loss
+    source: {kind: table, location: Table I (tan d_sat and alpha from fits)}
+    notes: saturated level tan d_sat = 9.17e-05
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
