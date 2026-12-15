@@ -1,0 +1,125 @@
+paper:
+  key: barends2010_minimal
+  title: Minimal resonator loss for circuit quantum electrodynamics
+  authors:
+  - R. Barends
+  - N. Vercruyssen
+  - A. Endo
+  - P. J. de Visser
+  - T. Zijlstra
+  - T. M. Klapwijk
+  - P. Diener
+  - S. J. C. Yates
+  - J. J. A. Baselmans
+  year: 2010
+  journal: Applied Physics Letters
+  publication_date: 2010-07-13
+  arxiv: '1005.0408'
+  arxiv_date: 2010-05-03
+  doi: 10.1063/1.3458705
+  institutions:
+  - SRON Netherlands Institute for Space Research
+  - TU Delft
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 3 device(s): 4 resonator entries. Sources: results, intensity dependence;
+      grooved resonator paragraph. Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: NbTiN std
+  description: NbTiN quarter-wave CPW resonators, standard geometry (S = 3 um, W = 2 um), 3-6 GHz
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (>1 kOhm cm) <100> Si, hydrogen passivated
+    substrate_treatment:
+    - hf_dip
+    base_metal: NbTiN
+    deposition: sputtering
+    etch: dry_rie
+    fab_notes: DC sputtered NbTiN; SF6/O2 RIE; 300 and 50 nm films studied
+  environment: {architecture: 2d_planar, magnetic_shielding: true}
+  resonators:
+  - id: NbTiN S3W2
+    geometry: cpw
+    Qi_low_power: 250000
+    n_photon_low: 1
+    Qi_high_power: 1500000.0
+    center_width_um: 3
+    gap_um: 2
+    stat: typical
+    temperature_mK: 60
+    source: {kind: text, location: 'results, intensity dependence'}
+    notes: unloaded Q decreases to ~250e3 in the single-photon regime at 60 mK; many-photon Q 0.8-1.5e6 for NbTiN
+      and Ta (upper endpoint entered)
+  qubits: []
+  gates: []
+  readout: []
+- id: Ta
+  description: Ta quarter-wave CPW resonators (S = 3 um, W = 2 um) for comparison
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (>1 kOhm cm) <100> Si, hydrogen passivated
+    substrate_treatment:
+    - hf_dip
+    base_metal: Ta
+    base_thickness_nm: 150
+    deposition: sputtering
+    etch: dry_rie
+    fab_notes: CF4/O2 plasma etch; Tc 4.43 K
+  environment: {architecture: 2d_planar, magnetic_shielding: true}
+  resonators:
+  - id: Ta S3W2
+    geometry: cpw
+    Qi_low_power: 40000
+    n_photon_low: 1
+    center_width_um: 3
+    gap_um: 2
+    stat: typical
+    temperature_mK: 60
+    source: {kind: text, location: 'results, intensity dependence'}
+    notes: unloaded Q decreases to ~40e3 in the single-photon regime
+  qubits: []
+  gates: []
+  readout: []
+- id: NbTiN grooved
+  description: 50 nm NbTiN straight quarter-wave CPW resonators with 0.9 um KOH-etched grooves in the gaps
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (>1 kOhm cm) <100> Si, hydrogen passivated
+    substrate_treatment:
+    - hf_dip
+    base_metal: NbTiN
+    base_thickness_nm: 50
+    deposition: sputtering
+    etch: dry_rie
+    fab_notes: KOH wet-etched 0.9 um grooves in the Si gaps; resonators aligned along <110>
+  environment: {architecture: 2d_planar, magnetic_shielding: true}
+  resonators:
+  - id: grooved S3W2
+    geometry: trench_cpw
+    Qi_low_power: 350000
+    n_photon_low: 1
+    center_width_um: 3
+    gap_um: 2
+    stat: typical
+    temperature_mK: 60
+    source: {kind: text, location: grooved resonator paragraph}
+    notes: intensity-independent plateau of 350e3 in the single-photon regime
+  - id: grooved S6W2
+    geometry: trench_cpw
+    Qi_low_power: 450000
+    n_photon_low: 1
+    center_width_um: 6
+    gap_um: 2
+    stat: typical
+    n_resonators: 3
+    temperature_mK: 60
+    source: {kind: text, location: grooved resonator paragraph}
+    notes: '"improves to around 450e3" for S = 6 um (resonators at 4.2, 4.4, 5.2 GHz); abstract quotes 500e3'
+  qubits: []
+  gates: []
+  readout: []

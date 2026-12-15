@@ -12583,7 +12583,8 @@
   arxiv: '1302.4408'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: reagor2013_reaching
 - id: '1205.3153'
   title: Etch Induced Microwave Losses in Titanium Nitride Superconducting Resonators
   type: preprint
@@ -12593,7 +12594,8 @@
   arxiv: '1205.3153'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: internal Q / loss only in figures (table lists Qc only)
 - id: '1005.0408'
   title: Minimal resonator loss for circuit quantum electrodynamics
   type: preprint
@@ -12603,7 +12605,8 @@
   arxiv: '1005.0408'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: barends2010_minimal
 - id: '1702.02253'
   title: Tunable Superconducting Qubits with Flux-Independent Coherence
   type: preprint

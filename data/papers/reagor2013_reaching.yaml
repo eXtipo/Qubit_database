@@ -1,0 +1,190 @@
+paper:
+  key: reagor2013_reaching
+  title: Reaching 10 ms single photon lifetimes for superconducting aluminum cavities
+  authors:
+  - Matthew Reagor
+  - Hanhee Paik
+  - Gianluigi Catelani
+  - Luyan Sun
+  - Christopher Axline
+  - Eric Holland
+  - Ioan M. Pop
+  - Nicholas A. Masluk
+  - Teresa Brecht
+  - Luigi Frunzio
+  - Michel H. Devoret
+  - Leonid Glazman
+  - Robert J. Schoelkopf
+  year: 2013
+  journal: Applied Physics Letters
+  publication_date: 2013-05-16
+  arxiv: '1302.4408'
+  arxiv_date: 2013-02-18
+  doi: 10.1063/1.4807015
+  institutions:
+  - Yale University
+  purpose:
+  - resonators
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 3 device(s): 17 resonator entries. Sources: Table I. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: '6061'
+  description: Machined bulk aluminium 3D cavities (alloy 6061-T6 (95 % Al))
+  materials:
+    base_metal: Al
+    base_metal_detail: alloy 6061-T6 (95 % Al)
+    surface_treatment:
+    - other:Transene Al etchant A, 50 C, 4 h (etched cavities only)
+  environment: {architecture: 3d_cavity, magnetic_shielding: true}
+  resonators:
+  - id: R1 TE101
+    geometry: 3d_cavity
+    frequency_GHz: 9.513
+    Qi_low_power: 5100000.0
+    source: {kind: table, location: Table I}
+    notes: rectangular cavity R1, TE101 mode, as machined; Q_tot = 2.6e6; measured in the quantum regime, Q stated
+      power-independent
+  - id: R2 TE101 (e)
+    geometry: 3d_cavity
+    frequency_GHz: 9.45
+    Qi_low_power: 3200000.0
+    source: {kind: table, location: Table I}
+    notes: rectangular cavity R2, TE101 mode, acid-etched 4 h (100 um removed); Q_tot = 1.5e6; measured in the quantum
+      regime, Q stated power-independent
+  qubits: []
+  gates: []
+  readout: []
+- id: 4N
+  description: Machined bulk aluminium 3D cavities (4N (99.99 %) Al)
+  materials:
+    base_metal: Al
+    base_metal_detail: 4N (99.99 %) Al
+    surface_treatment:
+    - other:Transene Al etchant A, 50 C, 4 h (etched cavities only)
+  environment: {architecture: 3d_cavity, magnetic_shielding: true}
+  resonators:
+  - id: R3 TE101
+    geometry: 3d_cavity
+    frequency_GHz: 9.464
+    Qi_low_power: 5600000.0
+    source: {kind: table, location: Table I}
+    notes: rectangular cavity R3, TE101 mode, as machined; Q_tot = 4.3e6; measured in the quantum regime, Q stated
+      power-independent
+  - id: R3 TE101 (e)
+    geometry: 3d_cavity
+    frequency_GHz: 9.455
+    Qi_low_power: 42000000.0
+    source: {kind: table, location: Table I}
+    notes: rectangular cavity R3, TE101 mode, acid-etched 4 h (100 um removed); Q_tot = 30e6; measured in the quantum
+      regime, Q stated power-independent
+  qubits: []
+  gates: []
+  readout: []
+- id: 5N5
+  description: Machined bulk aluminium 3D cavities (5N5 (99.9995 %) Al)
+  materials:
+    base_metal: Al
+    base_metal_detail: 5N5 (99.9995 %) Al
+    surface_treatment:
+    - other:Transene Al etchant A, 50 C, 4 h (etched cavities only)
+  environment: {architecture: 3d_cavity, magnetic_shielding: true}
+  resonators:
+  - id: R4 TE101
+    geometry: 3d_cavity
+    frequency_GHz: 9.478
+    Qi_low_power: 4800000.0
+    source: {kind: table, location: Table I}
+    notes: rectangular cavity R4, TE101 mode, as machined; Q_tot = 4.2e6; measured in the quantum regime, Q stated
+      power-independent
+  - id: R5 TE101 (e)
+    geometry: 3d_cavity
+    frequency_GHz: 9.481
+    Qi_low_power: 43000000.0
+    source: {kind: table, location: Table I}
+    notes: rectangular cavity R5, TE101 mode, acid-etched 4 h (100 um removed); Q_tot = 40e6; measured in the quantum
+      regime, Q stated power-independent
+  - id: R5 TE101 (e)
+    geometry: 3d_cavity
+    frequency_GHz: 9.481
+    Qi_low_power: 69000000.0
+    source: {kind: table, location: Table I}
+    notes: rectangular cavity R5, TE101 mode, acid-etched 4 h (100 um removed); Q_tot = 61e6; measured in the quantum
+      regime, Q stated power-independent; repeat measurement
+  - id: C1 TE111
+    geometry: 3d_cavity
+    frequency_GHz: 7.69
+    Qi_low_power: 2400000.0
+    source: {kind: table, location: Table I}
+    notes: cylindrical cavity C1, TE111 mode, as machined; Q_tot = 2.4e6; measured in the quantum regime, Q stated
+      power-independent
+  - id: C1 TE111 (e)
+    geometry: 3d_cavity
+    frequency_GHz: 7.7
+    Qi_low_power: 31000000.0
+    source: {kind: table, location: Table I}
+    notes: cylindrical cavity C1, TE111 mode, acid-etched 4 h (100 um removed); Q_tot = 31e6; measured in the quantum
+      regime, Q stated power-independent
+  - id: C1 TM111
+    geometry: 3d_cavity
+    frequency_GHz: 11.448
+    Qi_low_power: 1000000.0
+    source: {kind: table, location: Table I}
+    notes: cylindrical cavity C1, TM111 mode, as machined; Q_tot = 1.0e6; measured in the quantum regime, Q stated
+      power-independent
+  - id: C1 TM111 (e)
+    geometry: 3d_cavity
+    frequency_GHz: 11.448
+    Qi_low_power: 14000000.0
+    source: {kind: table, location: Table I}
+    notes: cylindrical cavity C1, TM111 mode, acid-etched 4 h (100 um removed); Q_tot = 14e6; measured in the quantum
+      regime, Q stated power-independent
+  - id: C1 TE011
+    geometry: 3d_cavity
+    frequency_GHz: 11.416
+    Qi_low_power: 150000000.0
+    source: {kind: table, location: Table I}
+    notes: cylindrical cavity C1, TE011 mode, as machined; Q_tot = 56e6; measured in the quantum regime, Q stated
+      power-independent
+  - id: C1 TE011 (e)
+    geometry: 3d_cavity
+    frequency_GHz: 11.417
+    Qi_low_power: 609000000.0
+    source: {kind: table, location: Table I}
+    notes: cylindrical cavity C1, TE011 mode, acid-etched 4 h (100 um removed); Q_tot = 280e6; measured in the quantum
+      regime, Q stated power-independent
+  - id: C1 TE011 (e)
+    geometry: 3d_cavity
+    frequency_GHz: 11.419
+    Qi_low_power: 32000000.0
+    source: {kind: table, location: Table I}
+    notes: cylindrical cavity C1, TE011 mode, acid-etched 4 h (100 um removed); Q_tot = 3.3e6; measured in the quantum
+      regime, Q stated power-independent; overcoupled, Qc = 3.7M
+  - id: C2 TE011
+    geometry: 3d_cavity
+    frequency_GHz: 11.45
+    Qi_low_power: 15000000.0
+    source: {kind: table, location: Table I}
+    notes: cylindrical cavity C2, TE011 mode, as machined; Q_tot = 15e6; measured in the quantum regime, Q stated
+      power-independent
+  - id: C2 TE011 (e)
+    geometry: 3d_cavity
+    frequency_GHz: 11.44
+    Qi_low_power: 740000000.0
+    source: {kind: table, location: Table I}
+    notes: cylindrical cavity C2, TE011 mode, acid-etched 4 h (100 um removed); Q_tot = 340e6; measured in the quantum
+      regime, Q stated power-independent
+  - id: C2 TE011 (e)
+    geometry: 3d_cavity
+    frequency_GHz: 11.442
+    Qi_low_power: 520000000.0
+    source: {kind: table, location: Table I}
+    notes: cylindrical cavity C2, TE011 mode, acid-etched 4 h (100 um removed); Q_tot = 300e6; measured in the quantum
+      regime, Q stated power-independent; repeat measurement
+  qubits: []
+  gates: []
+  readout: []
