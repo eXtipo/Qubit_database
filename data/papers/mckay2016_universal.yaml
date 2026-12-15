@@ -1,0 +1,111 @@
+paper:
+  key: mckay2016_universal
+  title: Universal Gate for Fixed-Frequency Qubits via a Tunable Bus
+  authors:
+  - David C. McKay
+  - Stefan Filipp
+  - Antonio Mezzacapo
+  - Easwar Magesan
+  - Jerry M. Chow
+  - Jay M. Gambetta
+  year: 2016
+  journal: Physical Review Applied
+  publication_date: 2016-12-12
+  arxiv: '1604.03076'
+  arxiv_date: 2016-04-11
+  doi: 10.1103/physrevapplied.6.064007
+  institutions:
+  - IBM T.J. Watson Research Center
+  purpose:
+  - gates
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 2 qubit entries (T1); 3 gate entries (average_1q, other:iSWAP);
+      2 readout entries. Sources: device characterization paragraph; gate characterization section; process tomography
+      section. Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: D1
+  description: Two fixed-frequency transmons coupled through a flux-modulated tunable transmon bus
+  materials: {}
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.8899
+    anharmonicity_MHz: -324
+    source: {kind: text, location: device characterization paragraph}
+    notes: bare frequency from fit; T2 = 12.1(0.4) us at the gate flux-bias point (sequence not specified)
+    coherence:
+    - quantity: T1
+      value_us: 26.3
+      uncertainty_us: 0.7
+      stat: single
+      notes: at the flux-bias point of the bus used for the two-qubit gate
+      source: {kind: text, location: device characterization paragraph}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.0311
+    anharmonicity_MHz: -235
+    source: {kind: text, location: device characterization paragraph}
+    notes: bare frequency from fit; T2 = 28(1) us at the gate flux-bias point (sequence not specified)
+    coherence:
+    - quantity: T1
+      value_us: 50
+      uncertainty_us: 3
+      stat: single
+      notes: at the flux-bias point of the bus used for the two-qubit gate
+      source: {kind: text, location: device characterization paragraph}
+  gates:
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q1
+    fidelity: 0.99909
+    method: rb
+    simultaneous: false
+    duration_ns: 23
+    source: {kind: text, location: device characterization paragraph}
+  - kind: single
+    name: average_1q
+    qubits:
+    - Q2
+    fidelity: 0.99949
+    method: rb
+    simultaneous: false
+    duration_ns: 23
+    source: {kind: text, location: device characterization paragraph}
+  - kind: two
+    name: other:iSWAP
+    qubits:
+    - Q1
+    - Q2
+    fidelity: 0.9823
+    uncertainty: 0.0004
+    method: irb
+    duration_ns: 183
+    mechanism: other:parametric flux modulation of tunable bus
+    coupler: flux-tunable transmon bus (7.445 GHz)
+    source: {kind: text, location: gate characterization section}
+    notes: iSWAP between qubits detuned by 854 MHz; QPT gives 0.949 (MLE)
+  readout:
+  - qubits:
+    - Q1
+    fidelity: 0.7
+    definition: other
+    method: dispersive
+    multiplexed: false
+    source: {kind: text, location: process tomography section}
+    notes: '"readout fidelity" used for QPT; definition not given'
+  - qubits:
+    - Q2
+    fidelity: 0.73
+    definition: other
+    method: dispersive
+    multiplexed: false
+    source: {kind: text, location: process tomography section}
+    notes: '"readout fidelity" used for QPT; definition not given'
+  resonators: []

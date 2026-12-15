@@ -12638,7 +12638,8 @@
   arxiv: '1704.05018'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: kandala2017_hardware
 - id: '1604.03076'
   title: A universal gate for fixed-frequency qubits via a tunable bus
   type: preprint
@@ -12648,7 +12649,8 @@
   arxiv: '1604.03076'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: mckay2016_universal
 - id: '1907.02510'
   title: Diabatic gates for frequency-tunable superconducting qubits
   type: preprint

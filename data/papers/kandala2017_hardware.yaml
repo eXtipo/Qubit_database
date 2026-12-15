@@ -1,0 +1,203 @@
+paper:
+  key: kandala2017_hardware
+  title: Hardware-efficient variational quantum eigensolver for small molecules and quantum magnets
+  authors:
+  - Abhinav Kandala
+  - Antonio Mezzacapo
+  - Kristan Temme
+  - Maika Takita
+  - Markus Brink
+  - Jerry M. Chow
+  - Jay M. Gambetta
+  year: 2017
+  journal: Nature
+  publication_date: 2017-09-14
+  arxiv: '1704.05018'
+  arxiv_date: 2017-04-17
+  doi: 10.1038/nature23879
+  institutions:
+  - IBM T.J. Watson Research Center
+  purpose:
+  - processor
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 6 qubit entries (T1, T2_star); 6 readout entries. Sources:
+      Table S1 (qubit and readout characterization). Interpretations and values not entered are noted in the field-level
+      notes.'
+devices:
+- id: D1
+  description: Seven-transmon processor (six fixed-frequency + central weakly tunable asymmetric transmon) with
+    two shared CPW bus resonators; six qubits characterized
+  materials:
+    base_metal: Nb
+    fab_notes: Nb capacitor pads with Al SQUID loop shown for the asymmetric transmon (supplement figure caption)
+  environment: {architecture: 2d_planar}
+  qubits:
+  - id: Q1
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.3206
+    anharmonicity_MHz: -311
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    notes: table also lists T2 = 31.1 +/- 6.1 us (separate from Ramsey T2*; sequence not specified)
+    coherence:
+    - quantity: T1
+      value_us: 24.7
+      uncertainty_us: 3.2
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    - quantity: T2_star
+      value_us: 22.2
+      uncertainty_us: 4.8
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - id: Q2
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.3567
+    anharmonicity_MHz: -312
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    notes: table also lists T2 = 38.7 +/- 12.5 us (separate from Ramsey T2*; sequence not specified)
+    coherence:
+    - quantity: T1
+      value_us: 42.0
+      uncertainty_us: 5.1
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    - quantity: T2_star
+      value_us: 28.6
+      uncertainty_us: 1.2
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - id: Q3
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.2926
+    anharmonicity_MHz: -315
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    notes: table also lists T2 = 35.3 +/- 8.7 us (separate from Ramsey T2*; sequence not specified)
+    coherence:
+    - quantity: T1
+      value_us: 20.4
+      uncertainty_us: 4.4
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    - quantity: T2_star
+      value_us: 6.2
+      uncertainty_us: 0.9
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - id: Q4
+    type: transmon
+    subtype: asymmetric SQUID (weakly tunable)
+    tunable: true
+    frequency_GHz: 5.2455
+    anharmonicity_MHz: -299
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    notes: table also lists T2 = 47.4 +/- 14.0 us (separate from Ramsey T2*; sequence not specified)
+    coherence:
+    - quantity: T1
+      value_us: 42.3
+      uncertainty_us: 5.2
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    - quantity: T2_star
+      value_us: 36.7
+      uncertainty_us: 10.5
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - id: Q5
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.2999
+    anharmonicity_MHz: -311
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    notes: table also lists T2 = 60.5 +/- 8.7 us (separate from Ramsey T2*; sequence not specified)
+    coherence:
+    - quantity: T1
+      value_us: 44.4
+      uncertainty_us: 4.9
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    - quantity: T2_star
+      value_us: 40.0
+      uncertainty_us: 3.2
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  - id: Q6
+    type: transmon
+    tunable: false
+    frequency_GHz: 5.3882
+    anharmonicity_MHz: -310
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    notes: table also lists T2 = 26.4 +/- 4.3 us (separate from Ramsey T2*; sequence not specified)
+    coherence:
+    - quantity: T1
+      value_us: 20.6
+      uncertainty_us: 0.8
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    - quantity: T2_star
+      value_us: 27
+      uncertainty_us: 2.8
+      stat: mean
+      source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+  readout:
+  - qubits:
+    - Q1
+    fidelity: 0.976
+    definition: assignment
+    method: dispersive
+    amplifier: jpc
+    multiplexed: false
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    notes: readout assignment error 0.024; 1.5 us measurement; JPC + HEMT per line
+  - qubits:
+    - Q2
+    fidelity: 0.9456
+    definition: assignment
+    method: dispersive
+    amplifier: jpc
+    multiplexed: false
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    notes: readout assignment error 0.0544; 1.5 us measurement; JPC + HEMT per line
+  - qubits:
+    - Q3
+    fidelity: 0.9709
+    definition: assignment
+    method: dispersive
+    amplifier: jpc
+    multiplexed: false
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    notes: readout assignment error 0.0291; 1.5 us measurement; JPC + HEMT per line
+  - qubits:
+    - Q4
+    fidelity: 0.9531
+    definition: assignment
+    method: dispersive
+    amplifier: jpc
+    multiplexed: false
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    notes: readout assignment error 0.0469; 1.5 us measurement; JPC + HEMT per line
+  - qubits:
+    - Q5
+    fidelity: 0.9722
+    definition: assignment
+    method: dispersive
+    amplifier: jpc
+    multiplexed: false
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    notes: readout assignment error 0.0278; 1.5 us measurement; JPC + HEMT per line
+  - qubits:
+    - Q6
+    fidelity: 0.9493
+    definition: assignment
+    method: dispersive
+    amplifier: jpc
+    multiplexed: false
+    source: {kind: supplement, location: Table S1 (qubit and readout characterization)}
+    notes: readout assignment error 0.0507; 1.5 us measurement; JPC + HEMT per line
+  gates: []
+  resonators: []
