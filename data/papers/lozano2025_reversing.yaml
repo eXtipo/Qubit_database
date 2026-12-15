@@ -1,0 +1,57 @@
+paper:
+  key: lozano2025_reversing
+  title: Reversing Hydrogen‐Related Loss in α‐Ta Thin Films for Quantum Device Fabrication
+  authors:
+  - D. P. Lozano
+  - Massimo Mongillo
+  - Bart Raes
+  - Yann Canvel
+  - Shana Massar
+  - A. M. Vadiraj
+  - Tsvetan Ivanov
+  - Rohith Acharya
+  - Jacques Van Damme
+  - Joris Van de Vondel
+  - Danny Wan
+  - Anton Potočnik
+  - K. De Greve
+  year: 2025
+  journal: Advanced Science
+  publication_date: 2025-08-11
+  arxiv: '2503.12889'
+  arxiv_date: 2025-03-17
+  doi: 10.1002/advs.202509244
+  institutions:
+  - imec
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: abstract. Interpretations and
+      values not entered are noted in the field-level notes.'
+devices:
+- id: Ta_annealed
+  description: alpha-Ta CPW resonators on Si (high-temperature process) after HF exposure and 500 C UHV anneal removing
+    hydrogen
+  materials:
+    substrate: silicon
+    base_metal: Ta
+    surface_treatment:
+    - hf_dip
+    - anneal
+  environment: {}
+  resonators:
+  - id: annealed
+    geometry: cpw
+    Qi_low_power: 4000000.0
+    n_photon_low: 1
+    stat: typical
+    source: {kind: abstract, location: abstract}
+    notes: '"~4 million at the single-photon level" after hydrogen removal by 500 C anneal; HF-induced TaHx otherwise
+      adds power-independent loss'
+  qubits: []
+  gates: []
+  readout: []

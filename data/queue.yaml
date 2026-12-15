@@ -13175,7 +13175,8 @@
   arxiv: '2409.10780'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: Ta/sapphire interface materials characterization (STEM/EELS/DFT); no microwave loss values
 - id: '2412.08811'
   title: 'TLS and Quasiparticle Loss in Thin-Film Aluminum CPW Resonators: A Modified Model and Design
     Implications'
@@ -13186,7 +13187,8 @@
   arxiv: '2412.08811'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: volpert2024_tls
 - id: '2503.12889'
   title: Reversing Hydrogen-Related Loss in $α$-Ta Thin Films for Quantum Device Fabrication
   type: preprint
@@ -13196,7 +13198,8 @@
   arxiv: '2503.12889'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: lozano2025_reversing
 - id: '2512.03780'
   title: Poly- and single-crystalline diamond nitrogen-induced TLS losses estimation with superconducting
     lumped elements micro-resonators
@@ -13207,7 +13210,8 @@
   arxiv: '2512.03780'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: mazzocchi2025_poly
 - id: '2512.05407'
   title: Comparison of Nb and Ta Pentoxide Loss Tangents for Superconducting Quantum Devices
   type: preprint
@@ -13240,7 +13244,8 @@
   arxiv: '2603.29065'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: garciawetten2026_oxide
 - id: '2604.22086'
   title: Tantalum Damascene Coplanar Waveguide Resonators Fabricated Using 300 mm Scale Processes
   type: preprint

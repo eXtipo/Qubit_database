@@ -1,0 +1,54 @@
+paper:
+  key: garciawetten2026_oxide
+  title: Oxide-Nitride Heteroepitaxy for Low-Loss Dielectrics in Superconducting Quantum Circuits
+  authors:
+  - David A. Garcia-Wetten
+  - Mitchell J. Walker
+  - Peter G. Lim
+  - André Vallières
+  - Maria G. Jimenez-Guillermo
+  - Miguel A. Alvarado
+  - Dominic P. Goronzy
+  - Anna Grassellino
+  - Jens Koch
+  - Vinayak P. Dravid
+  - Mark C. Hersam
+  - Michael J. Bedzyk
+  year: 2026
+  journal: ACS Nano
+  publication_date: 2026-09-22
+  arxiv: '2603.29065'
+  arxiv_date: 2026-03-30
+  doi: 10.1021/acsnano.6c09621
+  institutions:
+  - Northwestern University
+  - Fermi National Accelerator Laboratory
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: gAl2O3_PPC
+  description: Lumped-element resonators with parallel-plate capacitors of PLD-grown epitaxial gamma-Al2O3 on TiN
+    (TiN/gamma-Al2O3/TiN heteroepitaxy)
+  materials: {base_metal: TiN}
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 2.8e-05
+    uncertainty: 1.0e-06
+    stat: worst
+    regime: low_power_limit
+    material: epitaxial gamma-Al2O3 (pulsed laser deposition)
+    method: delta_TLS^0 from TLS fits of parallel-plate-capacitor resonators; treated as upper bound for the bulk
+      oxide
+    source: {kind: abstract, location: abstract}
+    notes: nearly two orders below amorphous Al/AlOx/Al PPCs (~1.4e-3); co-fabricated CPW resonators (5.8 +/- 0.4)e-6
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

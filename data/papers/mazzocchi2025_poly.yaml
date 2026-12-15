@@ -1,0 +1,93 @@
+paper:
+  key: mazzocchi2025_poly
+  title: Poly- and single-crystalline diamond nitrogen-induced TLS losses estimation with superconducting lumped
+    elements micro-resonators
+  authors:
+  - Francesco Mazzocchi
+  - Martin Neidig
+  - Hideaki Yamada
+  - Sebastian Kempf
+  - Dirk Strauss
+  - Theo Scherer
+  year: 2025
+  arxiv: '2512.03780'
+  arxiv_date: 2025-12-03
+  institutions:
+  - Karlsruhe Institute of Technology
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-15
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 4 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: PCD
+  description: Superconducting lumped-element resonators on polycrystalline CVD diamond (Diamond Materials)
+  materials: {substrate: 'other:diamond', substrate_detail: polycrystalline CVD diamond (Diamond Materials)}
+  environment: {}
+  loss_tangents:
+  - interface: bulk_substrate
+    value: 2.39e-05
+    stat: mean
+    regime: low_power_limit
+    material: diamond (PCD)
+    method: tan d_TLS^0 from fractional resonance-frequency shift vs temperature (10-700 mK)
+    source: {kind: table, location: Table I (average tan d values per sample)}
+    notes: lowest total measured tan d = 1.04e-05
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: IrSCD
+  description: Superconducting lumped-element resonators on single-crystal diamond on Ir (heteroepitaxial)
+  materials: {substrate: 'other:diamond', substrate_detail: single-crystal diamond on Ir (heteroepitaxial)}
+  environment: {}
+  loss_tangents:
+  - interface: bulk_substrate
+    value: 1.9525e-05
+    stat: mean
+    regime: low_power_limit
+    material: diamond (IrSCD)
+    method: tan d_TLS^0 from fractional resonance-frequency shift vs temperature (10-700 mK)
+    source: {kind: table, location: Table I (average tan d values per sample)}
+    notes: lowest total measured tan d = 2.04e-06
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: Clone
+  description: Superconducting lumped-element resonators on single-crystal lift-off clone (ion-implantation CVD)
+  materials: {substrate: 'other:diamond', substrate_detail: single-crystal lift-off clone (ion-implantation CVD)}
+  environment: {}
+  loss_tangents:
+  - interface: bulk_substrate
+    value: 1.508e-05
+    stat: mean
+    regime: low_power_limit
+    material: diamond (Clone)
+    method: tan d_TLS^0 from fractional resonance-frequency shift vs temperature (10-700 mK)
+    source: {kind: table, location: Table I (average tan d values per sample)}
+    notes: lowest total measured tan d = 5.94e-06
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: J-Clone
+  description: Superconducting lumped-element resonators on joined single-crystal clone wafer
+  materials: {substrate: 'other:diamond', substrate_detail: joined single-crystal clone wafer}
+  environment: {}
+  loss_tangents:
+  - interface: bulk_substrate
+    value: 7.31e-06
+    stat: mean
+    regime: low_power_limit
+    material: diamond (J-Clone)
+    method: tan d_TLS^0 from fractional resonance-frequency shift vs temperature (10-700 mK)
+    source: {kind: table, location: Table I (average tan d values per sample)}
+    notes: lowest total measured tan d = 0.000144
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
