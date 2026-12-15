@@ -131,6 +131,61 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.64
     notes: tripole stripline mode C; frequency is the device-family design value
+  loss_tangents:
+  - interface: surface_combined
+    value: 0.0014500000000000001
+    uncertainty: 0.0001
+    regime: single_photon
+    condition: AM22 TSL1
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 7.96e-08
+    uncertainty: 5.0e-09
+    regime: single_photon
+    material: sapphire
+    condition: AM22 TSL1
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: surface_combined
+    value: 0.00197
+    uncertainty: 0.00032
+    regime: single_photon
+    condition: AM22 TSL2
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 5.65e-08
+    uncertainty: 1.5000000000000002e-08
+    regime: single_photon
+    material: sapphire
+    condition: AM22 TSL2
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: surface_combined
+    value: 0.0020800000000000003
+    uncertainty: 0.00063
+    regime: single_photon
+    condition: AM22 TSL3
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 8.779999999999999e-08
+    uncertainty: 3.0000000000000004e-08
+    regime: single_photon
+    material: sapphire
+    condition: AM22 TSL3
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
 - id: DZ22
   description: Al tripole stripline resonators on HEM sapphire (annealed)
   materials:
@@ -194,6 +249,43 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.64
     notes: tripole stripline mode C; frequency is the device-family design value
+  loss_tangents:
+  - interface: surface_combined
+    value: 0.00142
+    uncertainty: 0.00035
+    regime: single_photon
+    condition: DZ22 TSL3
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 7.42e-08
+    uncertainty: 1.7e-08
+    regime: single_photon
+    material: sapphire
+    condition: DZ22 TSL3
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: surface_combined
+    value: 0.000858
+    uncertainty: 5.0e-05
+    regime: single_photon
+    condition: DZ22 TSL4
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 2.08e-07
+    uncertainty: 4.0e-09
+    regime: single_photon
+    material: sapphire
+    condition: DZ22 TSL4
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
 - id: A23Al
   description: Al tripole stripline resonators on HEMEX sapphire (annealed)
   materials:
@@ -257,6 +349,43 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.68
     notes: tripole stripline mode C; frequency is the device-family design value
+  loss_tangents:
+  - interface: surface_combined
+    value: 0.000683
+    uncertainty: 4.0e-05
+    regime: single_photon
+    condition: A23Al TSL2
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 4.14e-08
+    uncertainty: 1.8000000000000002e-08
+    regime: single_photon
+    material: sapphire
+    condition: A23Al TSL2
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: surface_combined
+    value: 0.0012300000000000002
+    uncertainty: 5.0e-05
+    regime: single_photon
+    condition: A23Al TSL3
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 2.57e-08
+    uncertainty: 7.0e-09
+    regime: single_photon
+    material: sapphire
+    condition: A23Al TSL3
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
 - id: EF21
   description: Ta tripole stripline resonators on EFG sapphire (unannealed)
   materials:
@@ -371,6 +500,79 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.45
     notes: tripole stripline mode C; frequency is the device-family design value
+  loss_tangents:
+  - interface: surface_combined
+    value: 0.000196
+    uncertainty: 2.0e-05
+    regime: single_photon
+    condition: EF21 TSL1
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 1.98e-07
+    uncertainty: 7.0e-09
+    regime: single_photon
+    material: sapphire
+    condition: EF21 TSL1
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: surface_combined
+    value: 0.00028900000000000003
+    uncertainty: 1.0e-05
+    regime: single_photon
+    condition: EF21 TSL2
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 1.95e-07
+    uncertainty: 1.2e-08
+    regime: single_photon
+    material: sapphire
+    condition: EF21 TSL2
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: surface_combined
+    value: 0.00027200000000000005
+    uncertainty: 2.0e-05
+    regime: single_photon
+    condition: EF21 TSL3
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 3.37e-07
+    uncertainty: 2.0e-09
+    regime: single_photon
+    material: sapphire
+    condition: EF21 TSL3
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: surface_combined
+    value: 0.000254
+    uncertainty: 3.0e-05
+    regime: single_photon
+    condition: EF21 TSL4
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 3.34e-07
+    uncertainty: 2.0e-08
+    regime: single_photon
+    material: sapphire
+    condition: EF21 TSL4
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
 - id: EC21
   description: Ta segmented stripline resonators on EFG sapphire (annealed)
   materials:
@@ -545,6 +747,61 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.27
     notes: tripole stripline mode C; frequency is the device-family design value
+  loss_tangents:
+  - interface: surface_combined
+    value: 0.0005
+    uncertainty: 0.0001
+    regime: single_photon
+    condition: R22 TSL1
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 2.7799999999999997e-08
+    uncertainty: 5.0e-09
+    regime: single_photon
+    material: sapphire
+    condition: R22 TSL1
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: surface_combined
+    value: 0.00038700000000000003
+    uncertainty: 2.0e-05
+    regime: single_photon
+    condition: R22 TSL3
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 2.8300000000000002e-08
+    uncertainty: 2.0e-09
+    regime: single_photon
+    material: sapphire
+    condition: R22 TSL3
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: surface_combined
+    value: 0.000435
+    uncertainty: 6.0e-05
+    regime: single_photon
+    condition: R22 TSL4
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 4.230000000000001e-08
+    uncertainty: 3.0e-09
+    regime: single_photon
+    material: sapphire
+    condition: R22 TSL4
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
 - id: BF22
   description: Ta tripole stripline resonators on HEMEX sapphire (annealed)
   materials:
@@ -660,6 +917,79 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 7.13
     notes: tripole stripline mode C; frequency is the device-family design value
+  loss_tangents:
+  - interface: surface_combined
+    value: 0.000644
+    uncertainty: 7.0e-05
+    regime: single_photon
+    condition: BF22 TSL1
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 3.3e-08
+    uncertainty: 5.0e-09
+    regime: single_photon
+    material: sapphire
+    condition: BF22 TSL1
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: surface_combined
+    value: 0.000307
+    uncertainty: 1.0e-05
+    regime: single_photon
+    condition: BF22 TSL2
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 2.9500000000000003e-08
+    uncertainty: 1.0e-09
+    regime: single_photon
+    material: sapphire
+    condition: BF22 TSL2
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: surface_combined
+    value: 0.00034
+    uncertainty: 3.0e-05
+    regime: single_photon
+    condition: BF22 TSL3
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 1.25e-08
+    uncertainty: 2.0e-09
+    regime: single_photon
+    material: sapphire
+    condition: BF22 TSL3
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: surface_combined
+    value: 0.000322
+    uncertainty: 1.0e-05
+    regime: single_photon
+    condition: BF22 TSL4
+    interface_thickness_nm: 3
+    interface_permittivity: 10
+    normalization: Gamma_surf for p_surf = p_SA + p_MS + p_MA
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
+  - interface: bulk_substrate
+    value: 2.56e-08
+    uncertainty: 2.0e-09
+    regime: single_photon
+    material: sapphire
+    condition: BF22 TSL4
+    method: multimode tripole-stripline participation inversion
+    source: {kind: supplement, location: Supplementary Table S1 (summary of loss characterization devices)}
 - id: hairpin_QM
   description: Hairpin stripline on-chip quantum memories with staggered-pad ancilla transmon and Purcell-filtered
     readout mode (Ta on sapphire)
