@@ -1,0 +1,52 @@
+paper:
+  key: garcia2024_disentangling
+  title: Disentangling superconductor and dielectric microwave losses in submicrometer <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"
+    display="inline" overflow="scroll"><mml:mi>Nb</mml:mi></mml:math> / <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML"
+    display="inline" overflow="scroll"><mml:mi>Si</mml:mi><mml:mi mathvariant="normal">O</mml:mi></mml:math> <mml:math
+    xmlns:mml="http://www.w3.org/1998/Math/MathML" display="inline" overflow="scroll"><mml:msub><mml:mi/><mml:mn>2</mml:mn></mml:msub></mml:math>
+    interconnects using a multimode microstrip resonator
+  authors:
+  - Cougar A. T. Garcia
+  - Nancyjane Bailey
+  - Chris Kirby
+  - Joshua A. Strong
+  - Vladimir V. Talanov
+  - Anna Yu. Herr
+  - Steven M. Anlage
+  year: 2024
+  journal: Physical Review Applied
+  publication_date: 2024-02-28
+  arxiv: '2303.10685'
+  arxiv_date: 2023-03-19
+  doi: 10.1103/physrevapplied.21.024056
+  institutions:
+  - Northrop Grumman
+  - University of Maryland
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-20
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: Nb_TEOS_MTL
+  description: Sub-micron Nb microstrip transmission-line resonators insulated by TEOS-derived SiO2 (planarized
+    RQL processes)
+  materials: {base_metal: Nb}
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 0.0012
+    uncertainty: 0.0001
+    regime: unspecified
+    material: TEOS-derived SiO2
+    temperature_mK: 4200
+    method: multimode microstrip resonator Q separating conductor and dielectric loss
+    source: {kind: text, location: results}
+    notes: measured at 4.2 K (not millikelvin); same for three processes, independent of line width
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

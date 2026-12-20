@@ -1,0 +1,108 @@
+paper:
+  key: ory2025_low
+  title: Low Loss Hybrid Nb/Au Superconducting Resonators for Quantum Circuit Applications
+  authors:
+  - Marina Calero de Ory
+  - Victor Rollano
+  - David Rodriguez
+  - Maria Teresa Magaz
+  - Daniel Granados
+  - Alicia Gomez
+  year: 2025
+  journal: Advanced Quantum Technologies
+  publication_date: 2025-04-25
+  arxiv: '2401.14764'
+  arxiv_date: 2024-01-26
+  doi: 10.1002/qute.202400699
+  institutions:
+  - Centro de Astrobiologia (CSIC-INTA)
+  - IMDEA Nanociencia
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-20
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: Nb
+  description: Ti 2.5 nm / Nb 100 nm lumped-element resonators on HF-cleaned high-resistivity Si
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (>1 kOhm cm), 270 um
+    substrate_treatment:
+    - hf_dip
+    base_metal: Nb
+    base_thickness_nm: 100
+    base_metal_detail: Ti 2.5 nm seed
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 2.48e-06
+    uncertainty: 3.7e-07
+    regime: low_power_limit
+    condition: LER1
+    method: TLS fit F*delta_TLS^0
+    source: {kind: table, location: Table I (TLS fit parameters per resonator)}
+  - interface: device_effective
+    value: 1.81e-06
+    uncertainty: 3.4e-07
+    regime: low_power_limit
+    condition: LER4
+    method: TLS fit F*delta_TLS^0
+    source: {kind: table, location: Table I (TLS fit parameters per resonator)}
+  - interface: device_effective
+    value: 1.97e-06
+    uncertainty: 5.9e-07
+    regime: low_power_limit
+    condition: LER8
+    method: TLS fit F*delta_TLS^0
+    source: {kind: table, location: Table I (TLS fit parameters per resonator)}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: Nb_Au
+  description: Ti 2.5 nm / Nb 100 nm / Au 10 nm (no vacuum break) lumped-element resonators on HF-cleaned high-resistivity
+    Si
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity (>1 kOhm cm), 270 um
+    substrate_treatment:
+    - hf_dip
+    base_metal: Nb
+    base_thickness_nm: 100
+    base_metal_detail: Ti seed, 10 nm Au cap
+    encapsulation: 10 nm Au cap
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 8.77e-07
+    uncertainty: 4.05e-07
+    regime: low_power_limit
+    condition: LER1
+    method: TLS fit F*delta_TLS^0
+    source: {kind: table, location: Table I (TLS fit parameters per resonator)}
+    notes: Au capping removes Nb oxide
+  - interface: device_effective
+    value: 6.07e-07
+    uncertainty: 2.46e-07
+    regime: low_power_limit
+    condition: LER4
+    method: TLS fit F*delta_TLS^0
+    source: {kind: table, location: Table I (TLS fit parameters per resonator)}
+    notes: Au capping removes Nb oxide
+  - interface: device_effective
+    value: 9.74e-07
+    uncertainty: 4.08e-07
+    regime: low_power_limit
+    condition: LER8
+    method: TLS fit F*delta_TLS^0
+    source: {kind: table, location: Table I (TLS fit parameters per resonator)}
+    notes: Au capping removes Nb oxide
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

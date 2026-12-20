@@ -1,0 +1,125 @@
+paper:
+  key: kalboussi2024_reducing
+  title: Reducing two-level system dissipations in 3D superconducting Niobium resonators by atomic layer deposition
+    and high temperature heat treatment
+  authors:
+  - Yasmine Kalboussi
+  - Baptiste Delatte
+  - Sarra Bira
+  - Kassiogé Dembele
+  - Xiaoyan Li
+  - Frederic Miserque
+  - Nathalie Brun
+  - Michael Walls
+  - Jean-luc Maurice
+  - Diana Dragoe
+  - Jocelyne Leroy
+  - David Longuevergne
+  - Aurélie Gentils
+  - Stéphanie Jublot-Leclerc
+  - Gregoire Julien
+  - Fabien Eozenou
+  - Matthieu Baudrier
+  - Luc Maurice
+  - Thomas Proslier
+  year: 2024
+  arxiv: '2402.04137'
+  arxiv_date: 2024-02-06
+  institutions:
+  - CEA Paris-Saclay
+  - IJCLab
+  - Jefferson Lab
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-20
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 4 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: cavity 1 baseline
+  description: 1.3 GHz electropolished bulk Nb SRF cavity (cavity 1), baseline with native oxide
+  materials: {base_metal: Nb, base_metal_detail: 'bulk Nb SRF cavity, electropolished'}
+  environment: {architecture: 3d_cavity}
+  loss_tangents:
+  - interface: metal_air
+    value: 0.0015
+    regime: low_power_limit
+    material: native Nb oxide
+    interface_thickness_nm: 5
+    interface_permittivity: 30
+    method: TLS fit of 1.3 GHz SRF cavity Q vs field at low temperature; tan d_TLS from fit parameter c with assumed
+      oxide thickness and permittivity
+    source: {kind: table, location: Table I (TLS fit and extracted TLS parameters)}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: cavity 1 ALD
+  description: Same cavity after 10 nm ALD Al2O3 + 650 C 4 h
+  materials:
+    base_metal: Nb
+    base_metal_detail: bulk Nb SRF cavity, electropolished
+    encapsulation: 10 nm ALD Al2O3
+    surface_treatment:
+    - anneal
+  environment: {architecture: 3d_cavity}
+  loss_tangents:
+  - interface: metal_air
+    value: 0.00077
+    regime: low_power_limit
+    material: ALD Al2O3 cap (annealed) on Nb
+    interface_thickness_nm: 10
+    interface_permittivity: 10
+    method: TLS fit of 1.3 GHz SRF cavity Q vs field at low temperature; tan d_TLS from fit parameter c with assumed
+      oxide thickness and permittivity
+    source: {kind: table, location: Table I (TLS fit and extracted TLS parameters)}
+    notes: about one order below literature ALD Al2O3 (2-3e-3)
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: cavity 2 baseline
+  description: 1.3 GHz electropolished bulk Nb SRF cavity (cavity 2), baseline with native oxide
+  materials: {base_metal: Nb, base_metal_detail: 'bulk Nb SRF cavity, electropolished'}
+  environment: {architecture: 3d_cavity}
+  loss_tangents:
+  - interface: metal_air
+    value: 0.00069
+    regime: low_power_limit
+    material: native Nb oxide
+    interface_thickness_nm: 5
+    interface_permittivity: 30
+    method: TLS fit of 1.3 GHz SRF cavity Q vs field at low temperature; tan d_TLS from fit parameter c with assumed
+      oxide thickness and permittivity
+    source: {kind: table, location: Table I (TLS fit and extracted TLS parameters)}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: cavity 2 ALD
+  description: Same cavity after 10 nm ALD Al2O3 + 650 C 10 h
+  materials:
+    base_metal: Nb
+    base_metal_detail: bulk Nb SRF cavity, electropolished
+    encapsulation: 10 nm ALD Al2O3
+    surface_treatment:
+    - anneal
+  environment: {architecture: 3d_cavity}
+  loss_tangents:
+  - interface: metal_air
+    value: 0.00032
+    regime: low_power_limit
+    material: ALD Al2O3 cap (annealed) on Nb
+    interface_thickness_nm: 10
+    interface_permittivity: 10
+    method: TLS fit of 1.3 GHz SRF cavity Q vs field at low temperature; tan d_TLS from fit parameter c with assumed
+      oxide thickness and permittivity
+    source: {kind: table, location: Table I (TLS fit and extracted TLS parameters)}
+    notes: about one order below literature ALD Al2O3 (2-3e-3)
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

@@ -1,0 +1,67 @@
+paper:
+  key: kalboussi2024_crystallinity
+  title: 'Crystallinity in Niobium oxides: A pathway to mitigate Two-Level System Defects in Niobium 3D Resonator
+    for quantum applications'
+  authors:
+  - Y. Kalboussi
+  - I. Curci
+  - F. Miserque
+  - D. Troadec
+  - N. Brun
+  - M. Walls
+  - G. Jullien
+  - F. Eozenou
+  - M. Baudrier
+  - L. Maurice
+  - Q. Bertrand
+  - P. Sahuquet
+  - T. Proslier
+  year: 2024
+  arxiv: '2410.06805'
+  arxiv_date: 2024-10-09
+  institutions:
+  - CEA Paris-Saclay
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-20
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: baseline
+  description: Electropolished bulk Nb SRF cavity with native (amorphous, Nb2O5-dominated) oxide
+  materials: {base_metal: Nb, base_metal_detail: 'bulk Nb SRF cavity, electropolished'}
+  environment: {architecture: 3d_cavity}
+  loss_tangents:
+  - interface: metal_air
+    value: 0.0017
+    regime: low_power_limit
+    material: native amorphous Nb oxide
+    method: TLS fit of 1.3 GHz SRF cavity Q vs field; tan d_TLS from fit parameter c
+    source: {kind: table, location: Table I (TLS model fit parameters)}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: 650C_10h
+  description: Same cavity type after 650 C 10 h anneal (crystallised Nb oxide)
+  materials:
+    base_metal: Nb
+    base_metal_detail: bulk Nb SRF cavity, electropolished
+    surface_treatment:
+    - anneal
+  environment: {architecture: 3d_cavity}
+  loss_tangents:
+  - interface: metal_air
+    value: 0.00015
+    regime: low_power_limit
+    material: crystallised Nb oxide after 650 C anneal
+    method: TLS fit of 1.3 GHz SRF cavity Q vs field; tan d_TLS from fit parameter c
+    source: {kind: table, location: Table I (TLS model fit parameters)}
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

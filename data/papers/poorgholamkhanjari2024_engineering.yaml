@@ -1,0 +1,160 @@
+paper:
+  key: poorgholamkhanjari2024_engineering
+  title: Engineering high-Q superconducting tantalum microwave coplanar waveguide resonators for compact coherent
+    quantum circuits
+  authors:
+  - Shima Poorgholam-Khanjari
+  - Valentino Seferai
+  - Paniz Foshat
+  - Calum Rose
+  - Hua Feng
+  - Robert H. Hadfield
+  - Martin Weides
+  - Kaveh Delfanazari
+  year: 2024
+  arxiv: '2412.16099'
+  arxiv_date: 2024-12-20
+  institutions:
+  - University of Glasgow
+  purpose:
+  - materials
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-20
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 3 device(s): 9 resonator entries. Sources: Table 1 (Ta CPWs of different
+      thickness). Interpretations and values not entered are noted in the field-level notes.'
+devices:
+- id: Ta_40nm
+  description: 40 nm alpha-Ta CPW resonators on high-resistivity Si with Nb seed layer, room-temperature deposition
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Ta
+    base_metal_detail: alpha-Ta on Nb seed
+    base_thickness_nm: 40
+    deposition_temperature_C: 25
+  environment: {}
+  resonators:
+  - id: 3.654 GHz
+    geometry: cpw
+    frequency_GHz: 3.654
+    Qi_low_power: 270000.0
+    n_photon_low: 1
+    Qi_high_power: 1076000.0
+    Qc: 4897
+    tls_loss: 6.11e-06
+    source: {kind: table, location: Table 1 (Ta CPWs of different thickness)}
+    notes: tls_loss is 1/Q_TLS^0 from TLS model fit
+  - id: 4.31 GHz
+    geometry: cpw
+    frequency_GHz: 4.31
+    Qi_low_power: 160000.0
+    n_photon_low: 1
+    Qi_high_power: 730000.0
+    Qc: 1045
+    tls_loss: 7.3e-06
+    source: {kind: table, location: Table 1 (Ta CPWs of different thickness)}
+    notes: tls_loss is 1/Q_TLS^0 from TLS model fit
+  - id: 4.88 GHz
+    geometry: cpw
+    frequency_GHz: 4.88
+    Qi_low_power: 200000.0
+    n_photon_low: 1
+    Qi_high_power: 910000.0
+    Qc: 1455
+    tls_loss: 8.4e-06
+    source: {kind: table, location: Table 1 (Ta CPWs of different thickness)}
+    notes: tls_loss is 1/Q_TLS^0 from TLS model fit
+  qubits: []
+  gates: []
+  readout: []
+- id: Ta_80nm
+  description: 80 nm alpha-Ta CPW resonators on high-resistivity Si with Nb seed layer, room-temperature deposition
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Ta
+    base_metal_detail: alpha-Ta on Nb seed
+    base_thickness_nm: 80
+    deposition_temperature_C: 25
+  environment: {}
+  resonators:
+  - id: 4.2 GHz
+    geometry: cpw
+    frequency_GHz: 4.2
+    Qi_low_power: 110000.0
+    n_photon_low: 1
+    Qi_high_power: 550000.0
+    Qc: 3459
+    tls_loss: 5.4e-06
+    source: {kind: table, location: Table 1 (Ta CPWs of different thickness)}
+    notes: tls_loss is 1/Q_TLS^0 from TLS model fit
+  - id: 4.9 GHz
+    geometry: cpw
+    frequency_GHz: 4.9
+    Qi_low_power: 150000.0
+    n_photon_low: 1
+    Qi_high_power: 182000.0
+    Qc: 1415
+    tls_loss: 1.4e-06
+    source: {kind: table, location: Table 1 (Ta CPWs of different thickness)}
+    notes: tls_loss is 1/Q_TLS^0 from TLS model fit
+  - id: 5.64 GHz
+    geometry: cpw
+    frequency_GHz: 5.64
+    Qi_low_power: 500000.0
+    n_photon_low: 1
+    Qi_high_power: 1850000.0
+    Qc: 2664
+    tls_loss: 1.5e-06
+    source: {kind: table, location: Table 1 (Ta CPWs of different thickness)}
+    notes: tls_loss is 1/Q_TLS^0 from TLS model fit
+  qubits: []
+  gates: []
+  readout: []
+- id: Ta_100nm
+  description: 100 nm alpha-Ta CPW resonators on high-resistivity Si with Nb seed layer, room-temperature deposition
+  materials:
+    substrate: silicon
+    substrate_detail: high-resistivity
+    base_metal: Ta
+    base_metal_detail: alpha-Ta on Nb seed
+    base_thickness_nm: 100
+    deposition_temperature_C: 25
+  environment: {}
+  resonators:
+  - id: 4.3 GHz
+    geometry: cpw
+    frequency_GHz: 4.3
+    Qi_low_power: 200000.0
+    n_photon_low: 1
+    Qi_high_power: 800000.0
+    Qc: 5280
+    tls_loss: 5.35e-06
+    source: {kind: table, location: Table 1 (Ta CPWs of different thickness)}
+    notes: tls_loss is 1/Q_TLS^0 from TLS model fit
+  - id: 5.1 GHz
+    geometry: cpw
+    frequency_GHz: 5.1
+    Qi_low_power: 165000.0
+    n_photon_low: 1
+    Qi_high_power: 285000.0
+    Qc: 863
+    tls_loss: 2.73e-06
+    source: {kind: table, location: Table 1 (Ta CPWs of different thickness)}
+    notes: tls_loss is 1/Q_TLS^0 from TLS model fit
+  - id: 5.8 GHz
+    geometry: cpw
+    frequency_GHz: 5.8
+    Qi_low_power: 450000.0
+    n_photon_low: 1
+    Qi_high_power: 3600000.0
+    Qc: 1191
+    tls_loss: 1.5e-06
+    source: {kind: table, location: Table 1 (Ta CPWs of different thickness)}
+    notes: tls_loss is 1/Q_TLS^0 from TLS model fit
+  qubits: []
+  gates: []
+  readout: []

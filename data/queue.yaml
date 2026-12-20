@@ -13304,3 +13304,211 @@
   priority: 3
   status: done
   record: shih2026_flip
+- id: 10.1109/tasc.2010.2097578
+  title: Two Level System Loss in Superconducting Microwave Resonators (Pappas 2011)
+  type: journal
+  collections:
+  - loss-tangents
+  relevance: likely
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: closed access, not on arXiv, abstract withheld or without values; needs journal PDF
+- id: 10.1088/0953-2048/23/7/075008
+  title: Measurement of dielectric losses in amorphous thin films at gigahertz frequencies using superconducting
+    resonators (Kaiser 2010)
+  type: journal
+  collections:
+  - loss-tangents
+  relevance: likely
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: closed access, not on arXiv, abstract withheld or without values; needs journal PDF
+- id: 10.1063/1.3499608
+  title: Effect of metal/substrate interfaces on radio-frequency loss in superconducting coplanar waveguides
+    (Wisbey 2010)
+  type: journal
+  collections:
+  - loss-tangents
+  relevance: likely
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: closed access, not on arXiv, abstract withheld or without values; needs journal PDF
+- id: '2108.11095'
+  title: Superconducting Microstrip Losses at Microwave and Sub-millimeter wavelengths
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2108.11095'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2302.03518'
+  title: Argon milling induced decoherence mechanisms in superconducting quantum circuits
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2302.03518'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2303.10685'
+  title: Disentangling superconductor and dielectric microwave losses in sub-micron $\rm Nb$/$\rm TEOS-SiO_2$
+    interconnects using a multi-mode microstrip resonator
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2303.10685'
+  kind: experiment
+  priority: 3
+  status: done
+  record: garcia2024_disentangling
+- id: '2401.14764'
+  title: Low loss hybrid Nb/Au superconducting resonators for quantum circuit applications
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2401.14764'
+  kind: experiment
+  priority: 3
+  status: done
+  record: ory2025_low
+- id: '2402.04137'
+  title: Reducing two-level system dissipations in 3D superconducting Niobium resonators by atomic layer
+    deposition and high temperature heat treatment
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2402.04137'
+  kind: experiment
+  priority: 3
+  status: done
+  record: kalboussi2024_reducing
+- id: '2402.03889'
+  title: 'Loss and decoherence in superconducting circuits on silicon: Insights from electron spin resonance'
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2402.03889'
+  kind: experiment
+  priority: 3
+  status: skip
+  reason: ESR study of Si spins; no microwave loss-tangent values in text
+- id: '2408.02863'
+  title: Enhanced Superconducting Qubit Performance Through Ammonium Fluoride Etch
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2408.02863'
+  kind: experiment
+  priority: 3
+  status: done
+  record: kopas2024_enhanced
+- id: '2410.06805'
+  title: 'Crystallinity in Niobium oxides: A pathway to mitigate Two-Level System Defects in Niobium 3D
+    Resonator for quantum applications'
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2410.06805'
+  kind: experiment
+  priority: 3
+  status: done
+  record: kalboussi2024_crystallinity
+- id: '2412.16099'
+  title: Engineering high-Q superconducting tantalum microwave coplanar waveguide resonators for compact
+    coherent quantum circuits
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2412.16099'
+  kind: experiment
+  priority: 3
+  status: done
+  record: poorgholamkhanjari2024_engineering
+- id: '2503.07431'
+  title: Fabrication and characterization of vacuum-gap microstrip resonators
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2503.07431'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2507.18672'
+  title: Analysis of RF Surface Loss in a Planar 2D Qubit
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2507.18672'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2510.05473'
+  title: 'Cryogenic growth of aluminum: structural morphology, optical properties, superconductivity and
+    microwave dielectric loss'
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2510.05473'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2611.33112'
+  title: Robust growth of $α$-tantalum on sapphire at room temperature using atomically thin titanium
+    seed layer
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2611.33112'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2612.25369'
+  title: NbCl$_5$-Mediated Native Oxide Etching and In Situ ALD Capping of Niobium Thin Films for Superconducting
+    Quantum Devices
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2612.25369'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '2110.00127'
+  title: Characterization of two-level system noise for microwave kinetic inductance detector comprising
+    niobium film on silicon substrate
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '2110.00127'
+  kind: experiment
+  priority: 3
+  status: todo
+- id: '1706.04169'
+  title: Characterization of low loss microstrip resonators as a building block for circuit QED in a 3D
+    waveguide
+  type: preprint
+  collections:
+  - loss-tangents
+  relevance: likely
+  arxiv: '1706.04169'
+  kind: experiment
+  priority: 3
+  status: todo

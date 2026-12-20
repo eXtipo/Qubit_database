@@ -1,0 +1,88 @@
+paper:
+  key: kopas2024_enhanced
+  title: Enhanced superconducting qubit performance through ammonium fluoride etch
+  authors:
+  - Cameron J Kopas
+  - Dominic P Goronzy
+  - Thang Pham
+  - Carlos G Torres Castanedo
+  - Matthew Cheng
+  - Rory Cochrane
+  - Patrick Nast
+  - Ella Lachman
+  - Nikolay Z Zhelev
+  - André Vallières
+  - Akshay A Murthy
+  - Jin-su Oh
+  - Lin Zhou
+  - Matthew J Kramer
+  - Hilal Cansizoglu
+  - Michael J Bedzyk
+  - Vinayak P Dravid
+  - Alexander Romanenko
+  - Anna Grassellino
+  - Josh Y Mutus
+  - Mark C Hersam
+  - Kameshwar Yadavalli
+  year: 2024
+  journal: Materials for Quantum Technology
+  publication_date: 2024-11-05
+  arxiv: '2408.02863'
+  arxiv_date: 2024-08-05
+  doi: 10.1088/2633-4356/ad88cc
+  institutions:
+  - Rigetti Computing
+  - Northwestern University
+  purpose:
+  - materials
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-20
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: res_BOE
+  description: Al-on-Si(100) resonators, BOE surface treatment
+  materials:
+    substrate: silicon
+    base_metal: Al
+    surface_treatment:
+    - boe
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 2.5e-06
+    uncertainty: 4.0e-07
+    regime: low_power_limit
+    condition: BOE
+    method: TLS fit F*delta_TLS^0
+    source: {kind: supplement, location: Table S1 (TLS fitting parameters), note: supplement}
+    notes: power-independent loss (4.7 +/- 2.3)e-7
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
+- id: res_NH4F
+  description: Al-on-Si(100) resonators, HF then NH4F surface treatment
+  materials:
+    substrate: silicon
+    base_metal: Al
+    surface_treatment:
+    - hf_dip
+    - other:NH4F etch
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 1.7e-06
+    uncertainty: 2.0e-07
+    regime: low_power_limit
+    condition: HF then NH4F
+    method: TLS fit F*delta_TLS^0
+    source: {kind: supplement, location: Table S1 (TLS fitting parameters), note: supplement}
+    notes: power-independent loss (4.3 +/- 1.8)e-7
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []
