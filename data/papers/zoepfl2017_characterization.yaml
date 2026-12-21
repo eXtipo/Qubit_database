@@ -1,0 +1,46 @@
+paper:
+  key: zoepfl2017_characterization
+  title: Characterization of low loss microstrip resonators as a building block for circuit QED in a 3D waveguide
+  authors:
+  - D. Zoepfl
+  - P. R. Muppalla
+  - C. M. F. Schneider
+  - S. Kasemann
+  - S. Partel
+  - G. Kirchmair
+  year: 2017
+  journal: AIP Advances
+  publication_date: 2017-08-28
+  arxiv: '1706.04169'
+  arxiv_date: 2017-06-13
+  doi: 10.1063/1.4992070
+  institutions:
+  - IQOQI Innsbruck
+  - University of Innsbruck
+  purpose:
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-20
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): 1 resonator entry. Sources: Fig. 3 caption. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: Nb_MSR_Al_waveguide
+  description: Nb microstrip resonators inside an aluminium 3D microwave waveguide
+  materials: {base_metal: Nb}
+  environment: {architecture: 3d_cavity, mxc_temperature_mK: 20}
+  resonators:
+  - id: Nb MSR
+    geometry: microstrip
+    Qi_low_power: 1000000.0
+    n_photon_low: 1
+    stat: best
+    n_resonators: 2
+    temperature_mK: 20
+    source: {kind: figure, location: Fig. 3 caption}
+    notes: '"Both Nb MSRs in the aluminum waveguide show an internal quality factor of one million at the single
+      photon limit"'
+  qubits: []
+  gates: []
+  readout: []

@@ -1,0 +1,60 @@
+paper:
+  key: kamlapure2026_robust
+  title: Robust growth of $α$-tantalum on sapphire at room temperature using atomically thin titanium seed layer
+  authors:
+  - Anand Kamlapure
+  - Lucas Hak
+  - Kishore Kumar Thiyagarajan
+  - Hozanna Miro
+  - Marc Beekman
+  - Matvey Finkel
+  - Leonardo DiCarlo
+  year: 2026
+  arxiv: '2611.33112'
+  arxiv_date: 2026-11-24
+  institutions:
+  - QuTech / TU Delft
+  - TNO
+  purpose:
+  - materials
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-20
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: D5_Ti_seed
+  description: Room-temperature alpha-Ta on sapphire with atomically thin Ti seed; CPW resonator device D5 (Piranha
+    + BOE 13 min cleaning)
+  materials:
+    substrate: sapphire
+    base_metal: Ta
+    base_metal_detail: alpha-Ta on ultrathin Ti seed
+    deposition_temperature_C: 25
+    surface_treatment:
+    - piranha
+    - boe
+  environment: {}
+  loss_tangents:
+  - interface: surface_combined
+    value: 0.00164
+    regime: low_power_limit
+    condition: device D5, Piranha + BOE 13 min (optimal cleaning)
+    normalization: tan d_eff = tan d_MS + c_SA tan d_SA + c_MA tan d_MA (referenced to p_MS)
+    method: weighted fit of Q_TLS,0 vs simulated p_MS across CPW geometries
+    source: {kind: supplement, location: supplementary loss analysis, note: supplement}
+    notes: per-device values for other cleaning procedures only in a figure
+  - interface: bulk_substrate
+    value: 8.0e-08
+    stat: worst
+    regime: low_power_limit
+    material: sapphire
+    method: geometry-independent offset delta_0 = p_sub tan d_sub combined over devices
+    source: {kind: supplement, location: supplementary loss analysis, note: supplement}
+    notes: upper bound on delta_0 (= p_sub tan d_sub, not tan d alone)
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

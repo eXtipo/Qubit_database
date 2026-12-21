@@ -1,0 +1,44 @@
+paper:
+  key: schlager2025_fabrication
+  title: Fabrication and characterization of vacuum-gap microstrip resonators
+  authors:
+  - Christian Schlager
+  - Romain Albert
+  - Gerhard Kirchmair
+  year: 2025
+  journal: Applied Physics Letters
+  publication_date: 2025-08-19
+  arxiv: '2503.07431'
+  arxiv_date: 2025-03-10
+  doi: 10.1063/5.0269702
+  institutions:
+  - University of Innsbruck
+  - IQOQI Innsbruck
+  purpose:
+  - fabrication
+  - resonators
+  extraction:
+    by: claude
+    date: 2026-12-20
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: VG_microstrip
+  description: Vacuum-gap microstrip resonators with Al or granular-Al centre conductors suspended above the ground
+    plane
+  materials: {}
+  environment: {}
+  loss_tangents:
+  - interface: device_effective
+    value: 0.0003
+    stat: typical
+    regime: low_power_limit
+    material: vacuum-gap microstrip resonators
+    method: 1/Q_int read from low-power section of Q vs photon number
+    source: {kind: text, location: results}
+    notes: Q_int ~ 3000 at low power
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

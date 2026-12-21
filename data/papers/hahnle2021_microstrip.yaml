@@ -1,0 +1,45 @@
+paper:
+  key: hahnle2021_microstrip
+  title: Superconducting Microstrip Losses at Microwave and Sub-millimeter wavelengths
+  authors:
+  - S. Hähnle
+  - K. Kouwenhoven
+  - B. Buijtendorp
+  - A. Endo
+  - K. Karatsu
+  - D. J. Thoen
+  - V. Murugesan
+  - J. J. A. Baselmans
+  year: 2021
+  arxiv: '2108.11095'
+  arxiv_date: 2021-08-25
+  institutions:
+  - SRON Netherlands Institute for Space Research
+  - TU Delft
+  purpose:
+  - materials
+  extraction:
+    by: claude
+    date: 2026-12-20
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 1 device(s): . Interpretations and values not entered are noted in the
+      field-level notes.'
+devices:
+- id: NbTiN_aSi_microstrip
+  description: NbTiN / PECVD a-Si (250 nm) / NbTiN microstrip half-wave resonators (~6 GHz) and on-chip Fabry-Perot
+    resonators (~350 GHz)
+  materials: {base_metal: NbTiN, deposition: sputtering}
+  environment: {}
+  loss_tangents:
+  - interface: deposited_dielectric
+    value: 3.7e-05
+    uncertainty: 5.0e-06
+    regime: single_photon
+    material: a-Si (PECVD, 250 nm)
+    method: 1/Q_i of shunted microstrip resonators at ~6 GHz
+    source: {kind: text, location: microwave results}
+    notes: 350 GHz loss tangent (2.1 +/- 0.1)e-4
+  qubits: []
+  gates: []
+  readout: []
+  resonators: []

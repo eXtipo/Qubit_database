@@ -1,0 +1,75 @@
+paper:
+  key: yanezparreno2026_cryogenic
+  title: 'Cryogenic growth of aluminum: Structural morphology, optical properties, superconductivity, and microwave
+    dielectric loss'
+  authors:
+  - Wilson J. Yánez-Parreño
+  - Teun A. J. van Schijndel
+  - Anthony P. McFadden
+  - Kaixuan Ji
+  - Susheng Tan
+  - Yu Wu
+  - Sergey Frolov
+  - Stefan Zollner
+  - Raymond W. Simmonds
+  - Christopher J. Palmstrøm
+  year: 2026
+  journal: Physical Review Materials
+  publication_date: 2026-04-13
+  arxiv: '2510.05473'
+  arxiv_date: 2025-10-07
+  doi: 10.1103/7kzr-571v
+  institutions:
+  - UC Santa Barbara
+  purpose:
+  - materials
+  - fabrication
+  extraction:
+    by: claude
+    date: 2026-12-20
+    verified: false
+    notes: 'arXiv LaTeX source. Transcribed 2 device(s): 2 resonator entries. Sources: resonator results. Interpretations
+      and values not entered are noted in the field-level notes.'
+devices:
+- id: Al_6K
+  description: 60 nm Al CPW resonators (5.5-6.5 GHz) on c-plane sapphire, Al grown at 6 K
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Al
+    base_thickness_nm: 60
+    deposition_temperature_C: -267.1
+  environment: {}
+  resonators:
+  - id: all
+    geometry: cpw
+    Qi_low_power: 320000.0
+    Qi_high_power: 7600000.0
+    Qc: 300000.0
+    stat: mean
+    source: {kind: text, location: resonator results}
+    notes: mean Qi below one photon; high-power mean at n = 1.6e6 (maximum 1.2e+07)
+  qubits: []
+  gates: []
+  readout: []
+- id: Al_293K
+  description: 60 nm Al CPW resonators (5.5-6.5 GHz) on c-plane sapphire, Al grown at 293 K
+  materials:
+    substrate: sapphire
+    substrate_detail: c-plane (0001)
+    base_metal: Al
+    base_thickness_nm: 60
+    deposition_temperature_C: 19.9
+  environment: {}
+  resonators:
+  - id: all
+    geometry: cpw
+    Qi_low_power: 290000.0
+    Qi_high_power: 4500000.0
+    Qc: 300000.0
+    stat: mean
+    source: {kind: text, location: resonator results}
+    notes: mean Qi below one photon; high-power mean at n = 1.6e6 (maximum 6.2e+06)
+  qubits: []
+  gates: []
+  readout: []

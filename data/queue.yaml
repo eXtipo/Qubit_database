@@ -13345,7 +13345,8 @@
   arxiv: '2108.11095'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: hahnle2021_microstrip
 - id: '2302.03518'
   title: Argon milling induced decoherence mechanisms in superconducting quantum circuits
   type: preprint
@@ -13355,7 +13356,8 @@
   arxiv: '2302.03518'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: 'Ar-milling decoherence: no loss values in extractable text'
 - id: '2303.10685'
   title: Disentangling superconductor and dielectric microwave losses in sub-micron $\rm Nb$/$\rm TEOS-SiO_2$
     interconnects using a multi-mode microstrip resonator
@@ -13446,7 +13448,8 @@
   arxiv: '2503.07431'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: schlager2025_fabrication
 - id: '2507.18672'
   title: Analysis of RF Surface Loss in a Planar 2D Qubit
   type: preprint
@@ -13456,7 +13459,8 @@
   arxiv: '2507.18672'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: simulation of surface participation in a planar qubit; no measured loss tangents
 - id: '2510.05473'
   title: 'Cryogenic growth of aluminum: structural morphology, optical properties, superconductivity and
     microwave dielectric loss'
@@ -13467,7 +13471,8 @@
   arxiv: '2510.05473'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: yanezparreno2026_cryogenic
 - id: '2611.33112'
   title: Robust growth of $α$-tantalum on sapphire at room temperature using atomically thin titanium
     seed layer
@@ -13478,7 +13483,8 @@
   arxiv: '2611.33112'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: kamlapure2026_robust
 - id: '2612.25369'
   title: NbCl$_5$-Mediated Native Oxide Etching and In Situ ALD Capping of Niobium Thin Films for Superconducting
     Quantum Devices
@@ -13489,7 +13495,8 @@
   arxiv: '2612.25369'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: 'NbCl5 etch / ALD capping: loss numbers in text are cited; results only in figures'
 - id: '2110.00127'
   title: Characterization of two-level system noise for microwave kinetic inductance detector comprising
     niobium film on silicon substrate
@@ -13500,7 +13507,8 @@
   arxiv: '2110.00127'
   kind: experiment
   priority: 3
-  status: todo
+  status: skip
+  reason: 'MKID TLS noise: no loss values in text'
 - id: '1706.04169'
   title: Characterization of low loss microstrip resonators as a building block for circuit QED in a 3D
     waveguide
@@ -13511,4 +13519,5 @@
   arxiv: '1706.04169'
   kind: experiment
   priority: 3
-  status: todo
+  status: done
+  record: zoepfl2017_characterization
