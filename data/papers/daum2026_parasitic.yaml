@@ -58,6 +58,16 @@ devices:
       time_averaged: true
       source: {kind: table, location: 'Table: mergemon parameters'}
       notes: ± 5 µs; measured at f_q,T1 (appendix), not necessarily f_q
+    participation:
+      p_ms: 0.000363
+      p_junction: 0.92
+      p_bulk: 0.07
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level p_JJ (junction), p_MS, p_S (substrate)
+      method: electromagnetic simulation
+      source: {kind: table, location: 'participation table (p_JJ, p_MS, p_S per design)'}
+      notes: design AA
   - id: AB1
     type: transmon
     subtype: merged-element transmon (mergemon)
@@ -72,6 +82,16 @@ devices:
       time_averaged: true
       source: {kind: table, location: 'Table: mergemon parameters'}
       notes: ± 4 µs; measured at f_q,T1 (appendix), not necessarily f_q
+    participation:
+      p_ms: 0.000201
+      p_junction: 0.95
+      p_bulk: 0.047
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level p_JJ (junction), p_MS, p_S (substrate)
+      method: electromagnetic simulation
+      source: {kind: table, location: 'participation table (p_JJ, p_MS, p_S per design)'}
+      notes: design AB
   - id: AB2
     type: transmon
     subtype: merged-element transmon (mergemon)
@@ -86,6 +106,16 @@ devices:
       time_averaged: true
       source: {kind: table, location: 'Table: mergemon parameters'}
       notes: ± 3 µs; measured at f_q,T1 (appendix), not necessarily f_q
+    participation:
+      p_ms: 0.000201
+      p_junction: 0.95
+      p_bulk: 0.047
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level p_JJ (junction), p_MS, p_S (substrate)
+      method: electromagnetic simulation
+      source: {kind: table, location: 'participation table (p_JJ, p_MS, p_S per design)'}
+      notes: design AB
   - id: AC
     type: transmon
     subtype: merged-element transmon (mergemon)
@@ -100,6 +130,16 @@ devices:
       time_averaged: true
       source: {kind: table, location: 'Table: mergemon parameters'}
       notes: ± 8 µs; measured at f_q,T1 (appendix), not necessarily f_q
+    participation:
+      p_ms: 0.000154
+      p_junction: 0.96
+      p_bulk: 0.032
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level p_JJ (junction), p_MS, p_S (substrate)
+      method: electromagnetic simulation
+      source: {kind: table, location: 'participation table (p_JJ, p_MS, p_S per design)'}
+      notes: design AC
   - id: BF1
     type: transmon
     subtype: merged-element transmon (mergemon)
@@ -114,6 +154,16 @@ devices:
       time_averaged: true
       source: {kind: table, location: 'Table: mergemon parameters'}
       notes: ± 6 µs; measured at f_q,T1 (appendix), not necessarily f_q
+    participation:
+      p_ms: 6.53e-05
+      p_junction: 0.89
+      p_bulk: 0.098
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level p_JJ (junction), p_MS, p_S (substrate)
+      method: electromagnetic simulation
+      source: {kind: table, location: 'participation table (p_JJ, p_MS, p_S per design)'}
+      notes: design BF
   - id: BF2
     type: transmon
     subtype: merged-element transmon (mergemon)
@@ -128,6 +178,16 @@ devices:
       time_averaged: true
       source: {kind: table, location: 'Table: mergemon parameters'}
       notes: ± 8 µs; measured at f_q,T1 (appendix), not necessarily f_q
+    participation:
+      p_ms: 6.53e-05
+      p_junction: 0.89
+      p_bulk: 0.098
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level p_JJ (junction), p_MS, p_S (substrate)
+      method: electromagnetic simulation
+      source: {kind: table, location: 'participation table (p_JJ, p_MS, p_S per design)'}
+      notes: design BF
   - id: BF3
     type: transmon
     subtype: merged-element transmon (mergemon)
@@ -142,6 +202,16 @@ devices:
       time_averaged: true
       source: {kind: table, location: 'Table: mergemon parameters'}
       notes: ± 8 µs; measured at f_q,T1 (appendix), not necessarily f_q
+    participation:
+      p_ms: 6.53e-05
+      p_junction: 0.89
+      p_bulk: 0.098
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level p_JJ (junction), p_MS, p_S (substrate)
+      method: electromagnetic simulation
+      source: {kind: table, location: 'participation table (p_JJ, p_MS, p_S per design)'}
+      notes: design BF
   - id: BF4
     type: transmon
     subtype: merged-element transmon (mergemon)
@@ -156,6 +226,16 @@ devices:
       time_averaged: true
       source: {kind: table, location: 'Table: mergemon parameters'}
       notes: ± 9 µs; measured at f_q,T1 (appendix), not necessarily f_q
+    participation:
+      p_ms: 6.53e-05
+      p_junction: 0.89
+      p_bulk: 0.098
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level p_JJ (junction), p_MS, p_S (substrate)
+      method: electromagnetic simulation
+      source: {kind: table, location: 'participation table (p_JJ, p_MS, p_S per design)'}
+      notes: design BF
   - id: BGA
     type: transmon
     subtype: merged-element transmon (mergemon)
@@ -170,6 +250,16 @@ devices:
       time_averaged: true
       source: {kind: table, location: 'Table: mergemon parameters'}
       notes: ± 20 µs; measured at f_q,T1 (appendix), not necessarily f_q
+    participation:
+      p_ms: 9.8e-05
+      p_junction: 0.83
+      p_bulk: 0.157
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level p_JJ (junction), p_MS, p_S (substrate)
+      method: electromagnetic simulation
+      source: {kind: table, location: 'participation table (p_JJ, p_MS, p_S per design)'}
+      notes: design BGA
   - id: BGB
     type: transmon
     subtype: merged-element transmon (mergemon)
@@ -184,6 +274,16 @@ devices:
       time_averaged: true
       source: {kind: table, location: 'Table: mergemon parameters'}
       notes: ± 12 µs; measured at f_q,T1 (appendix), not necessarily f_q
+    participation:
+      p_ms: 7.85e-05
+      p_junction: 0.86
+      p_bulk: 0.125
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level p_JJ (junction), p_MS, p_S (substrate)
+      method: electromagnetic simulation
+      source: {kind: table, location: 'participation table (p_JJ, p_MS, p_S per design)'}
+      notes: design BGB
   loss_tangents:
   - interface: surface_combined
     value: 0.0078

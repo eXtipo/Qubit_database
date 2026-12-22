@@ -56,3 +56,12 @@ devices:
       n_pulses: 1
       stat: single
       source: {kind: table, location: 'Table: device parameters'}
+    participation:
+      p_ms: 0.002288
+      p_junction: 0.116
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS = sum of listed MS parts (pads 0.78, leads far 2.1, leads near/under junctions 20, x1e-4);
+        p_junction = small junction (chains 200e-4 separately)
+      method: electromagnetic simulation
+      source: {kind: table, location: 'SPR table (total SPR in parts for fluxonium and transmon), values x1e-4'}
