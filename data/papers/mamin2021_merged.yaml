@@ -70,6 +70,14 @@ devices:
       time_averaged: true
       source: {kind: table, location: Table II}
     notes: junction area 1.4 µm², EJ/EC = 21; table lists |α|/2π, stored negative (transmon)
+    participation:
+      p_junction: 0.93
+      p_sa: 3.5e-05
+      interface_thickness_nm: 1
+      definition: p_JJ = junction participation; substrate-vacuum participation stated per nm of layer thickness
+        (3.5e-5 /nm), entered for a 1 nm layer
+      method: simulation
+      source: {kind: table, location: Table I (MET vs conventional transmon properties)}
   - id: K7
     type: transmon
     subtype: merged-element
@@ -99,6 +107,14 @@ devices:
       time_averaged: true
       source: {kind: table, location: Table II}
     notes: junction area 1.9 µm², EJ/EC = 27; table lists |α|/2π, stored negative (transmon)
+    participation:
+      p_junction: 0.93
+      p_sa: 3.5e-05
+      interface_thickness_nm: 1
+      definition: p_JJ = junction participation; substrate-vacuum participation stated per nm of layer thickness
+        (3.5e-5 /nm), entered for a 1 nm layer
+      method: simulation
+      source: {kind: table, location: Table I (MET vs conventional transmon properties)}
   - id: J7
     type: transmon
     subtype: merged-element
@@ -118,6 +134,14 @@ devices:
       time_averaged: true
       source: {kind: table, location: Table II}
     notes: junction area 1.9 µm², EJ/EC = 25; table lists |α|/2π, stored negative (transmon)
+    participation:
+      p_junction: 0.93
+      p_sa: 3.5e-05
+      interface_thickness_nm: 1
+      definition: p_JJ = junction participation; substrate-vacuum participation stated per nm of layer thickness
+        (3.5e-5 /nm), entered for a 1 nm layer
+      method: simulation
+      source: {kind: table, location: Table I (MET vs conventional transmon properties)}
   - id: K5
     type: transmon
     subtype: merged-element
@@ -147,6 +171,14 @@ devices:
       time_averaged: true
       source: {kind: table, location: Table II}
     notes: junction area 1.9 µm², EJ/EC = 27; table lists |α|/2π, stored negative (transmon)
+    participation:
+      p_junction: 0.93
+      p_sa: 3.5e-05
+      interface_thickness_nm: 1
+      definition: p_JJ = junction participation; substrate-vacuum participation stated per nm of layer thickness
+        (3.5e-5 /nm), entered for a 1 nm layer
+      method: simulation
+      source: {kind: table, location: Table I (MET vs conventional transmon properties)}
   - id: J6
     type: transmon
     subtype: merged-element
@@ -176,6 +208,14 @@ devices:
       time_averaged: true
       source: {kind: table, location: Table II}
     notes: junction area 1.9 µm², EJ/EC = 24; table lists |α|/2π, stored negative (transmon)
+    participation:
+      p_junction: 0.93
+      p_sa: 3.5e-05
+      interface_thickness_nm: 1
+      definition: p_JJ = junction participation; substrate-vacuum participation stated per nm of layer thickness
+        (3.5e-5 /nm), entered for a 1 nm layer
+      method: simulation
+      source: {kind: table, location: Table I (MET vs conventional transmon properties)}
   loss_tangents:
   - interface: junction_barrier
     value: 5.0e-07
@@ -227,6 +267,14 @@ devices:
       time_averaged: true
       source: {kind: table, location: Table II}
     notes: junction area 1.9 µm², EJ/EC = 32; table lists |α|/2π, stored negative (transmon)
+    participation:
+      p_junction: 0.93
+      p_sa: 3.5e-05
+      interface_thickness_nm: 1
+      definition: p_JJ = junction participation; substrate-vacuum participation stated per nm of layer thickness
+        (3.5e-5 /nm), entered for a 1 nm layer
+      method: simulation
+      source: {kind: table, location: Table I (MET vs conventional transmon properties)}
   - id: B9
     type: transmon
     subtype: merged-element
@@ -246,6 +294,14 @@ devices:
       time_averaged: true
       source: {kind: table, location: Table II}
     notes: junction area 1.4 µm², EJ/EC = 25; table lists |α|/2π, stored negative (transmon)
+    participation:
+      p_junction: 0.93
+      p_sa: 3.5e-05
+      interface_thickness_nm: 1
+      definition: p_JJ = junction participation; substrate-vacuum participation stated per nm of layer thickness
+        (3.5e-5 /nm), entered for a 1 nm layer
+      method: simulation
+      source: {kind: table, location: Table I (MET vs conventional transmon properties)}
   - id: A9
     type: transmon
     subtype: merged-element
@@ -265,6 +321,14 @@ devices:
       time_averaged: true
       source: {kind: table, location: Table II}
     notes: junction area 1.4 µm², EJ/EC = 26; table lists |α|/2π, stored negative (transmon)
+    participation:
+      p_junction: 0.93
+      p_sa: 3.5e-05
+      interface_thickness_nm: 1
+      definition: p_JJ = junction participation; substrate-vacuum participation stated per nm of layer thickness
+        (3.5e-5 /nm), entered for a 1 nm layer
+      method: simulation
+      source: {kind: table, location: Table I (MET vs conventional transmon properties)}
   - id: A5
     type: transmon
     subtype: merged-element
@@ -294,6 +358,14 @@ devices:
       time_averaged: true
       source: {kind: table, location: Table II}
     notes: junction area 1.9 µm², EJ/EC = 31; table lists |α|/2π, stored negative (transmon)
+    participation:
+      p_junction: 0.93
+      p_sa: 3.5e-05
+      interface_thickness_nm: 1
+      definition: p_JJ = junction participation; substrate-vacuum participation stated per nm of layer thickness
+        (3.5e-5 /nm), entered for a 1 nm layer
+      method: simulation
+      source: {kind: table, location: Table I (MET vs conventional transmon properties)}
   - id: B7
     type: transmon
     subtype: merged-element
@@ -313,3 +385,11 @@ devices:
       time_averaged: true
       source: {kind: table, location: Table II}
     notes: junction area 1.9 µm², EJ/EC = 30; table lists |α|/2π, stored negative (transmon)
+    participation:
+      p_junction: 0.93
+      p_sa: 3.5e-05
+      interface_thickness_nm: 1
+      definition: p_JJ = junction participation; substrate-vacuum participation stated per nm of layer thickness
+        (3.5e-5 /nm), entered for a 1 nm layer
+      method: simulation
+      source: {kind: table, location: Table I (MET vs conventional transmon properties)}
