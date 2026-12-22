@@ -86,7 +86,8 @@ def export(tables: dict[str, pd.DataFrame]) -> tuple[list[dict], list[dict]]:
         points.append({k: v for k, v in p.items() if v is not None and v != ""})
 
     coh_extra = ["qubit_id", "subtype", "frequency_GHz", "uncertainty_us", "n_qubits", "n_pulses", "tphi_from",
-                 "time_averaged", "duration_h", "from_range", "range_low_us", "range_high_us", "notes"]
+                 "time_averaged", "duration_h", "from_range", "range_low_us", "range_high_us", "notes",
+                 "p_ms", "p_sa", "p_ma", "p_surface", "p_surface_total", "p_bulk", "p_junction", "p_interface_thickness_nm", "p_interface_permittivity", "p_definition", "p_method", "p_source"]
     for _, r in tables["coherence"].iterrows():
         add(r, r["quantity"], r["value_us"], coh_extra, f=_clean(r.get("frequency_GHz")))
         if r["quantity"] == "T1":
@@ -104,7 +105,8 @@ def export(tables: dict[str, pd.DataFrame]) -> tuple[list[dict], list[dict]]:
         add(r, "ro_err", r["error"], ro_extra)
 
     res_extra = ["id", "geometry", "frequency_GHz", "Qi_low_power", "n_photon_low", "Qi_high_power", "Qc",
-                 "tls_loss", "center_width_um", "gap_um", "n_resonators", "temperature_mK", "fit_method", "notes"]
+                 "tls_loss", "center_width_um", "gap_um", "n_resonators", "temperature_mK", "fit_method", "notes",
+                 "p_ms", "p_sa", "p_ma", "p_surface", "p_surface_total", "p_bulk", "p_junction", "p_interface_thickness_nm", "p_interface_permittivity", "p_definition", "p_method", "p_source"]
     for _, r in tables["resonators"].iterrows():
         f = _clean(r.get("frequency_GHz"))
         add(r, "Qi_low", r["Qi_low_power"], res_extra, f=f)

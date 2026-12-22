@@ -166,6 +166,41 @@ class Coherence(_Strict):
         return (lo * hi) ** 0.5
 
 
+class Participation(_Strict):
+    """Electric-field energy participation of lossy regions for one qubit or resonator mode.
+
+    Record values the paper states (usually from finite-element simulation). Surface
+    participations depend on the assumed layer thickness and permittivity, so record those too.
+    Give per-interface values when stated; use p_surface when only a total is given.
+    """
+    p_ms: Fraction | None = None  # metal-substrate
+    p_sa: Fraction | None = None  # substrate-air
+    p_ma: Fraction | None = None  # metal-air
+    p_surface: Fraction | None = None  # total surface participation (sum of interfaces), if given as one number
+    p_bulk: Fraction | None = None  # substrate bulk
+    p_junction: Fraction | None = None  # junction / junction-region dielectric
+    interface_thickness_nm: Positive | None = None
+    interface_permittivity: Positive | None = None
+    definition: str | None = None  # e.g. "SPR = sum over SA, MS, MA" or "p_MS only (Crowley convention)"
+    method: str | None = None  # "HFSS 3D", "COMSOL 2D cross-section", "analytical conformal mapping"
+    source: Source | None = None
+    notes: str | None = None
+
+    @model_validator(mode="after")
+    def _check(self):
+        if all(getattr(self, k) is None for k in ("p_ms", "p_sa", "p_ma", "p_surface", "p_bulk", "p_junction")):
+            raise ValueError("participation needs at least one participation value")
+        return self
+
+    @property
+    def surface_total(self) -> float | None:
+        """p_surface if given, otherwise the sum of whichever interface values are given."""
+        if self.p_surface is not None:
+            return self.p_surface
+        parts = [v for v in (self.p_ms, self.p_sa, self.p_ma) if v is not None]
+        return sum(parts) if parts else None
+
+
 class Qubit(_Strict):
     id: str  # unique within the device; e.g. "Q1", or "all" for a summary entry
     type: QubitType
@@ -181,6 +216,7 @@ class Qubit(_Strict):
     excited_population: Fraction | None = None
     effective_temperature_mK: Positive | None = None
     coherence: list[Coherence] = []
+    participation: Participation | None = None
     source: Source | None = None  # for the Hamiltonian parameters
     notes: str | None = None
 
@@ -246,13 +282,14 @@ class Resonator(_Strict):
     n_resonators: int = Field(1, ge=1)
     temperature_mK: Positive | None = None
     fit_method: str | None = None  # "DCM", "inverse S21", "ring-down"
+    participation: Participation | None = None
     source: Source | None = None
     notes: str | None = None
 
     @model_validator(mode="after")
     def _check(self):
-        if self.Qi_low_power is None and self.Qi_high_power is None:
-            raise ValueError("resonator needs Qi_low_power and/or Qi_high_power")
+        if self.Qi_low_power is None and self.Qi_high_power is None and self.tls_loss is None:
+            raise ValueError("resonator needs Qi_low_power, Qi_high_power and/or tls_loss")
         return self
 
 

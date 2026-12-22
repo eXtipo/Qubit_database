@@ -90,6 +90,8 @@ tbody tr.sel{outline:2px solid var(--red);outline-offset:-2px}
       <option value="ta">Date (arXiv, else published)</option>
       <option value="tp">Date (published, else arXiv)</option>
       <option value="f">Frequency (GHz)</option>
+      <option value="ps">Surface participation (total)</option>
+      <option value="pms">Metal–substrate participation p_MS</option>
     </select></label>
     <label>Colour by<select id="colour">
       <option value="qt">Qubit type</option>
@@ -145,7 +147,7 @@ const METRICS = {
 };
 const FACETS = [["qt","Qubit type"],["base_metal","Base metal"],["substrate","Substrate"],["env_architecture","Architecture"],["deposition","Deposition"],["st","Statistic"],["interface","Interface (loss tangents)"]];
 const SYMBOLS = ["circle","square","diamond","triangle-up","x","cross","triangle-down","star"];
-const LABELS = {qubit_id:"Qubit",subtype:"Subtype",frequency_GHz:"Frequency (GHz)",uncertainty_us:"Uncertainty (µs)",n_qubits:"Qubits averaged",n_pulses:"π pulses",tphi_from:"Tφ derived from",time_averaged:"Time averaged",duration_h:"Duration (h)",from_range:"From a range",range_low_us:"Range low (µs)",range_high_us:"Range high (µs)",notes:"Notes",interface:"Interface",material:"Material",condition:"Condition",regime:"Power regime",interface_thickness_nm:"Assumed interface thickness (nm)",interface_permittivity:"Assumed permittivity",normalization:"Normalization",n_devices:"Devices in fit",T1_us:"T1 (µs)",name:"Gate",qubits:"Qubits",fidelity:"Fidelity",uncertainty:"Uncertainty",n_gates:"Gates per Clifford",per_clifford:"Per Clifford",method:"Method",duration_ns:"Duration (ns)",mechanism:"Mechanism",coupler:"Coupler",leakage:"Leakage",simultaneous:"Simultaneous",coherence_limit_reported:"Coherence limit (reported)",coherence_limit_error:"Coherence-limit error",coherence_limit_basis:"Limit basis",error_over_limit:"Error / limit",definition:"Fidelity definition",amplifier:"Amplifier",multiplexed:"Multiplexed",qnd_fidelity:"QND fidelity",id:"Resonator",geometry:"Geometry",Qi_low_power:"Qi low power",n_photon_low:"Photons (low)",Qi_high_power:"Qi high power",Qc:"Qc",tls_loss:"TLS loss Fδ",center_width_um:"Centre width (µm)",gap_um:"Gap (µm)",n_resonators:"Resonators",temperature_mK:"Temperature (mK)",fit_method:"Fit method",
+const LABELS = {qubit_id:"Qubit",subtype:"Subtype",frequency_GHz:"Frequency (GHz)",uncertainty_us:"Uncertainty (µs)",n_qubits:"Qubits averaged",n_pulses:"π pulses",tphi_from:"Tφ derived from",time_averaged:"Time averaged",duration_h:"Duration (h)",from_range:"From a range",range_low_us:"Range low (µs)",range_high_us:"Range high (µs)",notes:"Notes",p_ms:"p_MS",p_sa:"p_SA",p_ma:"p_MA",p_surface:"p_surface (stated total)",p_surface_total:"Surface participation (total)",p_bulk:"p_bulk",p_junction:"p_junction",p_interface_thickness_nm:"Participation: layer thickness (nm)",p_interface_permittivity:"Participation: permittivity",p_definition:"Participation definition",p_method:"Participation method",p_source:"Participation source",interface:"Interface",material:"Material",condition:"Condition",regime:"Power regime",interface_thickness_nm:"Assumed interface thickness (nm)",interface_permittivity:"Assumed permittivity",normalization:"Normalization",n_devices:"Devices in fit",T1_us:"T1 (µs)",name:"Gate",qubits:"Qubits",fidelity:"Fidelity",uncertainty:"Uncertainty",n_gates:"Gates per Clifford",per_clifford:"Per Clifford",method:"Method",duration_ns:"Duration (ns)",mechanism:"Mechanism",coupler:"Coupler",leakage:"Leakage",simultaneous:"Simultaneous",coherence_limit_reported:"Coherence limit (reported)",coherence_limit_error:"Coherence-limit error",coherence_limit_basis:"Limit basis",error_over_limit:"Error / limit",definition:"Fidelity definition",amplifier:"Amplifier",multiplexed:"Multiplexed",qnd_fidelity:"QND fidelity",id:"Resonator",geometry:"Geometry",Qi_low_power:"Qi low power",n_photon_low:"Photons (low)",Qi_high_power:"Qi high power",Qc:"Qc",tls_loss:"TLS loss Fδ",center_width_um:"Centre width (µm)",gap_um:"Gap (µm)",n_resonators:"Resonators",temperature_mK:"Temperature (mK)",fit_method:"Fit method",
   device_id:"Device",n_qubits_on_chip:"Qubits on chip",substrate:"Substrate",substrate_detail:"Substrate detail",substrate_treatment:"Substrate treatment",base_metal:"Base metal",base_metal_detail:"Metal detail",base_thickness_nm:"Thickness (nm)",deposition:"Deposition",deposition_temperature_C:"Deposition T (°C)",etch:"Etch",junction_material:"Junction",junction_style:"Junction style",junction_oxidation:"Oxidation",junction_detail:"Junction detail",superinductor:"Superinductor",airbridges:"Airbridges",encapsulation:"Encapsulation",surface_treatment:"Surface treatment",fab_notes:"Fab notes",env_architecture:"Architecture",env_packaging:"Packaging",env_purcell_filter:"Purcell filter",env_mxc_temperature_mK:"Mixing chamber (mK)",env_ir_shielding:"IR shielding",env_magnetic_shielding:"Magnetic shielding",env_notes:"Environment notes"};
 const MEAS_SKIP = new Set(["d","m","v","st","qt","ta","tp","src","f","i"]);
 const DEV_KEYS = Object.keys(LABELS).filter(k=>k==="device_id"||k.startsWith("n_qubits_on")||/^(substrate|base_|deposition|etch|junction|superinductor|airbridges|encapsulation|surface|fab|env_)/.test(k));
@@ -162,7 +164,8 @@ const val = (p,k) => {
   return p[k] !== undefined ? p[k] : D[p.d][k];
 };
 const pretty = v => v===undefined||v===null ? "not recorded" : String(v).replace(/^other:/,"").replace(/_/g," ");
-const tx = p => $("xaxis").value==="tp" ? (p.tp ?? p.ta) : $("xaxis").value==="ta" ? (p.ta ?? p.tp) : p.f;
+const tx = p => { const x=$("xaxis").value; return x==="tp" ? (p.tp ?? p.ta) : x==="ta" ? (p.ta ?? p.tp) : x==="ps" ? p.p_surface_total : x==="pms" ? p.p_ms : p.f; };
+const X_TITLES = {ta:"Year", tp:"Year", f:"Qubit / resonator frequency (GHz)", ps:"Total surface participation (as stated by the paper)", pms:"Metal–substrate participation p_MS"};
 const fmt = (v,m) => {
   if (METRICS[m].u==="µs") return (v>=100? Math.round(v).toLocaleString("en-US") : v>=1? v.toPrecision(3) : v.toPrecision(2)) + " µs";
   if (m.startsWith("err")||m==="ro_err") return v>=0.01 ? (v*100).toPrecision(3)+"%" : (v*100).toPrecision(2)+"%";
@@ -235,7 +238,7 @@ function drawPlot(m,M){
       hovertemplate:"%{text}<extra></extra>",
       marker:{size:9,symbol:isOther?"circle-open":SYMBOLS[k%8],color:isOther?mute:pal[k%8],opacity:.85,line:{width:isOther?1.2:.8,color:isOther?mute:bg}}});
   }
-  const timeX = $("xaxis").value!=="f";
+  const xsel = $("xaxis").value, timeX = xsel==="ta" || xsel==="tp", partX = xsel==="ps" || xsel==="pms";
   const shown = view.filter(p=>{ const g=String(val(p,ck)); return !hidden.has(m+"|"+ck+"|"+(top.includes(g)?g:"Other / not recorded")); });
   if ($("frontier").checked && timeX && shown.length){
     leg.push({hk:m+"|frontier", label:"Record frontier", sym:"line", color:red});
@@ -253,7 +256,7 @@ function drawPlot(m,M){
     margin:{l:62,r:12,t:8,b:44},hovermode:"closest",dragmode:"zoom",
     uirevision:[m,$("xaxis").value,$("logy").checked].join("|"), // keep zoom when selecting or toggling groups
     hoverlabel:{bgcolor:bg,bordercolor:mute,font:{color:ink,size:13}},
-    xaxis:{title:{text:timeX?"Year":"Qubit / resonator frequency (GHz)"},gridcolor:grid,zeroline:false,linecolor:mute,tickformat:timeX?"d":undefined},
+    xaxis:{title:{text:X_TITLES[xsel]},type:partX?"log":"linear",gridcolor:grid,zeroline:false,linecolor:mute,tickformat:timeX?"d":undefined,exponentformat:"power"},
     yaxis:{title:{text:ylab},type:$("logy").checked?"log":"linear",gridcolor:grid,zeroline:false,linecolor:mute,exponentformat:"power"},
     showlegend:false,
     annotations: view.length && shown.length ? [] : [{xref:"paper",yref:"paper",x:.5,y:.5,showarrow:false,font:{color:mute,size:14},

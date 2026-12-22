@@ -66,6 +66,16 @@ or a person and Claude, extracting the same paper produce the same record.
   * Give `center_width_um` / `gap_um` when stated.
   * `tls_loss` is the device-level product F·tan δ (e.g. from a fit of f_r(T)), not a
     material loss tangent.
+* **Participation** (`qubits[].participation`, `resonators[].participation`): the electric-field
+  energy participation the paper states for that mode (usually from simulation).
+  * Give per-interface `p_ms` / `p_sa` / `p_ma` when stated; use `p_surface` only when the paper
+    gives a single total. `p_bulk` is the substrate, `p_junction` the junction region.
+  * Always record `interface_thickness_nm` and `interface_permittivity` when stated (surface
+    participations scale with both), and say how it was obtained in `method`.
+  * If several geometries share one fitted loss, enter each geometry as its own resonator or
+    qubit entry so participation and loss stay paired. A resonator entry may carry only
+    `tls_loss` (= 1/Q_TLS,0) when the paper gives Q_TLS,0 per geometry but no Qi.
+  * Never compute participations yourself from widths and gaps; enter only stated values.
 * **Loss tangents** (`devices[].loss_tangents`): intrinsic tan δ of a material or interface,
   usually fitted across devices with different participation ratios.
   * `interface`: `metal_air`, `substrate_air`, `metal_substrate`, `bulk_substrate`,

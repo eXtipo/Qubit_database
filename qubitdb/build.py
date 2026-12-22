@@ -95,6 +95,29 @@ def decimal_year(d) -> float | None:
     return d.year + (d - start).days / ((dt.date(d.year + 1, 1, 1) - start).days)
 
 
+PART_COLS = ["p_ms", "p_sa", "p_ma", "p_surface", "p_bulk", "p_junction",
+             "p_interface_thickness_nm", "p_interface_permittivity", "p_definition", "p_method", "p_source"]
+
+
+def _participation_cols(part) -> dict:
+    """Flatten a Participation into p_* columns (all None when absent), plus p_surface_total."""
+    out = {c: None for c in PART_COLS}
+    out["p_surface_total"] = None
+    if part is None:
+        return out
+    d = part.model_dump()
+    src = d.pop("source") or {}
+    for k in ("p_ms", "p_sa", "p_ma", "p_surface", "p_bulk", "p_junction"):
+        out[k] = d[k]
+    out["p_interface_thickness_nm"] = d["interface_thickness_nm"]
+    out["p_interface_permittivity"] = d["interface_permittivity"]
+    out["p_definition"] = d["definition"]
+    out["p_method"] = d["method"]
+    out["p_source"] = " · ".join(str(x) for x in (src.get("kind"), src.get("location")) if x) or None
+    out["p_surface_total"] = part.surface_total
+    return out
+
+
 def _context(record: Record, device: Device) -> dict:
     p = record.paper
     first = p.authors[0].split(",")[0].split()[-1] if p.authors else "?"
@@ -140,6 +163,7 @@ def _qubit_rows(record: Record, device: Device) -> list[dict]:
             "EJ_EC": q.EJ_GHz / q.EC_GHz if q.EJ_GHz and q.EC_GHz else None,
             "operating_point": q.operating_point,
             "excited_population": q.excited_population,
+            **_participation_cols(q.participation),
         }
         by_stat: dict[str, dict] = {}
         tphi_rank = {"T2_echo": 3, "T2_CPMG": 2, "T2_star": 1}  # prefer echo-derived reported Tphi
@@ -231,6 +255,7 @@ def _coherence_rows(record: Record, device: Device) -> list[dict]:
             rows.append({
                 **ctx, "qubit_id": q.id, "qubit_type": q.type, "subtype": q.subtype,
                 "n_qubits": q.n_qubits, "frequency_GHz": q.frequency_GHz,
+                **_participation_cols(q.participation),
                 **d, "range_low_us": rng[0], "range_high_us": rng[1],
                 "source_kind": src.get("kind"), "source_location": src.get("location"),
                 "Q": derive.quality_factor(q.frequency_GHz, d["value_us"]) if c.quantity == "T1" else None,
@@ -313,8 +338,9 @@ def _resonator_rows(record: Record, device: Device) -> list[dict]:
     for r in device.resonators:
         d = r.model_dump()
         src = d.pop("source") or {}
+        d.pop("participation", None)
         rows.append({
-            **ctx, **d,
+            **ctx, **d, **_participation_cols(r.participation),
             "loss_low_power": 1 / r.Qi_low_power if r.Qi_low_power else None,
             "source_kind": src.get("kind"), "source_location": src.get("location"),
         })

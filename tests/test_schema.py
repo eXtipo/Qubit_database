@@ -91,3 +91,18 @@ def test_loss_tangents_table():
     assert len(df) == 2 and set(df["interface"]) == {"metal_air", "bulk_substrate"}
     with pytest.raises(ValidationError):
         Record.model_validate(minimal(loss_tangents=[{"interface": "metal_air", "value": -1}]))
+
+
+def test_participation_flattened():
+    rec = Record.model_validate(minimal(
+        resonators=[{"id": "R1", "tls_loss": 1e-6,
+                     "participation": {"p_ms": 2e-4, "p_sa": 1e-4, "interface_thickness_nm": 3,
+                                       "interface_permittivity": 10}}],
+        qubits=[{"id": "Q1", "type": "transmon", "participation": {"p_surface": 5e-4}}],
+    ))
+    t = build_tables({"doe2020_test": rec})
+    r = t["resonators"].iloc[0]
+    assert abs(r["p_surface_total"] - 3e-4) < 1e-12 and r["p_interface_thickness_nm"] == 3
+    assert t["qubits"].iloc[0]["p_surface_total"] == 5e-4
+    with pytest.raises(ValidationError):
+        Record.model_validate(minimal(resonators=[{"id": "R", "Qi_low_power": 1e5, "participation": {}}]))
