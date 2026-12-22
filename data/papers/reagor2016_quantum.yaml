@@ -68,3 +68,11 @@ devices:
     n_photon_low: 1
     source: {kind: text, location: Results}
     notes: single-photon Q without qubit (~3 ms lifetime)
+    participation:
+      p_ma: 2.0e-07
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: AlOx surface dielectric participation p_diel
+      method: finite-element simulation
+      source: {kind: text, location: Supplement (cavity loss analysis)}
+      notes: magnetic participation (kinetic inductance fraction) 4e-5 also given

@@ -67,6 +67,13 @@ devices:
       stat: single
       source: {kind: table, location: 'Table I: system parameters'}
     notes: thermal population < 0.5%; self-Kerr 3.6 Hz (simulated)
+    participation:
+      p_ma: 1.4e-08
+      p_bulk: 0.0001
+      interface_thickness_nm: 5
+      definition: p_ma = cavity filling factor F for the Nb oxide; p_bulk = sapphire chip bulk participation
+      method: finite-element simulation
+      source: {kind: text, location: Loss budget section}
   - id: ancilla
     type: transmon
     tunable: false

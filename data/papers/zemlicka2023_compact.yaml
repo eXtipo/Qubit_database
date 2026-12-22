@@ -64,6 +64,16 @@ devices:
       source: {kind: table, location: 'Table: qubit parameters'}
       notes: initial decay T1,in of double-exponential fit
     notes: residual decay T1,res = 7.23 µs
+    participation:
+      p_ma: 0.03
+      p_ms: 0.00012
+      p_sa: 0.00075
+      p_bulk: 0.004
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: approximate (~) values for the 100 nm gap capacitor
+      method: electrostatic simulation
+      source: {kind: text, location: Section on participation ratios (Fig. sens)}
   - id: gap200nm
     type: transmon
     subtype: vacuum-gap capacitor, 200 nm gap, 39×62 µm²

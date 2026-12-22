@@ -49,6 +49,11 @@ devices:
     source: {kind: text, location: main text (results); Appendix A}
     notes: single-photon Qint = 0.5e9 (10 ms lifetime); high-power value is a lower bound ("above 1.2e9"). After
       months in air Qint dropped to 0.26-0.38e9 (separate cycle, not entered)
+    participation:
+      p_ma: 8.0e-08
+      definition: electric field participation ratio of the cavity surface oxide
+      method: simulation
+      source: {kind: text, location: Discussion (TLS loss tangent estimate)}
   qubits: []
   gates: []
   readout: []

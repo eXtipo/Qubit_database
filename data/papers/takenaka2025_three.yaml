@@ -44,6 +44,14 @@ devices:
     temperature_mK: 20.0
     source: {kind: table, location: Table (App. Cavity performance details)}
     notes: 'Qint at T<20 mK from low-power Q(T) traces (n ~ 1e4); EDM-finished cavity B2 untreated: 6.31e6'
+    participation:
+      p_ma: 1.07e-07
+      interface_thickness_nm: 5
+      interface_permittivity: 30
+      definition: filling factor F of the Nb oxide layer from surface electric participation S_e ~ 650 /m
+      method: COMSOL Multiphysics
+      source: {kind: text, location: TLS model section}
+      notes: stated as approximate (~); same cavity A2 throughout
   qubits: []
   gates: []
   readout: []
@@ -67,6 +75,14 @@ devices:
     temperature_mK: 20.0
     source: {kind: table, location: Table (App. Cavity performance details)}
     notes: Qint at T<20 mK from low-power Q(T) traces (n ~ 1e4); first cooldown; 7.84e8 in second cooldown
+    participation:
+      p_ma: 1.07e-07
+      interface_thickness_nm: 5
+      interface_permittivity: 30
+      definition: filling factor F of the Nb oxide layer from surface electric participation S_e ~ 650 /m
+      method: COMSOL Multiphysics
+      source: {kind: text, location: TLS model section}
+      notes: stated as approximate (~); same cavity A2 throughout
   qubits: []
   gates: []
   readout: []
@@ -90,6 +106,14 @@ devices:
     temperature_mK: 20.0
     source: {kind: table, location: Table (App. Cavity performance details)}
     notes: Qint at T<20 mK from low-power Q(T) traces (n ~ 1e4); stable over 4 cooldowns (1.18-1.25e9)
+    participation:
+      p_ma: 1.07e-07
+      interface_thickness_nm: 5
+      interface_permittivity: 30
+      definition: filling factor F of the Nb oxide layer from surface electric participation S_e ~ 650 /m
+      method: COMSOL Multiphysics
+      source: {kind: text, location: TLS model section}
+      notes: stated as approximate (~); same cavity A2 throughout
   qubits: []
   gates: []
   readout: []
