@@ -125,6 +125,13 @@ devices:
     stat: single
     source: {kind: table, location: Table I}
     notes: stub height 50 mm
+    participation:
+      p_ma: 3.6e-07
+      interface_thickness_nm: 5
+      interface_permittivity: 10
+      definition: surface-oxide participation F
+      method: simulation (surface integral of |E|^2)
+      source: {kind: text, location: TLS analysis section}
   loss_tangents:
   - interface: metal_air
     value: 0.0098

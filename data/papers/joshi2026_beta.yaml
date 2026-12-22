@@ -505,3 +505,1053 @@ devices:
     n_devices: 71
     source: {kind: text, location: 'main text, TLS loss section'}
     notes: about twice the α-Ta value of Crowley 2023; no bulk contribution resolved
+  resonators:
+  - id: F2-CPW-2
+    geometry: cpw
+    frequency_GHz: 4.241
+    tls_loss: 1.388889e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.72 +/- 0.14)e6 (tls_loss = 1/Q_TLS,0); film F2, beta-Ta thickness 0.052 um; Q_other = 5.58
+      \pm 2.36e6
+    participation:
+      p_ms: 0.002207
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 2750000.0
+  - id: F2-CPW-4
+    geometry: cpw
+    frequency_GHz: 4.537
+    tls_loss: 3.333333e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.3 +/- 0.06)e6 (tls_loss = 1/Q_TLS,0); film F2, beta-Ta thickness 0.052 um; Q_other = 1.93
+      \pm 0.30e6
+    participation:
+      p_ms: 0.001224
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 1850000.0
+  - id: F2-CPW-6
+    geometry: cpw
+    frequency_GHz: 4.774
+    tls_loss: 1.176471e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.85 +/- 0.28)e6 (tls_loss = 1/Q_TLS,0); film F2, beta-Ta thickness 0.052 um; Q_other = 3.00
+      \pm 0.34e6
+    participation:
+      p_ms: 0.0008630000000000002
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 8800000.0
+  - id: F2-CPW-12
+    geometry: cpw
+    frequency_GHz: 5.547
+    tls_loss: 9.80392e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.02 +/- 0.18)e6 (tls_loss = 1/Q_TLS,0); film F2, beta-Ta thickness 0.052 um; Q_other = 4.22
+      \pm 0.62e6
+    participation:
+      p_ms: 0.000472
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 17700000.0
+  - id: F2-CPW-14
+    geometry: cpw
+    frequency_GHz: 5.718
+    tls_loss: 8.69565e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.15 +/- 0.31)e6 (tls_loss = 1/Q_TLS,0); film F2, beta-Ta thickness 0.052 um; Q_other = 3.68
+      \pm 0.70e6
+    participation:
+      p_ms: 0.000413
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 1730000.0
+  - id: F2-CPW-16
+    geometry: cpw
+    frequency_GHz: 6.077
+    tls_loss: 9.52381e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.05 +/- 0.2)e6 (tls_loss = 1/Q_TLS,0); film F2, beta-Ta thickness 0.052 um; Q_other = 2.85
+      \pm 0.19e6
+    participation:
+      p_ms: 0.00036700000000000003
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 4760000.0
+  - id: F3-CPW-2
+    geometry: cpw
+    frequency_GHz: 4.391
+    tls_loss: 2.631579e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.38 +/- 0.06)e6 (tls_loss = 1/Q_TLS,0); film F3, beta-Ta thickness 0.131 um; Q_other = >10^5e6
+    participation:
+      p_ms: 0.002207
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 1860000.0
+  - id: F3-CPW-4
+    geometry: cpw
+    frequency_GHz: 5.714
+    tls_loss: 1.785714e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.56 +/- 0.16)e6 (tls_loss = 1/Q_TLS,0); film F3, beta-Ta thickness 0.131 um; Q_other = 7.50
+      \pm 2.46e6
+    participation:
+      p_ms: 0.001224
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 950000.0
+  - id: F3-CPW-8
+    geometry: cpw
+    frequency_GHz: 6.826
+    tls_loss: 2.439024e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.41 +/- 0.05)e6 (tls_loss = 1/Q_TLS,0); film F3, beta-Ta thickness 0.131 um; Q_other = 3.32
+      \pm 0.44e6
+    participation:
+      p_ms: 0.000672
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 750000.0
+  - id: F3-CPW-12
+    geometry: cpw
+    frequency_GHz: 7.206
+    tls_loss: 1.136364e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.88 +/- 0.31)e6 (tls_loss = 1/Q_TLS,0); film F3, beta-Ta thickness 0.131 um; Q_other = 4.30
+      \pm 1.04e6
+    participation:
+      p_ms: 0.000472
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 7760000.0
+  - id: F3-CPW-16
+    geometry: cpw
+    frequency_GHz: 7.716
+    tls_loss: 3.71747e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (2.69 +/- 0.48)e6 (tls_loss = 1/Q_TLS,0); film F3, beta-Ta thickness 0.131 um; Q_other = 3.27
+      \pm 0.11e6
+    participation:
+      p_ms: 0.00036700000000000003
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 3800000.0
+  - id: F4-CPW-4
+    geometry: cpw
+    frequency_GHz: 3.88
+    tls_loss: 1.5625e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.64 +/- 0.14)e6 (tls_loss = 1/Q_TLS,0); film F4, beta-Ta thickness 0.132 um; Q_other = >15e6
+    participation:
+      p_ms: 0.001224
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 500000.0
+  - id: F4-CPW-6
+    geometry: cpw
+    frequency_GHz: 4.29
+    tls_loss: 1.298701e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.77 +/- 0.22)e6 (tls_loss = 1/Q_TLS,0); film F4, beta-Ta thickness 0.132 um; Q_other = >11e6
+    participation:
+      p_ms: 0.0008630000000000002
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 1230000.0
+  - id: F4-CPW-8
+    geometry: cpw
+    frequency_GHz: 4.742
+    tls_loss: 7.75194e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.29 +/- 0.28)e6 (tls_loss = 1/Q_TLS,0); film F4, beta-Ta thickness 0.132 um; Q_other = 3.03
+      \pm 0.31e6
+    participation:
+      p_ms: 0.000672
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 570000.0
+  - id: F4-CPW-10
+    geometry: cpw
+    frequency_GHz: 5.21
+    tls_loss: 6.53595e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.53 +/- 0.29)e6 (tls_loss = 1/Q_TLS,0); film F4, beta-Ta thickness 0.132 um; Q_other = 2.37
+      \pm 0.14e6
+    participation:
+      p_ms: 0.000553
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 1370000.0
+  - id: F5-CPW-6
+    geometry: cpw
+    frequency_GHz: 3.51
+    tls_loss: 7.5188e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.33 +/- 0.24)e6 (tls_loss = 1/Q_TLS,0); film F5, beta-Ta thickness 0.238 um; Q_other = 2.29
+      \pm 0.14e6
+    participation:
+      p_ms: 0.0008630000000000002
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 220000.0
+  - id: F5-CPW-8
+    geometry: cpw
+    frequency_GHz: 3.913
+    tls_loss: 1.315789e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.76 +/- 0.06)e6 (tls_loss = 1/Q_TLS,0); film F5, beta-Ta thickness 0.238 um; Q_other = >10^6e6
+    participation:
+      p_ms: 0.000672
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 5750000.0
+  - id: F5-CPW-10
+    geometry: cpw
+    frequency_GHz: 3.386
+    tls_loss: 1.587302e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.63 +/- 0.19)e6 (tls_loss = 1/Q_TLS,0); film F5, beta-Ta thickness 0.238 um; Q_other = 3.77
+      \pm 1.65e6
+    participation:
+      p_ms: 0.000553
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 4139999.9999999995
+  - id: F5-CPW-14
+    geometry: cpw
+    frequency_GHz: 3.833
+    tls_loss: 1.234568e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.81 +/- 0.21)e6 (tls_loss = 1/Q_TLS,0); film F5, beta-Ta thickness 0.238 um; Q_other = 12.0
+      \pm 5.0e6
+    participation:
+      p_ms: 0.000413
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 27600000.0
+  - id: F5-CPW-16
+    geometry: cpw
+    frequency_GHz: 4.161
+    tls_loss: 1.923077e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.52 +/- 0.24)e6 (tls_loss = 1/Q_TLS,0); film F5, beta-Ta thickness 0.238 um; Q_other = >10^5e6
+    participation:
+      p_ms: 0.00036700000000000003
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 33500000.0
+  - id: F6-CPW-2
+    geometry: cpw
+    frequency_GHz: 6.012
+    tls_loss: 1.052632e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.95 +/- 0.16)e6 (tls_loss = 1/Q_TLS,0); film F6, beta-Ta thickness 0.263 um; Q_other = 2.61
+      \pm 0.23e6
+    participation:
+      p_ms: 0.002207
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 3220000.0
+  - id: F6-CPW-6
+    geometry: cpw
+    frequency_GHz: 6.812
+    tls_loss: 2.173913e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.46 +/- 0.12)e6 (tls_loss = 1/Q_TLS,0); film F6, beta-Ta thickness 0.263 um; Q_other = 3.07
+      \pm 2.30e6
+    participation:
+      p_ms: 0.0008630000000000002
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 1000000.0
+  - id: F6-LE-15
+    geometry: lumped
+    frequency_GHz: 5.185
+    tls_loss: 1.3624e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (7.34 +/- 1.41)e6 (tls_loss = 1/Q_TLS,0); film F6, beta-Ta thickness 0.263 um; Q_other = 16.8
+      \pm 2.6e6
+    participation:
+      p_ms: 0.000236
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 3420000.0
+  - id: F6-LE-35
+    geometry: lumped
+    frequency_GHz: 4.68
+    tls_loss: 1.69779e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (5.89 +/- 0.6)e6 (tls_loss = 1/Q_TLS,0); film F6, beta-Ta thickness 0.263 um; Q_other = 21.0
+      \pm 2.5e6
+    participation:
+      p_ms: 0.000142
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 5690000.0
+  - id: F6-LE-65
+    geometry: lumped
+    frequency_GHz: 3.997
+    tls_loss: 1.00806e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (9.92 +/- 6.94)e6 (tls_loss = 1/Q_TLS,0); film F6, beta-Ta thickness 0.263 um; Q_other = 18.9
+      \pm 8.1e6
+    participation:
+      p_ms: 0.000101
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 5450000.0
+  - id: F6-LE-100
+    geometry: lumped
+    frequency_GHz: 3.779
+    tls_loss: 1.34953e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (7.41 +/- 0.78)e6 (tls_loss = 1/Q_TLS,0); film F6, beta-Ta thickness 0.263 um; Q_other = 17.0
+      \pm 1.4e6
+    participation:
+      p_ms: 8.1e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 4540000.0
+  - id: F7-CPW-2
+    geometry: cpw
+    frequency_GHz: 4.594
+    tls_loss: 3.703704e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.27 +/- 0.04)e6 (tls_loss = 1/Q_TLS,0); film F7, beta-Ta thickness 0.263 um; Q_other = 9.02
+      \pm 3.59e6
+    participation:
+      p_ms: 0.002207
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 5160000.0
+  - id: F7-CPW-4
+    geometry: cpw
+    frequency_GHz: 4.998
+    tls_loss: 1.886792e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.53 +/- 0.07)e6 (tls_loss = 1/Q_TLS,0); film F7, beta-Ta thickness 0.263 um; Q_other = >30e6
+    participation:
+      p_ms: 0.001224
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 750000.0
+  - id: F7-CPW-6
+    geometry: cpw
+    frequency_GHz: 5.591
+    tls_loss: 9.25926e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.08 +/- 0.1)e6 (tls_loss = 1/Q_TLS,0); film F7, beta-Ta thickness 0.263 um; Q_other = 15.2
+      \pm 2.6e6
+    participation:
+      p_ms: 0.0008630000000000002
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 430000.0
+  - id: F7-CPW-8
+    geometry: cpw
+    frequency_GHz: 5.969
+    tls_loss: 1.010101e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.99 +/- 0.16)e6 (tls_loss = 1/Q_TLS,0); film F7, beta-Ta thickness 0.263 um; Q_other = 4.79
+      \pm 0.56e6
+    participation:
+      p_ms: 0.000672
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 600000.0
+  - id: F7-CPW-10
+    geometry: cpw
+    frequency_GHz: 6.553
+    tls_loss: 7.46269e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.34 +/- 0.22)e6 (tls_loss = 1/Q_TLS,0); film F7, beta-Ta thickness 0.263 um; Q_other = 1.53
+      \pm 0.02e6
+    participation:
+      p_ms: 0.000553
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 240000.0
+  - id: F7-CPW-12
+    geometry: cpw
+    frequency_GHz: 6.917
+    tls_loss: 1.0e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.0 +/- 0.66)e6 (tls_loss = 1/Q_TLS,0); film F7, beta-Ta thickness 0.263 um; Q_other = 8.51
+      \pm 0.85e6
+    participation:
+      p_ms: 0.000472
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 260000.0
+  - id: F7-CPW-14
+    geometry: cpw
+    frequency_GHz: 6.921
+    tls_loss: 6.53595e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.53 +/- 0.86)e6 (tls_loss = 1/Q_TLS,0); film F7, beta-Ta thickness 0.263 um; Q_other = 4.91
+      \pm 0.54e6
+    participation:
+      p_ms: 0.000413
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 70000.0
+  - id: F7-CPW-16
+    geometry: cpw
+    frequency_GHz: 7.339
+    tls_loss: 2.57069e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (3.89 +/- 2.09)e6 (tls_loss = 1/Q_TLS,0); film F7, beta-Ta thickness 0.263 um; Q_other = 3.86
+      \pm 0.18e6
+    participation:
+      p_ms: 0.00036700000000000003
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 100000.0
+  - id: F8-CPW-2
+    geometry: cpw
+    frequency_GHz: 4.552
+    tls_loss: 3.571429e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.28 +/- 0.05)e6 (tls_loss = 1/Q_TLS,0); film F8, beta-Ta thickness 0.265 um; Q_other = >10^5e6
+    participation:
+      p_ms: 0.002207
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 2380000.0
+  - id: F8-CPW-4
+    geometry: cpw
+    frequency_GHz: 5.026
+    tls_loss: 1.298701e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.77 +/- 0.15)e6 (tls_loss = 1/Q_TLS,0); film F8, beta-Ta thickness 0.265 um; Q_other = 12.8
+      \pm 6.7e6
+    participation:
+      p_ms: 0.001224
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 1410000.0
+  - id: F8-CPW-6
+    geometry: cpw
+    frequency_GHz: 5.476
+    tls_loss: 1.136364e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.88 +/- 0.16)e6 (tls_loss = 1/Q_TLS,0); film F8, beta-Ta thickness 0.265 um; Q_other = 17.4
+      \pm 11.2e6
+    participation:
+      p_ms: 0.0008630000000000002
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 730000.0
+  - id: F8-CPW-8
+    geometry: cpw
+    frequency_GHz: 5.953
+    tls_loss: 7.40741e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.35 +/- 0.37)e6 (tls_loss = 1/Q_TLS,0); film F8, beta-Ta thickness 0.265 um; Q_other = 6.20
+      \pm 1.41e6
+    participation:
+      p_ms: 0.000672
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 1100000.0
+  - id: F8-CPW-16
+    geometry: cpw
+    frequency_GHz: 6.832
+    tls_loss: 2.5e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.4 +/- 0.19)e6 (tls_loss = 1/Q_TLS,0); film F8, beta-Ta thickness 0.265 um; Q_other = 1.18
+      \pm 0.07e6
+    participation:
+      p_ms: 0.00036700000000000003
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 390000.0
+  - id: F8-LE-15
+    geometry: lumped
+    frequency_GHz: 4.164
+    tls_loss: 3.37838e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (2.96 +/- 0.66)e6 (tls_loss = 1/Q_TLS,0); film F8, beta-Ta thickness 0.265 um; Q_other = 12.7
+      \pm 2.0e6
+    participation:
+      p_ms: 0.000236
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 5790000.0
+  - id: F8-LE-35
+    geometry: lumped
+    frequency_GHz: 3.847
+    tls_loss: 2.18341e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (4.58 +/- 2.35)e6 (tls_loss = 1/Q_TLS,0); film F8, beta-Ta thickness 0.265 um; Q_other = 14.7
+      \pm 4.9e6
+    participation:
+      p_ms: 0.000142
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 5910000.0
+  - id: F8-LE-65
+    geometry: lumped
+    frequency_GHz: 3.785
+    tls_loss: 3.24675e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (3.08 +/- 1.79)e6 (tls_loss = 1/Q_TLS,0); film F8, beta-Ta thickness 0.265 um; Q_other = >30e6
+    participation:
+      p_ms: 0.000101
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 4840000.0
+  - id: F9-CPW-4
+    geometry: cpw
+    frequency_GHz: 3.585
+    tls_loss: 1.515152e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.66 +/- 0.23)e6 (tls_loss = 1/Q_TLS,0); film F9, beta-Ta thickness 0.475 um; Q_other = >200e6
+    participation:
+      p_ms: 0.001224
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 2340000.0
+  - id: F9-CPW-6
+    geometry: cpw
+    frequency_GHz: 4.313
+    tls_loss: 1.219512e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.82 +/- 0.13)e6 (tls_loss = 1/Q_TLS,0); film F9, beta-Ta thickness 0.475 um; Q_other = >300e6
+    participation:
+      p_ms: 0.0008630000000000002
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 1790000.0
+  - id: F9-CPW-8
+    geometry: cpw
+    frequency_GHz: 4.889
+    tls_loss: 8.54701e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.17 +/- 0.54)e6 (tls_loss = 1/Q_TLS,0); film F9, beta-Ta thickness 0.475 um; Q_other = >10^3e6
+    participation:
+      p_ms: 0.000672
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 7580000.0
+  - id: F9-CPW-10
+    geometry: cpw
+    frequency_GHz: 3.87
+    tls_loss: 9.34579e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.07 +/- 0.46)e6 (tls_loss = 1/Q_TLS,0); film F9, beta-Ta thickness 0.475 um; Q_other = 3.20
+      \pm 0.17e6
+    participation:
+      p_ms: 0.000553
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 310000.0
+  - id: F9-CPW-12
+    geometry: cpw
+    frequency_GHz: 4.26
+    tls_loss: 6.75676e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.48 +/- 0.28)e6 (tls_loss = 1/Q_TLS,0); film F9, beta-Ta thickness 0.475 um; Q_other = >90e6
+    participation:
+      p_ms: 0.000472
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 4090000.0
+  - id: F9-CPW-14
+    geometry: cpw
+    frequency_GHz: 4.601
+    tls_loss: 7.46269e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.34 +/- 0.45)e6 (tls_loss = 1/Q_TLS,0); film F9, beta-Ta thickness 0.475 um; Q_other = 31
+      \pm 12e6
+    participation:
+      p_ms: 0.000413
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 7200000.0
+  - id: F9-CPW-16
+    geometry: cpw
+    frequency_GHz: 4.949
+    tls_loss: 1.020408e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.98 +/- 0.3)e6 (tls_loss = 1/Q_TLS,0); film F9, beta-Ta thickness 0.475 um; Q_other = 26
+      \pm 5e6
+    participation:
+      p_ms: 0.00036700000000000003
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 5780000.0
+  - id: F10-LE-5
+    geometry: lumped
+    frequency_GHz: 4.477
+    tls_loss: 2.91545e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (3.43 +/- 0.57)e6 (tls_loss = 1/Q_TLS,0); film F10, beta-Ta thickness 0.48 um; Q_other = 3.20
+      \pm 0.16e6
+    participation:
+      p_ms: 0.000484
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 2730000.0
+  - id: F10-LE-15
+    geometry: lumped
+    frequency_GHz: 4.669
+    tls_loss: 1.5873e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (6.3 +/- 1.42)e6 (tls_loss = 1/Q_TLS,0); film F10, beta-Ta thickness 0.48 um; Q_other = 3.63
+      \pm 0.13e6
+    participation:
+      p_ms: 0.000236
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 3290000.0
+  - id: F10-LE-35
+    geometry: lumped
+    frequency_GHz: 5.012
+    tls_loss: 2.10084e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (4.76 +/- 0.48)e6 (tls_loss = 1/Q_TLS,0); film F10, beta-Ta thickness 0.48 um; Q_other = 3.98
+      \pm 0.17e6
+    participation:
+      p_ms: 0.000142
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 1890000.0
+  - id: F10-LE-65
+    geometry: lumped
+    frequency_GHz: 5.286
+    tls_loss: 1.85529e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (5.39 +/- 0.39)e6 (tls_loss = 1/Q_TLS,0); film F10, beta-Ta thickness 0.48 um; Q_other = 4.91
+      \pm 0.26e6
+    participation:
+      p_ms: 0.000101
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 1290000.0
+  - id: F11-LE-5
+    geometry: lumped
+    frequency_GHz: 4.057
+    tls_loss: 2.04499e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (4.89 +/- 1.28)e6 (tls_loss = 1/Q_TLS,0); film F11, beta-Ta thickness 0.48 um; Q_other = >30e6
+    participation:
+      p_ms: 0.000484
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 14210000.0
+  - id: F11-LE-15
+    geometry: lumped
+    frequency_GHz: 4.329
+    tls_loss: 2.14133e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (4.67 +/- 1.5)e6 (tls_loss = 1/Q_TLS,0); film F11, beta-Ta thickness 0.48 um; Q_other = >75e6
+    participation:
+      p_ms: 0.000236
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 5740000.0
+  - id: F11-LE-35
+    geometry: lumped
+    frequency_GHz: 4.642
+    tls_loss: 3.09598e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (3.23 +/- 0.5)e6 (tls_loss = 1/Q_TLS,0); film F11, beta-Ta thickness 0.48 um; Q_other = 19.3
+      \pm 3.1e6
+    participation:
+      p_ms: 0.000142
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 7360000.0
+  - id: F11-LE-65
+    geometry: lumped
+    frequency_GHz: 4.982
+    tls_loss: 2.45098e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (4.08 +/- 2.06)e6 (tls_loss = 1/Q_TLS,0); film F11, beta-Ta thickness 0.48 um; Q_other = >10^6e6
+    participation:
+      p_ms: 0.000101
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 4790000.0
+  - id: F12-CPW-2
+    geometry: cpw
+    frequency_GHz: 7.126
+    tls_loss: 2.222222e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.45 +/- 0.09)e6 (tls_loss = 1/Q_TLS,0); film F12, beta-Ta thickness 0.48 um; Q_other = 4.99
+      \pm 3.29e6
+    participation:
+      p_ms: 0.002207
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 1420000.0
+  - id: F12-CPW-4
+    geometry: cpw
+    frequency_GHz: 3.792
+    tls_loss: 1.785714e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.56 +/- 0.12)e6 (tls_loss = 1/Q_TLS,0); film F12, beta-Ta thickness 0.48 um; Q_other = >30e6
+    participation:
+      p_ms: 0.001224
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 2270000.0
+  - id: F12-CPW-6
+    geometry: cpw
+    frequency_GHz: 6.829
+    tls_loss: 1.408451e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.71 +/- 0.09)e6 (tls_loss = 1/Q_TLS,0); film F12, beta-Ta thickness 0.48 um; Q_other = 5.02
+      \pm 1.76e6
+    participation:
+      p_ms: 0.0008630000000000002
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 1610000.0
+  - id: F12-CPW-8
+    geometry: cpw
+    frequency_GHz: 6.386
+    tls_loss: 2.941176e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.34 +/- 0.21)e6 (tls_loss = 1/Q_TLS,0); film F12, beta-Ta thickness 0.48 um; Q_other = 1.77
+      \pm 0.18e6
+    participation:
+      p_ms: 0.000672
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 2840000.0
+  - id: F12-CPW-10
+    geometry: cpw
+    frequency_GHz: 5.993
+    tls_loss: 7.40741e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.35 +/- 0.18)e6 (tls_loss = 1/Q_TLS,0); film F12, beta-Ta thickness 0.48 um; Q_other = 2.51
+      \pm 0.11e6
+    participation:
+      p_ms: 0.000553
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 3200000.0
+  - id: F12-CPW-12
+    geometry: cpw
+    frequency_GHz: 5.67
+    tls_loss: 4.46429e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (2.24 +/- 0.27)e6 (tls_loss = 1/Q_TLS,0); film F12, beta-Ta thickness 0.48 um; Q_other = 8.04
+      \pm 0.79e6
+    participation:
+      p_ms: 0.000472
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 2930000.0
+  - id: F12-CPW-14
+    geometry: cpw
+    frequency_GHz: 5.355
+    tls_loss: 5.49451e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.82 +/- 0.28)e6 (tls_loss = 1/Q_TLS,0); film F12, beta-Ta thickness 0.48 um; Q_other = 24.1
+      \pm 13.9e6
+    participation:
+      p_ms: 0.000413
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 2450000.0
+  - id: F12-CPW-16
+    geometry: cpw
+    frequency_GHz: 5.087
+    tls_loss: 5.88235e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.7 +/- 0.11)e6 (tls_loss = 1/Q_TLS,0); film F12, beta-Ta thickness 0.48 um; Q_other = 25.3
+      \pm 3.2e6
+    participation:
+      p_ms: 0.00036700000000000003
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 4640000.0
+  - id: F13-CPW-4
+    geometry: cpw
+    frequency_GHz: 5.669
+    tls_loss: 2.083333e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.48 +/- 0.08)e6 (tls_loss = 1/Q_TLS,0); film F13, beta-Ta thickness 1.09 um; Q_other = 1.92
+      \pm 0.11e6
+    participation:
+      p_ms: 0.001224
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 3090000.0
+  - id: F13-CPW-6
+    geometry: cpw
+    frequency_GHz: 6.045
+    tls_loss: 1.851852e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.54 +/- 0.25)e6 (tls_loss = 1/Q_TLS,0); film F13, beta-Ta thickness 1.09 um; Q_other = 2.45
+      \pm 0.44e6
+    participation:
+      p_ms: 0.0008630000000000002
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 2830000.0
+  - id: F13-CPW-10
+    geometry: cpw
+    frequency_GHz: 6.614
+    tls_loss: 1.25e-06
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (0.8 +/- 0.22)e6 (tls_loss = 1/Q_TLS,0); film F13, beta-Ta thickness 1.09 um; Q_other = 3.61
+      \pm 0.45e6
+    participation:
+      p_ms: 0.000553
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 2660000.0
+  - id: F13-CPW-12
+    geometry: cpw
+    frequency_GHz: 6.936
+    tls_loss: 5.68182e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.76 +/- 0.3)e6 (tls_loss = 1/Q_TLS,0); film F13, beta-Ta thickness 1.09 um; Q_other = 5.52
+      \pm 0.22e6
+    participation:
+      p_ms: 0.000472
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 2450000.0
+  - id: F13-CPW-14
+    geometry: cpw
+    frequency_GHz: 7.181
+    tls_loss: 7.75194e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.29 +/- 0.24)e6 (tls_loss = 1/Q_TLS,0); film F13, beta-Ta thickness 1.09 um; Q_other = 6.32
+      \pm 1.40e6
+    participation:
+      p_ms: 0.000413
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 1170000.0
+  - id: F13-CPW-16
+    geometry: cpw
+    frequency_GHz: 7.55
+    tls_loss: 5.2356e-07
+    source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    notes: Q_TLS,0 = (1.91 +/- 0.66)e6 (tls_loss = 1/Q_TLS,0); film F13, beta-Ta thickness 1.09 um; Q_other = 12.3
+      \pm 2.2e6
+    participation:
+      p_ms: 0.00036700000000000003
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_MS (Crowley convention)
+      method: finite-element simulation
+      source: {kind: supplement, location: Table S3 (summary of resonator measurements)}
+    Qc: 2860000.0
