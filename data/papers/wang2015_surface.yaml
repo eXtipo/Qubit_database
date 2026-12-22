@@ -68,6 +68,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 0.99e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 9.900000000000001e-05
+      p_sa: 0.000118
+      p_ma: 1.1000000000000001e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design A; p_MS total including near-junction region = 3.4e-4
   - id: A-2
     type: transmon
     subtype: 3D transmon, design A
@@ -81,6 +91,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 0.99e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 9.900000000000001e-05
+      p_sa: 0.000118
+      p_ma: 1.1000000000000001e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design A; p_MS total including near-junction region = 3.4e-4
   - id: A-3
     type: transmon
     subtype: 3D transmon, design A
@@ -94,6 +114,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 0.99e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 9.900000000000001e-05
+      p_sa: 0.000118
+      p_ma: 1.1000000000000001e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design A; p_MS total including near-junction region = 3.4e-4
   - id: B-1
     type: transmon
     subtype: 3D transmon, design B
@@ -107,6 +137,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 1.64e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 0.000164
+      p_sa: 0.000202
+      p_ma: 1.9e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design B; p_MS total including near-junction region = 3.8e-4
   - id: B-2
     type: transmon
     subtype: 3D transmon, design B
@@ -120,6 +160,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 1.64e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 0.000164
+      p_sa: 0.000202
+      p_ma: 1.9e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design B; p_MS total including near-junction region = 3.8e-4
   - id: B-3
     type: transmon
     subtype: 3D transmon, design B
@@ -133,6 +183,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 1.64e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 0.000164
+      p_sa: 0.000202
+      p_ma: 1.9e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design B; p_MS total including near-junction region = 3.8e-4
   - id: C30
     type: transmon
     subtype: 3D transmon, design C30
@@ -146,6 +206,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 3.41e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 0.00034100000000000005
+      p_sa: 0.000401
+      p_ma: 3.7e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design C30; p_MS total including near-junction region = 5.6e-4
   - id: C20-1
     type: transmon
     subtype: 3D transmon, design C20
@@ -159,6 +229,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 4.05e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 0.000405
+      p_sa: 0.000472
+      p_ma: 4.4000000000000006e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design C20; p_MS total including near-junction region = 6.3e-4
   - id: C20-2
     type: transmon
     subtype: 3D transmon, design C20
@@ -172,6 +252,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 4.05e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 0.000405
+      p_sa: 0.000472
+      p_ma: 4.4000000000000006e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design C20; p_MS total including near-junction region = 6.3e-4
   - id: C15-1
     type: transmon
     subtype: 3D transmon, design C15
@@ -185,6 +275,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 4.59e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 0.000459
+      p_sa: 0.000536
+      p_ma: 5.0e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design C15; p_MS total including near-junction region = 6.8e-4
   - id: C15-2
     type: transmon
     subtype: 3D transmon, design C15
@@ -198,6 +298,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 4.59e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 0.000459
+      p_sa: 0.000536
+      p_ma: 5.0e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design C15; p_MS total including near-junction region = 6.8e-4
   - id: C15-3
     type: transmon
     subtype: 3D transmon, design C15
@@ -211,6 +321,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 4.59e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 0.000459
+      p_sa: 0.000536
+      p_ma: 5.0e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design C15; p_MS total including near-junction region = 6.8e-4
   - id: C10
     type: transmon
     subtype: 3D transmon, design C10
@@ -224,6 +344,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 5.69e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 0.0005690000000000001
+      p_sa: 0.0006630000000000001
+      p_ma: 6.400000000000001e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design C10; p_MS total including near-junction region = 7.9e-4
   - id: C6
     type: transmon
     subtype: 3D transmon, design C6
@@ -237,6 +367,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 7.67e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 0.000767
+      p_sa: 0.0008960000000000001
+      p_ma: 8.900000000000001e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design C6; p_MS total including near-junction region = 9.9e-4
   - id: C3
     type: transmon
     subtype: 3D transmon, design C3
@@ -250,6 +390,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 12.4e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 0.00124
+      p_sa: 0.00146
+      p_ma: 0.00016
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design C3; p_MS total including near-junction region = 14.6e-4
   - id: C1.5
     type: transmon
     subtype: 3D transmon, design C1.5
@@ -263,6 +413,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 21.4e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 0.00214
+      p_sa: 0.00234
+      p_ma: 0.00032
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design C1.5; p_MS total including near-junction region = 23.6e-4
   - id: D
     type: transmon
     subtype: 3D transmon, design D
@@ -276,6 +436,16 @@ devices:
       stat: single
       source: {kind: supplement, location: Table S1}
     notes: p_MS* = 2.4e-4 (excl. leads < 1 µm)
+    participation:
+      p_ms: 0.00024
+      p_sa: 0.000282
+      p_ma: 4.1e-05
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: design-level values excluding the region within 1 um of the junction ("total*")
+      method: Ansys HFSS global simulation with 2D edge scaling
+      source: {kind: supplement, location: Table S1 (simulated surface participation ratios)}
+      notes: design D; p_MS total including near-junction region = 4.5e-4
   loss_tangents:
   - interface: other:MS + 1.2 SA + 0.1 MA (weighted sum)
     value: 0.0026

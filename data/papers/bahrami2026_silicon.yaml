@@ -590,3 +590,130 @@ devices:
     n_devices: 4
     source: {kind: text, location: 'main text, SiO2 resonator loss (Fig. 1a)'}
     notes: main text says PECVD; supplement labels it HV chamber and quotes (4.9 +/- 0.4)e-4 per 2.5 nm
+  resonators:
+  - id: 'LE UHV #1'
+    geometry: lumped
+    tls_loss: 5.46448e-07
+    source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+    notes: Q_TLS,0 = (1.83 +/- 0.43)e6 (tls_loss = 1/Q_TLS,0); 14 nm SiO2 deposited in UHV chamber
+    participation:
+      p_ms: 0.000139
+      definition: p_MS (metal-substrate) as used for the SPR fit
+      source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+  - id: 'LE UHV #2'
+    geometry: lumped
+    tls_loss: 4.60829e-07
+    source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+    notes: Q_TLS,0 = (2.17 +/- 0.36)e6 (tls_loss = 1/Q_TLS,0); 14 nm SiO2 deposited in UHV chamber
+    participation:
+      p_ms: 0.0001
+      definition: p_MS (metal-substrate) as used for the SPR fit
+      source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+  - id: 'LE UHV #3'
+    geometry: lumped
+    tls_loss: 1.123596e-06
+    source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+    notes: Q_TLS,0 = (0.89 +/- 0.14)e6 (tls_loss = 1/Q_TLS,0); 14 nm SiO2 deposited in UHV chamber
+    participation:
+      p_ms: 0.00043200000000000004
+      definition: p_MS (metal-substrate) as used for the SPR fit
+      source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+  - id: 'LE UHV #4'
+    geometry: lumped
+    tls_loss: 6.41026e-07
+    source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+    notes: Q_TLS,0 = (1.56 +/- 0.16)e6 (tls_loss = 1/Q_TLS,0); 14 nm SiO2 deposited in UHV chamber
+    participation:
+      p_ms: 0.00022400000000000002
+      definition: p_MS (metal-substrate) as used for the SPR fit
+      source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+  - id: 'CPW UHV #5'
+    geometry: cpw
+    tls_loss: 2.040816e-06
+    source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+    notes: Q_TLS,0 = (0.49 +/- 0.06)e6 (tls_loss = 1/Q_TLS,0); 14 nm SiO2 deposited in UHV chamber
+    participation:
+      p_ms: 0.000519
+      definition: p_MS (metal-substrate) as used for the SPR fit
+      source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+  - id: 'CPW UHV #6'
+    geometry: cpw
+    tls_loss: 1.515152e-06
+    source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+    notes: Q_TLS,0 = (0.66 +/- 0.04)e6 (tls_loss = 1/Q_TLS,0); 14 nm SiO2 deposited in UHV chamber
+    participation:
+      p_ms: 0.000447
+      definition: p_MS (metal-substrate) as used for the SPR fit
+      source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+  - id: 'CPW UHV #7'
+    geometry: cpw
+    tls_loss: 1.612903e-06
+    source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+    notes: Q_TLS,0 = (0.62 +/- 0.03)e6 (tls_loss = 1/Q_TLS,0); 14 nm SiO2 deposited in UHV chamber
+    participation:
+      p_ms: 0.00035200000000000005
+      definition: p_MS (metal-substrate) as used for the SPR fit
+      source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+  - id: 'CPW UHV #8'
+    geometry: cpw
+    tls_loss: 5.263158e-06
+    source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+    notes: Q_TLS,0 = (0.19 +/- 0.02)e6 (tls_loss = 1/Q_TLS,0); 14 nm SiO2 deposited in UHV chamber
+    participation:
+      p_ms: 0.0018800000000000002
+      definition: p_MS (metal-substrate) as used for the SPR fit
+      source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+  - id: 'CPW UHV #9'
+    geometry: cpw
+    tls_loss: 4.545455e-06
+    source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+    notes: Q_TLS,0 = (0.22 +/- 0.05)e6 (tls_loss = 1/Q_TLS,0); 14 nm SiO2 deposited in UHV chamber
+    participation:
+      p_ms: 0.00109
+      definition: p_MS (metal-substrate) as used for the SPR fit
+      source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+  - id: 'CPW UHV #10'
+    geometry: cpw
+    tls_loss: 2.380952e-06
+    source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+    notes: Q_TLS,0 = (0.42 +/- 0.03)e6 (tls_loss = 1/Q_TLS,0); 14 nm SiO2 deposited in UHV chamber
+    participation:
+      p_ms: 0.0006230000000000001
+      definition: p_MS (metal-substrate) as used for the SPR fit
+      source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+  - id: 'CPW HV #11'
+    geometry: cpw
+    tls_loss: 6.666667e-06
+    source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+    notes: Q_TLS,0 = (0.15 +/- 0.01)e6 (tls_loss = 1/Q_TLS,0); 14 nm SiO2 deposited in HV chamber
+    participation:
+      p_ms: 0.000488
+      definition: p_MS (metal-substrate) as used for the SPR fit
+      source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+  - id: 'CPW HV #12'
+    geometry: cpw
+    tls_loss: 5.555556e-06
+    source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+    notes: Q_TLS,0 = (0.18 +/- 0.01)e6 (tls_loss = 1/Q_TLS,0); 14 nm SiO2 deposited in HV chamber
+    participation:
+      p_ms: 0.000438
+      definition: p_MS (metal-substrate) as used for the SPR fit
+      source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+  - id: 'CPW HV #13'
+    geometry: cpw
+    tls_loss: 4.761905e-06
+    source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+    notes: Q_TLS,0 = (0.21 +/- 0.01)e6 (tls_loss = 1/Q_TLS,0); 14 nm SiO2 deposited in HV chamber
+    participation:
+      p_ms: 0.000371
+      definition: p_MS (metal-substrate) as used for the SPR fit
+      source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+  - id: 'CPW HV #14'
+    geometry: cpw
+    tls_loss: 9.090909e-06
+    source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}
+    notes: Q_TLS,0 = (0.11 +/- 0.01)e6 (tls_loss = 1/Q_TLS,0); 14 nm SiO2 deposited in HV chamber
+    participation:
+      p_ms: 0.000584
+      definition: p_MS (metal-substrate) as used for the SPR fit
+      source: {kind: supplement, location: 'Table S1 (p_MS, resonator type, chamber, Q_TLS,0)'}

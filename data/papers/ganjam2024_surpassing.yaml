@@ -67,6 +67,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 4.52
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 430 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: AM22_TSL1_D2
     geometry: stripline
     Qi_low_power: 8950000
@@ -75,6 +84,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.34
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.5e-05
+      p_bulk: 0.73
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 430 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: AM22_TSL1_C
     geometry: stripline
     Qi_low_power: 9000000
@@ -83,6 +101,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.64
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.2e-05
+      p_bulk: 0.38
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 430 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   - id: AM22_TSL2_D1
     geometry: stripline
     Qi_low_power: 410000
@@ -91,6 +118,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 4.52
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 430 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: AM22_TSL2_D2
     geometry: stripline
     Qi_low_power: 8790000
@@ -99,6 +135,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.34
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.5e-05
+      p_bulk: 0.73
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 430 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: AM22_TSL2_C
     geometry: stripline
     Qi_low_power: 4300000
@@ -107,6 +152,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.64
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.2e-05
+      p_bulk: 0.38
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 430 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   - id: AM22_TSL3_D1
     geometry: stripline
     Qi_low_power: 390000
@@ -115,6 +169,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 4.52
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 430 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: AM22_TSL3_D2
     geometry: stripline
     Qi_low_power: 7130000
@@ -123,6 +186,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.34
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.5e-05
+      p_bulk: 0.73
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 430 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: AM22_TSL3_C
     geometry: stripline
     Qi_low_power: 6410000
@@ -131,6 +203,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.64
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.2e-05
+      p_bulk: 0.38
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 430 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   loss_tangents:
   - interface: surface_combined
     value: 0.0014500000000000001
@@ -209,6 +290,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 4.52
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 430 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: DZ22_TSL3_D2
     geometry: stripline
     Qi_low_power: 9250000
@@ -217,6 +307,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.34
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.5e-05
+      p_bulk: 0.73
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 430 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: DZ22_TSL3_C
     geometry: stripline
     Qi_low_power: 3130000
@@ -225,6 +324,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.64
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.2e-05
+      p_bulk: 0.38
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 430 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   - id: DZ22_TSL4_D1
     geometry: stripline
     Qi_low_power: 820000
@@ -233,6 +341,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 4.52
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 430 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: DZ22_TSL4_D2
     geometry: stripline
     Qi_low_power: 5410000
@@ -241,6 +358,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.34
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.5e-05
+      p_bulk: 0.73
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 430 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: DZ22_TSL4_C
     geometry: stripline
     Qi_low_power: 6810000
@@ -249,6 +375,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.64
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.2e-05
+      p_bulk: 0.38
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 430 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   loss_tangents:
   - interface: surface_combined
     value: 0.00142
@@ -309,6 +444,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.24
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0009
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv3, 650 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: A23Al_TSL2_D2
     geometry: stripline
     Qi_low_power: 10330000
@@ -317,6 +461,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.51
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 8.9e-05
+      p_bulk: 0.85
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv3, 650 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: A23Al_TSL2_C
     geometry: stripline
     Qi_low_power: 12210000
@@ -325,6 +478,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.68
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 5.2e-05
+      p_bulk: 0.54
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv3, 650 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   - id: A23Al_TSL3_D1
     geometry: stripline
     Qi_low_power: 880000
@@ -333,6 +495,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.24
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0009
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv3, 650 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: A23Al_TSL3_D2
     geometry: stripline
     Qi_low_power: 7560000
@@ -341,6 +512,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.51
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 8.9e-05
+      p_bulk: 0.85
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv3, 650 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: A23Al_TSL3_C
     geometry: stripline
     Qi_low_power: 10170000
@@ -349,6 +529,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.68
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 5.2e-05
+      p_bulk: 0.54
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv3, 650 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   loss_tangents:
   - interface: surface_combined
     value: 0.000683
@@ -412,6 +601,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 4.52
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 530 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: EF21_TSL1_D2
     geometry: stripline
     Qi_low_power: 6240000
@@ -420,6 +618,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.14
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.4e-05
+      p_bulk: 0.76
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 530 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: EF21_TSL1_C
     geometry: stripline
     Qi_low_power: 10210000
@@ -428,6 +635,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.45
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.1e-05
+      p_bulk: 0.41
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 530 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   - id: EF21_TSL2_D1
     geometry: stripline
     Qi_low_power: 1910000
@@ -436,6 +652,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 4.52
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 530 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: EF21_TSL2_D2
     geometry: stripline
     Qi_low_power: 6220000
@@ -444,6 +669,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.14
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.4e-05
+      p_bulk: 0.76
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 530 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: EF21_TSL2_C
     geometry: stripline
     Qi_low_power: 9930000
@@ -452,6 +686,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.45
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.1e-05
+      p_bulk: 0.41
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 530 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   - id: EF21_TSL3_D1
     geometry: stripline
     Qi_low_power: 1580000
@@ -460,6 +703,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 4.52
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 530 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: EF21_TSL3_D2
     geometry: stripline
     Qi_low_power: 3660000
@@ -468,6 +720,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.14
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.4e-05
+      p_bulk: 0.76
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 530 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: EF21_TSL3_C
     geometry: stripline
     Qi_low_power: 810000
@@ -476,6 +737,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.45
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.1e-05
+      p_bulk: 0.41
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 530 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   - id: EF21_TSL4_D1
     geometry: stripline
     Qi_low_power: 1630000
@@ -484,6 +754,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 4.52
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 530 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: EF21_TSL4_D2
     geometry: stripline
     Qi_low_power: 3650000
@@ -492,6 +771,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.14
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.4e-05
+      p_bulk: 0.76
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 530 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: EF21_TSL4_C
     geometry: stripline
     Qi_low_power: 480000
@@ -500,6 +788,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.45
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.1e-05
+      p_bulk: 0.41
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 530 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   loss_tangents:
   - interface: surface_combined
     value: 0.000196
@@ -600,6 +897,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 3.68
     notes: segmented/meandered stripline mode D; frequency is the device-family design value
+    participation:
+      p_surface: 0.00067
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: ASLv1, 530 um substrate; mode D; values given per device type (vary slightly with substrate thickness)
   - id: EC21_ASL1_C
     geometry: stripline
     Qi_low_power: 5040000
@@ -608,6 +914,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.03
     notes: segmented/meandered stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.8e-05
+      p_bulk: 0.55
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: ASLv1, 530 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   - id: EC21_ASL2_D
     geometry: stripline
     Qi_low_power: 3410000
@@ -616,6 +931,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 3.68
     notes: segmented/meandered stripline mode D; frequency is the device-family design value
+    participation:
+      p_surface: 0.00067
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: ASLv1, 530 um substrate; mode D; values given per device type (vary slightly with substrate thickness)
   - id: EC21_ASL2_C
     geometry: stripline
     Qi_low_power: 10990000
@@ -624,6 +948,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.03
     notes: segmented/meandered stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.8e-05
+      p_bulk: 0.55
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: ASLv1, 530 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   - id: EC21_ASL3_D
     geometry: stripline
     Qi_low_power: 3190000
@@ -632,6 +965,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 3.68
     notes: segmented/meandered stripline mode D; frequency is the device-family design value
+    participation:
+      p_surface: 0.00067
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: ASLv1, 530 um substrate; mode D; values given per device type (vary slightly with substrate thickness)
   - id: EC21_ASL3_C
     geometry: stripline
     Qi_low_power: 10160000
@@ -640,6 +982,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.03
     notes: segmented/meandered stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.8e-05
+      p_bulk: 0.55
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: ASLv1, 530 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   - id: EC21_ASL4_D
     geometry: stripline
     Qi_low_power: 2140000
@@ -648,6 +999,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 3.68
     notes: segmented/meandered stripline mode D; frequency is the device-family design value
+    participation:
+      p_surface: 0.00067
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: ASLv1, 530 um substrate; mode D; values given per device type (vary slightly with substrate thickness)
   - id: EC21_ASL4_C
     geometry: stripline
     Qi_low_power: 15380000
@@ -656,6 +1016,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.03
     notes: segmented/meandered stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.8e-05
+      p_bulk: 0.55
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: ASLv1, 530 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
 - id: R22
   description: Ta tripole stripline resonators on HEM sapphire (annealed)
   materials:
@@ -683,6 +1052,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 4.52
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 650 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: R22_TSL1_D2
     geometry: stripline
     Qi_low_power: 24040000
@@ -691,6 +1069,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 4.97
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.4e-05
+      p_bulk: 0.79
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 650 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: R22_TSL1_C
     geometry: stripline
     Qi_low_power: 24200000
@@ -699,6 +1086,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.27
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.1e-05
+      p_bulk: 0.43
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 650 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   - id: R22_TSL3_D1
     geometry: stripline
     Qi_low_power: 2040000
@@ -707,6 +1103,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 4.52
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 650 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: R22_TSL3_D2
     geometry: stripline
     Qi_low_power: 26010000
@@ -715,6 +1120,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 4.97
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.4e-05
+      p_bulk: 0.79
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 650 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: R22_TSL3_C
     geometry: stripline
     Qi_low_power: 7060000
@@ -723,6 +1137,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.27
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.1e-05
+      p_bulk: 0.43
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 650 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   - id: R22_TSL4_D1
     geometry: stripline
     Qi_low_power: 1780000
@@ -731,6 +1154,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 4.52
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 650 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: R22_TSL4_D2
     geometry: stripline
     Qi_low_power: 19660000
@@ -739,6 +1171,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 4.97
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.4e-05
+      p_bulk: 0.79
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 650 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: R22_TSL4_C
     geometry: stripline
     Qi_low_power: 13690000
@@ -747,6 +1188,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 6.27
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.1e-05
+      p_bulk: 0.43
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv1, 650 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   loss_tangents:
   - interface: surface_combined
     value: 0.0005
@@ -829,6 +1279,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.25
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv2, 650 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: BF22_TSL1_D2
     geometry: stripline
     Qi_low_power: 19570000
@@ -837,6 +1296,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.74
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.5e-05
+      p_bulk: 0.8
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv2, 650 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: BF22_TSL1_C
     geometry: stripline
     Qi_low_power: 14250000
@@ -845,6 +1313,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 7.13
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.2e-05
+      p_bulk: 0.45
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv2, 650 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   - id: BF22_TSL2_D1
     geometry: stripline
     Qi_low_power: 2530000
@@ -853,6 +1330,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.25
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv2, 650 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: BF22_TSL2_D2
     geometry: stripline
     Qi_low_power: 27400000
@@ -861,6 +1347,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.74
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.5e-05
+      p_bulk: 0.8
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv2, 650 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: BF22_TSL2_C
     geometry: stripline
     Qi_low_power: 14960000
@@ -869,6 +1364,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 7.13
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.2e-05
+      p_bulk: 0.45
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv2, 650 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   - id: BF22_TSL3_D1
     geometry: stripline
     Qi_low_power: 2380000
@@ -877,6 +1381,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.25
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv2, 650 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: BF22_TSL3_D2
     geometry: stripline
     Qi_low_power: 41230000
@@ -885,6 +1398,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.74
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.5e-05
+      p_bulk: 0.8
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv2, 650 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: BF22_TSL3_C
     geometry: stripline
     Qi_low_power: 10800000
@@ -893,6 +1415,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 7.13
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.2e-05
+      p_bulk: 0.45
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv2, 650 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   - id: BF22_TSL4_D1
     geometry: stripline
     Qi_low_power: 2440000
@@ -901,6 +1432,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.25
     notes: tripole stripline mode D1; frequency is the device-family design value
+    participation:
+      p_surface: 0.0012
+      p_bulk: 0.9
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv2, 650 um substrate; mode D1; values given per device type (vary slightly with substrate thickness)
   - id: BF22_TSL4_D2
     geometry: stripline
     Qi_low_power: 29470000
@@ -909,6 +1449,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 5.74
     notes: tripole stripline mode D2; frequency is the device-family design value
+    participation:
+      p_surface: 3.5e-05
+      p_bulk: 0.8
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv2, 650 um substrate; mode D2; values given per device type (vary slightly with substrate thickness)
   - id: BF22_TSL4_C
     geometry: stripline
     Qi_low_power: 16540000
@@ -917,6 +1466,15 @@ devices:
     source: {kind: table, location: 'Table 1 (Qint at n=1, loss factors)'}
     frequency_GHz: 7.13
     notes: tripole stripline mode C; frequency is the device-family design value
+    participation:
+      p_surface: 2.2e-05
+      p_bulk: 0.45
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation (participation matrix)
+      source: {kind: supplement, location: Supplementary Table S5 (TSL and ASL participation matrices)}
+      notes: TSLv2, 650 um substrate; mode C; values given per device type (vary slightly with substrate thickness)
   loss_tangents:
   - interface: surface_combined
     value: 0.000644
@@ -1023,6 +1581,14 @@ devices:
       source: {kind: text, location: Fig. 6 caption}
     notes: Fock (|0>,|1>) manifold; memory ω/2π 3.9-4.0 GHz; ancilla transmon 5.7-6.8 GHz; T2 from Ramsey-type displacement
       interference
+    participation:
+      p_surface: 2.4e-05
+      p_bulk: 0.72
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation
+      source: {kind: supplement, location: Supplementary Table S10 (hairpin stripline participations)}
   - id: QM2
     type: bosonic_fock
     subtype: hairpin stripline memory
@@ -1039,6 +1605,14 @@ devices:
       source: {kind: text, location: Fig. 6 caption}
     notes: Fock (|0>,|1>) manifold; memory ω/2π 3.9-4.0 GHz; ancilla transmon 5.7-6.8 GHz; T2 from Ramsey-type displacement
       interference
+    participation:
+      p_surface: 2.4e-05
+      p_bulk: 0.72
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation
+      source: {kind: supplement, location: Supplementary Table S10 (hairpin stripline participations)}
   - id: QM3
     type: bosonic_fock
     subtype: hairpin stripline memory
@@ -1055,6 +1629,14 @@ devices:
       source: {kind: text, location: Fig. 6 caption}
     notes: Fock (|0>,|1>) manifold; memory ω/2π 3.9-4.0 GHz; ancilla transmon 5.7-6.8 GHz; T2 from Ramsey-type displacement
       interference
+    participation:
+      p_surface: 2.4e-05
+      p_bulk: 0.72
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation
+      source: {kind: supplement, location: Supplementary Table S10 (hairpin stripline participations)}
   - id: QM4
     type: bosonic_fock
     subtype: hairpin stripline memory
@@ -1071,3 +1653,11 @@ devices:
       source: {kind: text, location: Fig. 6 caption}
     notes: Fock (|0>,|1>) manifold; memory ω/2π 3.9-4.0 GHz; ancilla transmon 5.7-6.8 GHz; T2 from Ramsey-type displacement
       interference
+    participation:
+      p_surface: 2.4e-05
+      p_bulk: 0.72
+      interface_thickness_nm: 3
+      interface_permittivity: 10
+      definition: p_surf = p_SA + p_MS + p_MA
+      method: finite-element simulation
+      source: {kind: supplement, location: Supplementary Table S10 (hairpin stripline participations)}
